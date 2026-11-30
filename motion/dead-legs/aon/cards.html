@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Dead Legs AON cards</title>
+<!-- YouTube cutaway cards for the Art O'Neill episode (30 Nov). ?c=stats|night. 1920x1080, white, house style. Numbers: FACTS "2026 results by class". -->
+<style>
+@font-face{font-family:'Barlow Condensed';font-weight:800;src:url(../../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;background:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:800;color:#000;overflow:hidden}
+.wrap{position:absolute;inset:70px 90px}
+h1{font-size:96px;line-height:1;text-transform:uppercase;margin-bottom:40px}
+table{width:100%;border-collapse:collapse;font-size:56px;text-transform:uppercase}
+td,th{padding:16px 20px;border-bottom:4px solid #000;text-align:left}
+th{font-size:44px;color:#555}
+.hl{background:#d9473f;color:#fff;padding:0 .15em;border-radius:.06em}
+.src{position:absolute;bottom:40px;left:90px;font-size:30px;color:#777;text-transform:uppercase}
+.logo{position:absolute;bottom:34px;right:90px;height:56px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;margin-top:220px;position:relative}
+.row:before{content:"";position:absolute;left:150px;right:150px;top:127px;height:10px;background:#000}
+.stop{width:300px;text-align:center;position:relative;text-transform:uppercase}
+.dot{width:56px;height:56px;border-radius:50%;background:#000;margin:24px auto 30px}
+.stop.red .dot{background:#d9473f}
+.t{font-size:78px;line-height:1}.p{font-size:44px;color:#444;margin-top:12px;line-height:1.05}
+</style></head><body><div class="wrap" id="w"></div><div class="src" id="s"></div><img class="logo" src="../../brand/ern-logo.png">
+<script>
+const c=new URLSearchParams(location.search).get('c')||'stats',w=document.getElementById('w'),s=document.getElementById('s');
+if(c==='stats'){w.innerHTML=`<h1>Art O'Neill 2026: the numbers</h1><table>
+<tr><th></th><th>Ultra Competitive men</th><th>Ultra men (my class)</th></tr>
+<tr><td>Start</td><td>11pm, all together</td><td>Rolling, 9pm to 10:30pm</td></tr>
+<tr><td>Finishers</td><td>45</td><td>56</td></tr>
+<tr><td>Winner</td><td>6:13:14</td><td>8:55:54</td></tr>
+<tr><td>10th</td><td>8:29:15</td><td><span class="hl">10:35:37</span></td></tr>
+<tr><td>Middle finisher</td><td>9:24:57</td><td>11:33:16</td></tr></table>`;s.textContent='62K, Dublin Castle to Glenmalure. Source: 2026 official results (Primal Tracking)';}
+else{w.innerHTML=`<h1>10th in my class last year: his night</h1><div class="row">
+<div class="stop"><div class="t">9:18PM</div><div class="dot"></div><div class="p">Dublin Castle<br>start</div></div>
+<div class="stop"><div class="t">11:48PM</div><div class="dot"></div><div class="p">Kippure<br>25K</div></div>
+<div class="stop red"><div class="t">5:20AM</div><div class="dot"></div><div class="p">Art's Cross<br>47K, still dark</div></div>
+<div class="stop"><div class="t">7:54AM</div><div class="dot"></div><div class="p">Glenmalure<br>finish, 10:35:37</div></div></div>`;s.textContent='Source: 2026 official results (Primal Tracking)';}
+document.fonts.load("800 100px 'Barlow Condensed'").then(()=>document.title='ready');
+</script></body></html>
