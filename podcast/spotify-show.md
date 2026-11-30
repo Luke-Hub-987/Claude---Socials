@@ -26,3 +26,13 @@ Want your next race planned? Email us your race and goal time through the link, 
 ## Notes
 - Jamie's race is left unnamed until he confirms it (episode 2 may switch it from the backyard).
 - "About 200 marathon plans" is the number used in the podcast plan; no mention of the bar (P238).
+
+## YouTube channel description (@LukeMorrison-ERN, 30 Nov)
+
+Dead Legs: a weekly podcast with me and Jamie. We're two lads with full-time jobs who've each bet we'll finish top 10 at our next race, and neither of us is fit enough yet. Every Sunday we talk through the training, the fuel and the race-day calls, and what they mean for your next marathon.
+
+During the week: short videos on marathon pacing and fuelling, with the numbers for your goal time.
+
+I'm Luke: endurance runner, tax advisor and accountant, and co-founder of Engine Room Nutrition. Want your next race planned? Email us your race and goal time through the link below.
+
+Link title: Get your race plan (point it at the sign-up page, not the homepage).
