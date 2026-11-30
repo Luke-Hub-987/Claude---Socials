@@ -1,0 +1,28 @@
+# Dead Legs: Spotify show listing (30 Nov)
+
+**Show name:** Dead Legs
+**Category:** Sports > Running (second: Health & Fitness > Fitness)
+**Language:** English. **Explicit:** yes (there's swearing in episode 1).
+**Cover art:** square, 3000 x 3000 (not made yet).
+
+## Show description (paste as is)
+
+Two lads with full-time jobs have each bet they'll finish top 10 at their next race, and neither of us is fit enough yet.
+
+I'm Luke, Jamie's the other half, and between us we've written about 200 marathon plans for runners like you. I'm running the Art O'Neill on 15 January, 62K from Dublin Castle over the Wicklow mountains through the night, and I need to finish top 10 in my class to win my bet. Jamie has his own race to get ready for, so every week we talk through the training we fit around work and what we'd change.
+
+You'll hear how we're training and eating for each race, and what it means for your next marathon.
+
+New episodes every Sunday. Want your next race planned? Email us your race and goal time through the link in each episode.
+
+## Episode 1 description
+
+On 15 January I'm running the Art O'Neill, 62K from Dublin Castle over the mountains to Glenmalure through the night, but I've bet I'll finish top 10 in my class even though I'm not fit enough yet.
+
+Last year 10th in my class was 10:35:37, so Jamie and I go through the race, my training around a full-time job, how I'll eat at 3am when I'm not hungry, then where Jamie thinks I'll finish.
+
+Want your next race planned? Email us your race and goal time through the link, so we can send the plan back to you. [SIGN-UP LINK]
+
+## Notes
+- Jamie's race is left unnamed until he confirms it (episode 2 may switch it from the backyard).
+- "About 200 marathon plans" is the number used in the podcast plan; no mention of the bar (P238).
