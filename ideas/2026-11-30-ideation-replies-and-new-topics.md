@@ -17,3 +17,12 @@ They asked for the viewer's own number (goal time) and sent back something made 
 
 ## This week
 Reel 1 (easy runs, gated) recorded today. Snacks parked (Luke not keen). Valencia x2 midweek. Winter reel through the title-producer next.
+
+## Correction, 30 Nov (P250): no spring-race urgency off season
+Luke: nobody cares about an April race now; DMs come from content so good it feels like it should cost money. The winter "comment your race" mechanic is dropped. Topics that work for a runner with no race booked (research-proven topic + a take nobody's put that way + something to use on the next run):
+1. WHY THE FIRST 10 MINS / OF EVERY RUN / FEELS THE WORST (WORST red, checker WARN): every runner has felt it; the why (the body's slow switch-on at the start) and the fix (the first 10 minutes slower on purpose); joins the easy-run research. Facts to read: the oxygen deficit at the start of exercise.
+2. WHY RUNNERS NEED / THE TOILET MID-RUN / (bracket to settle) (TOILET red): funny, true, every runner has a story (the school-bag quality); the why (blood away from the gut, jostling) and the fix (what and when you eat before). Facts to read; "not the coffee" can't be said (coffee does move the gut).
+3. WHAT 6 WEEKS OFF / ACTUALLY DOES TO / YOUR RUNNING (ACTUALLY red): the Christmas break and the again series; what you lose, how fast it comes back. Facts to read (detraining studies).
+4. Health, specific: WHAT 5 MINUTES OF / RUNNING A DAY / ACTUALLY DOES TO YOU (Lee 2014 to read).
+5. The stitch (GTN's 490K): a runner's stitch, what it isn't and the fix; title needs RUN in it.
+Comment prompts ask about their experience ("does your first mile feel the worst?"), the email sends the full version.

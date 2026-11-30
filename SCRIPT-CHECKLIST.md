@@ -582,3 +582,4 @@ twice without being checked against the winners (P99).
 - [ ] **P248:** every payoff line and caption names a sense (see, hear, feel); one 'specifically unique' detail; our USP said, not implied; long copy only in caption/email.
 - [ ] **P249:** team sport titles say MATCH (or MATCH OR RUN), not SUNDAY LEAGUE; a sport is named only where the fact was measured; no 'same intensity' claim.
 - [ ] **YouTube thumbnails (P250):** a Gemini prompt with Luke's real photo, built from his reference doc; never a coded cut-out.
+- [ ] **P250:** no 'comment your spring race' off season; the topic must make a runner with no race stop, learn and use it on the next run; comment prompts ask about their experience.

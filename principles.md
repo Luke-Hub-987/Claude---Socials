@@ -6792,3 +6792,9 @@ Luke: "I feel as though you may be being too stringent or too cutthroat in terms
 ## P249 — Say "match", not "Sunday league": most of our audience is Irish, and one match-day message covers GAA, rugby and soccer (Luke, 26 Nov)
 Luke: "Sunday league is the UK kind of thing... most of my audience are Irish... you can just keep it as a match or training." Team-sport titles say MATCH (or MATCH OR TRAINING / MATCH OR RUN), not SUNDAY LEAGUE, unless the reel is about one league. Name a sport only when the fact was measured in it (P245: UEFA and Bradley are soccer; say so in the audio, not the title). Never claim on screen that the sports are equally intense; the fuelling guidance is what carries across.
 - His own proven format: "Snacks to have or avoid pre-training / match / run" on his personal TikTok, 38.3K and 27.2K: the shop shelf, reading the label on camera. The label is a measured number (P245) and the shelf is the mental movie (P248).
+
+## P250 — No fake urgency: DMs come from content so good it feels like it should cost money, not from asking for a race months away (Luke, 30 Nov)
+Luke: "It's so far out for all the marathons... what urgency do I have here now?... put out content so good that people want to message me... they can't believe it's free." Off season, "comment your spring race / goal time" asks for something nobody feels yet.
+- The test for a topic now: would a runner with no race booked stop, learn something they didn't know, and use it on their next run? Interesting (a take nobody's put that way), simple, practical.
+- Take a topic the research proves (P243) and add the angle: a why nobody explains (TED-Ed shape), a number they've never seen, a myth turned around, or a body moment every runner has felt.
+- Comment prompts ask about their experience ("does your first mile feel the worst?"), not a future race; race-date mechanics only within about 4 weeks of the race (P179, P225).
