@@ -7,7 +7,7 @@
 
 ## Show description (paste as is)
 
-Two lads with full-time jobs have each bet they'll finish top 10 at their next race, and neither of us is fit enough yet.
+We're two lads with full-time jobs who've each bet we'll finish top 10 at our next race, and neither of us is fit enough yet.
 
 I'm Luke, Jamie's the other half, and between us we've written about 200 marathon plans for runners like you. I'm running the Art O'Neill on 15 January, 62K from Dublin Castle over the Wicklow mountains through the night, and I need to finish top 10 in my class to win my bet. Jamie has his own race to get ready for, so every week we talk through the training we fit around work and what we'd change.
 
