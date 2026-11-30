@@ -583,3 +583,4 @@ twice without being checked against the winners (P99).
 - [ ] **P249:** team sport titles say MATCH (or MATCH OR RUN), not SUNDAY LEAGUE; a sport is named only where the fact was measured; no 'same intensity' claim.
 - [ ] **YouTube thumbnails (P250):** a Gemini prompt with Luke's real photo, built from his reference doc; never a coded cut-out.
 - [ ] **P250:** no 'comment your spring race' off season; the topic must make a runner with no race stop, learn and use it on the next run; comment prompts ask about their experience.
+- [ ] **P251:** a title changed after the cold review is re-reviewed; before delivering an edit, the take's first 10 words pass P189 or the reply says so first; the reply leads with profile vs trial; titles carry their event + their number.

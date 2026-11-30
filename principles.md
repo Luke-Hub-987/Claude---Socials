@@ -6798,3 +6798,10 @@ Luke: "It's so far out for all the marathons... what urgency do I have here now?
 - The test for a topic now: would a runner with no race booked stop, learn something they didn't know, and use it on their next run? Interesting (a take nobody's put that way), simple, practical.
 - Take a topic the research proves (P243) and add the angle: a why nobody explains (TED-Ed shape), a number they've never seen, a myth turned around, or a body moment every runner has felt.
 - Comment prompts ask about their experience ("does your first mile feel the worst?"), not a future race; race-date mechanics only within about 4 weeks of the race (P179, P225).
+
+## P251 — The edit and the post are gates too: catch the flop before it posts, not in the review (Luke, 30 Nov: "you picked out exactly why the video flopped, but didn't pick it up before posting")
+STOP JUDGING (50% skip, 8s) failed on three things all visible before posting: a title that never cleared the cold review (my unreviewed shortening), line one recorded about other people ("Why do so many people..."), and a known-advice repeat posted to the profile instead of a trial.
+- **A title changed after the cold review goes back through it before filming or packaging.** No estimated scores on screen.
+- **Before delivering any edit:** read the take's first 10 spoken words against P189 (the viewer first, the question inside 10 words) and the ledger; if it fails, say so in the delivery message, top of the reply, and offer the fix (another take, a re-record of line one).
+- **The delivery message leads with where it posts (profile or trial) and why**, in one line Luke can't miss.
+- **Audience first (Luke):** a good title for runners in general isn't a good title for his audience. The low-skip titles all carry their event and their number (4-HOUR MARATHONS, SUB-4, 30K OF A MARATHON, NYC MARATHON); a title with neither waits for a trial.
