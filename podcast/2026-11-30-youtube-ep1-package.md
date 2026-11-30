@@ -6,12 +6,14 @@
 
 **Edit log:** opens on the goal (the first 2:10 cut: the intro covers 1592); "8:12 a kilometre" cut (wrong class); the "half of them finished" line kept under a full-screen card, 189 STARTED / 166 FINISHED (also hides 14s of Riverside's blank black layout); cards: stats table, 10th man's night, 1592, target (10:35:37 = about 10:15/km), Jamie's prediction (8th); the padel story cut (~1:20); silences over 1s trimmed (2:12 out). Riverside's captions are burned in (re-export with captions removed if wanted).
 
-## Description
-On 15 January I'm running the Art O'Neill, 62K from Dublin Castle over the mountains to Glenmalure through the night, but I've bet I'll finish top 10 in my class even though I'm not fit enough yet.
+## Description (v2, 30 Nov: keywords and the link above the fold)
+I've bet I'll finish top 10 in my class at the Art O'Neill, a 62K night race over the Wicklow mountains on 15 January, and I'm not fit enough yet.
 
-Last year 10th in my class was 10:35:37, so Jamie and I go through the race, my training around a full-time job, how I'll eat at 3am when I'm not hungry, then where Jamie thinks I'll finish.
+Want your next race planned? Email us your race and goal time: [SIGN-UP LINK]
 
-Want your next race planned? Email us your race and goal time through the link, so we can send the plan back to you. [SIGN-UP LINK]
+Last year 10th in my class was 10:35:37, still in the dark at 5:20am with 15K to go. Jamie and I go through the route, the mandatory kit, training around a full-time job, how I'll eat at 3am when I'm not hungry, then where Jamie thinks I'll finish.
+
+New Dead Legs episodes every Sunday.
 
 Chapters
 0:00 1592: the escape, and my bet
