@@ -6293,6 +6293,12 @@ by choosing a duller name. A generic name fails test 1 and goes no further.
 
 *Source: Luke, 17 Nov, podcast chat.*
 
+## P250 — YouTube thumbnails come from a Gemini prompt, never a coded cut-out (Luke, 30 Nov)
+
+Luke, on the first Dead Legs thumbnail (his Seven Sisters photo cut out and pasted on a drawn night scene): "absolutely terrible... atrocious... give me the prompt that I should input to Gemini." **The rule:** a YouTube thumbnail is a Gemini prompt Luke runs with his real photo attached, built from his reference examples (the "YouTube thumbnail and titles" doc in Drive) and the packaging rules (an open question, three elements, a repeatable look, subject left, the question right, the bottom-right corner empty). Never a code-built composite or a background-removal cut-out: rough edges and a drawn background read as cheap at once. Cards and graphics stay code-built; photos of people don't.
+
+*Source: Luke, 30 Nov, podcast chat.*
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /
