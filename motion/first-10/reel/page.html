@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><title>x</title><style>
+@font-face{font-family:'BC';font-weight:800;src:url(/home/user/Claude---Socials/motion/fonts/BarlowCondensed-800-normal.woff2) format('woff2')}
+@font-face{font-family:'B';font-weight:700;src:url(/home/user/Claude---Socials/motion/fonts/Barlow-700-normal.woff2) format('woff2')}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.band{position:absolute;left:0;right:0;top:0;background:#fff;text-align:center;font-family:'BC';font-weight:800;color:#0b0b0b;line-height:.98;padding:150px 40px 34px}
+.r{background:#d9473f;color:#fff;padding:0 16px;border-radius:12px}
+.tag{display:inline-block;font-family:'B';font-size:34px;color:#fff;background:#0c1828;border-radius:30px;padding:6px 22px;margin-bottom:14px;letter-spacing:1px}
+.card{position:absolute;left:30px;right:30px;top:140px;background:#fff;border-radius:22px;box-shadow:0 8px 30px rgba(0,0,0,.25);overflow:hidden}
+.card img{width:100%;display:block}
+.bar{position:absolute;left:60px;right:60px;height:14px;border-radius:7px;background:#e3e7ee;margin-top:18px}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:#d9473f;border-radius:7px}
+</style></head><body><div id="root"></div><script>
+const Q=new URLSearchParams(location.search), k=Q.get('k');
+const R=document.getElementById('root');
+const band=(html,fs)=>`<div class="band" style="font-size:${fs}px">${html}</div>`;
+const prog=p=>`<div style="position:relative;height:32px"><div class="bar"><i style="width:${p}%"></i></div></div>`;
+if(k==='title') R.innerHTML=band(`<span class="r">STOP</span> JUDGING<br>YOUR RUN BY THE<br>FIRST 10 MINS`,150);
+if(k==='m1') R.innerHTML=band(`<span class="tag">STAGE 1 OF 3</span><br>0-2 MINS: <span class="r">OXYGEN GAP</span>${prog(20)}`,100);
+if(k==='m2') R.innerHTML=band(`<span class="tag">STAGE 2 OF 3</span><br>2-6 MINS: <span class="r">COLD LEGS</span>${prog(60)}`,100);
+if(k==='m3') R.innerHTML=band(`<span class="tag">STAGE 3 OF 3</span><br>6-10 MINS: <span class="r">THE SWITCH</span>${prog(100)}`,100);
+if(k==='rehook') R.innerHTML=band(`SO WHY DOES <span class="r">MINUTE 10</span><br>FEEL SO DIFFERENT?`,110);
+if(k==='send') R.innerHTML=band(`SEND THIS TO SOMEONE<br>WHO <span class="r">'HATES RUNNING'</span>`,110);
+if(k==='card') R.innerHTML=`<div class="card"><img src="/home/user/Claude---Socials/motion/first-10/first-10-card-16x9.png"></div>`;
+document.fonts.ready.then(()=>setTimeout(()=>document.title='ready',150));
+</script></body></html>
