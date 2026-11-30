@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Dead Legs cover</title>
+<!-- Spotify / podcast cover art, square. Rendered at 1000px x3 = 3000x3000. Same look as the EP bumper: black, Anton white, the red bar. LEGS sags letter by letter (dead legs). -->
+<style>
+@font-face{font-family:Anton;src:url(../../fonts/Anton-400-normal.woff2) format('woff2');}
+@font-face{font-family:BC;font-weight:800;src:url(../../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1000px;height:1000px;background:#0b0b0b;overflow:hidden}
+.w{position:absolute;left:0;right:0;text-align:center;font-family:Anton;color:#fff;line-height:.86;letter-spacing:4px}
+#dead{top:150px;font-size:330px}
+#legs{top:440px;font-size:330px}
+#legs span{display:inline-block;transform-origin:50% 0}
+#bar{position:absolute;left:120px;right:120px;top:770px;height:26px;background:#d9473f}
+#sub{position:absolute;left:0;right:0;top:830px;text-align:center;font-family:BC;font-weight:800;font-size:58px;color:#fff;letter-spacing:6px}
+#logo{position:absolute;right:46px;top:44px;height:44px;opacity:.9}
+</style></head><body>
+<img id="logo" src="../../brand/ern-logo-white.png">
+<div class="w" id="dead">DEAD</div>
+<div class="w" id="legs"><span>L</span><span style="transform:translateY(8px) rotate(3deg)">E</span><span style="transform:translateY(22px) rotate(7deg)">G</span><span style="transform:translateY(44px) rotate(13deg)">S</span></div>
+<div id="bar"></div>
+<div id="sub">LUKE &amp; JAMIE · BY ENGINE ROOM</div>
+<script>document.fonts.ready.then(()=>document.title='ready')</script>
+</body></html>
