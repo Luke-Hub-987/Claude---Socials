@@ -1,0 +1,32 @@
+# CORE.md: the 10 rules our own numbers back (1 Dec, Luke: "251 principles is too much... compact to what we know causes winners and losers")
+
+Read this first, every reel. `principles.md` (P1 to P251) and `GATE.md` stay as the archive and the automatic checks; this page is what decides.
+
+## The evidence in one table
+| Reel | Skip | Result | What it had or lacked |
+|---|---|---|---|
+| HOW TO RUN A SUB-4 / MARATHON (SECRETLY) | 18.5% (1h), 44.5% (14h) | 10.4K, saves 2.3% | Their event + number + twist; a plan to keep |
+| 4-HOUR MARATHONS DIE / IN HOUR 4 / (EVEN THE FIT ONES) | 26.9% | 18K, 277 saves (1.7%) | Event + number + death word; myth killed in line one; white frame one |
+| NEVER DECIDE TO WALK / AT 30K OF A MARATHON | 29.5% | 7.2K, 4 follows | Event + race moment; Luke's own voice lines |
+| ORANGES WON'T SAVE / YOUR LEGS AT 75 MINS (trial) | 27.8 to 31.3% | 2.5K, 10 saves | A tradition killed + their moment |
+| STEAL THE NYC MARATHON / WINNER'S LONG RUN (FOR SUB-4) (trial) | 32.9 to 36.9% | 3.8K, saves 1.7% | A result they'd seen, scaled to their number, a card |
+| WHY SO MANY MARATHONERS / FINISH AT 3:59 | 37.9% | 6.2K, 24s watched | A measured surprise (9.5M finishes) with their number |
+| THE MARATHON WALL / HITS YOU IN 5 STAGES | **60.5%** | 2K, 0 shares | Busy frame one (title squeezed beside a photo) |
+| 'I LET MYSELF GO' (profile) | **58.9%** | 807 | A new audience shown to marathon followers; 1:49 long |
+| HOW TO RUN A SUB-4:30 (SECRETLY) | **51.3%** | 3.6K | A sequel to the same followers 3 days later |
+| STOP JUDGING / YOUR RUN BY THE / FIRST 10 MINS | **50.0%** | 676 at 1h, 0 saves | No event, no number, known advice, line one about "people" |
+| 8 SPRING MARATHONS: 1 CHANGE | 48.0% | 1.4K | Busy frame one (tier board) |
+| Parkrun / 10% rule | 41 to 45% | saves 0.2 to 0.4% | Advice they already knew; a title you couldn't read |
+| Every carousel | n/a | never left followers (Feed 98 to 99.8%) | Saves come, reach doesn't |
+
+## The 10 rules
+1. **The title carries their event and their number** (MARATHON, 4-HOUR, SUB-4, 30K, 75 MINS) **plus one strong word** (DIE, NEVER, WON'T, STEAL, SECRETLY, ACTUALLY) and, if it fits, a twist in brackets. No event or no number = trial at best.
+2. **A true surprise they couldn't guess, measured** (9.5M finishes, the 90-minute myth killed, the NYC winner's blocks). Advice they already know (start slow, warm up, the 10% rule) loses, however well it's packaged. Every number on screen is measured: no estimates, no pasted numbers, our targets never sold as a "need".
+3. **Frame one: the white title band full width at the top, red word, Luke alone, eyes on the lens, nothing else for 3 seconds.** Same week: 27% skip with it, 60.5% without.
+4. **The first spoken words are "you" and say the title back.** Never "so many people", never "we".
+5. **Profile or trial, decided before filming and said first:** the core marathon audience on a fresh payoff goes to the profile; a new audience, a repeat payoff or a sequel inside 7 days goes to a trial.
+6. **Something to keep: 4+ numbers per goal time on a card from the save line.** Every reel at 1.6%+ saves had one; rules, rankings and stories saved 0.3 to 0.8%.
+7. **Fast to value:** hook 40 to 45 words, the first usable number by 0:15, 280 to 330 words in all, no ask in the body (the 0:38 to 0:45 drops on the 10% and 3:59 reels), save after stage 1, send line last, email word pinned.
+8. **Our lane is the race clock** (fuel and pacing at a moment of the race: hour 4, 30K, 75 minutes). Off the clock (sleep, taper, kit, general fitness) underperforms; off season, a "why" topic still works when titled with their event (3:59).
+9. **Worry in their words, tool in their hands.** People message when they feel seen (their exact fear) and get something that feels like it should cost money (the plan).
+10. **One pass, no shortcuts:** a title scores 8+ on the cold review and isn't changed after; the script passes the gate; before an edit, the take's first 10 words pass rule 4; the reply leads with profile or trial.

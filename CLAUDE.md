@@ -11,6 +11,9 @@ Claude Code loads this file automatically. It is the handover between
 chats. Keep it current: update **Current state** after every review and
 every posted video.
 
+## FIRST OF ALL: `CORE.md` (Luke, 1 Dec)
+**The 10 rules our own numbers back, with the winners and losers table. Read it before every title, script or edit; it decides.** `principles.md` and `GATE.md` stay as the archive and the automatic checks.
+
 ## FIRST: one chat, title first (P219, Luke 18 Nov)
 **Every reel starts with the `title-producer` skill** (`.claude/skills/title-producer/`): the five levers, 20 titles over 8+ devices, `python3 gate/ost_check.py --file <titles>` (counts, of what / in what / who, hedges, repeats, phone size 7.0vw+), the cold `ost-reviewer` agent, then the top 3 with their hooks (40 to 45 words, the title's keywords in the first 20). Then the script and the gate below, in this same chat (the two-chat split, P191, is retired). Graphics: `node motion/title-cards/make_title.js <prefix> "L1 / L2 / (L3)" --red WORD`. Weekly results loop: **scheduled 18 Nov** (every Monday 7:41am Irish time, first run 23 Nov; instructions `ideas/weekly-loop-prompt.md`). It was created without connectors, so until the Windsor connector is added to the routine in claude.ai it will ask Luke for screenshots. **Title library: `ideas/engine-room-nutrition/TITLE-EXAMPLES.md`** (Luke's examples, transcribed, with what we take; screenshots in `research/title-examples/`): read on every title run; new examples get added there the same turn. **P220 (Luke 18 Nov): titles wide open** (Briar's grid added to the library): any route, not only a belief broken; the new must-pass is "they already know it's their problem"; every title promises something we send (comment word -> email). Open shortlist: `ideas/engine-room-nutrition/2026-11-18-titles-open.md`.
 
