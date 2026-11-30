@@ -50,16 +50,16 @@ if(C==='intro'){ DUR=28.3;
      <div id="snow" class="abs" style="right:40px;top:44px;font-size:46px;opacity:0"><span class="hl">Died in the snow</span></div></div>`);
   plateIn($('#p1'),.4); counter($('#yr'),1500,1592,.4,1.3,v=>Math.round(v));
   const r=$('#route'); frameFns.push(t=>{const p=ease((t-2.6)/(4.9-2.6));r.setAttribute('x2',20+p*(790-20)*0.82);r.setAttribute('stroke',t>4.9?'#d9473f':'#000');});
-  tl.to('#snow',{opacity:1,y:-6,duration:.3},5.3); plateOut($('#p1'),8.2);
+  tl.to('#snow',{opacity:1,y:-6,duration:.3},5.3); plateOut($('#p1'),7.4);
   // 2) 15 Jan, through the night, 62K (9.6 - 14.8)
   h(`<div class="plate" id="p2"><div style="font-size:96px;line-height:1">${masked('15 Jan','w2a')} <span class="red">·</span> ${masked('Through the night','w2b')} <span class="red">·</span> ${masked('62K','w2c red')}</div></div>`);
-  plateIn($('#p2'),9.45); wordsIn('.w2a',9.7); wordsIn('.w2b',11.55); wordsIn('.w2c',12.65); plateOut($('#p2'),14.6);
+  plateIn($('#p2'),9.45); wordsIn('.w2a',9.7); wordsIn('.w2b',11.55); wordsIn('.w2c',12.65); plateOut($('#p2'),14.4);
   // 3) the bet, then the stamp (15.0 - 20.6)
   h(`<div class="plate" id="p3"><div class="tag">The bet</div><div style="display:flex;align-items:center;gap:44px"><div style="font-size:104px;line-height:1">${masked('Top 10 in my class','w3')}</div>
      <div id="stamp" style="border:7px solid #d9473f;color:#d9473f;font-size:58px;padding:2px 18px;border-radius:8px;transform:rotate(-6deg);opacity:0;white-space:nowrap">Not fit enough (yet)</div></div></div>`);
   plateIn($('#p3'),15.0); wordsIn('.w3',16.35,.07);
   tl.fromTo('#stamp',{opacity:0,scale:2.2},{opacity:1,scale:1,duration:.28,ease:'power4.in'},18.75);
-  tl.to('#p3',{x:6,duration:.04,yoyo:true,repeat:5},19.03); plateOut($('#p3'),20.4);
+  tl.to('#p3',{x:6,duration:.04,yoyo:true,repeat:5},19.03); plateOut($('#p3'),19.5);
   // 4) the clock rolls through the night to 5:20AM (21.4 - 27.0)
   h(`<div class="plate" id="p4" style="width:880px;background:#fff"><div id="sky" class="abs" style="inset:0;background:linear-gradient(#0b1630,#1d2f55);opacity:0"></div>
      <div id="stars" class="abs" style="inset:0"></div>
@@ -71,7 +71,7 @@ if(C==='intro'){ DUR=28.3;
   frameFns.push(t=>{const p=ease((t-21.9)/(24.0-21.9)); const m=21*60+18+p*(8*60+2); const hh=Math.floor(m/60)%24, mm=Math.floor(m%60);
     const h12=hh%12||12; clk.textContent=`${h12}:${pad(mm)}${hh<12?'AM':'PM'}`; const d=Math.min(1,Math.max(0,(t-21.9)/0.8));
     sky.style.opacity=d; st.style.opacity=d; clk.style.color=t>=24.0?'#ff6a60':(d>.5?'#fff':'#000'); $('#dark').style.color='#fff';});
-  tl.to('#dark',{opacity:1,duration:.3},24.1); plateOut($('#p4'),26.8);
+  tl.to('#dark',{opacity:1,duration:.3},24.1); plateOut($('#p4'),27.3);
 }
 
 if(C==='bumper'){ DUR=2.6; document.body.style.background='#0b0b0b';
@@ -161,8 +161,78 @@ if(C==='jamie8'){ DUR=11.4;
   plateIn($('#p'),.1); wordsIn('.w',.45,.05); tl.fromTo('#eight',{scale:1},{scale:1.35,duration:.18,yoyo:true,repeat:1},1.1); plateOut($('#p'),11.0);
 }
 
+// ---- Body callouts (30 Nov v2): one per moment Luke or Jamie says a number or a rule. *word* = red box.
+const CARDS={
+  abgoal:{dur:5.5,lines:['A goal: *top 10*','B goal: top 20'],sub:'In my class, Art O\'Neill, 15 January'},
+  work8:{dur:5,lines:['Start work at 8','*22K* to run today']},
+  split34:{dur:8.5,lines:['Missed Saturday\'s 22K?','Don\'t run *34K* on Sunday'],sub:'The plan was 22K Saturday + 12K Sunday'},
+  split11:{dur:6,lines:['11K + 11K','*≠* one 22K'],sub:'Two short runs aren\'t the same training as one long one'},
+  treadmill:{dur:7,lines:['First half: uphill, easy','Second half: *4:30* a K'],sub:'The mountains, then the road, on one treadmill run'},
+  mileage:{dur:5,lines:['*60 to 70K*','a week, right now']},
+  nowatch:{dur:6,lines:['*No watch*','for 2 months before the marathon'],sub:'Every run on feel'},
+  morningwin:{dur:5,lines:['"If I don\'t do it in the morning,','I haven\'t got *the win* yet"']},
+  carbs60:{dur:5.5,lines:['*60g* of carbs','every hour'],sub:'The bare minimum, from the first 30K'},
+  schoolbag:{dur:6,lines:['100K','in a *school bag*'],sub:'And road shoes, on the trails'},
+  gpx:{dur:6,lines:['The watch buzzes','when you go *off course*'],sub:'The route loaded as a GPX file, for 10 to 12 hours'},
+  afterwork:{dur:5.5,lines:['After work: 1 hour','*clear head*, sleep well']},
+  nightrun:{dur:5.5,lines:['Night runs in training:','*none*'],sub:'At 3am your body expects to be asleep'},
+  nohunger:{dur:6,lines:['3am: *not hungry*','eat anyway'],sub:'Adrenaline kills your appetite, so eat by the clock'},
+  prolong:{dur:7,lines:['The pro: 4 x 10K, each faster','You: the *same shape*, your pace'],sub:'The NYC Marathon winner\'s long run, scaled down'}
+};
+const fmtLine=l=>l.split(/(\*[^*]+\*)/).filter(Boolean).map(seg=>seg.startsWith('*')
+  ? `<span class="mask"><span class="cw"><span class="hl">${seg.slice(1,-1)}</span></span></span>`
+  : seg.trim().split(' ').filter(Boolean).map(w=>`<span class="mask"><span class="cw">${w}</span></span>`).join(' ')).join(' ').replace(/ (<span class="mask"><span class="cw">[,.?"])/g,'$1');
+if(CARDS[C]){ const K=CARDS[C]; DUR=K.dur; document.body.className='card';
+  h(`<div id="cam" class="abs" style="inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 120px">
+     ${K.lines.map(l=>`<div class="ln" style="font-size:${l.length>24?118:150}px;line-height:1.08">${fmtLine(l)}</div>`).join('')}
+     ${K.sub?`<div id="sub" style="font-size:52px;color:#666;font-weight:600;margin-top:34px">${K.sub}</div>`:''}</div>`); logo();
+  $$('.ln').forEach((ln,i)=>tl.from(ln.querySelectorAll('.cw'),{yPercent:110,duration:.45,ease:'power3.out',stagger:.07},.15+i*.7));
+  if(K.sub) tl.from('#sub',{opacity:0,y:20,duration:.4},.25+K.lines.length*.7);
+  tl.from($$('.hl'),{backgroundColor:'rgba(217,71,63,0)',color:'#000',duration:.3,stagger:.05},.9+(K.lines.length-1)*.7);
+  tl.fromTo('#cam',{scale:1},{scale:1.04,duration:DUR,ease:'none'},0);
+}
+if(C==='route'){ DUR=8; document.body.className='card';
+  const X=k=>200+k/62*1520; const pts=[[0,'Dublin Castle','0K'],[25,'Kippure','25K'],[47,"Art's Cross",'47K'],[62,'Glenmalure','62K']];
+  h(`<div class="abs" style="left:0;right:0;top:110px;text-align:center;font-size:120px;line-height:1">${masked('62K: road, then','w')} <span class="mask"><span class="w"><span class="hl">mountain</span></span></span></div>
+     <svg class="abs" style="left:0;top:380px" width="1920" height="420">
+       <line x1="${X(0)}" y1="210" x2="${X(62)}" y2="210" stroke="#e4e4e4" stroke-width="18" stroke-linecap="round"/>
+       <line id="road" x1="${X(0)}" y1="210" x2="${X(0)}" y2="210" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+       <polyline id="mtn" fill="none" stroke="#d9473f" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" points=""/>
+       ${pts.map((p,i)=>`<g class="pt" data-k="${p[0]}"><circle cx="${X(p[0])}" cy="210" r="22" fill="#fff" stroke="#000" stroke-width="8"/>
+         <text x="${X(p[0])}" y="${i%2?110:330}" text-anchor="middle" font-family="BC" font-weight="800" font-size="52">${p[2]}</text>
+         <text x="${X(p[0])}" y="${i%2?60:380}" text-anchor="middle" font-family="BC" font-weight="600" font-size="40" fill="#555">${p[1].toUpperCase()}</text></g>`).join('')}
+       <text id="lr" x="${X(12.5)}" y="270" text-anchor="middle" font-family="BC" font-weight="800" font-size="40" opacity="0">ROAD</text>
+       <text id="lm" x="${X(40)}" y="140" text-anchor="middle" font-family="BC" font-weight="800" font-size="40" fill="#d9473f" opacity="0">OPEN MOUNTAIN, IN THE DARK</text></svg>
+     <div class="src">Checkpoints: 2026 official results (Primal Tracking)</div>`); logo();
+  wordsIn('.w',.1);
+  const road=$('#road'), mtn=$('#mtn'), A=1.0, B=3.0, D=6.0;
+  const zig=[]; for(let n=0, k=25; k<=62.01; n++, k+=37/20){ zig.push([X(k),210-(n%2?40:0)]); } zig[zig.length-1]=[X(62),210];
+  frameFns.push(t=>{ const p=Math.min(1,Math.max(0,(t-A)/(B-A))); road.setAttribute('x2',X(25*p));
+    const q=Math.min(1,Math.max(0,(t-B)/(D-B))); const n=Math.max(1,Math.round(q*zig.length));
+    mtn.setAttribute('points',q>0?[[X(25),210],...zig.slice(0,n)].map(z=>z.join(',')).join(' '):'');
+    $$('.pt').forEach(g=>{const k=+g.dataset.k; const at=k<=25?A+(k/25)*(B-A):B+((k-25)/37)*(D-B); g.style.opacity=t>=at-.05?1:0;});
+    $('#lr').setAttribute('opacity',t>B?1:0); $('#lm').setAttribute('opacity',t>D-.3?1:0); });
+}
+if(C==='kit'){ DUR=15.5; document.body.className='card';
+  const items=[['Foil blanket',2.0],['Map',2.8],['Whistle',13.0],['Compass',14.3]];
+  h(`<div class="abs" style="left:240px;top:150px;font-size:130px;line-height:1">${masked('The mandatory kit','w')}</div>
+     <div class="abs" style="left:240px;top:360px">${items.map(it=>`<div class="it" style="display:flex;align-items:center;gap:40px;font-size:96px;line-height:1.35;color:#bbb">
+       <div class="bx" style="width:86px;height:86px;border:9px solid #ccc;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:70px;color:#fff">✓</div><span>${it[0]}</span></div>`).join('')}</div>
+     <div class="src">What mountain races check at the start; the Art O'Neill's own list is on its site</div>`); logo();
+  wordsIn('.w',.1);
+  const its=$$('.it'); frameFns.push(t=>its.forEach((el,i)=>{ const on=t>=items[i][1]; el.style.color=on?'#000':'#bbb'; const b=el.firstElementChild;
+    b.style.background=on?'#d9473f':'#fff'; b.style.borderColor=on?'#d9473f':'#ccc'; b.style.transform=`scale(${on?1+Math.max(0,.3-(t-items[i][1]))*1.2:1})`; }));
+}
+const CHAPS=['','The route: road, then mountain','The start: 9pm, the pros at 11pm','Why this race','The mandatory kit','Why top 10, not just finish','Training around a full-time job','Weekly mileage, no watch','Before or after work?','Practising for the night','Eating at 3am','A pro\'s long run, scaled','Predictions: where will Luke finish?','Jamie\'s next race'];
+if(/^chap\d+$/.test(C)){ const n=+C.slice(4); DUR=4.2;
+  h(`<div id="pill" class="abs" style="left:50%;top:34px;transform:translateX(-50%);display:flex;align-items:center;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);overflow:hidden;white-space:nowrap">
+     <div style="background:#d9473f;color:#fff;font-size:44px;padding:10px 22px">${n+1}</div><div style="font-size:48px;padding:10px 26px">${masked(CHAPS[n],'w')}</div></div>`);
+  tl.fromTo('#pill',{clipPath:'inset(0 100% 0 0 round 12px)'},{clipPath:'inset(0 0% 0 0 round 12px)',duration:.45,ease:'power3.inOut'},.1);
+  wordsIn('.w',.35,.04); tl.to('#pill',{clipPath:'inset(0 0 0 100% round 12px)',duration:.4,ease:'power3.in'},3.7);
+}
+
 tl.to({}, {duration:DUR}, 0);
 const seek=t=>{tl.pause();tl.time(t,false);frameFns.forEach(f=>f(t));};
-window.MG={seek,DUR,ready:false,alpha:['intro','jamie8'].includes(C)};
+window.MG={seek,DUR,ready:false,alpha:['intro','jamie8'].includes(C)||/^chap/.test(C)};
 document.fonts.ready.then(()=>Promise.all([document.fonts.load("800 100px BC"),document.fonts.load("600 30px BC"),document.fonts.load("100px Anton")])).then(()=>{seek(Number(Q.get('t')||DUR*0.8));window.MG.ready=true;});
 </script></body></html>
