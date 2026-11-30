@@ -17,7 +17,9 @@ youtube_title: I'm Not Fit Enough for This 62K Night Race
 
 **2. Riverside export:** open the full episode (30:53), not a clip. Captions > Remove captions. Leave the pauses in. Keep the 16:9 side-by-side layout. Export > Video > 1080p, MP4. Then ... above the transcript > Download subtitles (SRT).
 
-**3. Google Drive** (the Google account connected to Claude): a folder named `Dead Legs YouTube EP1` holding `episode.mp4`, `episode.srt`, `intro-1`, `intro-2`, `intro-3`, a `photos` folder (only photos you own or have permission for) and the thumbnail photo (head torch, at night). No sharing needed: Claude reads it through the Drive connection. Then tell Claude "uploaded". If the file is too big for the connection, export again at 720p.
+**3. Google Drive** (the Google account connected to Claude): a folder named `Dead Legs YouTube EP1` holding `episode.mp4`, `episode.srt`, `intro-1`, `intro-2`, `intro-3`, a `photos` folder (only photos you own or have permission for) and the thumbnail photo (head torch, at night). Then right-click the folder > Share > General access: **Anyone with the link, Viewer** > Copy link, and paste the link to Claude (the Drive connector can't pull a 1 GB video into the chat; a link download works from here, checked 30 Nov). Turn the link off again after Claude says it has the files.
 
 ## Claude
+Tools ready here (30 Nov): ffmpeg, auto-editor (silence cuts), gdown (Drive link downloads), Playwright and the card templates. Free-licence images are pulled directly (Pexels licence, or Wikimedia Commons with the credit in the description); no keys or repos needed.
+
 Silences tightened; the intro, then the episode; the four cards at the right moments (`motion/dead-legs/aon/`) plus any new ones the transcript calls for; free-licence images (Pexels/Unsplash licence) only where they add something; chapters from the subtitles; 2 thumbnails for Test & Compare; title, description (line one the race-plan offer and link, then chapters) and pinned comment. Everything goes back into the same Drive folder.
