@@ -584,3 +584,4 @@ twice without being checked against the winners (P99).
 - [ ] **YouTube thumbnails (P250):** a Gemini prompt with Luke's real photo, built from his reference doc; never a coded cut-out.
 - [ ] **P250:** no 'comment your spring race' off season; the topic must make a runner with no race stop, learn and use it on the next run; comment prompts ask about their experience.
 - [ ] **P251:** a title changed after the cold review is re-reviewed; before delivering an edit, the take's first 10 words pass P189 or the reply says so first; the reply leads with profile vs trial; titles carry their event + their number.
+- [ ] **P252:** on every title run, at least 3 of the titles are the runner's own question (from the Reddit pile), still naming their event, answered with a measured fact and a tool.

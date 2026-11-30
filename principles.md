@@ -6805,3 +6805,10 @@ STOP JUDGING (50% skip, 8s) failed on three things all visible before posting: a
 - **Before delivering any edit:** read the take's first 10 spoken words against P189 (the viewer first, the question inside 10 words) and the ledger; if it fails, say so in the delivery message, top of the reply, and offer the fix (another take, a re-record of line one).
 - **The delivery message leads with where it posts (profile or trial) and why**, in one line Luke can't miss.
 - **Audience first (Luke):** a good title for runners in general isn't a good title for his audience. The low-skip titles all carry their event and their number (4-HOUR MARATHONS, SUB-4, 30K OF A MARATHON, NYC MARATHON); a title with neither waits for a trial.
+
+## P252 — Use their question as the title: the Reddit question they've thought but never asked out loud (Luke, 1 Dec, his 276-page Reddit pull)
+Luke: "why aren't we utilising these? Asking really good questions that make people want to stop... questions they've not taken the time to ask before." The posts that pull on r/running and r/AdvancedRunning are questions in the runner's own words about a moment they've lived: "Anyone else have a hard time sleeping after a hard workout or race?", "How bad should a perfectly paced marathon feel?", "Anyone else struggle to hit goal pace in training but still PR on race day?", "Why are my runs the day after my Z2 long runs always my best?".
+- A statement title invites "I know" or "I disagree"; their own question invites "me too, and I want the answer" (felt seen, and "anyone else" is belonging).
+- The title can be their question, close to word for word, as long as it still names their event (rule 1) and the answer is measured (rule 2) with a tool to keep (rule 6).
+- ost_check.py no longer marks a question title "dull" (it was failing every one).
+- Source pile: `research/reddit-questions/2026-12-01-luke-research.txt`.
