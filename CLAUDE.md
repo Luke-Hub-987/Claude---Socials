@@ -12,6 +12,7 @@ chats. Keep it current: update **Current state** after every review and
 every posted video.
 
 ## FIRST OF ALL: `CORE.md` (Luke, 1 Dec)
+**Then `SCRIPT-CORE.md` (Luke, 1 Dec): the 10 script rules (their question as line one, the question chain, pain better than they can say it, sell to the point of deprivation). Batch workflow: `ideas/2026-12-01-batch-workflow.md`.**
 **The 10 rules our own numbers back, with the winners and losers table. Read it before every title, script or edit; it decides.** `principles.md` and `GATE.md` stay as the archive and the automatic checks.
 
 ## FIRST: one chat, title first (P219, Luke 18 Nov)
