@@ -235,3 +235,6 @@ Campaign 2 Dec (Dead Legs prediction): `emails/2026-12-02-guess-my-finish.html` 
 finishes in his class at the Art O'Neill; 3 closest get a 20-min call and names on the 17 Jan result episode;
 guesses close 14 Jan. Klaviyo draft (template WripvD), not scheduled; Spotify link in; v2 reply ask per P258 (plain "hit reply", example reply, no form fields). 25 Nov send: 551
 delivered, 60% open, 6 unsubs, about 8 replies.
+Next week's email (Luke, 1 Dec): test the heavy branded design. Split the send 50/50 in Klaviyo, plain letter (white,
+no hero, signed Luke, same P258 reply ask) against the theme, same subject and copy; judge on reply threads per 100
+delivered, not opens. First read the 2 Dec guess-my-finish results (replies by thread, unsubs).
