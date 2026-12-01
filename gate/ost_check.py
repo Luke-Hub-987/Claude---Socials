@@ -115,7 +115,7 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
     # T4 hedge words
     q = body.rstrip().endswith("?")
     h = [m.group(0) for m in re.finditer(HEDGES, body)
-         if not (q and re.match(r"(CAN|COULD|MIGHT|MAY)\s+(YOU|YOUR|I|IT|WE|RUNNING|A|AN|THE)\b", body[m.start():]))]   # P253: in a question, "CAN YOU..." asks; it doesn't hedge
+         if not (q and re.match(r"(CAN|COULD|MIGHT|MAY)\s+(YOU|YOUR|I|IT|WE|RUNNING|A|AN|THE|\d+)\b", body[m.start():]))]   # P253: in a question, "CAN YOU..." asks; it doesn't hedge
     add("T4 no hedge", not h, "no hedge word" if not h else f"hedge {sorted(set(h))}: find a stronger true claim")
 
     # T5 the event or sport named on screen (the stranger's "in what?")
