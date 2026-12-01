@@ -1,0 +1,209 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Batch 1 motion</title>
+<!-- Batch 1 reels (1 Dec): full-screen 9:16 motion cutaways and top bands, deterministic (every frame a function of t),
+     rendered by render.js. ?c=<scene>. Content stays above y=1380 so the captions underneath stay clear.
+     Numbers: FACTS "Snacks before a match or run", "The restart" (Lauersen 2014), "Two weeks off" (Houmard 1992, Hickson 1981/1985),
+     "Almgren's long runs" scaled paces and the Daniels middle band. -->
+<style>
+@font-face{font-family:'BC';font-weight:800;src:url(../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
+@font-face{font-family:'BC';font-weight:600;src:url(../fonts/BarlowCondensed-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Anton';src:url(../fonts/Anton-400-normal.woff2) format('woff2');}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:'BC',sans-serif;font-weight:800;text-transform:uppercase;color:#0b0b0b}
+body.card{background:#fff}
+.abs{position:absolute}
+.red{color:#d9473f}.hl{background:#d9473f;color:#fff;padding:0 .14em;border-radius:.06em}
+.logo{position:absolute;right:60px;top:60px;height:64px}
+.src{position:absolute;left:70px;top:1330px;font-size:30px;color:#777;font-weight:600;text-transform:none}
+.tag{display:inline-block;background:#d9473f;color:#fff;font-size:44px;padding:6px 20px;border-radius:8px}
+.h{position:absolute;left:70px;right:70px;top:170px;font-family:Anton;font-size:118px;line-height:1.02;letter-spacing:-.5px}
+.mask{display:inline-block;overflow:hidden;vertical-align:bottom}.mask>span{display:inline-block}
+.row{display:flex;align-items:center;gap:24px}
+.band{position:absolute;left:0;right:0;top:120px;display:flex;justify-content:center}
+.band>div{background:#fff;padding:18px 34px 20px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.25);font-family:Anton;font-size:74px;line-height:1.02;text-align:center;max-width:980px}
+.band small{display:block;font-family:'BC';font-size:40px;color:#d9473f;margin-bottom:6px}
+table{border-collapse:collapse;width:100%}
+td{padding:14px 10px;border-bottom:3px solid #eee;font-size:52px;line-height:1.05;vertical-align:top}
+td.k{font-family:Anton;font-size:60px;width:200px}
+</style></head><body>
+<div id="stage"></div>
+<script src="../dead-legs/vendor/gsap.min.js"></script>
+<script>
+const Q=new URLSearchParams(location.search), C=Q.get('c')||'L_gap', S=document.getElementById('stage');
+const tl=gsap.timeline({paused:true}); let DUR=4, ALPHA=false; const F=[];
+const h=x=>S.insertAdjacentHTML('beforeend',x), $=s=>S.querySelector(s), $$=s=>[...S.querySelectorAll(s)];
+const masked=(t,c='')=>t.split(' ').map(w=>`<span class="mask"><span class="${c}">${w}</span></span>`).join(' ');
+const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+const counter=(el,a,b,t0,t1,fmt)=>F.push(t=>{el.textContent=fmt(a+(b-a)*ease((t-t0)/(t1-t0)));});
+const wordsIn=(sel,at,st=.06)=>tl.from($$(sel),{yPercent:110,duration:.4,ease:'power3.out',stagger:st},at);
+const pop=(sel,at,st=.08)=>tl.from($$(sel),{scale:0,opacity:0,duration:.35,ease:'back.out(2)',stagger:st},at);
+const fadeUp=(sel,at,st=.12)=>tl.from($$(sel),{y:40,opacity:0,duration:.4,ease:'power3.out',stagger:st},at);
+const card=()=>{document.body.classList.add('card');h(`<img class="logo" src="../brand/ern-logo.png">`);};
+const bar=(id,w,color,t0,t1)=>{const el=$(id);F.push(t=>{el.style.width=(w*ease((t-t0)/(t1-t0)))+'px';});};
+const band=(small,big)=>{ALPHA=true;DUR=.5;h(`<div class="band"><div><small>${small}</small>${big}</div></div>`);};
+const jb=(x,y,c)=>`<svg class="abs jb" style="left:${x}px;top:${y}px" width="70" height="110" viewBox="0 0 70 110"><circle cx="35" cy="24" r="20" fill="${c}"/><rect x="12" y="38" width="46" height="62" rx="22" fill="${c}"/></svg>`;
+const JB=['#e5484d','#f5a524','#30a46c','#8e4ec6','#f76b15','#e93d82'];
+const jbBig=(x,y,c)=>`<svg class="abs jb" style="left:${x}px;top:${y}px" width="120" height="190" viewBox="0 0 70 110"><circle cx="35" cy="24" r="20" fill="${c}"/><rect x="12" y="38" width="46" height="62" rx="22" fill="${c}"/></svg>`;
+
+/* ---------------- 01 DEAD LEGS ON YOUR 6PM 10K ---------------- */
+if(C==='L_gap'){DUR=4.4;card();
+  h(`<div class="h">${masked('Lunch is','w1')} ${masked('5 hours','w1 red')} ${masked('before your run','w1')}</div>`);
+  const X=t=>90+(t-12)*(900/7); // 12:00 to 19:00
+  let ticks='';for(let i=12;i<=19;i++){const lab=i<=12?'12':String(i-12);ticks+=`<line x1="${X(i)}" y1="0" x2="${X(i)}" y2="26" stroke="#bbb" stroke-width="4"/><text x="${X(i)}" y="70" text-anchor="middle" font-family="BC" font-weight="800" font-size="40" fill="#555">${lab}PM</text>`;}
+  const B=330;
+  h(`<svg class="abs" style="left:0;top:520px" width="1080" height="720">
+     <rect id="win" x="${X(14)}" y="${B-170}" width="0" height="170" fill="#d9473f" opacity=".16"/>
+     <text id="wint" x="${(X(14)+X(17))/2}" y="${B-200}" text-anchor="middle" font-family="BC" font-weight="800" font-size="40" fill="#d9473f" opacity="0">CARBS GO IN HERE: 1 TO 4 HOURS BEFORE</text>
+     <g transform="translate(0,${B})"><line x1="${X(12)}" y1="0" x2="${X(19)}" y2="0" stroke="#0b0b0b" stroke-width="6"/>${ticks.replace(/y1="0" x2/g,'y1="0" x2').replace(/y="70"/g,'y="70"')}</g>
+     <g id="lunch"><circle cx="${X(13)}" cy="${B-40}" r="30" fill="#777"/><text x="${X(13)}" y="${B-90}" text-anchor="middle" font-family="Anton" font-size="52">LUNCH</text></g>
+     <g id="run"><circle cx="${X(18)}" cy="${B-40}" r="30" fill="#0b0b0b"/><text x="${X(18)}" y="${B-90}" text-anchor="middle" font-family="Anton" font-size="52">RUN</text></g>
+     <line id="span" x1="${X(13)}" y1="${B+150}" x2="${X(13)}" y2="${B+150}" stroke="#d9473f" stroke-width="8" stroke-linecap="round"/>
+     <text id="spant" x="${(X(13)+X(18))/2}" y="${B+250}" text-anchor="middle" font-family="Anton" font-size="90" fill="#d9473f" opacity="0">5 HOURS</text></svg>`);
+  h(`<div class="src">The 2016 joint position (Academy of Nutrition and Dietetics, Dietitians of Canada, ACSM)</div>`);
+  wordsIn('.w1',.1);pop('#lunch,#run',.5,.2);
+  const win=$('#win');F.push(t=>win.setAttribute('width',(X(17)-X(14))*ease((t-1.2)/.7)));tl.to('#wint',{opacity:1,duration:.3},1.7);
+  const sp=$('#span');F.push(t=>sp.setAttribute('x2',X(13)+(X(18)-X(13))*ease((t-2.4)/.8)));tl.to('#spant',{opacity:1,duration:.3},3.0);
+}
+if(C==='L_bar'){DUR=4.2;card();
+  h(`<div class="h">${masked('This protein bar','w1')}</div>
+   <div class="abs" style="left:70px;top:420px;width:940px">
+    <div style="font-size:60px">Carbs</div><div class="row"><div id="b1" style="height:96px;background:#d9473f;border-radius:10px;width:0"></div><div id="n1" style="font-family:Anton;font-size:96px">0G</div></div>
+    <div style="font-size:60px;margin-top:60px">Fat + fibre + protein</div><div class="row"><div id="b2" style="height:96px;background:#0b0b0b;border-radius:10px;width:0"></div><div id="n2" style="font-family:Anton;font-size:96px">0G</div></div>
+    <div id="note" style="font-size:58px;margin-top:80px;line-height:1.1">The stuff to go easy on<br><span class="red">close to a run</span></div></div>`);
+  h(`<div class="src">The label of the bar in this video, per 50 g bar</div>`);
+  wordsIn('.w1',.1);bar('#b1',11*20,'',.6,1.3);counter($('#n1'),0,11,.6,1.3,v=>Math.round(v)+'G');
+  bar('#b2',31*20,'',1.4,2.3);counter($('#n2'),0,31,1.4,2.3,v=>Math.round(v)+'G');fadeUp('#note',2.8);
+}
+if(C==='L_card'){DUR=5.6;card();
+  h(`<div class="abs" style="left:70px;top:150px"><span class="tag">Screenshot this</span></div>
+   <div class="h" style="top:250px;font-size:104px">The 4pm top-up <span class="red">for a 6pm run</span></div>
+   <div class="abs" style="left:70px;right:70px;top:540px"><table>
+    <tr class="r"><td class="k">60 KG</td><td>Banana + 2 toast &amp; jam<br><span class="red">about 65G</span></td></tr>
+    <tr class="r"><td class="k">75 KG</td><td>Same + 2 jelly babies<br><span class="red">about 75G</span></td></tr>
+    <tr class="r"><td class="k">90 KG</td><td>2 bananas + 2 toast &amp; jam<br><span class="red">about 90G</span></td></tr>
+    <tr class="r"><td class="k">5PM</td><td>Missed 4pm? 6 jelly babies<br><span class="red">about 30G</span></td></tr></table></div>`);
+  h(`<div class="src">About 1 g of carbs per kilo, 2 hours before. Amounts approximate: check labels.</div>`);
+  fadeUp('.tag',.05);fadeUp('.h',.15);fadeUp('.r',.45,.18);
+}
+if(C==='L_stack'){DUR=4.6;card();
+  h(`<div class="h">${masked('75 kilos =','w1')} <span id="tot" class="red">0G</span></div>`);
+  const items=[['Banana',25,'#f2c230'],['2 toast & jam',40,'#c9853a'],['2 jelly babies',10,'#e5484d']];
+  let y=1150;items.forEach((it,i)=>{const hgt=it[1]*8;y-=hgt;h(`<div class="abs blk" style="left:330px;top:${y}px;width:420px;height:${hgt}px;background:${it[2]};border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:52px;color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.3)">${it[0]} · ${it[1]}G</div>`);});
+  wordsIn('.w1',.1);
+  $$('.blk').forEach((b,i)=>tl.from(b,{y:-500,opacity:0,duration:.45,ease:'bounce.out'},.7+i*.9));
+  F.push(t=>{const s=(t>=1.15?25:0)+(t>=2.05?40:0)+(t>=2.95?10:0);$('#tot').textContent=s+'G';});
+}
+if(C==='L_last'){DUR=4.0;card();
+  h(`<div class="h">${masked('5pm:','w1 red')} ${masked('last call','w1')}</div><div id="n" class="abs" style="left:0;right:0;top:980px;text-align:center;font-family:Anton;font-size:150px">0G</div>
+   <div class="abs" style="left:0;right:0;top:1170px;text-align:center;font-size:56px">Nearly all carbs</div>`);
+  JB.forEach((c,i)=>h(jbBig(75+i*150,600,c)));
+  wordsIn('.w1',.1);pop('.jb',.6,.22);F.push(t=>{const k=Math.max(0,Math.min(6,Math.floor((t-.6)/.22)+1));$('#n').textContent=(t<.6?0:k*5)+'G';});
+}
+if(C==='L_m1')band('Stage 1 of 3','The 5-hour gap');
+if(C==='L_m2')band('Stage 2 of 3','4pm: the top-up');
+if(C==='L_m3')band('Stage 3 of 3','5pm: the last call');
+if(C==='L_rehook')band('','What if a meeting eats your 4 o\'clock?');
+if(C==='L_send')band('Send this','To whoever you run with after work');
+
+/* ---------------- 02 NEVER STRETCH ---------------- */
+if(C==='S_trials'){DUR=5.0;card();
+  h(`<div class="h" style="font-size:104px">${masked('What the trials found','w1')}</div>
+   <div class="abs" style="left:120px;top:1150px;width:340px;height:0" id="c1"></div>
+   <div class="abs" style="left:620px;top:1150px;width:340px;height:0" id="c2"></div>
+   <div id="l1" class="abs" style="left:90px;width:400px;top:500px;text-align:center;font-size:56px">Stretching<br><span style="font-size:46px;color:#777">no difference</span></div>
+   <div id="l2" class="abs" style="left:590px;width:400px;top:500px;text-align:center;font-size:56px">Strength<br><span class="red" style="font-size:46px">injuries cut</span></div>`);
+  h(`<div class="src">Lauersen, Bertelsen and Andersen, BJSM 2014: randomised trials in sport</div>`);
+  wordsIn('.w1',.1);fadeUp('#l1,#l2',.4,.2);
+  const c1=$('#c1'),c2=$('#c2');[c1,c2].forEach(c=>{c.style.background='#0b0b0b';c.style.borderRadius='14px 14px 0 0';});
+  F.push(t=>{const g=ease((t-.8)/.8);c1.style.height=(480*g)+'px';c1.style.top=(1150-480*g)+'px';
+    const s=t<2.2?g:1-(2/3)*ease((t-2.2)/.9);c2.style.height=(480*s)+'px';c2.style.top=(1150-480*s)+'px';c2.style.background=t>2.2?'#d9473f':'#0b0b0b';});
+}
+if(C==='S_card'){DUR=5.6;card();
+  h(`<div class="abs" style="left:70px;top:150px"><span class="tag">Screenshot this</span></div>
+   <div class="h" style="top:250px;font-size:100px">10 minutes, <span class="red">2 days a week</span></div>
+   <div class="abs" style="left:70px;right:70px;top:520px"><table>
+    <tr class="r"><td class="k">WK 1-2</td><td>3 rounds: 10 squats, 10 lunges a leg, 15 calf raises a leg</td></tr>
+    <tr class="r"><td class="k">WK 3-4</td><td>Same, <span class="red">3 seconds</span> on the way down</td></tr>
+    <tr class="r"><td class="k">WK 5-6</td><td><span class="red">4 rounds</span></td></tr></table>
+   <div class="r" style="font-size:48px;margin-top:30px">Straight after an easy run</div></div>`);
+  h(`<div class="src">Our routine, not the trials' programme</div>`);
+  fadeUp('.tag',.05);fadeUp('.h',.15);fadeUp('.r',.45,.2);
+}
+if(C==='S_routine'){DUR=5.2;card();
+  h(`<div class="h" style="font-size:110px">${masked('The 10 minutes','w1')}</div>
+   <div class="abs" style="left:70px;right:70px;top:430px">
+    <div class="mv row" style="font-size:72px;margin:26px 0"><span class="red" style="font-family:Anton;width:150px">10</span>Squats</div>
+    <div class="mv row" style="font-size:72px;margin:26px 0"><span class="red" style="font-family:Anton;width:150px">10</span>Lunges each leg</div>
+    <div class="mv row" style="font-size:72px;margin:26px 0"><span class="red" style="font-family:Anton;width:150px">15</span>Calf raises each leg</div>
+    <div class="mv" style="font-size:60px;margin-top:40px">× 3 rounds</div></div>
+   <div id="tm" class="abs" style="left:0;right:0;top:1080px;text-align:center;font-family:Anton;font-size:180px">0:00</div>`);
+  wordsIn('.w1',.1);fadeUp('.mv',.5,.45);
+  F.push(t=>{const s=Math.round(600*ease((t-2.4)/2.4));$('#tm').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');});
+}
+if(C==='S_swap'){DUR=4.0;card();
+  h(`<div class="abs" style="left:70px;right:70px;top:420px;font-family:Anton;font-size:120px;line-height:1.1">
+     <div id="a" style="position:relative;color:#999;display:inline-block">Stretch 10 min<div id="strike" class="abs" style="left:0;top:52%;height:14px;background:#d9473f;width:0"></div></div>
+     <div id="b" style="margin-top:80px">Strength<br><span class="red">10 min</span></div>
+     <div id="c" style="font-family:'BC';font-size:60px;margin-top:30px">2 days a week, after an easy run</div></div>`);
+  fadeUp('#a',.1);const st=$('#strike');F.push(t=>{st.style.width=(100*ease((t-.8)/.5))+'%';});fadeUp('#b',1.5);fadeUp('#c',2.1);
+}
+if(C==='S_m1')band('Stage 1 of 3','What the trials found');
+if(C==='S_m2')band('Stage 2 of 3','The 10 minutes');
+if(C==='S_m3')band('Stage 3 of 3','The stretch you love');
+if(C==='S_rehook')band('','So what happens to the stretch you love?');
+if(C==='S_send')band('Send this','To whoever feels guilty about the stretch');
+
+/* ---------------- 03 2 WEEKS OFF ---------------- */
+if(C==='C_14'){DUR=7.0;card();
+  h(`<div class="h" style="font-size:110px">${masked('14 days off','w1')}</div>`);
+  for(let i=0;i<14;i++){const x=95+(i%7)*130,y=420+Math.floor(i/7)*140;h(`<div class="abs day" style="left:${x}px;top:${y}px;width:110px;height:110px;border:5px solid #0b0b0b;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:48px">${i+1}<svg class="abs x" style="left:0;top:0" width="100" height="100"><line x1="12" y1="12" x2="88" y2="88" stroke="#d9473f" stroke-width="10" stroke-linecap="round"/><line x1="88" y1="12" x2="12" y2="88" stroke="#d9473f" stroke-width="10" stroke-linecap="round"/></svg></div>`);}
+  h(`<div class="abs st" style="left:70px;top:780px;font-size:56px">Treadmill time <span id="n1" class="red" style="font-family:Anton;font-size:120px;margin-left:16px">0%</span></div>
+   <div class="abs st" style="left:70px;top:960px;font-size:56px">Heart rate, same pace <span id="n2" class="red" style="font-family:Anton;font-size:120px;margin-left:16px">0%</span></div>`);
+  h(`<div class="src">12 trained distance runners, 14 days without training (Houmard and others, 1992)</div>`);
+  wordsIn('.w1',.1);fadeUp('.day',.3,.03);
+  $$('.x').forEach((x,i)=>{x.style.opacity=0;tl.to(x,{opacity:1,duration:.05},1.0+i*.09);});
+  fadeUp('.st',2.5,1.9);counter($('#n1'),0,-9,2.6,3.4,v=>'−'+Math.abs(Math.round(v))+'%');counter($('#n2'),0,6,4.5,5.3,v=>'+'+Math.round(v)+'%');
+}
+if(C==='C_card'){DUR=6.2;card();
+  h(`<div class="abs" style="left:70px;top:150px"><span class="tag">Screenshot this</span></div>
+   <div class="h" style="top:250px;font-size:96px">Your Christmas: <span class="red">4 runs</span></div>
+   <div class="abs" style="left:70px;right:70px;top:480px"><table>
+    <tr class="r"><td class="k" style="width:300px">TUE 22 DEC</td><td>The 4 × 10</td></tr>
+    <tr class="r"><td class="k" style="width:300px">SUN 27 DEC</td><td>60 min easy</td></tr>
+    <tr class="r"><td class="k" style="width:300px">TUE 29 DEC</td><td>The 4 × 10</td></tr>
+    <tr class="r"><td class="k" style="width:300px">SUN 3 JAN</td><td>60 min easy</td></tr></table>
+   <div class="r" style="margin-top:26px;font-size:40px;line-height:1.3;font-weight:600;text-transform:none">
+    <b>4 × 10</b> (10 min each, a K) · <b>Sunday</b><br>
+    Sub-4: 6:40-6:45, 5:55-6:00, 5:40-5:45, 5:25-5:30 · 6:30-6:35<br>
+    3:45: 6:15-6:20, 5:35-5:40, 5:20-5:25, 5:05-5:10 · 6:05-6:10<br>
+    4:30: 7:30-7:35, 6:40-6:45, 6:20-6:25, 6:05-6:10 · 7:15-7:20</div></div>`);
+  h(`<div class="src">Worked out from race pace and Jack Daniels' easy range, not a study</div>`);
+  fadeUp('.tag',.05);fadeUp('.h',.15);fadeUp('.r',.45,.15);
+}
+if(C==='C_held'){DUR=5.0;card();
+  h(`<div class="h" style="font-size:104px">${masked('2 a week,','w1')} ${masked('same effort','w1 red')}</div>`);
+  for(let w=0;w<15;w++){const x=80+w*62;h(`<div class="abs wk" style="left:${x}px;top:600px;width:50px;height:300px;border-radius:10px;background:#f1f1f1"><div class="abs dot" style="left:7px;top:40px;width:36px;height:36px;border-radius:50%;background:#0b0b0b"></div><div class="abs dot" style="left:7px;top:180px;width:36px;height:36px;border-radius:50%;background:#0b0b0b"></div></div>`);}
+  h(`<div class="abs" style="left:80px;top:920px;font-size:44px;color:#777">WEEK 1</div><div class="abs" style="right:80px;top:920px;font-size:44px;color:#777">WEEK 15</div>
+   <div id="held" class="abs" style="left:70px;right:70px;top:1030px;font-family:Anton;font-size:96px">Oxygen test: <span class="red">held</span></div>`);
+  h(`<div class="src">People who'd just done 10 weeks of training (Hickson and Rosenkoetter, 1981)</div>`);
+  wordsIn('.w1',.1);fadeUp('.wk',.5,.06);pop('.dot',.9,.04);fadeUp('#held',2.6);
+}
+if(C==='C_effort'){DUR=4.4;card();
+  h(`<div class="h" style="font-size:104px">${masked('Cut the effort by a third?','w1')}</div>
+   <svg class="abs" style="left:70px;top:560px" width="940" height="520"><line x1="0" y1="500" x2="940" y2="500" stroke="#bbb" stroke-width="4"/>
+    <path id="p1" d="M0 120 L940 120" stroke="#0b0b0b" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path id="p2" d="M0 120 C300 140 600 300 940 380" stroke="#d9473f" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <text id="t1" x="940" y="90" text-anchor="end" font-family="Anton" font-size="60" opacity="0">SAME EFFORT: HELD</text>
+    <text id="t2" x="940" y="460" text-anchor="end" font-family="Anton" font-size="60" fill="#d9473f" opacity="0">A THIRD EASIER: SLIPPED</text></svg>`);
+  h(`<div class="src">Hickson and others, 1985</div>`);
+  wordsIn('.w1',.1);['#p1','#p2'].forEach((p,i)=>{const el=$(p),L=el.getTotalLength();el.style.strokeDasharray=L;F.push(t=>{el.style.strokeDashoffset=L*(1-ease((t-(.7+i*1.2))/.9));});});
+  tl.to('#t1',{opacity:1,duration:.3},1.5);tl.to('#t2',{opacity:1,duration:.3},2.7);
+}
+if(C==='C_m1')band('Stage 1 of 3','14 days off');
+if(C==='C_m2')band('Stage 2 of 3','2 runs a week');
+if(C==='C_m3')band('Stage 3 of 3','Keep the effort');
+if(C==='C_rehook')band('','What if you run those 2 slower?');
+if(C==='C_send')band('Send this','To whoever you\'ll run with in January');
+
+window.MG={DUR,alpha:ALPHA,seek:t=>{tl.time(Math.min(t,tl.duration()||0));F.forEach(f=>f(t));},ready:false};
+document.fonts.ready.then(()=>{Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r;}))).then(()=>{window.MG.seek(0);window.MG.ready=true;});});
+</script></body></html>
