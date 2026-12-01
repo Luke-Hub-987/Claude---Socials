@@ -588,3 +588,4 @@ twice without being checked against the winners (P99).
 - [ ] **P253:** off season (to January) every profile topic is evergreen or seasonal, never race-day marathon; the title is the runner's own question (Reddit pile), same answer as the "how to" it replaces.
 - [ ] **P254:** title and topic lists go to Luke before any research or cold review; research only on his picks.
 - [ ] **P255:** each question title names the private doubt (embarrassment, guilt, fear, a habit they half-know is wrong) in their words and an exact scene; never a search query.
+- [ ] **P256:** the body explains their pain better than they can, gives the framework and one worked example, and leaves their own number as the gap they message for; title shape HOW [REAL GROUP] DO X / (WHY YOU [LOSS]).

@@ -24,3 +24,13 @@ Bench: IS YOUR LONG RUN TOO SLOW TO ACTUALLY COUNT? (7 days after #6); LONG RUN 
 Cut this pass: WALKING UP HILLS ON ZONE 2 RUNS (merged into #5); QUAD DOMINANT? WHY YOUR GLUTES SIT OUT EVERY RUN (a statement, and it answers itself).
 
 Pre-mortem risks still open: #2 and #5 are off our fuel lane (rule 8), but off season they're the evergreen counter-position Luke asked for; #2 must not promise injury prevention the evidence doesn't give; #4 dies as reassurance unless the payoff is a tool with numbers (row 2); #5 must not trash easy running (we've told them easy runs build them).
+
+## P256 variants (Luke's Dante Brunelli example): the elite group + the viewer's loss in brackets; all pass ost_check
+| For # | On-screen text (red) |
+|---|---|
+| 1 | HOW SUB-3 RUNNERS / PICK THEIR GOAL / (WHY YOURS FAILS) (FAILS) |
+| 2 | HOW ELITE RUNNERS / USE THEIR GLUTES / (WHY YOUR QUADS DIE) (QUADS DIE) |
+| 3 | WHAT FAST RUNNERS / EAT BEFORE A 6PM / RUN (WHY YOU FADE) (FADE) |
+| 4 | HOW FAST RUNNERS / TRAIN WITH NO RACE / (WHY YOU DRIFT) (DRIFT) |
+| 5 | HOW ELITE RUNNERS / ACTUALLY USE ZONE 2 / (WHY YOU STALL) (STALL) |
+Each needs a measured fact about that group before it's used (P245); the body sells to the point of deprivation (P256): their pain explained better than they can say it, the framework and the sub-4 example, their own number as the gap.
