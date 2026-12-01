@@ -1,0 +1,120 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,138,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,50,50,330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:03.78,Cap,,0,0,0,,FEEL JUST BASED
+Dialogue: 0,0:00:03.78,0:00:04.24,Cap,,0,0,0,,OFF THE FIRST
+Dialogue: 0,0:00:04.24,0:00:04.70,Cap,,0,0,0,,{\c&H2EB5F5&}10{\c&HFFFFFF&} MINUTES?
+Dialogue: 0,0:00:04.73,0:00:05.25,Cap,,0,0,0,,BUT EVEN IF
+Dialogue: 0,0:00:05.25,0:00:05.61,Cap,,0,0,0,,YOU'RE A REALLY
+Dialogue: 0,0:00:05.61,0:00:06.26,Cap,,0,0,0,,FIT RUNNER
+Dialogue: 0,0:00:06.49,0:00:06.89,Cap,,0,0,0,,{\c&H2EB5F5&}OXYGEN{\c&HFFFFFF&} STILL
+Dialogue: 0,0:00:06.89,0:00:07.57,Cap,,0,0,0,,TAKES ABOUT TWO
+Dialogue: 0,0:00:07.57,0:00:08.13,Cap,,0,0,0,,MINUTES TO CATCH
+Dialogue: 0,0:00:08.13,0:00:08.78,Cap,,0,0,0,,UP AND LONGER
+Dialogue: 0,0:00:08.78,0:00:09.32,Cap,,0,0,0,,IF YOU START
+Dialogue: 0,0:00:09.32,0:00:09.91,Cap,,0,0,0,,OUT TOO QUICK
+Dialogue: 0,0:00:09.99,0:00:10.55,Cap,,0,0,0,,SO HERE'S WHAT
+Dialogue: 0,0:00:10.55,0:00:11.07,Cap,,0,0,0,,TO DO IN
+Dialogue: 0,0:00:11.07,0:00:11.61,Cap,,0,0,0,,EACH OF THOSE
+Dialogue: 0,0:00:11.61,0:00:12.62,Cap,,0,0,0,,THREE STAGES INSTEAD
+Dialogue: 0,0:00:12.68,0:00:13.08,Cap,,0,0,0,,SO WHEN YOU
+Dialogue: 0,0:00:13.08,0:00:13.81,Cap,,0,0,0,,START EXERCISING
+Dialogue: 0,0:00:14.03,0:00:14.89,Cap,,0,0,0,,YOUR LEGS ASK
+Dialogue: 0,0:00:14.89,0:00:15.75,Cap,,0,0,0,,FOR {\c&H2EB5F5&}OXYGEN{\c&HFFFFFF&} FASTER
+Dialogue: 0,0:00:15.75,0:00:16.33,Cap,,0,0,0,,THAN YOUR LUNGS
+Dialogue: 0,0:00:16.33,0:00:16.95,Cap,,0,0,0,,AND HEART CAN
+Dialogue: 0,0:00:16.95,0:00:17.37,Cap,,0,0,0,,DELIVER IT
+Dialogue: 0,0:00:17.46,0:00:18.01,Cap,,0,0,0,,YOUR QUADS
+Dialogue: 0,0:00:18.10,0:00:18.41,Cap,,0,0,0,,HAMSTRINGS
+Dialogue: 0,0:00:18.68,0:00:18.91,Cap,,0,0,0,,GLUTES
+Dialogue: 0,0:00:19.04,0:00:19.36,Cap,,0,0,0,,BORROW FROM A
+Dialogue: 0,0:00:19.36,0:00:19.77,Cap,,0,0,0,,SMALL
+Dialogue: 0,0:00:19.80,0:00:20.68,Cap,,0,0,0,,FAST STORE AND
+Dialogue: 0,0:00:20.68,0:00:21.18,Cap,,0,0,0,,THAT'S WHY YOU'RE
+Dialogue: 0,0:00:21.18,0:00:21.50,Cap,,0,0,0,,GASPING
+Dialogue: 0,0:00:21.50,0:00:21.92,Cap,,0,0,0,,GO OFF TOO
+Dialogue: 0,0:00:21.92,0:00:22.67,Cap,,0,0,0,,QUICK AND THAT
+Dialogue: 0,0:00:22.67,0:00:23.71,Cap,,0,0,0,,GAP LASTS EVEN
+Dialogue: 0,0:00:23.71,0:00:24.76,Cap,,0,0,0,,LONGER AS EFFORT
+Dialogue: 0,0:00:24.76,0:00:25.36,Cap,,0,0,0,,TAKES LONGER TO
+Dialogue: 0,0:00:25.36,0:00:25.70,Cap,,0,0,0,,CATCH UP
+Dialogue: 0,0:00:25.70,0:00:26.52,Cap,,0,0,0,,SO INSTEAD JOG
+Dialogue: 0,0:00:26.52,0:00:26.92,Cap,,0,0,0,,AT A PACE
+Dialogue: 0,0:00:26.92,0:00:27.40,Cap,,0,0,0,,THAT YOU COULD
+Dialogue: 0,0:00:27.40,0:00:27.96,Cap,,0,0,0,,HOLD A PHONE
+Dialogue: 0,0:00:27.96,0:00:28.74,Cap,,0,0,0,,CALL OVER FOR
+Dialogue: 0,0:00:28.74,0:00:29.36,Cap,,0,0,0,,A SUB {\c&H2EB5F5&}4{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.36,0:00:30.14,Cap,,0,0,0,,HOUR MARATHON PACE
+Dialogue: 0,0:00:30.14,0:00:30.68,Cap,,0,0,0,,THAT IS ROUGHLY
+Dialogue: 0,0:00:30.68,0:00:31.52,Cap,,0,0,0,,BETWEEN {\c&H2EB5F5&}7{\c&HFFFFFF&} MINUTES
+Dialogue: 0,0:00:31.52,0:00:32.32,Cap,,0,0,0,,AND {\c&H2EB5F5&}7:05{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.32,0:00:32.89,Cap,,0,0,0,,PER K AND
+Dialogue: 0,0:00:32.89,0:00:33.39,Cap,,0,0,0,,YOU CAN SCREENSHOT
+Dialogue: 0,0:00:33.39,0:00:34.01,Cap,,0,0,0,,THIS REALLY HANDY
+Dialogue: 0,0:00:34.01,0:00:34.51,Cap,,0,0,0,,CARD FOR NEXT
+Dialogue: 0,0:00:34.51,0:00:34.79,Cap,,0,0,0,,TIME
+Dialogue: 0,0:00:34.83,0:00:34.97,Cap,,0,0,0,,OKAY
+Dialogue: 0,0:00:34.97,0:00:35.45,Cap,,0,0,0,,SO YOUR BREATHING
+Dialogue: 0,0:00:35.45,0:00:36.27,Cap,,0,0,0,,CALMS DOWN BUT
+Dialogue: 0,0:00:36.27,0:00:36.93,Cap,,0,0,0,,YOUR LEGS STILL
+Dialogue: 0,0:00:36.93,0:00:37.58,Cap,,0,0,0,,FEEL LIKE PLANKS
+Dialogue: 0,0:00:37.58,0:00:38.02,Cap,,0,0,0,,YOUR MUSCLES ARE
+Dialogue: 0,0:00:38.02,0:00:38.84,Cap,,0,0,0,,STILL COLD AND
+Dialogue: 0,0:00:38.84,0:00:39.68,Cap,,0,0,0,,WARM MUSCLE IS
+Dialogue: 0,0:00:39.68,0:00:40.36,Cap,,0,0,0,,LESS STIFF AND
+Dialogue: 0,0:00:40.36,0:00:41.11,Cap,,0,0,0,,FIRES FASTER
+Dialogue: 0,0:00:41.14,0:00:41.89,Cap,,0,0,0,,SHORTEN YOUR STRIDE
+Dialogue: 0,0:00:41.98,0:00:42.78,Cap,,0,0,0,,INCREASE YOUR CADENCE
+Dialogue: 0,0:00:42.78,0:00:43.46,Cap,,0,0,0,,AND DON'T LOOK
+Dialogue: 0,0:00:43.46,0:00:43.82,Cap,,0,0,0,,AT YOUR PACE
+Dialogue: 0,0:00:43.82,0:00:44.07,Cap,,0,0,0,,YET
+Dialogue: 0,0:00:44.07,0:00:44.84,Cap,,0,0,0,,YOU'RE NOT UNFIT
+Dialogue: 0,0:00:44.84,0:00:45.44,Cap,,0,0,0,,BUT YOU'RE NOT
+Dialogue: 0,0:00:45.44,0:00:45.99,Cap,,0,0,0,,WARM YET
+Dialogue: 0,0:00:46.03,0:00:46.65,Cap,,0,0,0,,SO HOLD BACK
+Dialogue: 0,0:00:46.65,0:00:47.39,Cap,,0,0,0,,UNTIL MINUTE {\c&H2EB5F5&}6{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.39,0:00:48.12,Cap,,0,0,0,,SO WHY DOES
+Dialogue: 0,0:00:48.12,0:00:48.68,Cap,,0,0,0,,MINUTE {\c&H2EB5F5&}10{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:48.68,0:00:49.26,Cap,,0,0,0,,THE RUN FEEL
+Dialogue: 0,0:00:49.26,0:00:49.73,Cap,,0,0,0,,SO DIFFERENT?
+Dialogue: 0,0:00:49.73,0:00:50.51,Cap,,0,0,0,,BECAUSE THOSE EASY
+Dialogue: 0,0:00:50.51,0:00:51.23,Cap,,0,0,0,,MINUTES SWITCH YOUR
+Dialogue: 0,0:00:51.23,0:00:52.36,Cap,,0,0,0,,{\c&H2EB5F5&}OXYGEN{\c&HFFFFFF&} SUPPLY ON
+Dialogue: 0,0:00:52.44,0:00:52.76,Cap,,0,0,0,,THAT WAY WHEN
+Dialogue: 0,0:00:52.76,0:00:53.38,Cap,,0,0,0,,YOU SPEED UP
+Dialogue: 0,0:00:53.38,0:00:54.19,Cap,,0,0,0,,IT RESPONDS FASTER
+Dialogue: 0,0:00:54.19,0:00:54.73,Cap,,0,0,0,,THAN IT DID
+Dialogue: 0,0:00:54.73,0:00:55.22,Cap,,0,0,0,,AT THE START
+Dialogue: 0,0:00:55.29,0:00:55.79,Cap,,0,0,0,,FROM MINUTE {\c&H2EB5F5&}6{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.79,0:00:56.63,Cap,,0,0,0,,ONWARDS ADD A
+Dialogue: 0,0:00:56.63,0:00:57.19,Cap,,0,0,0,,FEW SECONDS OF
+Dialogue: 0,0:00:57.19,0:00:57.97,Cap,,0,0,0,,SPEED FOR EACH
+Dialogue: 0,0:00:57.97,0:00:58.67,Cap,,0,0,0,,MINUTE UNTIL THE
+Dialogue: 0,0:00:58.67,0:00:59.32,Cap,,0,0,0,,PACE FINDS YOU
+Dialogue: 0,0:00:59.35,0:00:59.69,Cap,,0,0,0,,SO THE {\c&H2EB5F5&}4{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.69,0:01:00.60,Cap,,0,0,0,,HOUR MARATHONER WILL
+Dialogue: 0,0:01:00.60,0:01:01.08,Cap,,0,0,0,,END UP BETWEEN
+Dialogue: 0,0:01:01.08,0:01:01.92,Cap,,0,0,0,,{\c&H2EB5F5&}6:30{\c&HFFFFFF&} AND
+Dialogue: 0,0:01:01.92,0:01:02.62,Cap,,0,0,0,,{\c&H2EB5F5&}6:35{\c&HFFFFFF&} PER
+Dialogue: 0,0:01:02.62,0:01:02.91,Cap,,0,0,0,,K
+Dialogue: 0,0:01:02.96,0:01:03.77,Cap,,0,0,0,,AT MINUTE {\c&H2EB5F5&}10{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.97,0:01:04.43,Cap,,0,0,0,,JUDGE THE RUN
+Dialogue: 0,0:01:04.43,0:01:05.28,Cap,,0,0,0,,NEVER BEFORE
+Dialogue: 0,0:01:05.31,0:01:05.59,Cap,,0,0,0,,WE ALL KNOW
+Dialogue: 0,0:01:05.59,0:01:06.11,Cap,,0,0,0,,SOMEONE WHO SAYS
+Dialogue: 0,0:01:06.11,0:01:07.09,Cap,,0,0,0,,THEY ABSOLUTELY HATE
+Dialogue: 0,0:01:07.09,0:01:07.78,Cap,,0,0,0,,RUNNING BUT THEY
+Dialogue: 0,0:01:07.78,0:01:08.30,Cap,,0,0,0,,MAY NOT JUST
+Dialogue: 0,0:01:08.30,0:01:08.86,Cap,,0,0,0,,KNOW THIS YET
+Dialogue: 0,0:01:08.86,0:01:09.19,Cap,,0,0,0,,SO YOU CAN
+Dialogue: 0,0:01:09.19,0:01:09.63,Cap,,0,0,0,,SEND THIS TO
+Dialogue: 0,0:01:09.63,0:01:10.17,Cap,,0,0,0,,THEM AND IF
+Dialogue: 0,0:01:10.17,0:01:10.69,Cap,,0,0,0,,YOU ENJOYED IT
+Dialogue: 0,0:01:10.69,0:01:11.03,Cap,,0,0,0,,GIVE US A
+Dialogue: 0,0:01:11.03,0:01:11.24,Cap,,0,0,0,,FOLLOW

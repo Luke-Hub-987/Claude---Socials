@@ -6798,3 +6798,41 @@ Luke: "It's so far out for all the marathons... what urgency do I have here now?
 - The test for a topic now: would a runner with no race booked stop, learn something they didn't know, and use it on their next run? Interesting (a take nobody's put that way), simple, practical.
 - Take a topic the research proves (P243) and add the angle: a why nobody explains (TED-Ed shape), a number they've never seen, a myth turned around, or a body moment every runner has felt.
 - Comment prompts ask about their experience ("does your first mile feel the worst?"), not a future race; race-date mechanics only within about 4 weeks of the race (P179, P225).
+
+## P251 — The edit and the post are gates too: catch the flop before it posts, not in the review (Luke, 30 Nov: "you picked out exactly why the video flopped, but didn't pick it up before posting")
+STOP JUDGING (50% skip, 8s) failed on three things all visible before posting: a title that never cleared the cold review (my unreviewed shortening), line one recorded about other people ("Why do so many people..."), and a known-advice repeat posted to the profile instead of a trial.
+- **A title changed after the cold review goes back through it before filming or packaging.** No estimated scores on screen.
+- **Before delivering any edit:** read the take's first 10 spoken words against P189 (the viewer first, the question inside 10 words) and the ledger; if it fails, say so in the delivery message, top of the reply, and offer the fix (another take, a re-record of line one).
+- **The delivery message leads with where it posts (profile or trial) and why**, in one line Luke can't miss.
+- **Audience first (Luke):** a good title for runners in general isn't a good title for his audience. The low-skip titles all carry their event and their number (4-HOUR MARATHONS, SUB-4, 30K OF A MARATHON, NYC MARATHON); a title with neither waits for a trial.
+
+## P252 — Use their question as the title: the Reddit question they've thought but never asked out loud (Luke, 1 Dec, his 276-page Reddit pull)
+Luke: "why aren't we utilising these? Asking really good questions that make people want to stop... questions they've not taken the time to ask before." The posts that pull on r/running and r/AdvancedRunning are questions in the runner's own words about a moment they've lived: "Anyone else have a hard time sleeping after a hard workout or race?", "How bad should a perfectly paced marathon feel?", "Anyone else struggle to hit goal pace in training but still PR on race day?", "Why are my runs the day after my Z2 long runs always my best?".
+- A statement title invites "I know" or "I disagree"; their own question invites "me too, and I want the answer" (felt seen, and "anyone else" is belonging).
+- The title can be their question, close to word for word, as long as it still names their event (rule 1) and the answer is measured (rule 2) with a tool to keep (rule 6).
+- ost_check.py no longer marks a question title "dull" (it was failing every one).
+- Luke, same day: "They are hyper specific and contain key words that people in the niche use?" T13 only counted numbers, brackets, quotes and hype words (DIE, NEVER), so a specific question with none of them scored zero. It now also counts the niche's own words (PERFECTLY PACED, GELS, LONG RUNS, RACE DAY, TAPER, PB, SPLITS...). A generic shape ("HOW TO PACE A MARATHON") still fails.
+- Source pile: `research/reddit-questions/2026-12-01-luke-research.txt`.
+
+## P253 — Off season: evergreen and seasonal topics only, every one packaged as the runner's own question (Luke, 1 Dec)
+Luke: "for the time being, posting marathon content just isn't going to work given no races coming up. Evergreen videos and seasonal ones will perform, and those boring questions just need to be packaged way better: instead of how to pace a marathon, package it like how bad should a perfectly paced marathon feel, exact same answer, just a different phrasing of the question."
+- Until the spring blocks start (January), no race-day marathon topics on the profile (pacing your race, race fuel, the wall); they go to trial reels at most. The topics are evergreen (easy runs, long runs, the first minutes, eating before a run, sleep, habits, injuries) and seasonal (winter, the dark, the cold, Christmas weeks off, the January restart).
+- Same answer, new question: take the boring "how to X" and write it as the question a runner has actually typed (the Reddit pile, `research/reddit-questions/`, and the research review 23 Nov): their words, their moment, a gap they can't close themselves. "HOW TO PACE A MARATHON" -> "HOW BAD SHOULD A PERFECTLY PACED MARATHON FEEL?"
+- CORE rule 1 changes off season: "their event" can be their run (easy run, long run, first run back, a run in the dark); the number is optional on a question title when the question is in their words; the answer still lands a measured number by 0:15 and a card to keep.
+
+## P254 — Titles and topics first, research after Luke picks (Luke, 1 Dec)
+Luke: "Instead of going searching the web first... come back to me with a whole list of titles and on-screen text and topics... because I may not like the title or topic that you come up with." Frame each as the question someone would post in a Reddit thread, packaged like HOW BAD SHOULD A PERFECTLY PACED MARATHON FEEL?, and the OST answers it.
+- Order: a long list (20+), each the runner's question with the boring topic it replaces, ost_check run for lines, phone size, hedges and the event (the stranger lines and T9 come after the pick) -> Luke picks -> facts, cold review, hook, script.
+- No web research and no cold reviews on topics Luke hasn't chosen.
+
+## P255 — A question title is the private doubt, not the search query (Luke, 1 Dec: "would Briar and David Ogilvy agree... how felt seen would the audience be without us asking them to message?")
+The first question list read like search queries ("IS ZONE 2 WORTH IT", "DOES STRETCHING STOP INJURIES"): information, no feeling. HOW BAD SHOULD A PERFECTLY PACED MARATHON FEEL? works because it is a confession: "I did it right and it still hurt; am I doing it wrong?"
+- Every question title names the private doubt behind the topic: the embarrassment (passed by walkers), the guilt (never stretch), the fear (lose it all, aiming too high, the unfit one), the habit they half-know is wrong (long run on just a coffee), in their words (wrecked, blowing, stiff, meal deal, a few pints).
+- Ogilvy: the exact scene (lunch at 1pm, run at 6pm; still stiff on Tuesday after a Sunday match). Briar: the gap and the pain are in the question itself.
+- They message without being asked when the answer depends on their own number or habit ("mine's 175, is that OK?"), so the payoff is a rule they apply to themselves, and the pinned comment asks about their version.
+
+## P256 — Sell to the point of deprivation: explain their pain better than they can, leave their own case as the gap (Luke, 1 Dec, Dante Brunelli's "How Genius Entrepreneurs Market (This is why they are beating you)", 201 saves on 297 likes)
+- **Title shape to add:** how the group they want to be does it + a bracket with the viewer's loss: HOW ELITE RUNNERS / USE THEIR GLUTES / (WHY YOUR QUADS DIE). The group must be real and the claim measured (P245): name them (SUB-3, ELITE), never "THEY".
+- **Line one shape:** "There's a little-known [thing] the best [group] use, and in this video I'll give you their framework."
+- **The body:** spell out the gap they're living (their pain in more detail than they could say it), give the framework (what and why) and one worked example, and leave the implementation for their own number (goal time, kick-off time, weight, schedule) as the gap. The natural next step is to message us. This is how we get messages without asking.
+- **Trade-off with CORE rule 6 (cards with 4+ numbers per goal drove 1.6%+ saves):** keep the card for the one common goal (sub-4 or a 7pm kick-off); everyone else's version is what they message for. Never withhold the safety part or bait: the worked example must work on its own.

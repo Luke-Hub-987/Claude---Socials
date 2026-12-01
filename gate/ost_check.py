@@ -23,7 +23,7 @@ import argparse, glob, os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-EVENTS = r"(?<![\w-])(PRE-)?RUNS?\b|\bGYM\b|MARATHONS?|\bRUNNERS?\b|\bRUNNING\b|LONG[- ]RUNS?|MARATHONERS?|HALF[- ]MARATHONS?|PARKRUNS?|(?<![\d.])5K\b|(?<![\d.])10K\b|ULTRAS?|ULTRARUNNERS?|SUNDAY LEAGUE|FOOTBALL|SOCCER|\bMATCH(ES)?\b|\bGAA\b|HURLING|RUGBY|PREMIER LEAGUE|LONG RUNS?|RACE DAY|RACE WEEK|SEVILLE|VALENCIA|LONDON|DUBLIN|BERLIN|MANCHESTER"
+EVENTS = r"(?<![\w-])(PRE-)?RUNS?\b|\bGYM\b|MARATHONS?|\bRUNNERS?\b|\bRUNNING\b|LONG[- ]RUNS?|MARATHONERS?|HALF[- ]MARATHONS?|PARKRUNS?|(?<![\d.])5K\b|(?<![\d.])10K\b|ULTRAS?|ULTRARUNNERS?|SUNDAY LEAGUE|FOOTBALL|SOCCER|\bMATCH(ES)?\b|KICK-OFF|HALF-TIME|TEAM TRAINING|\bGAA\b|HURLING|RUGBY|PREMIER LEAGUE|LONG RUNS?|RACE DAY|RACE WEEK|SEVILLE|VALENCIA|LONDON|DUBLIN|BERLIN|MANCHESTER"
 PULSE = r"\bDIES?\b|\bDEAD\b|\bQUITS?\b|\bKILLS?\b|\bBRUTAL\b|\bSTOP\b|\bWON'T\b|\bNEVER\b|\bSECRETLY\b|\bACTUALLY\b|\bLI(E|ES|ING)\b|\bTRAP\b|\bSTARVES?\b|\bEMPTY\b|\bRUINS?\b|\bWRONG\b|\bLAZY\b|\bSLOWER\b|\bPANIC\b|\bCRASH(ES)?\b|\bWALL\b|\bBREAKS?\b|\bCOSTS?\b|\bSTEAL\b|\bAGGRESSIVE\b|\bRARE\b|\bFAIL(S|ED)?\b|\bSHOT\b|\bGONE\b|\bWASTED?\b|\bKILLING\b|\bAMAZING\b|\bUNDERFED\b|\bMEANER\b|\bLETHAL\b|\bNOBODY\b|\bSLOWS?\b|\bLATE\b|\bSHORT\b"
 HEDGES = r"\bSOME\b|\bMOST\b(?!\s+(IMPORTANT|OVERLOOKED|UNDERRATED|COMMON|BRUTAL|DANGEROUS))|\bMAY\b|\bMIGHT\b|\bCAN\b(?!'T)|\bCOULD\b|\bOFTEN\b|\bSOMETIMES\b|\bPROBABLY\b|\bMAYBE\b|\bPERHAPS\b"
 VAGUE_GROUPS = r"\bPROS'?\b|\bEXPERTS\b|\bTHEY\b|\bPEOPLE\b|\bSCIENCE\b|\bSTUDIES\b|\bRESEARCH\b"
@@ -113,7 +113,9 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
         add("T3 top line", False, f"no pulse on the top line: '{top}'", "WARN")
 
     # T4 hedge words
-    h = re.findall(HEDGES, body)
+    q = body.rstrip().endswith("?")
+    h = [m.group(0) for m in re.finditer(HEDGES, body)
+         if not (q and re.match(r"(CAN|COULD|MIGHT|MAY)\s+(YOU|YOUR|I|IT|WE|RUNNING|A|AN|THE|\d+)\b", body[m.start():]))]   # P253: in a question, "CAN YOU..." asks; it doesn't hedge
     add("T4 no hedge", not h, "no hedge word" if not h else f"hedge {sorted(set(h))}: find a stronger true claim")
 
     # T5 the event or sport named on screen (the stranger's "in what?")
@@ -144,7 +146,7 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
             continue  # a rating: 2 OUT OF 10, 1 TO 10 (P247: the rating format did 1.4M)
         if re.match(r"\s+(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\b", after):
             continue  # 6 DECEMBER
-        if prev in ("HOUR", "STAGE", "PART", "WEEK", "DAY", "SUB-", "MILE", "KM", "K") or re.search(r"SUB-$|-$", prev):
+        if prev in ("HOUR", "STAGE", "PART", "WEEK", "DAY", "SUB-", "MILE", "KM", "K", "ZONE") or re.search(r"SUB-$|-$", prev):
             continue
         if nxt and nxt.group(1).endswith("S") and not nxt.group(1).startswith("MIN") and m.start() < len(body) and not re.match(r"(AT|IN|BY)$", prev):
             continue  # a count: 3 HABITS, 5 STAGES, 8 WAYS
@@ -197,6 +199,9 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
     if re.search(r"\d", body): spice.append("a number")
     if "(" in body: spice.append("a bracket")
     if re.search(r"(^|\s)['\"‘“]\w", body): spice.append("quotes")
+    if body.rstrip().endswith("?"): spice += ["a question in their words", "the gap left open"]
+    niche = sorted({m.group(0) for m in re.finditer(r"\b(PERFECTLY PACED|PACED|PACING|NEGATIVE SPLITS?|LONG RUNS?|EASY RUNS?|GELS?|CARBS?|RACE DAY|RACE PACE|GOAL PACE|TAPER|CARB LOAD(ING)?|THE WALL|PB|PR|SPLITS?|SECOND HALF|HALFWAY|STITCH|CRAMP|DOMS|ZONE 2|TEMPO|STRIDES|PARKRUN|KICK-OFF|HALF-TIME|SHAKEOUT)\b", body)})
+    if niche: spice.append("their words: " + ", ".join(niche[:3]))  # P252: a question in their words, or the niche's own vocabulary, is specific, not dull
     sp = sorted({m.group(0) for m in re.finditer(SPICE + "|" + PULSE, body)})
     if sp: spice.append("strong words " + ", ".join(sp[:3]))
     if len(sp) >= 2: spice.append("a second strong word")

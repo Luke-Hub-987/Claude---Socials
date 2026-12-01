@@ -134,3 +134,8 @@ adding more: when Luke sends a new example, save it to research/title-examples/N
 | 43 | tier list of Hobbies that make you smarter (part 3) / Languages to learn | 1.5M / 1.1M | Tier list on cream with one classical object; a series |
 | 44 | 10/10 SKILLS THAT MAKE PEOPLE THINK YOU'RE A GENIUS | 982K | Status as how others see you (Seth's status) |
 | 45 | 5 niche ways to get smarter without studying (neuroscience backed) | 408.5K | Constraint ("without studying") + one brain scan; the plain-text covers do a fifth of the 10/10 covers |
+
+## Added 1 Dec (Luke: "really like this advice and OST"; `research/title-examples/2026-12-01-genius-entrepreneurs-market.png`)
+| # | Title | Likes / saves / shares | The move |
+|---|---|---|---|
+| 46 | How Genius Entrepreneurs Market (This is why they are beating you) — Dante Brunelli, TikTok | 297 / **201 saves (68% of likes)** / 31 | The elite group's secret + a bracket that puts the viewer's loss on screen (status and fear, Seth Godin); line one "a little known secret the best... use, and in this video I'll give you their framework"; the body "sells to the point of deprivation": explain their pain better than they can, give the what and why, leave their own implementation as the gap (P256) |
