@@ -36,3 +36,10 @@ During the week: short videos on marathon pacing and fuelling, with the numbers 
 I'm Luke: endurance runner, tax advisor and accountant, and co-founder of Engine Room Nutrition. Want your next race planned? Email us your race and goal time through the link below.
 
 Link title: Get your race plan (point it at the sign-up page, not the homepage).
+
+## Story to send followers to Spotify (1 Dec)
+1. Spotify screenshot. Text: I'VE BET I'LL FINISH TOP 10 / IN A 62K NIGHT RACE / I'M NOT FIT ENOUGH (YET) (YET in red). Link sticker: LISTEN ON SPOTIFY.
+2. Poll: WILL I MAKE TOP 10 IN MY CLASS ON 15 JAN? YES / NO CHANCE.
+3. Spotify screenshot. Text: JAMIE'S PREDICTION FOR WHERE I FINISH IS AT 22:19. Link sticker again.
+4. (For the marathoners) Text: NOT HUNGRY AT 30K? HOW I'LL EAT AT 3AM IS AT 17:28. Link sticker.
+Show name fix: "Deadlegs Pod - By ERN" -> "Dead Legs Pod by ERN" (two words, as on the cover and as people will search it).
