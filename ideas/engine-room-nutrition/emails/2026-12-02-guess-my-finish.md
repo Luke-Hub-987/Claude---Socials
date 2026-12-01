@@ -1,7 +1,7 @@
 # Campaign 2 Dec: Where will I finish? (Dead Legs, true fans)
 
 From the podcast chat's brief (`podcast/2026-12-01-email-prompt-prediction.md` on the main branch).
-Klaviyo draft, not scheduled: https://www.klaviyo.com/campaign/ (name "ERN 2 Dec - Where will I finish? (Dead Legs)"), template WripvD, whole Email List, from Luke.
+Klaviyo draft, not scheduled: https://www.klaviyo.com/campaign/01M8S922R7H6Q0VC192QWPYWZV/wizard (name "ERN 2 Dec - Where will I finish? (Dead Legs)"), template WripvD, whole Email List, from Luke.
 
 Subject options (pick one; recommended first):
 1. Where will I finish? Jamie says 8th
