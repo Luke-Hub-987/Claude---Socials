@@ -146,7 +146,7 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
             continue  # a rating: 2 OUT OF 10, 1 TO 10 (P247: the rating format did 1.4M)
         if re.match(r"\s+(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\b", after):
             continue  # 6 DECEMBER
-        if prev in ("HOUR", "STAGE", "PART", "WEEK", "DAY", "SUB-", "MILE", "KM", "K") or re.search(r"SUB-$|-$", prev):
+        if prev in ("HOUR", "STAGE", "PART", "WEEK", "DAY", "SUB-", "MILE", "KM", "K", "ZONE") or re.search(r"SUB-$|-$", prev):
             continue
         if nxt and nxt.group(1).endswith("S") and not nxt.group(1).startswith("MIN") and m.start() < len(body) and not re.match(r"(AT|IN|BY)$", prev):
             continue  # a count: 3 HABITS, 5 STAGES, 8 WAYS
