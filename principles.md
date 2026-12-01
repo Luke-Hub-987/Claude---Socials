@@ -4457,6 +4457,19 @@ Belfast, Limerick, Cork, Dublin), never a race they don't. Paces stay in
 
 *Source: Luke, 29 Oct, on the welcome series subjects.*
 
+
+## P258 (email) — The reply ask is "hit reply and send me X", never a form (Luke, 1 Dec)
+Luke: the "Tell Luke what I ate" buttons (prefilled body with four labelled
+fields) got no replies, the last few times. About 8 replies came to the 25 Nov
+send, all typed as plain replies.
+
+**The rule:** the ask is one plain line in Luke's voice ("Hit reply and send me
+a number"), with one example reply that shows how little is needed ("14th,
+you're dreaming" counts). The button, if kept (P119), says what to send
+("Reply with a number"), and its mailto has a subject only, no prefilled body
+or fields. Every email also gets a plain-text part. Count replies by thread,
+not by the mailto subject.
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /
