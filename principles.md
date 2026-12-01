@@ -6824,3 +6824,9 @@ Luke: "for the time being, posting marathon content just isn't going to work giv
 Luke: "Instead of going searching the web first... come back to me with a whole list of titles and on-screen text and topics... because I may not like the title or topic that you come up with." Frame each as the question someone would post in a Reddit thread, packaged like HOW BAD SHOULD A PERFECTLY PACED MARATHON FEEL?, and the OST answers it.
 - Order: a long list (20+), each the runner's question with the boring topic it replaces, ost_check run for lines, phone size, hedges and the event (the stranger lines and T9 come after the pick) -> Luke picks -> facts, cold review, hook, script.
 - No web research and no cold reviews on topics Luke hasn't chosen.
+
+## P255 — A question title is the private doubt, not the search query (Luke, 1 Dec: "would Briar and David Ogilvy agree... how felt seen would the audience be without us asking them to message?")
+The first question list read like search queries ("IS ZONE 2 WORTH IT", "DOES STRETCHING STOP INJURIES"): information, no feeling. HOW BAD SHOULD A PERFECTLY PACED MARATHON FEEL? works because it is a confession: "I did it right and it still hurt; am I doing it wrong?"
+- Every question title names the private doubt behind the topic: the embarrassment (passed by walkers), the guilt (never stretch), the fear (lose it all, aiming too high, the unfit one), the habit they half-know is wrong (long run on just a coffee), in their words (wrecked, blowing, stiff, meal deal, a few pints).
+- Ogilvy: the exact scene (lunch at 1pm, run at 6pm; still stiff on Tuesday after a Sunday match). Briar: the gap and the pain are in the question itself.
+- They message without being asked when the answer depends on their own number or habit ("mine's 175, is that OK?"), so the payoff is a rule they apply to themselves, and the pinned comment asks about their version.
