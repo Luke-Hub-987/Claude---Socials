@@ -197,7 +197,9 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
     if re.search(r"\d", body): spice.append("a number")
     if "(" in body: spice.append("a bracket")
     if re.search(r"(^|\s)['\"‘“]\w", body): spice.append("quotes")
-    if body.rstrip().endswith("?"): spice += ["a question in their words", "the gap left open"]  # P252: Reddit's best titles are the question they never asked out loud
+    if body.rstrip().endswith("?"): spice += ["a question in their words", "the gap left open"]
+    niche = sorted({m.group(0) for m in re.finditer(r"\b(PERFECTLY PACED|PACED|PACING|NEGATIVE SPLITS?|LONG RUNS?|EASY RUNS?|GELS?|CARBS?|RACE DAY|RACE PACE|GOAL PACE|TAPER|CARB LOAD(ING)?|THE WALL|PB|PR|SPLITS?|SECOND HALF|HALFWAY|STITCH|CRAMP|DOMS|ZONE 2|TEMPO|STRIDES|PARKRUN|KICK-OFF|HALF-TIME|SHAKEOUT)\b", body)})
+    if niche: spice.append("their words: " + ", ".join(niche[:3]))  # P252: a question in their words, or the niche's own vocabulary, is specific, not dull
     sp = sorted({m.group(0) for m in re.finditer(SPICE + "|" + PULSE, body)})
     if sp: spice.append("strong words " + ", ".join(sp[:3]))
     if len(sp) >= 2: spice.append("a second strong word")

@@ -6811,4 +6811,5 @@ Luke: "why aren't we utilising these? Asking really good questions that make peo
 - A statement title invites "I know" or "I disagree"; their own question invites "me too, and I want the answer" (felt seen, and "anyone else" is belonging).
 - The title can be their question, close to word for word, as long as it still names their event (rule 1) and the answer is measured (rule 2) with a tool to keep (rule 6).
 - ost_check.py no longer marks a question title "dull" (it was failing every one).
+- Luke, same day: "They are hyper specific and contain key words that people in the niche use?" T13 only counted numbers, brackets, quotes and hype words (DIE, NEVER), so a specific question with none of them scored zero. It now also counts the niche's own words (PERFECTLY PACED, GELS, LONG RUNS, RACE DAY, TAPER, PB, SPLITS...). A generic shape ("HOW TO PACE A MARATHON") still fails.
 - Source pile: `research/reddit-questions/2026-12-01-luke-research.txt`.
