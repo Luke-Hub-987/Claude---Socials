@@ -153,9 +153,11 @@ def ts(x):
     return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 full = ' '.join(fx(''.join(x['w'] for x in c)) for c in chunks)
 lines = []
-for c in chunks:
+starts = [remap(c[0]['s']) for c in chunks]
+for k, c in enumerate(chunks):
     a = remap(c[0]['s']); b = remap(c[-1]['e']) + 0.05
-    if b <= 3.0: continue
+    if k + 1 < len(chunks): b = min(b, starts[k + 1] - 0.01)   # no two captions on screen at once
+    if b <= 3.0 or b <= a: continue
     a = max(a, 3.0)
     txt = fx(''.join(x['w'] for x in c)).upper().rstrip('.,')
     txt = re.sub(R['hot'], r'{\\c&H2EB5F5&}\1{\\c&HFFFFFF&}', txt)
