@@ -231,3 +231,7 @@ Campaign 25 Nov (true fans): `emails/2026-11-25-long-run-campaign.html` and `.md
 at your pace": Almgren's long run scaled by goal time (3:30 to 4:30) plus one question, "what did you eat
 before your last long run?", CALL for Luke's 10 calls. Klaviyo draft, not scheduled. 18 Nov send: 542
 delivered, 50% open, 4 clicks, 5 unsubs, 3 replies (plan offer worn out). The 21 Nov Email 2 was never sent.
+Campaign 2 Dec (Dead Legs prediction): `emails/2026-12-02-guess-my-finish.html` and `.md`. Reply with where Luke
+finishes in his class at the Art O'Neill; 3 closest get a 20-min call and names on the 17 Jan result episode;
+guesses close 14 Jan. Klaviyo draft (template WripvD), not scheduled; Spotify link to paste. 25 Nov send: 551
+delivered, 60% open, 6 unsubs, about 8 replies.
