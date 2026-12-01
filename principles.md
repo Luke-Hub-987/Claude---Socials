@@ -6836,3 +6836,8 @@ The first question list read like search queries ("IS ZONE 2 WORTH IT", "DOES ST
 - **Line one shape:** "There's a little-known [thing] the best [group] use, and in this video I'll give you their framework."
 - **The body:** spell out the gap they're living (their pain in more detail than they could say it), give the framework (what and why) and one worked example, and leave the implementation for their own number (goal time, kick-off time, weight, schedule) as the gap. The natural next step is to message us. This is how we get messages without asking.
 - **Trade-off with CORE rule 6 (cards with 4+ numbers per goal drove 1.6%+ saves):** keep the card for the one common goal (sub-4 or a 7pm kick-off); everyone else's version is what they message for. Never withhold the safety part or bait: the worked example must work on its own.
+
+## P257 — In the edit: the title stays in the top third whenever nothing else is there; captions over the blank wall, never the mouth (Luke, 1 Dec, batch 1 edits)
+Luke: "at the very top third of the screen, that's where I keep the on-screen text... put the on-screen text up every single time that there is a blank in there... The captions are covering up my mouth... move them to the middle of the video where there's blank white space."
+- The title overlay runs the whole reel and drops out only while a stage band, rehook, send band or full-screen card is up.
+- Captions sit over the blank wall between the title band and the top of Luke's head (top-anchored, about y 760 of 1920); on full-screen cards they drop to the bottom, where the card leaves space.

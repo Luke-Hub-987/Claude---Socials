@@ -589,3 +589,4 @@ twice without being checked against the winners (P99).
 - [ ] **P254:** title and topic lists go to Luke before any research or cold review; research only on his picks.
 - [ ] **P255:** each question title names the private doubt (embarrassment, guilt, fear, a habit they half-know is wrong) in their words and an exact scene; never a search query.
 - [ ] **P256:** the body explains their pain better than they can, gives the framework and one worked example, and leaves their own number as the gap they message for; title shape HOW [REAL GROUP] DO X / (WHY YOU [LOSS]).
+- [ ] **P257:** in every edit, the title stays up in the top third whenever no band or card is showing, and captions sit over the blank wall above Luke's head, never over his mouth.
