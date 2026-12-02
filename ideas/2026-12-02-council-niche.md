@@ -90,3 +90,11 @@ Differentiation is rarely perceived; distinctiveness is. Make the white title ba
   - **Sharp:** if TikTok views stall under about 1,000 a post for 2 weeks while saves rise, the niche is too narrow, so widen the moments.
   - **Godin:** if comment-word replies stay under about 3 per 1,000 views, the tribe line isn't landing.
 - **Execute with:** title-producer, the batch workflow, `motion/batch1/build.py`, and the customer-research skill (worth installing next) to mine Reddit for their words.
+
+## Follow-up, 2 Dec: the STEAL THE PRO'S series (quick council: Schwartz, Godin, Sharp, Hopkins)
+> Simulated, as above.
+- **Schwartz:** yes. "The pro's method, scaled to you" is the mechanism a sophisticated market needs. STEAL names it, and the bracket (FOR SUB-4, FOR YOUR 7PM MATCH) meets them at their own number.
+- **Godin:** yes, but only if each entry is generous. The viewer has to leave with the pro's thing sized to them, not a highlight reel of a pro.
+- **Sharp:** yes. A fixed title shape, the same red STEAL, the same card style and the same series line make it a distinctive asset that's recognisable with the name removed.
+- **Hopkins:** yes, on the evidence. The one entry so far (NYC winner, scaled to sub-4) did 3.8K at 1.7% saves as a trial. Keep the series while entries reach 2,500+ views; drop it after 2 entries under 1,000.
+- **Chair:** run it. Tripwire: every number about the pro must be measured (P245); if a pro's session or diet isn't published, it doesn't get a STEAL entry.
