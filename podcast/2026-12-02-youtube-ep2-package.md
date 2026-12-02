@@ -72,3 +72,8 @@ Version B for Test & Compare: the same prompt with LEFT "HYROX" (him mid-row in 
 | c4-hurts-more | HYROX OR A MARATHON: WHICH HURTS MORE? | Jamie's done both: harder than a half, easier than a marathon. Agree? Full episode: Dead Legs. |
 | c5-no-spotter | NO SPOTTER? 3 SETS OF 5, THEN ADD 2.5KG | Training alone? Get stronger through reps, not max lifts: 3 sets of 5 close to failure, then add 2.5 to 5 kg. Full episode: Dead Legs. |
 | c6-strong-field | YOU GUESSED MY ART O'NEILL FINISH: 6TH TO 15TH | 15 January, 62K through the night. Where will I finish in my class? Comment a number. Full episode: Dead Legs. |
+
+## Thumbnail v3 (2 Dec): likeness fix
+Gemini's first try didn't look like Jamie: the reference was a full-length photo with his face small and under a beanie. Attach the two close-ups in `motion/dead-legs/thumbs/ep2/` (jamie-face-westport.jpg, jamie-face-podcast.jpg) and send the likeness edit in the same chat as the first image:
+"Keep the layout, the text, the clothes and both backgrounds exactly the same. Replace both faces with the man in the two attached close-ups. Match him exactly: a long, slim face; a high hairline, receding at the temples, with short, slightly wavy dark-brown hair (no side parting, no thick hair); pale Irish skin with light freckling; blue-grey eyes; short light stubble; a narrow jaw and chin; early thirties in both halves. Left: his own natural smile from the first close-up. Right: the same face, sweaty and red, jaw clenched, eyes tired, not older or more rugged than the left. Make the left face bigger, filling about 45% of the half's height."
+If it still drifts, start a new chat with the close-ups attached first and paste the v2 prompt with the description above added after the first paragraph.
