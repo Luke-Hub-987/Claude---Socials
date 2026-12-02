@@ -138,7 +138,7 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
             continue
         if re.match(r"\s+(A|AN|PER|EVERY)\s+(HOUR|DAY|WEEK|GAME|MATCH|RACE)\b", after):
             continue  # 2 AN HOUR
-        if re.match(r"-\d", after) or re.search(r"\d-$", body[:m.start()]):
+        if re.match(r"-(TO-)?\d", after) or re.search(r"\d-(TO-)?$", body[:m.start()]):
             continue  # 9-5, 3-4
         if re.match(r"\s*(AM|PM)\b", after):
             continue  # a clock time: 9AM, 4PM (P247)

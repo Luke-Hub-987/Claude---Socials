@@ -6841,3 +6841,8 @@ The first question list read like search queries ("IS ZONE 2 WORTH IT", "DOES ST
 Luke: "at the very top third of the screen, that's where I keep the on-screen text... put the on-screen text up every single time that there is a blank in there... The captions are covering up my mouth... move them to the middle of the video where there's blank white space."
 - The title overlay runs the whole reel and drops out only while a stage band, rehook, send band or full-screen card is up.
 - Captions sit over the blank wall between the title band and the top of Luke's head (top-anchored, about y 760 of 1920); on full-screen cards they drop to the bottom, where the card leaves space.
+
+## P258 — Titles borrow a shape that already worked; series are the default, not the exception (Luke, 2 Dec)
+Luke: "look at how Briar structured some of his OSTs and adjust all of these based on how our reels performed, what they said, what the OST was and the script... Is a series needed?"
+- Every title borrows a proven shape, ours or Briar's: HOW TO + their number + (twist) (SUB-4 SECRETLY, 18.5% skip); [IDENTITY] DIE AT [MOMENT] (EVEN THE FIT ONES) (18K); [TRADITION] WON'T (oranges, 27.8%); STEAL THE [PRO]'S [THING] (FOR SUB-4) (3.8K, 1.7% saves); Briar's HOW TO + number + (without the cost), the N stages + (the journey in numbers), a decision with choices, format tags. Question-only titles stay a minority until batch 1 tests them.
+- Series by pillar, each with a fixed title shape and a spoken series line: STEAL THE PRO'S (pillar 1), DESK-JOB ATHLETE (pillar 2), MATCH DAY (pillar 4, match), AGAIN (restarters). A series is kept at 2,500+ views an entry and dropped after 2 entries under 1,000.
