@@ -2,7 +2,7 @@
 type: script (gated)
 gate: v1
 brief_ok: Luke 2 Dec ("script out everything", batch 2, AGAIN series); P253 restarters; the pace card is new to the again series
-ost_final_by_luke: pending (YOUR OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW), the cold reviewer's 8/9 rewrite with 30 MINS added for G4 (a number on screen); re-review with batch 2b titles (P251) of HOW SLOW YOUR FIRST RUN BACK...)
+ost_final_by_luke: pending (OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW), the cold reviewer's 8/9 rewrite with 30 MINS added for G4 (a number on screen); re-review with batch 2b titles (P251) of HOW SLOW YOUR FIRST RUN BACK...)
 luke_said: none
 stats_ok_by_luke: pending
 send_rule: P235
@@ -14,10 +14,10 @@ basis: FACTS "Two weeks off" (Houmard 1992: 12 trained distance runners, 14 days
 format: Instagram trial reel from ERN + ERN TikTok (restarters, row 34)
 ---
 
-# YOUR OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW)
+# OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW)
 
 ## Gate fields
-- OST: YOUR OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW)
+- OST: OLD PACE WRECKS / YOUR FIRST RUN BACK / (30 MINS, THIS SLOW)
 - OST score: 8/9 (cold ost-reviewer 2 Dec, its rewrite; WRECKS red; the claim backed by the 14-day heart-rate finding)
 - Markers: WHY IT WRECKS YOU / THE FIRST 10 MINUTES / THE NEXT 20 MINUTES
 - Gap phrase: at your old marathon pace
