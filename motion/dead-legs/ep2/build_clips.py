@@ -51,6 +51,14 @@ CAPFIX = {
                      ("where did it where did you get he's a he's a termination from like", 'where did he get his determination from?'),
                      ('said six', 'said sixth'), ('more installs more', 'more instils more')],
 }
+CLIP_PHOTOS = {  # id -> (photo, label, recording second, seconds on screen); the photo takes Jamie's half
+ 'c2-worst-marathon': [('skyroad', 'CONNEMARA', 586.0, 3.5)],
+ 'c3-lunge': [('lunges', 'HYROX SANDBAG LUNGES', 1705.0, 3.5)],
+ 'c4-hurts-more': [('hyroxrow', 'HYROX', 887.6, 3.2), ('dublin', 'THE MARATHON', 943.0, 3.2)],
+ 'c6-strong-field': [('glendalough', 'WICKLOW MOUNTAINS', 1890.0, 3.5)],
+}
+PHOTO_CREDIT = {'skyroad': 'Photo Superbass CC BY-SA 4.0', 'lunges': 'Photo HybridFitty CC BY 4.0', 'hyroxrow': 'Photo HybridFitty CC BY 4.0',
+                'dublin': 'Photo William Murphy CC BY-SA 2.0', 'glendalough': 'Photo Superbass CC BY-SA 4.0'}
 def _n(x): return re.sub(r"[^a-z0-9']", '', x.lower()).replace("'", '')
 def fix_words(ws, fixes):
     """apply phrase corrections; a replaced span keeps its start and end time, its new words share it evenly"""
@@ -102,22 +110,32 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Anton,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,5,50,50,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-""" + "\n".join(x.replace(',Cap,,0,0,0,,', ',Cap,,0,0,0,,{\\pos(540,1125)}') for x in ev) + "\n")
+""" + "\n".join(x.replace(',Cap,,0,0,0,,', ',Cap,,0,0,0,,{\\pos(480,700)}') for x in ev) + "\n")
     band = os.path.join(d, 'band.png')
     url = 'file://' + os.path.join(HERE, 'band.html') + '?t=' + title.replace(' / ', '|').replace(' ', '%20').replace("'", '%27') + '&r=' + red
-    run(['node', '-e', f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:330}}}});
+    run(['node', '-e', f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:340}}}});
 await p.goto({json.dumps(url)});await p.waitForFunction('document.title==="ready"');await p.screenshot({{path:{json.dumps(band)}}});await b.close();}})()"""])
     n = len(keep)
     fc = [f"[0:v]split={n}" + ''.join(f'[v{i}]' for i in range(n)) + f";[0:a]asplit={n}" + ''.join(f'[a{i}]' for i in range(n))]
     for i, (x, y) in enumerate(keep):
         fc.append(f"[v{i}]trim={x:.3f}:{y:.3f},setpts=PTS-STARTPTS[w{i}];[a{i}]atrim={x:.3f}:{y:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0,y-x-0.03):.3f}:d=0.03[b{i}]")
     fc.append(''.join(f'[w{i}][b{i}]' for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca]")
-    fc.append("[cv]split[l][r];[l]crop=960:706:0:30,scale=1080:795[top];[r]crop=960:706:960:40,scale=1080:795[bot]")
-    fc.append(f"color=c=white:s=1080x1920:r=24:d={total:.2f}[bg];[bg][1:v]overlay=0:0[b1];[b1][top]overlay=0:330[b2];[b2][bot]overlay=0:1125,subtitles={os.path.join(d,'caps.ass')}:fontsdir={FONTS}[vout]")
+    fc.append("[cv]split[l][r];[l]crop=960:702:0:30,scale=1080:790[top];[r]crop=960:702:960:40,scale=1080:790[bot]")
+    ph = CLIP_PHOTOS.get(cid, []); pin = []; pf = []; lastv = "top"
+    for k, (key, label, at, dur) in enumerate(ph):
+        t0 = remap(at); pin += ["-loop", "1", "-t", f"{total:.2f}", "-i", os.path.join(HERE, "photos", key + ".jpg")]
+        cr = PHOTO_CREDIT.get(key, "")
+        pf.append(f"[{2+k}:v]scale=1080:790:force_original_aspect_ratio=increase,crop=1080:790,"
+                  f"drawtext=fontfile={FONTS}/Anton-Regular.ttf:text='{label}':fontsize=64:fontcolor=black:box=1:boxcolor=white:boxborderw=18:x=50:y=230,"
+                  f"drawtext=fontfile={FONTS}/Anton-Regular.ttf:text='{cr}':fontsize=24:fontcolor=white@0.85:x=w-tw-30:y=h-50,format=yuva420p[p{k}];"
+                  f"[{lastv}][p{k}]overlay=0:0:enable='between(t,{t0:.2f},{t0+dur:.2f})'[tv{k}]")
+        lastv = f"tv{k}"
+    if pf: fc.append(";".join(pf))
+    fc.append(f"color=c=white:s=1080x1920:r=24:d={total:.2f}[bg];[bg][{lastv}]overlay=0:0[b1];[b1][1:v]overlay=0:790[b2];[b2][bot]overlay=0:1130,subtitles={os.path.join(d,'caps.ass')}:fontsdir={FONTS}[vout]")
     fc.append("[ca]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
     open(os.path.join(d, 'fc.txt'), 'w').write(';\n'.join(fc))
     out = os.path.join(W, 'clips', f'{cid}.mp4')
-    run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(W, 'master.mp4'), '-loop', '1', '-i', band, '-filter_complex_script', os.path.join(d, 'fc.txt'),
+    run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(W, 'master.mp4'), '-loop', '1', '-i', band] + pin + ['-filter_complex_script', os.path.join(d, 'fc.txt'),
          '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.2f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', '24',
          '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
     print(cid, f'{total:.1f}s', len(keep), 'segments')

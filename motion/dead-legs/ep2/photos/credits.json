@@ -34,5 +34,17 @@
   "artist": "Shever",
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Glenmalure_Valley,_Wicklow.jpg"
+ },
+ "skyroad": {
+  "file": "File:2016-08-08-Sky Road, Connemara-6812.jpg",
+  "artist": "Superbass",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016-08-08-Sky_Road,_Connemara-6812.jpg"
+ },
+ "glendalough": {
+  "file": "File:2019-07-17-Glendalough-6536.jpg",
+  "artist": "Superbass",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-07-17-Glendalough-6536.jpg"
  }
 }
