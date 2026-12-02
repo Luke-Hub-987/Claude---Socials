@@ -55,10 +55,10 @@ CLIP_PHOTOS = {  # id -> (photo, label, recording second, seconds on screen); th
  'c2-worst-marathon': [('skyroad', 'CONNEMARA', 586.0, 3.5)],
  'c3-lunge': [('lunges', 'HYROX SANDBAG LUNGES', 1705.0, 3.5)],
  'c4-hurts-more': [('hyroxrow', 'HYROX', 887.6, 3.2), ('dublin', 'THE MARATHON', 943.0, 3.2)],
- 'c6-strong-field': [('glendalough', 'WICKLOW MOUNTAINS', 1890.0, 3.5)],
+ 'c6-strong-field': [('glenmalure', 'THE FINISH IN GLENMALURE', 1890.0, 3.5)],
 }
 PHOTO_CREDIT = {'skyroad': 'Photo Superbass CC BY-SA 4.0', 'lunges': 'Photo HybridFitty CC BY 4.0', 'hyroxrow': 'Photo HybridFitty CC BY 4.0',
-                'dublin': 'Photo William Murphy CC BY-SA 2.0', 'glendalough': 'Photo Superbass CC BY-SA 4.0'}
+                'dublin': 'Photo William Murphy CC BY-SA 2.0', 'glendalough': 'Photo Superbass CC BY-SA 4.0', 'glenmalure': 'Photo Shever CC BY 2.0'}
 def _n(x): return re.sub(r"[^a-z0-9']", '', x.lower()).replace("'", '')
 def fix_words(ws, fixes):
     """apply phrase corrections; a replaced span keeps its start and end time, its new words share it evenly"""
