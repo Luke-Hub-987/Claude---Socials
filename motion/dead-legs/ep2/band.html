@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Clip title band</title>
+<!-- 9:16 clip title band, 1080x330 (rendered at 1x). ?t=LINE1|LINE2|LINE3&r=REDWORD -->
+<style>
+@font-face{font-family:BC;font-weight:800;src:url(../../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:330px;background:#fff;overflow:hidden}
+#w{position:absolute;inset:18px 40px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-family:BC;font-weight:800;color:#000;text-transform:uppercase;line-height:1.02}
+.l{white-space:nowrap}
+.hl{background:#d9473f;color:#fff;padding:0 .12em;border-radius:.06em}
+</style></head><body><div id="w"></div>
+<script>
+const Q=new URLSearchParams(location.search), lines=(Q.get('t')||'').split('|'), red=(Q.get('r')||'').toUpperCase();
+const w=document.getElementById('w');
+const fs=lines.length>2?92:112;
+w.innerHTML=lines.map(l=>`<div class="l" style="font-size:${fs}px">${l.toUpperCase().split(' ').map(x=>x.replace(/[^A-Z0-9']/g,'')===red.replace(/[^A-Z0-9']/g,'')?`<span class="hl">${x}</span>`:x).join(' ')}</div>`).join('');
+document.fonts.ready.then(()=>{ document.querySelectorAll('.l').forEach(el=>{ let s=parseFloat(el.style.fontSize); while(el.scrollWidth>1000&&s>40){s-=2;el.style.fontSize=s+'px';} }); document.title='ready'; });
+</script></body></html>
