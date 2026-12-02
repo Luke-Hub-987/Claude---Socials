@@ -83,3 +83,6 @@ Review of the FEB / WHICH RACE? draft, 5/10: clarity fails ("FEB" means nothing 
 Council: Ogilvy, story appeal (one odd detail that makes you ask what's going on); Schwartz, meet the runner's existing desire in their words (fitting races around real life); Sharp, keep the split and the black/red boxes as Dead Legs' distinctive asset (EP1: 54 of 73 views from browse); Sutherland, drop the split for one incongruous image (a groom racing in his suit).
 Chair: A = keep the split, put the incongruity inside it (right half: the same groom, suit jacket off, bib pinned to his shirt, tie loose, drenched, on the sled); text WEDDING / WHICH RACE?. B (Test & Compare) = Sutherland's single image: the groom running a muddy trail in full suit with a race bib, text WEDDING OR RACE?.
 Prompts: in chat, 2 Dec.
+
+## Thumbnail v5 (2 Dec): realism (Luke: "not realistic enough")
+Why the trail version looked fake: the whole scene was generated (staged mud, studio-lit forest). Fix: start from a REAL photo of Jamie (jamie-blacktie.jpg, a real black-tie event) and add one small impossible detail: a race bib pinned to his waistcoat. Real light, real skin, real room; only the bib, a little sweat and an undone bow tie are new. Text added by Claude afterwards (crisper than Gemini's). Needs the original full-resolution photo: the screenshot is 539 px wide, so his face would be soft.
