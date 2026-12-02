@@ -239,6 +239,25 @@ if(C==='tiles'||C==='vote'){ const vote=C==='vote'; DUR=vote?7:5.5; document.bod
   if(vote) tl.to($$('.tile'),{borderColor:'#d9473f',duration:.2,stagger:{each:.35,repeat:5,yoyo:true}},2.2);
 }
 
+// ---- Photo cutaways (2 Dec v2, Luke: real events and people). Licensed photos from Wikimedia Commons, credited on screen. ----
+const PHOTOS={
+  p_dublin:{src:'photos/dublin.jpg',label:'Dublin Marathon',credit:'Photo: William Murphy, CC BY-SA 2.0, via Wikimedia Commons'},
+  p_hyroxrow:{src:'photos/hyroxrow.jpg',label:'Hyrox World Championships: the row',credit:'Photo: HybridFitty, CC BY 4.0, via Wikimedia Commons'},
+  p_deadlift:{src:'photos/deadlift.jpg',label:'ATHX part 1: press, squat, deadlift',credit:'Photo: Nenad Stojkovic, CC BY 2.0, via Wikimedia Commons'},
+  p_lunges:{src:'photos/lunges.jpg',label:'Hyrox: sandbag lunges',credit:'Photo: HybridFitty, CC BY 4.0, via Wikimedia Commons'},
+  p_sled:{src:'photos/sled.jpg',label:'The sled push',credit:'Photo: Anthony Topper, CC BY 2.0, via Wikimedia Commons'},
+  p_glenmalure:{src:'photos/glenmalure.jpg',label:"Glenmalure: the Art O'Neill finish",credit:'Photo: Shever, CC BY 2.0, via Wikimedia Commons'}
+};
+if(PHOTOS[C]){ const P=PHOTOS[C]; DUR=5; document.body.style.background='#000';
+  h(`<div id="ph" class="abs" style="inset:0;background:url(${P.src}) center/cover no-repeat"></div>
+     <div class="abs" style="left:0;right:0;bottom:0;height:260px;background:linear-gradient(transparent,rgba(0,0,0,.65))"></div>
+     <div id="lab" class="abs" style="left:70px;top:60px;background:#fff;border-radius:10px;padding:12px 26px;font-size:58px;box-shadow:0 8px 30px rgba(0,0,0,.35)"><span style="display:inline-block;width:18px;height:40px;background:#d9473f;margin-right:16px;vertical-align:-4px;border-radius:3px"></span>${P.label}</div>
+     <div class="abs" style="left:70px;bottom:46px;font-size:28px;color:#eee;font-weight:600;letter-spacing:.5px">${P.credit}</div>`); logo(true);
+  tl.fromTo('#ph',{scale:1.0},{scale:1.08,duration:5,ease:'none'},0);
+  tl.fromTo('#lab',{clipPath:'inset(0 100% 0 0 round 10px)'},{clipPath:'inset(0 0% 0 0 round 10px)',duration:.45,ease:'power3.inOut'},.2);
+  tl.to('#ph,#lab',{opacity:0,duration:.2},4.8);
+}
+
 tl.to({}, {duration:DUR}, 0);
 const seek=t=>{tl.pause();tl.time(t,false);frameFns.forEach(f=>f(t));};
 window.MG={seek,DUR,ready:false,alpha:['intro','jamie8'].includes(C)||/^chap/.test(C)};

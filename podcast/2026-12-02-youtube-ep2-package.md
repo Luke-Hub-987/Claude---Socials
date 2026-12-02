@@ -3,7 +3,7 @@
 **Title:** Hyrox, ATHX or a Backyard Ultra? (Wedding in February)
 Why: the three race names people search and click on, and the one thing no other episode has (Jamie picking around his wedding). "35-hour" was dropped: Jamie's "35 or 36 hours" for last year's winner isn't in any result I could find (2025 winner: 29 laps, 194K, Run Republic).
 
-**File:** dead-legs-ep2-youtube.mp4, 26:51, 1080p (sent in chat). Cold open (the backyard rule) -> DEAD LEGS bumper -> episode. 15 animated cards, 13 chapter tags, punch-ins on the cuts (none during the screen share), gaps over 1 s cut, the vote card over the last 7 s. Cut: the Hyrox-simulation website hunt (~56 s) and the aside about Ali Martin's build (~52 s).
+**File:** dead-legs-ep2-youtube.mp4, 26:51, 1080p (sent in chat). Cold open (the backyard rule) -> DEAD LEGS bumper -> episode. 15 animated cards, 13 chapter tags, punch-ins on the cuts (none during the screen share), gaps over 1 s cut, the vote card over the last 7 s. Cut: Luke's pros/Carmo question and the long pause (~45 s, Luke 2 Dec), the Hyrox-simulation website hunt (~56 s) and the aside about Ali Martin's build (~52 s). Six licensed photo cutaways (Wikimedia Commons, credited on screen and in the description).
 
 ## Description (paste)
 Hyrox, ATHX, a backyard ultra or a marathon: Jamie has to pick his 2027 A race around a wedding in February and a honeymoon until April.
@@ -15,6 +15,14 @@ We go through the backyard ultra (you only win by running one more lap than ever
 Want your next race planned? Email us your race and goal time: [SIGN-UP LINK]
 
 New Dead Legs episodes every Sunday.
+
+Photos (Wikimedia Commons):
+Dublin Marathon: William Murphy, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Marathon_2012_On_The_Streets_Of_Dublin_(Ireland)_Runners_1770,_2457,_3192_and_1999_(8138628552).jpg
+Hyrox World Championships row: HybridFitty, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Lauren_Rowing_2021_World_Championships.jpg
+Deadlift: Nenad Stojkovic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fit_young_man_doing_deadlift_exercise_in_gym.jpg
+Hyrox lunges: HybridFitty, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg
+Sled push: Anthony Topper, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Annie_Thorisdottir_Pushing_the_Sled_in_2011_(cropped).jpg
+Glenmalure: Shever, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Glenmalure_Valley,_Wicklow.jpg
 
 0:00 You can only go as far as your competition lets you
 0:17 Four races, and a wedding

@@ -12,13 +12,15 @@ def run(cmd):
 words = [w for s in json.load(open(os.path.join(W, 'words.json'))) for w in s['words']]
 
 BODY = (57.9, 1984.3)
-CUTS = [(783.5, 839.6),    # hunting for a Hyrox-simulation website
+CUTS = [(317.6, 362.9),    # Luke's pros-and-Carmo question, the long pause, and its answer (Luke, 2 Dec: take it out)
+        (783.5, 839.6),    # hunting for a Hyrox-simulation website
         (1408.0, 1460.1)]  # aside about a person's build, off topic
 COLD = (275.0, 285.4)      # "...you can only go as far as your competition will let you go"
 SHARE = (1203.0, 1407.0)   # Luke's screen share: no punch-ins
 CARDS = {'tiles': 58.6, 'wedding': 74.0, 'byformat': 193.8, 'onemore': 276.0, 'sleep5': 395.6, 'dublin': 544.2,
          'kit': 630.6, 'hyrox': 693.5, 'hurts': 945.0, 'athx': 1000.3, 'runrow': 1045.6, 'pairs': 1242.8,
-         'reps': 1601.8, 'lunge': 1751.5, 'guesses': 1918.5, 'vote': BODY[1] - 7.2}
+         'reps': 1601.8, 'lunge': 1751.5, 'guesses': 1918.5, 'vote': BODY[1] - 7.2,
+         'p_dublin': 563.6, 'p_hyroxrow': 702.0, 'p_deadlift': 1011.3, 'p_lunges': 1705.0, 'p_sled': 1725.2, 'p_glenmalure': 1816.0}
 CHAPS = [(1, 64.2), (2, 121.5), (3, 282.2), (4, 530.7), (5, 585.3), (6, 689.5), (7, 886.5), (8, 972.0),
          (9, 1208.0), (10, 1487.9), (11, 1690.2), (12, 1810.2), (13, 1941.3)]
 CHAPNAMES = ['Four races, and a wedding', 'The backyard ultra', 'Why you can only go as far as your competition lets you',
