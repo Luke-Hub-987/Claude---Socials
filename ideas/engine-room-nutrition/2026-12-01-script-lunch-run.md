@@ -82,7 +82,7 @@ Line one: the title said back as their question, first words their scene (lunch 
 "Send this to whoever you run with after work, so the 6pm 10K feels like a Sunday morning one."
 
 ## Caption
-Lunch at 1, a run at 6, and the only thing in between is a protein bar at 5. The bar in this video is mostly fat, fibre and protein, about 11 grams of carbs, and lunch is 5 hours before your run, outside the 1 to 4 hours the sports nutrition guidelines give.
+Lunch at 1, a run at 6, and the only thing in between is a protein bar at 5. A typical protein bar is mostly fat, fibre and protein (the one we checked: about 11 grams of carbs against 31 grams of fat, fibre and protein), and lunch is 5 hours before your run, outside the 1 to 4 hours the sports nutrition guidelines give.
 
 The 4 o'clock top-up, about 1 gram of carbs per kilo, 2 hours before a 6pm run. 60 kg: a banana and 2 slices of toast with jam, about 65 grams. 75 kg: the same plus 2 jelly babies, about 75 grams. 90 kg: 2 bananas and 2 slices, about 90 grams. Missed 4 o'clock: 6 jelly babies by 5, about 30 grams. The protein bar goes after the run, with dinner. Amounts are approximate: check your labels. From the 2016 joint position of the Academy of Nutrition and Dietetics, Dietitians of Canada and ACSM (1 to 4 g/kg, 1 to 4 hours before); the top-up uses the short end.
 

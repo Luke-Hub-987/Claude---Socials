@@ -161,22 +161,26 @@ for k, c in enumerate(chunks):
     a = max(a, 3.0)
     txt = fx(''.join(x['w'] for x in c)).upper().rstrip('.,')
     txt = re.sub(R['hot'], r'{\\c&H2EB5F5&}\1{\\c&HFFFFFF&}', txt)
-    lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},Cap,,0,0,0,,{txt}")
+    on_card = any(e['kind'] == 'cut' and e['t0'] - 0.05 <= a < e['t1'] for e in EV)
+    lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},{'CapLow' if on_card else 'Cap'},,0,0,0,,{txt}")   # Luke 1 Dec: over the blank wall, off his mouth; low on the white cards
 open('caps.ass', 'w').write("""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Anton,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,50,50,330,1
+Style: Cap,Anton,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,8,50,50,760,1
+Style: CapLow,Anton,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,50,50,330,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(lines) + "\n")
 open('captions.txt', 'w').write(full)
 
 # pass 2
-inputs = ['-i', 'base.mp4', '-loop', '1', '-t', '3.2', '-i', os.path.join(HERE, R['title'])]
-fc = [f"[1:v]format=rgba[t];[0:v][t]overlay=0:0:enable='between(t,0,3.0)'[o0]"]
+# the title stays in the top third whenever no band or card is up (Luke 1 Dec)
+busy = '+'.join(f"between(t,{e['t0']:.2f},{e['t1']:.2f})" for e in EV) or '0'
+inputs = ['-i', 'base.mp4', '-loop', '1', '-t', f'{total:.2f}', '-i', os.path.join(HERE, R['title'])]
+fc = [f"[1:v]format=rgba[t];[0:v][t]overlay=0:0:enable='not({busy})'[o0]"]
 last = 'o0'; n = 2
 for e in sorted([e for e in EV if e['kind'] == 'band'], key=lambda e: e['t0']) + sorted([e for e in EV if e['kind'] == 'cut'], key=lambda e: e['t0']):
     if e['kind'] == 'band':
