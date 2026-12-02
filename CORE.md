@@ -2,6 +2,11 @@
 
 Read this first, every reel. `principles.md` (P1 to P251) and `GATE.md` stay as the archive and the automatic checks; this page is what decides.
 
+## The niche and the counter-position (Luke, 2 Dec; council `ideas/2026-12-02-council-niche.md`)
+**Niche:** pro methods, shrunk to fit a working day: exactly what to eat and how to train, for runners and players with a full-time job.
+**Counter-position:** the others show you a life (lifestyle and epic-event runners), a plan built for 10 free hours (coaches and apps, in jargon), a body (macros, protein and low-carb fitness) or a product (gel and supplement brands). We take what the pros and the research actually do and shrink it to your goal, your weight and your clock: one number you use on your next session, around a 9-to-5. Carbs for training, not fear of them; precise, not motivational; relatable, not elite.
+**Pillars (all year):** (1) the pro's method, scaled; (2) around the working day; (3) the body's clock; (4) who's training now, rotating (match players in December, restarters in January, marathoners from January for spring); (5) your week, your numbers (the email plan now, the bar later). Mix 4:2:1 top, middle and bottom of funnel; 21+ a week on TikTok.
+
 ## The evidence in one table
 | Reel | Skip | Result | What it had or lacked |
 |---|---|---|---|
