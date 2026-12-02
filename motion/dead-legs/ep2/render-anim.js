@@ -9,7 +9,7 @@ const FPS = Number(process.env.FPS || 24), STILL = !!process.env.STILL;
 (async () => {
   const browser = await chromium.launch();
   await Promise.all(SCENES.map(async (c) => {
-    const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 / 3 });
+    const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: Number(process.env.SCALE || 2 / 3) });
     await page.goto('file://' + path.join(__dirname, 'anim.html') + '?c=' + c);
     await page.waitForFunction('window.MG && window.MG.ready', null, { timeout: 60000 });
     const { DUR, alpha } = await page.evaluate(() => ({ DUR: window.MG.DUR, alpha: window.MG.alpha }));
