@@ -42,8 +42,26 @@ Glenmalure: Shever, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Glenmalur
 ## Pinned comment
 Jamie picks his race in the next couple of weeks. Backyard, marathon, Hyrox or ATHX: which one, and why?
 
-## Thumbnail: paste into Gemini with a clear photo of Jamie's face attached
-Create a photorealistic YouTube thumbnail, landscape 16:9 (1280 x 720), split down the middle by a thin white vertical line. Use the man in the attached photo as the identity reference in both halves: same face, hair and build, recognisably him. LEFT HALF: head and shoulders, in a navy wedding suit and tie, grinning straight into the lens, soft warm light, blurred fairy lights behind. RIGHT HALF: the same man, framed tighter, in a sweaty black training top, red-faced and exhausted, mouth open, mid-effort pushing a heavy sled in a dim gym, hard white light from above. Text, exactly two items: "FEB" at the top of the left half in huge white capitals on a solid black rectangle; "WHICH RACE?" at the top of the right half in huge white capitals on a solid red (#D9473F) rectangle. Both in heavy, condensed, bold sans-serif, never covering a face. Real photographs, 85mm lens look, sharp eyes, natural skin, fine grain, warm left against cold right. Leave the bottom-right corner empty. Avoid: any other text or numbers, logos or brand names on clothes or equipment, flags, extra people, cartoon or 3D looks, HDR or oversaturation, plastic skin, warped hands.
+## Thumbnail (v2, built on EP1's 9PM / 5AM split: 54 of its first 73 views came from the home feed)
+Attach 1 or 2 clear, front-on photos of Jamie's face first (good light, no headphones). Then paste:
+
+Create a photorealistic YouTube thumbnail, landscape 16:9 (1280 x 720). Use the man in the attached photo as the identity reference: the same face, hair, build and skin tone in both halves, recognisably him, the same age in both.
+
+Layout: split exactly down the middle by a thin, clean, vertical white line. Only three things in the whole image: the left portrait, the right portrait, and two short pieces of text. Nothing else.
+
+LEFT HALF (the wedding): head and shoulders, his face filling about 40% of the half's height, eyes on the upper third, looking straight into the lens with a big, happy grin. Navy wedding suit, white shirt, navy tie, a small white flower in the lapel. Background: a softly blurred, warm wedding reception with fairy lights. Warm colour.
+
+RIGHT HALF (the race): the same man, framed tighter than the left, his face filling about 55% of the half's height. Plain black training top, soaked in sweat, red-faced, jaw clenched, eyes tired and staring just past the camera, gripping the handles of a heavy sled he is pushing. Background: a dark gym, barely visible, lit hard from above. Cold blue-black colour, deep shadows.
+
+Text, exactly two items, nothing else: "FEB" at the top of the left half in huge white capitals on a solid black rectangle, and "WHICH RACE?" at the top of the right half in huge white capitals on a solid red (#D9473F) rectangle. Both boxes the same height and level with each other, heavy condensed bold sans-serif, each about a fifth of the frame's height, never covering a face. Spell them exactly FEB and WHICH RACE?
+
+Look: real photographs from a full-frame camera, 85mm lens at f/2, sharp eyes, natural skin texture, fine film grain, strong contrast between the warm left and the cold right. Readable at phone size. Leave the bottom-right corner empty.
+
+Avoid: any other text, letters, numbers or watermarks; logos or brand names on clothes, equipment or walls; flags; extra people; a different face in either half; red or bloodshot eyes; cartoon, 3D or painted looks; HDR, oversaturation or teal-and-orange grading; plastic or airbrushed skin; warped hands or extra fingers.
+
+Fix-ups (same chat, one at a time): "Keep everything the same, but make both faces match the attached photo more closely: same age, same face shape." / "Keep the image the same. Only fix the text: FEB in white on a black box top left, WHICH RACE? in white on a red box top right, level with each other." / "Keep everything the same. Remove every logo and brand name."
+
+Version B for Test & Compare: the same prompt with LEFT "HYROX" (him mid-row in a bright competition hall, focused) and RIGHT "BACKYARD" (him at night in woods with a head torch, exhausted, mud on his legs).
 
 ## Clips (9:16; v2 2 Dec: title band between the speakers, clear of TikTok's top bar and icons; photo inserts in clips 2, 3, 4, 6; posted from the Dead Legs accounts; the best one also as an Instagram trial reel from ERN)
 | File | Title band | Caption (paste) |
