@@ -43,3 +43,18 @@ Seated: Halbert, Ogilvy, Sutherland, Godin; Hopkins as the dissenter.
 1. Send yourself a test of each, and send one reply to the +plain address to check it lands in your inbox.
 2. Send in the morning (8am); the Tuesday 5pm send opened lowest.
 3. Use the most-ticked letter as next week's reel and email topic.
+
+## v2 (3 Dec, Luke: give something back, P259)
+- Ask now: letters + goal time, and everyone gets their race-day gel clock back. Example reply: "A, C and E, 4:15".
+- P.S.: the best story is read on Dead Legs (no names) and wins a Dead Legs mug. **Luke to confirm a mug can be made and posted.**
+- Preview: Eight things runners do and never admit. Send me your letters and I'll send back your race-day gel clock.
+
+## Reply bank: gel clock (30 g gels; first at 20 minutes, then every 30, none in the last 20 minutes; each with 3 or 4 sips of water)
+| Goal | Gel times (race clock) |
+|---|---|
+| 3:30 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50 |
+| 3:45 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20 |
+| 4:00 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20 |
+| 4:15 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20, 3:50 |
+| 4:30 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20, 3:50 |
+40 g gels: every 40 minutes from 0:20. 20 to 25 g gels: every 20 minutes from 0:20. Template: "Thanks for being honest (I'm a C too). Your gel clock for [goal]: [times]. Each with 3 or 4 sips of water, never two together. Practise it on your long runs."

@@ -155,6 +155,7 @@ twice without being checked against the winners (P99).
       lines, reply card near the end, one block of real value.
 - [ ] **Email subjects (P120):** 30-35 characters, the reader's number
 - [ ] **Email reply ask (P258):** one plain line, "hit reply and send me X", plus an example reply; button label says what to send; mailto subject only, no prefilled fields; plain-text part included
+- [ ] **Email reward (P259):** the ask says what everyone gets back (made from their reply) and what the best reply wins; both in the preview too; nothing undeliverable, never the bar
       or answer in the subject, audience races only (London, Manchester,
       Belfast, Limerick, Cork, Dublin), paces as 5-second bands.
 - [ ] **Emails too (P118):** run the P35 AI-writing audit on every email

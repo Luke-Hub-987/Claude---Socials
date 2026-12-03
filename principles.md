@@ -4470,6 +4470,20 @@ you're dreaming" counts). The button, if kept (P119), says what to send
 or fields. Every email also gets a plain-text part. Count replies by thread,
 not by the mailto subject.
 
+
+## P259 (email) — Every reply ask gives something back (Luke, 3 Dec)
+Luke: "when we ask a question, offer them something then they are more likely
+to reply... other pods offer a mug if you write in and they pick the best
+story. Just plainly asking someone to type something out with nothing in
+return will not persuade people." The data agrees: the plan offer got about 7
+replies per 100; asks with nothing back got 0.3 to 1.5.
+
+**The rule:** every reply ask has two rewards. Everyone who replies gets
+something personal back, made from their reply (their gel clock, their pace
+band, their fix), and the best story or answer wins a named prize (a Dead Legs
+mug, read out on the podcast). Say both next to the ask, and in the preview.
+Never offer the bar (P238). Only promise what Luke and Jamie can deliver.
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /
