@@ -57,4 +57,4 @@ Seated: Halbert, Ogilvy, Sutherland, Godin; Hopkins as the dissenter.
 | 4:00 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20 |
 | 4:15 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20, 3:50 |
 | 4:30 | 0:20, 0:50, 1:20, 1:50, 2:20, 2:50, 3:20, 3:50 |
-40 g gels: every 40 minutes from 0:20. 20 to 25 g gels: every 20 minutes from 0:20. Template: "Thanks for being honest (I'm a C too). Your gel clock for [goal]: [times]. Each with 3 or 4 sips of water, never two together. Practise it on your long runs."
+40 g gels: every 40 minutes from 0:20. 20 to 25 g gels: every 20 minutes from 0:20. Template: "Thanks for being honest. Your gel clock for [goal]: [times]. Each with 3 or 4 sips of water, never two together. Practise it on your long runs."
