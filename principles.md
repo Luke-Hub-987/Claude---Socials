@@ -6852,3 +6852,10 @@ Luke, on the 10K fuel carousel: "We posted one of these before and it didn't per
 - **Every post, before drawing or scripting, answers in one line each:** (1) **Why now?** A date or moment inside the next 2 weeks for the people who'll see it. (2) **Why us?** What the others (lifestyle, 10-free-hours plans, macros, gel brands) wouldn't say, in the niche: pro methods shrunk to a working day. (3) **Why reply?** Something personal they only get by commenting (their own number, their week), not a poll. (4) **Why stop?** What on the cover is about *their* life this week, not a stat about strangers.
 - A fail on any one is a hold, not a fix: bank it for the date it becomes true (the 10K carousel goes to the week spring blocks start, 28 Dec to 4 Jan).
 - The council runs these four as its first questions, before format.
+
+## P260 — Tension, desire, action from the Life-Force 8; carbs for every sport (Luke, 3 Dec, Cashvertising)
+Luke: "waiting around for marathons every year is not good enough... we need to generate demand... to understand what people want we look at psychology and human desires, the LF8... I want this recorded so I don't have to remind you again." Recorded at the top of CORE.md ("FIRST: tension, desire, action"); book pages in `research/cashvertising/`.
+- Every title, cover and script names one Life-Force 8 want, the tension (a need not met, as a scene they've lived), the mental movie of getting the want, and the action we hand over (method, email, later the bar).
+- Off season we create the tension; close to big marathons the race creates it.
+- ERN's lane is carbs for every sport and session: the people who check the carbs in what you eat so you have the energy to perform. Protein is not our story.
+- Headlines name the want head-on and specifically (Haldeman-Julius: the same book sold 0 as *Art of Controversy* and 30,000 as *How to Argue Logically*).
