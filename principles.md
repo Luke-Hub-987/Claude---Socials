@@ -6872,3 +6872,10 @@ Luke: "it can repeat something we have said in the last few weeks - remember how
 - Paused: G8 (repeat payoff), ledger rows 26 and 31 as fails, and the ost-reviewer's repeat fail. A repeat is noted, never a reason to cut.
 - A repeated payoff gets new packaging: a new title, line one and frame one. A title never copies a past title's wording.
 - Winners get repackaged first (the fourth hour, 3:59, the NYC long run, 30K, oranges, sub-4 secretly).
+
+## P263 — Miranda Shanahan's shape for top-of-funnel; team sport where people are now (Luke, 3 Dec)
+Luke: "watch an entire video of hers... her OSTs have phrases you may not have heard of and then show you exactly what it is with imagery... our recent OSTs don't look anything like hers but hers do better"; "no point posting marathon or much running stuff at the moment unless we can manufacture the LF8... people playing and coaching team sports (GAA, rugby, soccer)... split into pillars and adjust for the funnel."
+- The 7-beat script and the kicker + coined-term OST are recorded in CORE.md; screenshots `research/title-examples/2026-12-03-miranda-shanahan-*.png`.
+- Off season, the priority audience is team-sport players and coaches; marathon content waits for its dates.
+- Pillars by funnel (4:2:1): top = fuel trends (coined terms) and the pro's plate; middle = the match clock and the carb check; bottom = their kick-off or team sheet by email.
+- ost_check and the ost-reviewer score the 3-line capitals title; a kicker + coined-term mode is needed before they can judge this format.
