@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Carb check carousel</title>
+<!-- YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 8 SNACKS). Real products and labels from SuperValu Ireland (3 Dec 2026).
+     ?n=1..8, ?h=1440 (TikTok 3:4) or ?h=1350 (Instagram 4:5). -->
+<style>
+@font-face{font-family:'Barlow Condensed';font-weight:800;src:url(../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
+@font-face{font-family:Inter;src:url(../fonts/Inter-400-normal.woff2) format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;background:#fff;font-family:Inter,Arial,sans-serif;overflow:hidden;position:relative;color:#14181f}
+.head{position:absolute;left:80px;right:80px;text-align:center;font-weight:800;font-size:52px;line-height:1.18;letter-spacing:-.4px}
+.cover{position:absolute;left:30px;right:30px;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1.0;color:#0b0b0b}
+.cover .l1{font-size:116px}.cover .l2{font-size:108px}.cover .l3{font-size:78px;margin-top:8px}
+.hl{background:#d9473f;color:#fff;padding:0 16px;border-radius:12px;display:inline-block;line-height:1.08}
+.sub{font-size:30px;font-weight:700;color:#5d6676;margin-top:16px;font-family:Inter}
+.logo{position:absolute;right:40px;height:48px;opacity:.85}
+.prod{position:absolute;text-align:center}
+.prod img{object-fit:contain;background:#fff}
+.rank{position:absolute;left:0;top:0;background:#14213d;color:#fff;font-weight:900;border-radius:16px;padding:6px 16px;font-size:34px}
+.num{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:.95}
+.num small{font-size:.42em;letter-spacing:1px}
+.name{font-weight:800;color:#14181f}
+.per{font-weight:600;color:#5d6676}
+.note{font-weight:800;color:#d9473f}
+.bar{position:absolute;left:60px;right:60px;background:#14213d;color:#fff;border-radius:22px;font-weight:800;font-size:34px;text-align:center;padding:22px 26px;line-height:1.25}
+.card{position:absolute;left:190px;right:190px;background:#f3f5f8;border-radius:28px;text-align:center;padding:26px}
+.card .lab{font-size:26px;font-weight:800;color:#8a94a3;letter-spacing:3px}
+.card .big{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:150px;line-height:1;color:#d9473f}
+table{position:absolute;left:60px;right:60px;border-collapse:collapse;width:960px}
+td{padding:6px 10px;font-size:32px;font-weight:700;border-bottom:2px solid #eef1f5;vertical-align:middle}
+td img{width:78px;height:78px;object-fit:contain;display:block}
+td.g{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:52px;text-align:right;white-space:nowrap}
+td.r{font-weight:900;color:#8a94a3;width:56px}
+tr.win td{background:#fff3f2}
+tr.win td.g{color:#d9473f}
+.foot{position:absolute;left:70px;right:70px;text-align:center;font-size:24px;font-weight:600;color:#8a94a3;line-height:1.35}
+.vs{position:absolute;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:120px;color:#d9473f}
+</style></head><body>
+<img class="logo" id="logo" src="../brand/ern-logo.png">
+<script>
+const Q=new URLSearchParams(location.search), H=+Q.get('h')||1440, n=+Q.get('n')||1;
+document.body.style.height=H+'px'; document.getElementById('logo').style.top=(H-82)+'px';
+const k=H/1440, Y=v=>Math.round(v*k);   // vertical positions scale with the canvas
+const P={ // per pack, from the SuperValu Ireland labels (3 Dec 2026)
+ almonds:{img:'almonds',name:'Shamrock Whole Almonds',per:'25g handful',g:'1.7',note:'The healthiest-looking. Almost no carbs.'},
+ tayto:{img:'tayto',name:'Tayto Cheese & Onion',per:'25g bag',g:'13.1'},
+ fulfil:{img:'fulfil',name:'Fulfil Protein Bar',per:'55g bar',g:'15.9',note:'13.1g of it polyols (sweeteners)'},
+ nakd:{img:'nakd',name:'Nākd Cocoa Orange',per:'35g bar',g:'18'},
+ flahavans:{img:'flahavans',name:"Flahavan's Choc Chip Flapjack",per:'40g bar',g:'21'},
+ roll:{img:'sausage-roll',name:'SuperValu Jumbo Sausage Roll',per:'1 roll',g:'22',note:'Plus 15g of fat'},
+ nv:{img:'nature-valley',name:'Nature Valley Oats & Honey',per:'2 bars, 42g',g:'27'},
+ coke:{img:'coke',name:'Coca-Cola Original',per:'500ml bottle',g:'53'},
+};
+const add=h=>document.body.insertAdjacentHTML('beforeend',h);
+const head=(t,top=120)=>add(`<div class="head" style="top:${Y(top)}px">${t}</div>`);
+const bar=(t,top)=>add(`<div class="bar" style="top:${Y(top)}px">${t}</div>`);
+function prod(p,rank,x,y,w,big=150){
+  const q=P[p]; add(`<div class="prod" style="left:${x}px;top:${Y(y)}px;width:${w}px">
+   <div style="position:relative"><img src="photos/${q.img}.jpg" style="width:${w*.92}px;height:${Y(w*1.05)}px">${rank?`<div class="rank">#${rank}</div>`:''}</div>
+   <div class="num" style="font-size:${big}px;color:${rank==1?'#d9473f':'#14181f'}">${q.g}g <small>CARBS</small></div>
+   <div class="name" style="font-size:${w>600?40:34}px;margin-top:22px">${q.name}</div>
+   <div class="per" style="font-size:${w>600?30:26}px">${q.per}</div>
+   ${q.note?`<div class="note" style="font-size:${w>600?32:27}px;margin-top:8px">${q.note}</div>`:''}</div>`);
+}
+const S={
+ 1:()=>{add(`<div class="cover" style="top:${Y(90)}px"><div class="l1">YOUR 'HEALTHY' SNACK</div><div class="l2"><span class="hl">LOSES</span> TO A FIZZY DRINK</div><div class="l3">(10K FUEL, 8 SNACKS)</div><div class="sub">Irish supermarket labels, carbs per pack</div></div>`);
+   const yy=Y(560);
+   add(`<img src="photos/fulfil.jpg" style="position:absolute;left:30px;top:${yy}px;width:560px;height:${Y(280)}px;object-fit:contain">`);
+   add(`<img src="photos/almonds.jpg" style="position:absolute;left:30px;top:${yy+Y(300)}px;width:270px;height:${Y(420)}px;object-fit:contain">`);
+   add(`<img src="photos/nakd.jpg" style="position:absolute;left:310px;top:${yy+Y(330)}px;width:290px;height:${Y(360)}px;object-fit:contain">`);
+   add(`<div class="vs" style="left:610px;top:${yy+Y(260)}px">VS</div>`);
+   add(`<img src="photos/coke.jpg" style="position:absolute;left:720px;top:${yy-Y(20)}px;width:340px;height:${Y(760)}px;object-fit:contain">`);},
+ 2:()=>{head("A 10K that takes you about an hour wants about 1g of carbs per kilo you weigh, 1 to 4 hours before.");
+   add(`<div class="card" style="top:${Y(470)}px"><div class="lab">AT 75KG</div><div class="big">ABOUT 75G</div></div>`);
+   const ks=['almonds','tayto','fulfil','nakd','flahavans','roll','nv','coke'];
+   add(`<div style="position:absolute;left:60px;right:60px;top:${Y(760)}px;display:flex;justify-content:space-between">`+ks.map(p=>`<div style="text-align:center"><img src="photos/${P[p].img}.jpg" style="width:112px;height:${Y(130)}px;object-fit:contain"><div class="num" style="font-size:44px;color:#c7cfd9">?g</div></div>`).join('')+`</div>`);
+   add(`<div class="foot" style="top:${Y(990)}px;font-size:28px">8 snacks off Irish shelves. Guess which gets closest.</div>`);
+   bar("What's your go-to snack before a run? Comment it and we'll email its carbs against your weight.",1090);},
+ 3:()=>{head("Ranked worst to best, by carbs per pack.");prod('almonds',8,30,300,500,160);prod('tayto',7,550,300,500,160);},
+ 4:()=>{head("The 'healthy' bars.");prod('fulfil',6,30,300,500,160);prod('nakd',5,550,300,500,160);},
+ 5:()=>{head("Getting warmer.");prod('flahavans',4,30,300,500,160);prod('roll',3,550,300,500,160);},
+ 6:()=>{head("The best of the 'healthy' ones.");prod('nv',2,190,280,700,190);},
+ 7:()=>{head("And the winner, by double.");prod('coke',1,190,280,700,220);},
+ 8:()=>{head("Screenshot this before your next run.",90);
+   const rows=[['coke',1],['nv',2],['roll',3],['flahavans',4],['nakd',5],['fulfil',6],['tayto',7],['almonds',8]];
+   add(`<table style="top:${Y(220)}px">`+rows.map(([p,r])=>`<tr class="${r==1?'win':''}"><td class="r">#${r}</td><td><img src="photos/${P[p].img}.jpg"></td><td>${P[p].name}<div class="per" style="font-size:22px">${P[p].per}</div></td><td class="g">${P[p].g}g</td></tr>`).join('')+`</table>`);
+   add(`<div class="foot" style="top:${Y(1100)}px">Check the carbs, not the halo. None of these gets a 75kg runner to 75g on its own. Labels: SuperValu Ireland, December 2026.</div>`);
+   bar("Comment your snack. We'll email its carbs against your weight.",1185);},
+};
+S[n]();
+</script></body></html>
