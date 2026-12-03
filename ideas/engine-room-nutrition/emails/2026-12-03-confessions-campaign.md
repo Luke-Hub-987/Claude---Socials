@@ -46,7 +46,7 @@ Seated: Halbert, Ogilvy, Sutherland, Godin; Hopkins as the dissenter.
 
 ## v2 (3 Dec, Luke: give something back, P259)
 - Ask now: letters + goal time, and everyone gets their race-day gel clock back. Example reply: "A, C and E, 4:15".
-- P.S.: the best story is read on Dead Legs (no names) and wins a Dead Legs mug. **Luke to confirm a mug can be made and posted.**
+- P.S.: the best story is read on Dead Legs (no names) and wins a 20-minute call with Luke and Jamie to plan their next race (Luke, 3 Dec: swapped from a mug).
 - Preview: Eight things runners do and never admit. Send me your letters and I'll send back your race-day gel clock.
 
 ## Reply bank: gel clock (30 g gels; first at 20 minutes, then every 30, none in the last 20 minutes; each with 3 or 4 sips of water)
