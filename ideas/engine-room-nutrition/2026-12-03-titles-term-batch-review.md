@@ -27,7 +27,7 @@ One-second read (a Sunday league player, a county GAA player, a non-player): onl
 
 ## Rewrites (kicker / term, characters)
 - T1: **DEAD LEGS AT 7PM TRAINING? / Protein-washing** (26 / 15). It names their moment and the want (#3), and the bar takes the blame. 8/9.
-- T6: **HALF-TIME ORANGES ARE / Fuel theatre** (21 / 17... 12) unchanged. Example 2 becomes Wenger's silent, hungry half-time dressing room (FACTS, Blackburn 1996, no score given), plus a sourced grams-per-slice figure. 8/9.
+- T6: **HALF-TIME ORANGES ARE / Fuel theatre** (21 / 12), wording unchanged. Example 2 becomes Wenger's silent, hungry half-time dressing room (FACTS, Blackburn 1996, no score given), plus a sourced grams-per-slice figure. 8/9.
 - T3: **SUNDAY LEAGUE PLAYERS HIT / The 75-minute wall** (25 / 18). Examples: the Premier League's 20% fade, and the Danish fourth division's 47% of fibres empty. 8/9.
 - T2: **SUNDAY LEAGUE PLAYERS HAVE / Half-empty legs** (26 / 15). Same payoff as T3, so film only one of the two. 7/9.
 - T4: **WENGER'S ARSENAL HAD / The Mars bar mutiny** (20 / 19). "Mutiny" is our word for a chant on the bus, so the audio says "chanted". 7/9 (the kicker isn't their group).
