@@ -1,9 +1,9 @@
 ---
 type: carousel (drawn 3 Dec; Luke: "you go find the products", Irish shops, real product photos)
-cover: YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 8 SNACKS) (LOSES red; cold reviewer's 8/9 rewrite; ost_check PASS)
+cover: YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 9 SNACKS) (LOSES red; cold reviewer's 8/9 rewrite; ost_check PASS)
 wants: Life-Force #2 (enjoying food and drink, with permission), #6 (winning); P260
 p259: now = every evening run this week; us = we check carbs, the others sell protein; reply = their own snack, answered against their weight; stop = the "healthy" snacks they buy against a fizzy drink
-format: IG profile collab + FB + ERN TikTok photo mode; 8 slides; `motion/carousel-carbcheck/` (instagram-4x5, tiktok-3x4, carousel.html)
+format: IG profile collab + FB + ERN TikTok photo mode; 9 slides (3 Dec: KP peanuts for the almonds, the Tesco Crust & Co sandwich added at #2); `motion/carousel-carbcheck/` (instagram-4x5, tiktok-3x4, carousel.html)
 facts: FACTS "Snack labels for THE CARB CHECK carousel" (Irish labels, SuperValu Ireland)
 open: Luke OK'd product photos; still his call on a carb brand ranking cola top (the slide 8 line keeps it to carbs, not health)
 ---
@@ -20,11 +20,11 @@ open: Luke OK'd product photos; still his call on a carb brand ranking cola top 
 8. The ranked list to screenshot; "Check the carbs, not the halo. None of these gets a 75 kg runner to 75 g on its own."
 
 ## Caption
-We read the labels on 8 snacks off Irish shelves and ranked them by carbs per pack, the fuel your legs burn on a 10K. The "healthy" ones came out worst: a 25g handful of almonds has 1.7g, a Nature Valley Protein bar 10.5g, a 55g Fulfil bar 15.9g (13.1g of it polyols, the sweeteners). The same brand's Oats & Honey, with no "protein" on the box, has 27g, and a 500ml Coca-Cola has 53g, double the best of the rest.
+We read the labels on 9 snacks off Irish shelves and ranked them by carbs per pack, the fuel your legs burn on a 10K. The "healthy" ones came out near the bottom: a 50g bag of KP peanuts has 2.8g, a Nature Valley Protein bar 10.5g, a 55g Fulfil bar 15.9g (13.1g of it polyols, the sweeteners). The same brand's Oats & Honey, with no "protein" on the box, has 27g, a Tesco meal deal chicken and bacon sandwich 40g, and a 500ml Coca-Cola 53g.
 
 That isn't a reason to live on fizzy drinks. A 10K that takes you about an hour wants about 1g of carbs per kilo you weigh, 1 to 4 hours before (the 2016 sports nutrition position), so about 75g at 75kg, and none of these gets you there on its own. Check the carbs, not the halo.
 
-Comment your go-to snack and we'll email you its carbs against your weight. Labels from SuperValu Ireland, December 2026; recipes change, so check your pack.
+Comment your go-to snack and we'll email you its carbs against your weight. Labels from SuperValu and Tesco Ireland, December 2026; recipes change, so check your pack.
 
 ## Pinned comment
 What do you eat before an evening run? Comment it and we'll email its carbs against your weight.

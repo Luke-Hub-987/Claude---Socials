@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Carb check carousel</title>
-<!-- YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 8 SNACKS). Real products and labels from SuperValu Ireland (3 Dec 2026).
-     ?n=1..8, ?h=1440 (TikTok 3:4) or ?h=1350 (Instagram 4:5). -->
+<!-- YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 9 SNACKS). Real products and labels from SuperValu Ireland (3 Dec 2026).
+     ?n=1..9, ?h=1440 (TikTok 3:4) or ?h=1350 (Instagram 4:5). -->
 <style>
 @font-face{font-family:'Barlow Condensed';font-weight:800;src:url(../fonts/BarlowCondensed-800-normal.woff2) format('woff2');}
 @font-face{font-family:Inter;src:url(../fonts/Inter-400-normal.woff2) format('woff2');font-weight:100 900}
@@ -25,8 +25,8 @@ body{width:1080px;background:#fff;font-family:Inter,Arial,sans-serif;overflow:hi
 .card .lab{font-size:26px;font-weight:800;color:#8a94a3;letter-spacing:3px}
 .card .big{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:150px;line-height:1;color:#d9473f}
 table{position:absolute;left:60px;right:60px;border-collapse:collapse;width:960px}
-td{padding:6px 10px;font-size:32px;font-weight:700;border-bottom:2px solid #eef1f5;vertical-align:middle}
-td img{width:78px;height:78px;object-fit:contain;display:block}
+td{padding:3px 10px;font-size:32px;font-weight:700;border-bottom:2px solid #eef1f5;vertical-align:middle}
+td img{width:70px;height:70px;object-fit:contain;display:block}
 td.g{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:52px;text-align:right;white-space:nowrap}
 td.r{font-weight:900;color:#8a94a3;width:56px}
 tr.win td{background:#fff3f2}
@@ -40,7 +40,8 @@ const Q=new URLSearchParams(location.search), H=+Q.get('h')||1440, n=+Q.get('n')
 document.body.style.height=H+'px'; document.getElementById('logo').style.top=(H-82)+'px';
 const k=H/1440, Y=v=>Math.round(v*k);   // vertical positions scale with the canvas
 const P={ // per pack, from the SuperValu Ireland labels (3 Dec 2026)
- almonds:{img:'almonds',name:'Shamrock Whole Almonds',per:'25g handful',g:'1.7',note:'The healthiest-looking. Almost no carbs.'},
+ kp:{img:'kp-peanuts',name:'KP Original Salted Peanuts',per:'50g bag',g:'2.8',note:'Almost no carbs. Plus 26g of fat.'},
+ sand:{img:'tesco-sandwich',name:'Crust & Co Chicken & Smoky Bacon',per:'168g sandwich (Tesco)',g:'40',note:'Plus 21g of fat'},
  tayto:{img:'tayto',name:'Tayto Cheese & Onion',per:'25g bag',g:'13.1'},
  fulfil:{img:'fulfil',name:'Fulfil Protein Bar',per:'55g bar',g:'15.9',note:'13.1g of it polyols (sweeteners)'},
  nvp:{img:'nature-valley-protein',name:'Nature Valley Protein Salted Caramel Nut',per:'40g bar',g:'10.5',note:'The "protein" one'},
@@ -61,28 +62,29 @@ function prod(p,rank,x,y,w,big=150){
    ${q.note?`<div class="note" style="font-size:${w>600?32:27}px;margin-top:8px">${q.note}</div>`:''}</div>`);
 }
 const S={
- 1:()=>{add(`<div class="cover" style="top:${Y(90)}px"><div class="l1">YOUR 'HEALTHY' SNACK</div><div class="l2"><span class="hl">LOSES</span> TO A FIZZY DRINK</div><div class="l3">(10K FUEL, 8 SNACKS)</div><div class="sub">Irish supermarket labels, carbs per pack</div></div>`);
+ 1:()=>{add(`<div class="cover" style="top:${Y(90)}px"><div class="l1">YOUR 'HEALTHY' SNACK</div><div class="l2"><span class="hl">LOSES</span> TO A FIZZY DRINK</div><div class="l3">(10K FUEL, 9 SNACKS)</div><div class="sub">Irish supermarket labels, carbs per pack</div></div>`);
    const yy=Y(560);
    add(`<img src="photos/fulfil.jpg" style="position:absolute;left:30px;top:${yy}px;width:560px;height:${Y(280)}px;object-fit:contain">`);
-   add(`<img src="photos/almonds.jpg" style="position:absolute;left:30px;top:${yy+Y(300)}px;width:270px;height:${Y(420)}px;object-fit:contain">`);
+   add(`<img src="photos/kp-peanuts.jpg" style="position:absolute;left:30px;top:${yy+Y(300)}px;width:270px;height:${Y(420)}px;object-fit:contain">`);
    add(`<img src="photos/nature-valley-protein.jpg" style="position:absolute;left:310px;top:${yy+Y(330)}px;width:290px;height:${Y(360)}px;object-fit:contain">`);
    add(`<div class="vs" style="left:610px;top:${yy+Y(260)}px">VS</div>`);
    add(`<img src="photos/coke.jpg" style="position:absolute;left:720px;top:${yy-Y(20)}px;width:340px;height:${Y(760)}px;object-fit:contain">`);},
  2:()=>{head("A 10K that takes you about an hour wants about 1g of carbs per kilo you weigh, 1 to 4 hours before.");
    add(`<div class="card" style="top:${Y(470)}px"><div class="lab">AT 75KG</div><div class="big">ABOUT 75G</div></div>`);
-   const ks=['almonds','nvp','tayto','fulfil','flahavans','roll','nv','coke'];
-   add(`<div style="position:absolute;left:60px;right:60px;top:${Y(760)}px;display:flex;justify-content:space-between">`+ks.map(p=>`<div style="text-align:center"><img src="photos/${P[p].img}.jpg" style="width:112px;height:${Y(130)}px;object-fit:contain"><div class="num" style="font-size:44px;color:#c7cfd9">?g</div></div>`).join('')+`</div>`);
-   add(`<div class="foot" style="top:${Y(990)}px;font-size:28px">8 snacks off Irish shelves. Guess which gets closest.</div>`);
+   const ks=['kp','nvp','tayto','fulfil','flahavans','roll','nv','sand','coke'];
+   add(`<div style="position:absolute;left:60px;right:60px;top:${Y(760)}px;display:flex;justify-content:space-between">`+ks.map(p=>`<div style="text-align:center"><img src="photos/${P[p].img}.jpg" style="width:100px;height:${Y(130)}px;object-fit:contain"><div class="num" style="font-size:44px;color:#c7cfd9">?g</div></div>`).join('')+`</div>`);
+   add(`<div class="foot" style="top:${Y(990)}px;font-size:28px">9 snacks off Irish shelves. Guess which gets closest.</div>`);
    bar("What's your go-to snack before a run? Comment it and we'll email its carbs against your weight.",1090);},
- 3:()=>{head("Ranked worst to best, by carbs per pack.");prod('almonds',8,30,300,500,160);prod('nvp',7,550,300,500,160);},
- 4:()=>{head("The protein bar only just beats the crisps.");prod('tayto',6,30,300,500,160);prod('fulfil',5,550,300,500,160);},
- 5:()=>{head("Getting warmer.");prod('flahavans',4,30,300,500,160);prod('roll',3,550,300,500,160);},
- 6:()=>{head("Same brand as #7. No 'protein' on the box.");prod('nv',2,190,280,700,190);},
- 7:()=>{head("And the winner, by double.");prod('coke',1,190,280,700,220);},
- 8:()=>{head("Screenshot this before your next run.",90);
-   const rows=[['coke',1],['nv',2],['roll',3],['flahavans',4],['fulfil',5],['tayto',6],['nvp',7],['almonds',8]];
+ 3:()=>{head("Ranked worst to best, by carbs per pack.");prod('kp',9,30,300,500,160);prod('nvp',8,550,300,500,160);},
+ 4:()=>{head("The protein bar only just beats the crisps.");prod('tayto',7,30,300,500,160);prod('fulfil',6,550,300,500,160);},
+ 5:()=>{head("Getting warmer.");prod('flahavans',5,30,300,500,160);prod('roll',4,550,300,500,160);},
+ 6:()=>{head("Same brand as #8. No 'protein' on the box.");prod('nv',3,190,280,700,190);},
+ 7:()=>{head("The meal deal main.");prod('sand',2,190,280,700,190);},
+ 8:()=>{head("And the winner.");prod('coke',1,190,280,700,220);},
+ 9:()=>{head("Screenshot this before your next run.",90);
+   const rows=[['coke',1],['sand',2],['nv',3],['roll',4],['flahavans',5],['fulfil',6],['tayto',7],['nvp',8],['kp',9]];
    add(`<table style="top:${Y(220)}px">`+rows.map(([p,r])=>`<tr class="${r==1?'win':''}"><td class="r">#${r}</td><td><img src="photos/${P[p].img}.jpg"></td><td>${P[p].name}<div class="per" style="font-size:22px">${P[p].per}</div></td><td class="g">${P[p].g}g</td></tr>`).join('')+`</table>`);
-   add(`<div class="foot" style="top:${Y(1100)}px">Check the carbs, not the halo. None of these gets a 75kg runner to 75g on its own. Labels: SuperValu Ireland, December 2026.</div>`);
+   add(`<div class="foot" style="top:${Y(1100)}px">Check the carbs, not the halo. None of these gets a 75kg runner to 75g on its own. Labels: SuperValu and Tesco Ireland, December 2026.</div>`);
    bar("Comment your snack. We'll email its carbs against your weight.",1185);},
 };
 S[n]();
