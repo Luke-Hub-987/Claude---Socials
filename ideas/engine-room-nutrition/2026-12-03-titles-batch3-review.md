@@ -40,3 +40,15 @@
 
 ## Top 10 to film
 1. R7 (9) 2. N5 (8, after the facts) 3. R1 (8, trial) 4. R3 (8, 7+ days from 08) 5. R4 (8, or R1, not both) 6. N7 as 04 (7, after the label) 7. N4 (7, after the alcohol fact) 8. N6 (6, after Burke 2017; January) 9. R5 (6) 10. N3 (6, after the equivalence table). R6 is a new title for 03, so there's nothing to film.
+
+## Final, after ost_check at phone size (3 Dec)
+1. A COKE BEAT EVERY / 'HEALTHY' 10K SNACK / (9 SNACKS, ON CARBS) (BEAT) — ready, facts in hand
+2. STOP 'BURNING OFF' / CHRISTMAS DINNER / AT A STEPHEN'S DAY 10K (STOP) — needs the Christmas plate facts; post 20 to 23 Dec
+3. LEGS DON'T QUIT AT / 32K. YOUR TANK DOES / (4-HOUR MARATHON) (TANK) — ready, trial
+4. STEAL THE 40K BEHIND / THE NYC MARATHON / WIN (IN 40 MINS) (STEAL) — ready; 7+ days from 08
+5. YOUR BRAIN LIES WHEN / IT SAYS 'WALK' AT 30K / (4-HOUR MARATHON) (LIES) — ready; not in the same fortnight as 3
+6. N7 as 04's title — needs a fillet roll carb figure
+7. N4 pints — needs an alcohol fact
+8. N6 January carbs — needs Burke 2017 read
+9. R5 oranges — needs an orange's carbs
+10. N3 goal pace — needs a 5K-to-marathon table
