@@ -1,9 +1,9 @@
 ---
-type: carousel (plan, for Luke's yes before drawing)
+type: carousel (drawn 3 Dec after the pre-mortem; Luke: "make those changes and create the photos")
 brief_ok: pending (Luke 3 Dec: "the next one to post based on performance and feedback on socials, have the marketing council review")
 ost_final_by_luke: pending
 cover: 4-HOUR MARATHONERS / ACTUALLY FUEL / LIKE IT'S A 10K (ACTUALLY red); cold reviewer's rewrite, 8/9 (misses test 9, no sting fits), re-broken for phone size (7.3/10.7/11.8vw, ost_check PASS)
-format: IG profile collab (ERN + luke_morrison_er) + FB + ERN TikTok photo mode; 7 slides; white, P211 look (our runner, bib 214); IG 1080x1350, TikTok 1080x1440
+format: IG profile collab (ERN + luke_morrison_er) + FB + ERN TikTok photo mode; 6 slides; white, P211 look (our runner, bib 214); IG 1080x1350, TikTok 1080x1440
 post: a morning with no profile reel the same day (elite review: same followers twice in a day splits them); 7+ days before script 08 (the NYC fuel clock), which shares the clock payoff
 basis: FACTS "What recreational marathoners actually eat and feel" (Pugh 2018); FACTS Snacks (2016 position: 45 to 75 min small amounts or a mouth rinse; 1 to 2.5 h 30 to 60 g/h); FACTS The fourth hour (stores short at about 3 h at 4-hour pace; the 30 g clock)
 ---
@@ -24,18 +24,28 @@ basis: FACTS "What recreational marathoners actually eat and feel" (Pugh 2018); 
 5. **White, our characters, no ad look** (the gut carousel).
 6. **The measured surprise** is the Dublin and Liverpool study: their race and their pace, never posted before.
 
-## Slides (P211: one beat a slide, 2 to 18 words)
-1. **Cover:** 4-HOUR MARATHONERS / ACTUALLY (red) FUEL / LIKE IT'S A 10K. Our runner (bib 214) mid-race, one gel in his hand, looking at it. Subline: (96 runners, 2 marathons)
-2. **YOUR LAST MARATHON:** How many gels did you take? Comment the number before you swipe.
-3. Dublin and Liverpool, 2017: 96 runners, average finish about 4 hours. → **About 24 g of carbs an hour.** From everything they ate and drank. Bar from here to the end: Comment CLOCK for yours, free
-4. **THAT'S A 10K'S WORTH:** The guidelines give a run under 75 minutes small amounts. A 4-hour runner's 10K takes about 57 minutes.
-5. **Keep card, YOUR GEL CLOCK (30 g gels):**
-   - 3:30: first at 0:20, then every 30 minutes, last at 2:50, 6 gels, carry 7
-   - 4:00: first at 0:20, then every 30 minutes, last at 3:20, 7 gels, carry 8
-   - 4:30: first at 0:20, then every 30 minutes, last at 3:50, 8 gels, carry 9
-   - Footer: About 60 g an hour. Screenshot this for your spring long runs.
-6. **WHERE IT COSTS YOU:** At 4-hour pace your stores run short at about 3 hours. Hour 4 runs on what you took.
-7. **START ON YOUR FIRST LONG RUN:** London's 16 weeks start on 4 January. Comment CLOCK and we'll email yours, free.
+## Slides, drawn 3 Dec after the pre-mortem (6 slides; `motion/carousel-10k/`, IG `instagram-4x5/`, TikTok `tiktok-3x4/`, source `carousel.html`)
+1. **Cover:** 4-HOUR MARATHONERS / ACTUALLY (red) FUEL / LIKE IT'S A 10K + (96 runners at the Dublin and Liverpool marathons); the runner (bib 214) looks worried at one 30g gel, the coach beside him with a hand on his chin.
+2. Dublin and Liverpool: 96 runners, finishing in about 4 hours, took about 24g of carbs an hour. Card: 24g AN HOUR (from everything they ate and drank), 1 GEL'S WORTH. Bar: **Your last marathon? Comment 0, 1 or 2 (gels an hour)**
+3. That's a 10K's worth. The guidelines give a run under 75 minutes small amounts. Cards: A 4-HOUR RUNNER'S 10K 57 MIN, THEIR MARATHON 4 HOURS.
+4. Same 4 hours. Our race clock doubles it: about 60g an hour. Two 4-hour tracks: about 1 gel's worth an hour (24g/h) against our 7 gels for 4:00 (60g/h).
+5. Screenshot your row for your spring long runs. The keep card: 3:30, 4:00, 4:30 (first gel, last gel, gels, carry).
+6. Start on your first spring long run. London's 16 weeks start on 4 January. Bar: **Comment CLOCK and your goal time. We'll email yours, free.**
+
+## Pre-mortem (3 Dec, Luke: "why this won't perform", with the council)
+> Simulated council, as below. Picture it 48 hours after posting: about 300 viewers, 2 saves, 0 comments. Why?
+
+| Cause of the flop | Who raised it | Change made |
+|---|---|---|
+| Most stop at slide 2.7, and the Dublin number sat on slide 3 | Hopkins (our TikTok returns) | The number is now slide 2; 7 slides down to 6 |
+| Nobody admits a low gel count in public (the fear of looking bad in front of runners they respect) | Godin | The count became a tap: "comment 0, 1 or 2", answered by thousands with no story needed |
+| "Not me" from runners who already take 2 an hour, because a present-tense claim about everyone reads as an insult | Ogilvy, the cold reviewer | The cover's subline names the 96 runners and both races, so it reads as a finding about people like them, not a jab |
+| The clock is old news, because followers saw the fourth hour (21.6K views) | Ogilvy | The clock arrives as a picture against the Dublin track (slide 4), so the new part is the comparison; the "stores run short at 3 hours" slide is cut as a straight repeat |
+| The offer is far away (no race for months) | Hormozi | CLOCK plus their goal time, tied to a real date (London's 16 weeks, 4 Jan); the ask sits on slides 2 and 6, not the last slide only |
+| It looks like an ad, as the gut carousel did | Sharp | The house look: white, our runner and coach, the red word box from the reel titles, the logo in the corner only |
+| It splits followers with a reel the same day | Sharp | Post on a morning with no profile reel |
+
+Still a risk: Sharp's point stands. A carousel reaches about 350 followers, whatever we change, so judge it on comments, CLOCK emails and saves (1%+), never on views.
 
 ## Caption
 96 runners at the 2017 Dublin and Liverpool marathons, finishing in about 4 hours on average, told researchers what they took on the way round: about 24 grams of carbs an hour, from everything they ate and drank (Pugh and others, Nutrients 2018). That's about one gel's worth an hour, which is what the sports nutrition guidelines give a run of under 75 minutes. A 4-hour runner's 10K takes about 57.
@@ -47,7 +57,7 @@ The study asked runners after the race, so the numbers are what they remembered,
 Comment CLOCK and we'll email you the clock for your goal time, free.
 
 ## Pinned comment
-How many gels did you take in your last marathon? Comment the number, and CLOCK if you want yours for spring.
+How many gels an hour did you take in your last marathon: 0, 1 or 2? Comment CLOCK and your goal time if you want yours for spring.
 
 ## Facts check
 | Claim | Source | Status |
