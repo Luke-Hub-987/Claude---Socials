@@ -514,3 +514,18 @@ regulations PDF), Brighton (Cancer Research UK, realbuzz guide), Belfast
 - **The 80/20 split:** reviews say elite endurance athletes do roughly 80% of their training at low intensity (under about 2 mmol/L lactate; Seiler and Tønnessen 2009; Seiler 2010). Seiler and Kjerland 2006 (well-trained junior cross-country skiers, 318 sessions): about 75% easy, 8% at threshold, 17% hard, and "surprisingly little" at threshold. Audio: "the best endurance athletes do about 80% of their training easy"; say who (endurance athletes, skiers in the first study), never "Kipchoge does 80/20". No measured figure for amateurs' split was read, so never "you do 80% in the middle".
 - **Bedtime protein:** after evening exercise, 40 g of casein 30 minutes before bed was digested overnight and raised muscle protein synthesis while asleep (Res and others, *Med Sci Sports Exerc* 2012, PubMed 22330017); reviews put the dose at 40 g or more; whey and casein did the same overnight in young men (2023, PMC10289916). Audio: "about 40 grams of protein before bed, after a late session"; no claim about sleep quality (not read).
 - **Protein in a late snack (approximate label values; Luke reads the labels of what he films):** milk about 3.5 g per 100 ml (a 500 ml glass about 17 g); 0% Greek yogurt about 10 g per 100 g (a 200 g pot about 20 g); a protein shake per its label (often 20 to 25 g a scoop). So about 40 g is a 200 g pot of Greek yogurt plus a 500 ml glass of milk (about 37 g), or a 2-scoop shake. Say "about", always.
+
+## Snack labels for THE CARB CHECK carousel (added 3 Dec 2026; UK retailer listings read via web search, per pack; labels change, so "about" and "check your label")
+- **Full-sugar cola, 500 ml bottle (Coca-Cola Original Taste):** carbohydrate 10.6 g/100 ml = **53 g per bottle**, all sugars (Morrisons, Sainsbury's, Waitrose listings agree).
+- **Banana:** about 25 g (FACTS Match day).
+- **Bakery sausage roll (Greggs, about 103 g):** carbohydrate **about 23 g** (Greggs' own page), fat about 21 to 22 g (third-party databases; Greggs' fat figure not read).
+- **Protein flapjack, 50 g (Trek Cocoa Oat):** carbohydrate **22 g** per bar, sugars 14 g, protein 9 g (Myprotein, Ocado; Boots IE 21.9 g).
+- **Protein bar, 60 g (Grenade Carb Killa):** carbohydrate **about 18 to 21 g per bar, of which 15 to 19 g are polyols** (sugar alcohols), sugars 0.4 to 2 g, by flavour (Ocado, Morrisons, Sainsbury's); the packs warn polyols over 10 g/100 g may have a laxative effect. On screen: the label's numbers only ("20 g carbs, 18 g of them polyols"); no absorption claim unless sourced.
+- **Fruit and nut bar, 35 g (Nakd Cocoa Orange):** carbohydrate **about 15 to 18 g** (Sainsbury's 18 g; Morrisons 14.6 g; Boots works out at about 16 g).
+- **Crisps, 32.5 g bag (Walkers Ready Salted):** carbohydrate **about 17 g** (Ocado; vending-machines.ie).
+- **Almonds, 25 g handful (Tesco Whole Almonds):** carbohydrate 6.9 g/100 g = **about 1.7 g**.
+- **Jelly babies (Maynards Bassetts):** 78 g/100 g; 4 sweets (26.4 g) = 21 g, so about 5 g each (matches FACTS Snacks).
+- **Meal deal sandwich (Tesco Chicken & Bacon Mayonnaise):** carbohydrate **44.1 g per pack** (Tesco listing).
+- **Not confirmed:** Nature Valley Crunchy Oats & Honey 2 x 42 g (UK carb row not read; NZ label 27 g, US 29 g): leave out.
+- **The bar to clear:** about 1 g/kg 1 to 4 hours before a session over about an hour (FACTS Snacks, 2016 position): about 75 g at 75 kg. Every snack here is under it alone; the cola gets closest.
+- **Brand names:** comparing named food brands in an ERN post is comparative advertising (UK CAP code: verifiable, not denigrating). Default on the slides is generic ("a 60 g protein bar") with the label's numbers; brand names only with Luke's OK.
