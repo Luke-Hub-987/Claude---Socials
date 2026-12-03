@@ -17,9 +17,12 @@ test, and you say what would pass.
    must-passes and the scored rows (what Luke killed and why).
 3. `ideas/engine-room-nutrition/2026-11-16-premortem-psychology.md`: the five levers.
 3b. `ideas/engine-room-nutrition/TITLE-EXAMPLES.md`: what worked for other creators and why; judge each title against the best of them, not against our own past.
-4. Grep `ideas/` for each title's key nouns to find repeats of past titles,
-   lines and payoffs (a title that repeats a payoff we've posted is a FAIL on
-   test 7).
+4. Grep `ideas/` for each title's key nouns to find repeats of past titles
+   and lines. **P262 (Luke, 3 Dec): a repeated payoff is allowed.** The same
+   method under new packaging is fine (the nerves of steel reel worked a few
+   days after its first post with only the title changed). Note a repeat as
+   information, never fail or mark down a title for it. Only a title that
+   copies a past title's wording fails.
 
 ## For every title, in this order
 1. **The one-second read.** Read only the title, once, as each of three

@@ -6866,3 +6866,9 @@ Luke sent a marketing creator's grid (`research/title-examples/2026-12-03-attent
 - **The illusion of novelty:** a known message through a new lens (what it means for X, who it's really about, the same brand without the label).
 - **Compress the idea:** a 2-to-4-word name for the concept they can repeat (the healthy halo, the fourth hour, the 4pm top-up).
 - **Her covers:** the creator in the lower third looking at the lens, a borrowed image (celebrity, product, painting) filling the frame behind, one white rectangle with the title in sentence case; a series line in big display type over the borrowed name ("CELEBRITY BRANDS I WISH EXISTED / Charli XCX").
+
+## P262 — Repeats are allowed; packaging decides (Luke, 3 Dec)
+Luke: "it can repeat something we have said in the last few weeks - remember how that nerves of steel video was posted a few days apart but just the packaging and OST was changed and performed well... cut that rule you have until we can get the topic to perform."
+- Paused: G8 (repeat payoff), ledger rows 26 and 31 as fails, and the ost-reviewer's repeat fail. A repeat is noted, never a reason to cut.
+- A repeated payoff gets new packaging: a new title, line one and frame one. A title never copies a past title's wording.
+- Winners get repackaged first (the fourth hour, 3:59, the NYC long run, 30K, oranges, sub-4 secretly).
