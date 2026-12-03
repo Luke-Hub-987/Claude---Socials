@@ -10,14 +10,15 @@ open: Luke OK'd product photos; still his call on a carb brand ranking cola top 
 
 # YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 8 SNACKS)
 
-1. Cover: the title; Fulfil, Shamrock almonds and Nature Valley Protein against a 500 ml Coca-Cola (Nākd swapped out, Luke 3 Dec).
-2. A 10K that takes you about an hour wants about 1 g of carbs per kilo, 1 to 4 hours before (75 kg: about 75 g). All 8 with "?g". Bar: comment your snack, we email its carbs against your weight.
-3. #8 almonds 1.7 g; #7 Nature Valley Protein Salted Caramel Nut 10.5 g (the "protein" one).
-4. "The protein bar only just beats the crisps": #6 Tayto 13.1 g; #5 Fulfil 15.9 g (13.1 g of it polyols).
-5. #4 Flahavan's 21 g; #3 jumbo sausage roll 22 g (plus 15 g fat).
-6. "Same brand as #7. No 'protein' on the box": #2 Nature Valley Oats & Honey 27 g (2 bars).
-7. #1 Coca-Cola 500 ml 53 g, "by double".
-8. The ranked list to screenshot; "Check the carbs, not the halo. None of these gets a 75 kg runner to 75 g on its own."
+1. Cover: the title; Fulfil, KP peanuts and Nature Valley Protein against a 500 ml Coca-Cola.
+2. A 10K that takes you about an hour wants about 1 g of carbs per kilo, 1 to 4 hours before (75 kg: about 75 g). All 9 with "?g". Bar: comment your snack, we email its carbs against your weight.
+3. #9 KP peanuts 2.8 g (plus 26 g fat); #8 Nature Valley Protein Salted Caramel Nut 10.5 g (the "protein" one).
+4. "The protein bar only just beats the crisps": #7 Tayto 13.1 g; #6 Fulfil 15.9 g (13.1 g of it polyols).
+5. "Getting warmer": #5 Flahavan's 21 g; #4 jumbo sausage roll 22 g (plus 15 g fat).
+6. "Same brand as #8. No 'protein' on the box": #3 Nature Valley Oats & Honey 27 g (2 bars).
+7. "The meal deal main": #2 Tesco Crust & Co Chicken & Smoky Bacon 40 g (plus 21 g fat).
+8. "And the winner": #1 Coca-Cola 500 ml 53 g.
+9. The ranked list to screenshot; "Check the carbs, not the halo. None of these gets a 75 kg runner to 75 g on its own."
 
 ## Caption
 We read the labels on 9 snacks off Irish shelves and ranked them by carbs per pack, the fuel your legs burn on a 10K. The "healthy" ones came out near the bottom: a 50g bag of KP peanuts has 2.8g, a Nature Valley Protein bar 10.5g, a 55g Fulfil bar 15.9g (13.1g of it polyols, the sweeteners). The same brand's Oats & Honey, with no "protein" on the box, has 27g, a Tesco meal deal chicken and bacon sandwich 40g, and a 500ml Coca-Cola 53g.
