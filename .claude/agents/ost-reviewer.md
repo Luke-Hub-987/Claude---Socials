@@ -56,3 +56,16 @@ test, and you say what would pass.
 - For any title you'd fix, the exact rewrite in capitals with its line
   lengths.
 - Nothing else. No praise. Under 600 words.
+
+## Kicker + coined-term titles (P263, Luke 3 Dec)
+When the candidates file uses `kicker:` / `term:` (Miranda Shanahan's format), don't apply the 3-line capitals tests (event, number, units, bracket). Score each out of 9 on:
+1. The term is one they haven't heard, but gettable the moment the two examples appear.
+2. The kicker names who it's about (their group or their moment).
+3. The two examples are famous or familiar to Irish and UK team-sport players (borrowed interest) and showable as images.
+4. A Life-Force 8 want hit head-on (P260).
+5. A tension they feel this week (not a race months away).
+6. A known truth through a new lens (P261).
+7. True to the facts named (flag anything past them).
+8. Would make them stop and trust us more (an insight, not a tip).
+9. Leads to an action we can hand over (their number, the email).
+Compare against `research/title-examples/2026-12-03-miranda-shanahan-*.png` and rows 51 to 56 of TITLE-EXAMPLES.md.
