@@ -8,6 +8,8 @@ post: a morning with no profile reel the same day (elite review: same followers 
 basis: FACTS "What recreational marathoners actually eat and feel" (Pugh 2018); FACTS Snacks (2016 position: 45 to 75 min small amounts or a mouth rinse; 1 to 2.5 h 30 to 60 g/h); FACTS The fourth hour (stores short at about 3 h at 4-hour pace; the 30 g clock)
 ---
 
+**HELD 3 Dec (Luke, P259): fails why now (no race for months), why us (60 g an hour is the gel brands' message), why reply (a poll, nothing personal). Banked for the week spring blocks start (28 Dec to 4 Jan), when it becomes "before your first long run".**
+
 # 4-HOUR MARATHONERS / ACTUALLY FUEL / LIKE IT'S A 10K
 
 ## Why this one (from our carousel numbers)

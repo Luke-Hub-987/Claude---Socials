@@ -591,3 +591,4 @@ twice without being checked against the winners (P99).
 - [ ] **P256:** the body explains their pain better than they can, gives the framework and one worked example, and leaves their own number as the gap they message for; title shape HOW [REAL GROUP] DO X / (WHY YOU [LOSS]).
 - [ ] **P257:** in every edit, the title stays up in the top third whenever no band or card is showing, and captions sit over the blank wall above Luke's head, never over his mouth.
 - [ ] **P258:** every title names the proven shape it borrows (ours or Briar's) and its series; question-only titles stay a minority until batch 1's data is in.
+- [ ] **P259:** before drawing or scripting, one line each: why now (a date in the next 2 weeks), why us (what the others wouldn't say), why reply (something personal they only get by commenting), why stop (the cover is about their week). A fail on any is a hold until the date it's true.
