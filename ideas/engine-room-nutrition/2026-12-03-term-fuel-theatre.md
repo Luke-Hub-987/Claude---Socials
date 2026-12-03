@@ -10,6 +10,7 @@ facts: in hand (FACTS Match day fuel; An orange's carbs)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-03
+fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's full dose, after the warm-up and at half-time; 'about 2 bags' cut), BEATS (study named as 15 players; beat 6 now why it works: the study's dose, about 7 times 2 slices), G29 (beat openers varied)
 ---
 
 # HALF-TIME ORANGES ARE / Fuel theatre
@@ -22,7 +23,7 @@ generated_at: 2026-12-03
 
 **[2 EXAMPLES]**
 
-"A slice of orange is about 2 grams of carbs, so the 2 slices you grab come to about 4. But in a study, players who took 30 grams at half-time were quicker on the ball from the hour mark."
+"A slice of orange is about 2 grams of carbs, so 2 slices come to about 4. But in a study of 15 players, 30 grams after the warm-up and again at half-time made them quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 
@@ -30,19 +31,19 @@ generated_at: 2026-12-03
 
 **[4 OLD WAY]**
 
-"So the bag of oranges goes round, everyone takes a slice, but by 75 minutes the legs are gone."
+"So the bag of oranges goes round, everyone takes a slice, but by 75 minutes the legs are going."
 
 **[5 REVERSAL]**
 
-"The fix is swapping the oranges for 6 jelly babies a player, about 30 grams, which is 90 for a squad of 15."
+"Swap the oranges for 6 jelly babies a player, about 30 grams, after the warm-up and at half-time, so 90 for a squad of 15."
 
 **[6 WHY]**
 
-"Because the last 15 minutes is where matches go, so nobody wants to be the one who can't get back."
+"It works because that's the dose the study used, about 7 times what 2 slices of orange give you."
 
 **[7 FORWARD]**
 
-"I think the orange bag goes the way of the Mars bar. Comment BAG and we'll email the half-time list for your squad."
+"My bet is the orange bag goes the way of Wenger's Mars bars. Comment BAG and we'll email the half-time list for your squad."
 
 ## On screen
 1. Kicker HALF-TIME ORANGES ARE over the serif term Fuel theatre; a cut-out of an orange bag on the bench
@@ -54,9 +55,9 @@ generated_at: 2026-12-03
 7. The half-time list card
 
 ## Caption
-Half-time oranges look like fuel, but a slice is about 2 grams of carbs, so the 2 most players take come to about 4. In a study of 15 players, 30 grams at half-time made them quicker on the ball from the hour mark and sprints about 2.7% faster than water (Harper and others, 2017), and UEFA's expert group puts it at about 30 to 60 grams after the warm-up and again at half-time.
+Half-time oranges look like fuel, but a slice is about 2 grams of carbs, so the 2 most players take come to about 4. In a study of 15 players, 30 grams after the warm-up and again at half-time made them quicker on the ball from the hour mark, with sprints about 2.7% faster than water (Harper and others, 2017). UEFA's expert group puts it at about 30 to 60 grams at each of those points.
 
-The swap: 6 jelly babies a player, about 30 grams. For a squad of 15 that's 90, about 2 bags. Orange numbers are approximate (USDA, a medium orange about 15 grams, cut into 8).
+The swap: 6 jelly babies a player, about 30 grams, after the warm-up and again at half-time. For a squad of 15 that's 90 each time. Orange numbers are approximate (USDA: a medium orange is about 15 grams, cut into 8).
 
 Comment BAG and we'll email the half-time list for your squad.
 

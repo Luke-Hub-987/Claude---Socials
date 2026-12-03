@@ -10,6 +10,7 @@ facts: in hand (FACTS Match day fuel, soccer)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-03
+fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no claim that laps are wrong), G29 (the 30/30 sentence and the CTA reworded), BEATS (beat 6 now why: Balsom's third more running; beat 5's 'so' gone)
 ---
 
 # SUNDAY LEAGUE PLAYERS HIT / The 75-minute wall
@@ -26,7 +27,7 @@ generated_at: 2026-12-03
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that the fade means you need more laps."
+"The misunderstanding is that the fade is only a fitness problem."
 
 **[4 OLD WAY]**
 
@@ -34,15 +35,15 @@ generated_at: 2026-12-03
 
 **[5 REVERSAL]**
 
-"The fix starts the day before, with carbs at every meal, so you take about 30 grams after the warm-up, then 30 more at half-time."
+"Start filling up the day before instead, with carbs at every meal, then keep 30 grams in your bag for half-time."
 
 **[6 WHY]**
 
-"Because the player still sprinting at 85 minutes is the one everyone remembers."
+"That works because in a small study, players on 2 high-carb days did about a third more hard running than on low-carb ones."
 
 **[7 FORWARD]**
 
-"I think the next edge in Sunday league is on the plate, not the training pitch. Comment WALL and we'll email a match-day plan for your weight."
+"Watch for it, because the next edge in Sunday league is on the plate. Comment WALL for a match-day plan for your weight, sent by email."
 
 ## On screen
 1. Kicker SUNDAY LEAGUE PLAYERS HIT over the serif term The 75-minute wall; a cut-out of a player bent double

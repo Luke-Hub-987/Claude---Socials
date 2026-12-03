@@ -10,6 +10,7 @@ facts: in hand (FACTS Match day fuel; Food amounts)
 funnel: middle
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-03
+fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp', no conflict with the 1 to 4 hour guideline), G12 (line one names the 80-minute payoff), G29 (30/30 sentence unique to this script), BEATS (forward call added), ASK (screenshot line cut: one ask)
 ---
 
 # WHAT TO EAT FOR A 3PM KICK-OFF / The noon plate
@@ -18,7 +19,7 @@ generated_at: 2026-12-03
 
 **[1 TERM]**
 
-"For a 3pm kick-off, eat the noon plate, so the second half changes."
+"For a 3pm kick-off, eat the noon plate, so your legs still have fuel at 80 minutes."
 
 **[2 EXAMPLES]**
 
@@ -26,23 +27,23 @@ generated_at: 2026-12-03
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that eating close to kick-off gives you more energy."
+"The misunderstanding is that a light lunch keeps you sharp."
 
 **[4 OLD WAY]**
 
-"So you have a chicken roll at 2 but feel heavy in the warm-up, or you skip it, so you're empty by 70 minutes."
+"So you have a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
 
 **[5 REVERSAL]**
 
-"The fix is about 2 grams per kilo at noon. At 75 kilos that's 150 grams, about 400 grams of cooked pasta with 2 slices of toast with jam."
+"Make it about 2 grams per kilo at noon. At 75 kilos that's 150 grams, about 400 grams of cooked pasta with 2 slices of toast with jam."
 
 **[6 WHY]**
 
-"Because the meal you eat at noon is the fuel you're still using at 80 minutes."
+"It works because 3 hours gives the meal time to settle, so it's fuel by the warm-up, not a weight in your stomach."
 
 **[7 FORWARD]**
 
-"Screenshot the card for your weight. Comment KICK-OFF with your time, so we can email your own match-day clock."
+"I reckon the noon plate becomes the habit for every 3pm kick-off. Comment KICK-OFF with your time and we'll email your match-day clock."
 
 ## On screen
 1. Kicker WHAT TO EAT FOR A 3PM KICK-OFF over the serif term The noon plate; a clock at 12

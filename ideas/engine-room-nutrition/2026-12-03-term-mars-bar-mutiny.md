@@ -3,13 +3,14 @@ type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WENGER'S ARSENAL HAD
 term: The Mars bar mutiny
-examples: Wenger's first away trip, 1996: the players chanted for their Mars bars; at half-time the physio said the dressing room was hungry
+examples: Wenger's first away trip, 1996: the chocolate taken away, the players chanted for their Mars bars, the physio said the half-time dressing room was hungry; Balsom 1999: 2 high-carb days, about a third more high-intensity running
 want: #6 winning, #2 enjoying food
 tension: skipping the pasta on Saturday to stay lean before Sunday's match
 facts: in hand (FACTS The Arsenal story; Match day fuel)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-03
+fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BEATS (line one now about players today; beat 3 matches the story; Balsom 1999 as the second example), G29 (CTA reworded)
 ---
 
 # WENGER'S ARSENAL HAD / The Mars bar mutiny
@@ -18,31 +19,31 @@ generated_at: 2026-12-03
 
 **[1 TERM]**
 
-"Wenger's Arsenal had the Mars bar mutiny, but it also explains your second half."
+"Players cutting carbs to look lean are re-running the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
-"On his first away trip in 1996, he'd taken the chocolate away, so the players chanted for their Mars bars on the bus. At half-time his physio told him the dressing room was quiet because the players were hungry."
+"On his first away trip in 1996, he took the chocolate away, so the players chanted for their Mars bars. At half-time his physio told him the dressing room was quiet because they were hungry."
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that cutting the chocolate meant cutting the fuel."
+"The misunderstanding is that cutting carbs is the same as eating better."
 
 **[4 OLD WAY]**
 
-"It's the Sunday league player who skips the pasta on Saturday to stay lean, then has nothing left for the last 20 minutes."
+"It's the Sunday league player who skips the pasta on Saturday to stay lean, so there's nothing left for the last 20 minutes."
 
 **[5 REVERSAL]**
 
-"The fix keeps the carbs and changes what they come in, with rice, pasta or potatoes at every meal the day before a match."
+"Cut the junk but keep the carbs, so rice, pasta or potatoes go on every plate the day before a match."
 
 **[6 WHY]**
 
-"Because a hungry team goes quiet, the way Arsenal's dressing room did."
+"It works because in a small study, players on 2 high-carb days did about a third more hard running in a match than on low-carb days."
 
 **[7 FORWARD]**
 
-"I think the smart teams will copy what Wenger learned, not what he banned. Comment PLATE and we'll email a match-day plate for your weight."
+"Expect the smart teams to cut the sweets, not the pasta. Comment PLATE and we'll email a match-day plate for your weight."
 
 ## On screen
 1. Kicker WENGER'S ARSENAL HAD over the serif term The Mars bar mutiny; a 1996 team bus cut-out and a Mars bar
@@ -54,9 +55,9 @@ generated_at: 2026-12-03
 7. The plate card
 
 ## Caption
-Wenger's first away trip with Arsenal, 1996: he'd taken the chocolate away, the players chanted for their Mars bars, and at half-time his physio told him the silent dressing room was hungry (Wenger's own telling). He was right to change what they ate, but the lesson stuck: cut the junk, keep the carbs.
+Wenger's first away trip with Arsenal, 1996: he'd taken the chocolate away, the players chanted for their Mars bars, and at half-time his physio told him the quiet dressing room was hungry (Wenger's own telling). Cutting the junk is fine; cutting the carbs is the mistake.
 
-UEFA's expert group puts it at about 6 to 8 grams of carbs per kilo across the day before and on match day, with the main meal 3 to 4 hours before kick-off. Rice, pasta or potatoes at every meal is the easy version.
+In a small study, 6 players on a high-carb diet for 2 days did about 33% more high-intensity running in a 90-minute 4-a-side game than on a low-carb one (Balsom and others, 1999). UEFA's expert group puts it at about 6 to 8 grams of carbs per kilo across the day before and on match day. Rice, pasta or potatoes at every meal is the easy version.
 
 Comment PLATE and we'll email a match-day plate for your weight.
 
