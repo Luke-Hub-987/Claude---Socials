@@ -147,3 +147,13 @@ adding more: when Luke sends a new example, save it to research/title-examples/N
 | 48 | *Art of Controversy* → *How to Argue Logically* | 0 → 30,000 | Winning (LF8 #6), a HOW TO with the outcome |
 | 49 | *Fleece of Gold* → *Quest for a Blonde Mistress* | 5,000 → 50,000 | The most basic want, as a picture |
 | 50 | "Can you shake your desire to eat?" / "How easily can you quash your desire for physical comfort?" (Cashvertising's examples) | n/a | A question aimed at one want they can't say no to |
+
+## Added 3 Dec (Luke: attention literacy; a marketing creator's grid, `research/title-examples/2026-12-03-attention-literacy-grid-*.png`)
+| # | Title | Views | The move |
+|---|---|---|---|
+| 51 | Are manicures still a status symbol? | 2.6M | Borrowed interest (a Rolex and red nails in frame) + status (LF8 #6) as a question |
+| 52 | Fresh food is the new aesthetic of aspiration | 1.9M | The illusion of novelty: a known trend through a new lens |
+| 53 | Why marketing is being masculinized | 1.2M | A compressed named shift |
+| 54 | Why most celebrity brands actually fail | 1.1M | Borrowed interest (Ivy Park) + ACTUALLY |
+| 55 | CELEBRITY BRANDS I WISH EXISTED / Dua Lipa | 549K | A series line over a borrowed name |
+| 56 | Marketing trend: Effort Signalling content | 431K | Compression: a 2-word name for a trend |

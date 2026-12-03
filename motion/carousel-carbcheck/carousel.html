@@ -43,7 +43,7 @@ const P={ // per pack, from the SuperValu Ireland labels (3 Dec 2026)
  almonds:{img:'almonds',name:'Shamrock Whole Almonds',per:'25g handful',g:'1.7',note:'The healthiest-looking. Almost no carbs.'},
  tayto:{img:'tayto',name:'Tayto Cheese & Onion',per:'25g bag',g:'13.1'},
  fulfil:{img:'fulfil',name:'Fulfil Protein Bar',per:'55g bar',g:'15.9',note:'13.1g of it polyols (sweeteners)'},
- nakd:{img:'nakd',name:'Nākd Cocoa Orange',per:'35g bar',g:'18'},
+ nvp:{img:'nature-valley-protein',name:'Nature Valley Protein Salted Caramel Nut',per:'40g bar',g:'10.5',note:'The "protein" one'},
  flahavans:{img:'flahavans',name:"Flahavan's Choc Chip Flapjack",per:'40g bar',g:'21'},
  roll:{img:'sausage-roll',name:'SuperValu Jumbo Sausage Roll',per:'1 roll',g:'22',note:'Plus 15g of fat'},
  nv:{img:'nature-valley',name:'Nature Valley Oats & Honey',per:'2 bars, 42g',g:'27'},
@@ -65,22 +65,22 @@ const S={
    const yy=Y(560);
    add(`<img src="photos/fulfil.jpg" style="position:absolute;left:30px;top:${yy}px;width:560px;height:${Y(280)}px;object-fit:contain">`);
    add(`<img src="photos/almonds.jpg" style="position:absolute;left:30px;top:${yy+Y(300)}px;width:270px;height:${Y(420)}px;object-fit:contain">`);
-   add(`<img src="photos/nakd.jpg" style="position:absolute;left:310px;top:${yy+Y(330)}px;width:290px;height:${Y(360)}px;object-fit:contain">`);
+   add(`<img src="photos/nature-valley-protein.jpg" style="position:absolute;left:310px;top:${yy+Y(330)}px;width:290px;height:${Y(360)}px;object-fit:contain">`);
    add(`<div class="vs" style="left:610px;top:${yy+Y(260)}px">VS</div>`);
    add(`<img src="photos/coke.jpg" style="position:absolute;left:720px;top:${yy-Y(20)}px;width:340px;height:${Y(760)}px;object-fit:contain">`);},
  2:()=>{head("A 10K that takes you about an hour wants about 1g of carbs per kilo you weigh, 1 to 4 hours before.");
    add(`<div class="card" style="top:${Y(470)}px"><div class="lab">AT 75KG</div><div class="big">ABOUT 75G</div></div>`);
-   const ks=['almonds','tayto','fulfil','nakd','flahavans','roll','nv','coke'];
+   const ks=['almonds','nvp','tayto','fulfil','flahavans','roll','nv','coke'];
    add(`<div style="position:absolute;left:60px;right:60px;top:${Y(760)}px;display:flex;justify-content:space-between">`+ks.map(p=>`<div style="text-align:center"><img src="photos/${P[p].img}.jpg" style="width:112px;height:${Y(130)}px;object-fit:contain"><div class="num" style="font-size:44px;color:#c7cfd9">?g</div></div>`).join('')+`</div>`);
    add(`<div class="foot" style="top:${Y(990)}px;font-size:28px">8 snacks off Irish shelves. Guess which gets closest.</div>`);
    bar("What's your go-to snack before a run? Comment it and we'll email its carbs against your weight.",1090);},
- 3:()=>{head("Ranked worst to best, by carbs per pack.");prod('almonds',8,30,300,500,160);prod('tayto',7,550,300,500,160);},
- 4:()=>{head("The 'healthy' bars.");prod('fulfil',6,30,300,500,160);prod('nakd',5,550,300,500,160);},
+ 3:()=>{head("Ranked worst to best, by carbs per pack.");prod('almonds',8,30,300,500,160);prod('nvp',7,550,300,500,160);},
+ 4:()=>{head("The protein bar only just beats the crisps.");prod('tayto',6,30,300,500,160);prod('fulfil',5,550,300,500,160);},
  5:()=>{head("Getting warmer.");prod('flahavans',4,30,300,500,160);prod('roll',3,550,300,500,160);},
- 6:()=>{head("The best of the 'healthy' ones.");prod('nv',2,190,280,700,190);},
+ 6:()=>{head("Same brand as #7. No 'protein' on the box.");prod('nv',2,190,280,700,190);},
  7:()=>{head("And the winner, by double.");prod('coke',1,190,280,700,220);},
  8:()=>{head("Screenshot this before your next run.",90);
-   const rows=[['coke',1],['nv',2],['roll',3],['flahavans',4],['nakd',5],['fulfil',6],['tayto',7],['almonds',8]];
+   const rows=[['coke',1],['nv',2],['roll',3],['flahavans',4],['fulfil',5],['tayto',6],['nvp',7],['almonds',8]];
    add(`<table style="top:${Y(220)}px">`+rows.map(([p,r])=>`<tr class="${r==1?'win':''}"><td class="r">#${r}</td><td><img src="photos/${P[p].img}.jpg"></td><td>${P[p].name}<div class="per" style="font-size:22px">${P[p].per}</div></td><td class="g">${P[p].g}g</td></tr>`).join('')+`</table>`);
    add(`<div class="foot" style="top:${Y(1100)}px">Check the carbs, not the halo. None of these gets a 75kg runner to 75g on its own. Labels: SuperValu Ireland, December 2026.</div>`);
    bar("Comment your snack. We'll email its carbs against your weight.",1185);},

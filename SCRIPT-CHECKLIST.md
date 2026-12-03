@@ -593,3 +593,4 @@ twice without being checked against the winners (P99).
 - [ ] **P258:** every title names the proven shape it borrows (ours or Briar's) and its series; question-only titles stay a minority until batch 1's data is in.
 - [ ] **P259:** before drawing or scripting, one line each: why now (a date in the next 2 weeks), why us (what the others wouldn't say), why reply (something personal they only get by commenting), why stop (the cover is about their week). A fail on any is a hold until the date it's true.
 - [ ] **P260:** the post names its Life-Force 8 want, the tension as a scene, the mental movie of getting it, and the action we hand over; carbs for every sport, never protein; marathon-specific only close to the big marathons.
+- [ ] **P261:** the title borrows interest (a person, brand or product they already care about), shows a known idea through a new lens, and compresses it into a 2-to-4-word name.

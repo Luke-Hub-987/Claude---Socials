@@ -10,17 +10,17 @@ open: Luke OK'd product photos; still his call on a carb brand ranking cola top 
 
 # YOUR 'HEALTHY' SNACK / LOSES TO A FIZZY DRINK / (10K FUEL, 8 SNACKS)
 
-1. Cover: the title; Fulfil, Shamrock almonds and Nākd against a 500 ml Coca-Cola.
+1. Cover: the title; Fulfil, Shamrock almonds and Nature Valley Protein against a 500 ml Coca-Cola (Nākd swapped out, Luke 3 Dec).
 2. A 10K that takes you about an hour wants about 1 g of carbs per kilo, 1 to 4 hours before (75 kg: about 75 g). All 8 with "?g". Bar: comment your snack, we email its carbs against your weight.
-3. #8 almonds 1.7 g; #7 Tayto 13.1 g.
-4. #6 Fulfil 15.9 g (13.1 g of it polyols); #5 Nākd 18 g.
+3. #8 almonds 1.7 g; #7 Nature Valley Protein Salted Caramel Nut 10.5 g (the "protein" one).
+4. "The protein bar only just beats the crisps": #6 Tayto 13.1 g; #5 Fulfil 15.9 g (13.1 g of it polyols).
 5. #4 Flahavan's 21 g; #3 jumbo sausage roll 22 g (plus 15 g fat).
-6. #2 Nature Valley 27 g (2 bars).
+6. "Same brand as #7. No 'protein' on the box": #2 Nature Valley Oats & Honey 27 g (2 bars).
 7. #1 Coca-Cola 500 ml 53 g, "by double".
 8. The ranked list to screenshot; "Check the carbs, not the halo. None of these gets a 75 kg runner to 75 g on its own."
 
 ## Caption
-We read the labels on 8 snacks off Irish shelves and ranked them by carbs per pack, the fuel your legs burn on a 10K. The "healthy" ones came out worst: a 25g handful of almonds has 1.7g, a 55g Fulfil bar 15.9g (13.1g of it polyols, the sweeteners), a Nākd bar 18g. A 500ml Coca-Cola has 53g, double the best of the rest.
+We read the labels on 8 snacks off Irish shelves and ranked them by carbs per pack, the fuel your legs burn on a 10K. The "healthy" ones came out worst: a 25g handful of almonds has 1.7g, a Nature Valley Protein bar 10.5g, a 55g Fulfil bar 15.9g (13.1g of it polyols, the sweeteners). The same brand's Oats & Honey, with no "protein" on the box, has 27g, and a 500ml Coca-Cola has 53g, double the best of the rest.
 
 That isn't a reason to live on fizzy drinks. A 10K that takes you about an hour wants about 1g of carbs per kilo you weigh, 1 to 4 hours before (the 2016 sports nutrition position), so about 75g at 75kg, and none of these gets you there on its own. Check the carbs, not the halo.
 

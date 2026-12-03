@@ -6859,3 +6859,10 @@ Luke: "waiting around for marathons every year is not good enough... we need to 
 - Off season we create the tension; close to big marathons the race creates it.
 - ERN's lane is carbs for every sport and session: the people who check the carbs in what you eat so you have the energy to perform. Protein is not our story.
 - Headlines name the want head-on and specifically (Haldeman-Julius: the same book sold 0 as *Art of Controversy* and 30,000 as *How to Argue Logically*).
+
+## P261 — Attention literacy: borrow interest, the illusion of novelty, compress the idea (Luke, 3 Dec)
+Luke sent a marketing creator's grid (`research/title-examples/2026-12-03-attention-literacy-grid-*.png`; 220K to 2.6M views a post) and her three principles. Recorded in CORE.md next to P260.
+- **Borrow interest:** wrap the point in something they already care about: a famous person, brand or product (real Irish products, a pro, a club). Every title names one when a true one fits.
+- **The illusion of novelty:** a known message through a new lens (what it means for X, who it's really about, the same brand without the label).
+- **Compress the idea:** a 2-to-4-word name for the concept they can repeat (the healthy halo, the fourth hour, the 4pm top-up).
+- **Her covers:** the creator in the lower third looking at the lens, a borrowed image (celebrity, product, painting) filling the frame behind, one white rectangle with the title in sentence case; a series line in big display type over the borrowed name ("CELEBRITY BRANDS I WISH EXISTED / Charli XCX").
