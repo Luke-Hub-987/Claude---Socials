@@ -150,6 +150,8 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
             continue
         if nxt and nxt.group(1).endswith("S") and not nxt.group(1).startswith("MIN") and m.start() < len(body) and not re.match(r"(AT|IN|BY)$", prev):
             continue  # a count: 3 HABITS, 5 STAGES, 8 WAYS
+        if m.group(1) == "1" and nxt and not re.match(r"(AT|IN|BY|TO|OF|ON|FOR|AND|OR|A|AN|THE)$", nxt.group(1)):
+            continue  # a singular count: 1 GEL, 1 CHANGE (3 Dec)
         bad.append(m.group(1) + (" (after " + prev + ")" if prev else ""))
     add("T6 of what?", not bad, "every number has its unit" if not bad else f"bare number {bad}: 75 of what? add MINS, K, MINUTES...")
 
