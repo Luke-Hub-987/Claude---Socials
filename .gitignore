@@ -5,3 +5,5 @@ __pycache__/
 /tmp/
 gate/packets/
 research/topic-map/raw/*.json
+motion/term-reels/*.mp4
+motion/term-reels/seg.tflite
