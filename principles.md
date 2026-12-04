@@ -6919,3 +6919,10 @@ Luke on my Gemini prompts: "all bland, generic... nobody's office looks like tha
   - Name real brands they buy (Nature Valley, Fulfil, Grenade, Tesco, Circle K, Costa). Logos are allowed in images that are on screen for seconds.
   - Never generate a real, named person. Real people come from real photos or headline screenshots.
 - This replaces the "Avoid: logos, brand names" line for images inside videos. Covers stay under C12.
+
+## P269 — Miranda's structure in our house style (Luke, 4 Dec, on reel 01)
+"the captions are going over my mouth... the searches on a blank background, not covering me... the headline in the format we've always used, the red keyword... you can see me reach for the camera, that should be taken out."
+- Captions sit on the chest (y about 1530), never on the mouth or face. On a light page they turn dark.
+- Stacked search results go on their own blank cream page, with Luke off screen, never on top of him.
+- The title and other headline text use our white band: black bold capitals with the keyword in red (`make_title.js`), not Miranda's serif.
+- `base.py` drops every kept stretch with no words in it (reaching for the phone, a breath between takes).

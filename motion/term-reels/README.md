@@ -35,3 +35,6 @@ For the next 8 takes: film against a plain wall if possible (the car worked, but
 - On Luke: THE SWAP / *Carbs before, protein after*; Sonia O'Sullivan and an Ireland footballer as photo panels at "the best athletes"; 3 real search results stacking in at "people will start checking"; then the comment box with the machine.
 - Images: Luke's Gemini set and screenshots (Drive folder, IMG_0722 to 0735), kept outside the repo.
 - Athlete panels (final): Sonia O'Sullivan with the tricolour and Johnny Sexton, from Luke (IMG_0736, 0737).
+
+## Final (4 Dec, P269)
+Title and THE SWAP in our white band with the red keyword (`make_title.js`); captions on the chest (y 1530), dark on the cream results page; search results on a blank page with Luke off screen; `base.py` drops wordless stretches (52.2 s).

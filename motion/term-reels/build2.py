@@ -15,7 +15,7 @@ R = {'01': dict(work='/tmp/claude-0/-home-user-Claude---Socials/ac67e58a-adb7-5b
         ('take nature valleys', 'but two', 'nv1'), ('but two', 'a fulfilled bar', 'nv2'),
         ('a fulfilled bar', 'but 13', 'ful1'), ('but 13', 'one of the most', 'ful2'),
         ('have your carbs', 'when you pick up', 'swap'), ('all of the best', 'but carbs are', 'ath'),
-        ('so people will start', 'simply comment', 'h1'), ('so people will start+0.3', 'simply comment', 'h2'),
+        ('so people will start', 'simply comment', 'blank'), ('so people will start', 'simply comment', 'h1'), ('so people will start+0.3', 'simply comment', 'h2'),
         ('so people will start+0.6', 'simply comment', 'h3'), 
         ('simply comment', 'END', 'ask')],
   # full screen images (Luke hidden, audio on)
@@ -58,7 +58,8 @@ for k, c in enumerate(chunks):
     if k + 1 < len(chunks): b = min(b, st[k + 1] - 0.01)
     if b <= a: continue
     txt = re.sub(r'(?<!\d)[.,?!]+|[.,?!]+$', '', ''.join(x['w'] for x in c)).strip().lower()
-    lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\pos(540,1300)}}{txt}")
+    dark = any(l == 'blank' and x0 - 0.05 <= a < x1 for x0, x1, l in over)   # dark words on the cream results page
+    lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},{'CapDark' if dark else 'Cap'},,0,0,0,,{{\\pos(540,1530)}}{txt}")
 open('caps2.ass', 'w').write("""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -66,6 +67,7 @@ PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Inter Medium,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,0.8,3,5,60,60,0,1
+Style: CapDark,Inter Medium,84,&H00201A14,&H00201A14,&H00201A14,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(lines) + "\n")
