@@ -6900,3 +6900,10 @@ Luke: "the carousel we posted... got no replies nor comments... it's clear that 
 - Make the ask something they can answer without thinking: their snack, their kick-off time, their team's half-time food, a yes or no, or stretch versus strength.
 - Match the ask to the funnel. Top of funnel asks for an identity or opinion (what does your team eat at half-time?). The middle asks for their situation, and we reply with their answer. Only the bottom asks for an email, and it names the thing we send (a match-day clock with every meal on it).
 - Someone answers every comment within the first hour with the real number, so the replies prove the value to the next person who reads them.
+
+## P267 — Her images, not a green screen (Luke, 4 Dec)
+Luke on the first Miranda edit: "the photos are dreadful and it's very dark... not aesthetic, not nice to look at... she just has 2 or 3 images around her, it's not full green screen behind her. We can keep my imagery of me in the car... tasteful ERN imagery and headline."
+- Keep Luke's real background (the car). On frame one and the example beats, 2 or 3 cut-out images float beside his head, under the kicker and serif term. Never replace the whole background.
+- Some lines are just Luke on camera with captions and nothing else, the way she does it in her sitting room.
+- Full-screen cutaways are bright, editorial photos you'd want to look at (daylight, cream, warm, clean). Nothing dark or dreary, and no low-quality Commons snapshots. Grade Luke's footage brighter, not darker.
+- Images come from Luke's picks (Unsplash, Pexels or generated), named by slot, so we never fall back on whatever a free search happens to turn up.
