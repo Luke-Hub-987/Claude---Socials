@@ -1,6 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: top (4 Dec, the comment fix, P266)
+title: NO LONDON PLACE? / YOUR 16 WEEKS / START 11 JANUARY
+red: NO
+frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: Ballot FOMO
@@ -21,11 +24,11 @@ fixed_after_review: G21/G22 (1.8% dropped, 'about a million from the UK'; captio
 
 **[1 TERM]**
 
-"2027 is going to be the year of ballot FOMO, because getting into a big marathon is now the hard part."
+"If the London ballot said no, you're one of about 1.3 million people who applied, and 2027 is the year of ballot FOMO."
 
 **[2 EXAMPLES]**
 
-"A record 1.34 million people applied for London 2027, and about a million of them were from the UK. Manchester filled all 40,000 of its places in about 10 days."
+"That's a record for London, and about a million of them were from the UK. Manchester filled all 40,000 of its places in about 10 days."
 
 **[3 MISUNDERSTANDING]**
 

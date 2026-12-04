@@ -6926,3 +6926,9 @@ Luke on my Gemini prompts: "all bland, generic... nobody's office looks like tha
 - Stacked search results go on their own blank cream page, with Luke off screen, never on top of him.
 - The title and other headline text use our white band: black bold capitals with the keyword in red (`make_title.js`), not Miranda's serif.
 - `base.py` drops every kept stretch with no words in it (reaching for the phone, a breath between takes).
+
+## P270 — No new format gets a lighter gate (Luke, 4 Dec)
+Luke: "you have diagnosed the problem quickly with this reel, but didn't update for these problems before posting and wasting time?" Every cause in the protein-washing review was already a ledger row (22, 27, 30). The new term format had its own checker, which skipped our title check and the first-3-seconds rules.
+- Any new format, borrowed look or new checker still runs the full title gate (`ost_check.py`, and the scorecard through the ost-reviewer) and the first-3-seconds gate (P189: Luke alone with the white band, the viewer in line one).
+- `check_term.py` now does both: T9 runs `ost_check.py` on the white-band title, T10 checks for you or your in line one's first 12 words, T11 checks the `frame_one:` field.
+- Before Luke films or posts anything in a new format, run a pre-mortem against the failure ledger: read each row and ask "would this post repeat it?". The answer goes in the file.

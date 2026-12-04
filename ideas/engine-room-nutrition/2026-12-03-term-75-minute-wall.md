@@ -1,6 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: middle (4 Dec, the comment fix, P266)
+title: SUNDAY LEAGUE: YOUR / LEGS ARE EMPTY / BY 75 MINUTES
+red: EMPTY
+frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: SUNDAY LEAGUE PLAYERS HIT
 term: The 75-minute wall
@@ -21,11 +24,11 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[1 TERM]**
 
-"Sunday league players hit the 75-minute wall every week, the point where your legs just stop going."
+"If your legs go at 75 minutes on a Sunday, you've hit what I call the 75-minute wall, and extra laps won't fix it."
 
 **[2 EXAMPLES]**
 
-"In 28 Premier League matches, every position did about a fifth less hard running in the last 15 minutes than in the first 15. After matches in the Danish fourth division, about half the muscle fibres in players' legs had almost no stored carbs left."
+"In 28 Premier League matches, every position did a fifth less hard running in the last 15 minutes than the first 15. After matches in the Danish fourth division, about half the muscle fibres in players' legs had almost no stored carbs."
 
 **[3 MISUNDERSTANDING]**
 
@@ -41,7 +44,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[6 WHY]**
 
-"In one small study, players who ate high-carb for 2 days did about a third more hard running than when they ate low-carb."
+"In one small study, players who ate high-carb for 2 days did about a third more hard running than on low-carb."
 
 **[7 FORWARD]**
 

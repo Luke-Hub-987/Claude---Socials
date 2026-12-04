@@ -1,6 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: middle (4 Dec, the comment fix, P266)
+title: CUTTING CARBS COSTS / YOUR LAST 20 MINS / OF THE MATCH
+red: COSTS
+frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WENGER'S ARSENAL HAD
 term: The Mars bar mutiny
@@ -21,7 +24,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[1 TERM]**
 
-"Players cutting carbs to look lean are repeating the Mars bar mutiny at Wenger's Arsenal."
+"If you skip the pasta to look lean before a match, you're repeating the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
@@ -33,7 +36,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[4 OLD WAY]**
 
-"So you skip the pasta on Saturday to stay lean, but you've nothing left for the last 20 minutes on Sunday."
+"So you have a salad on Saturday to stay lean, but you've nothing left for the last 20 minutes on Sunday."
 
 **[5 REVERSAL]**
 

@@ -1,6 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: middle (4 Dec, the comment fix, P266)
+title: YOUR HYROX DIES IF / YOU FUEL IT LIKE / LEG DAY (75G AT 75KG)
+red: DIES
+frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: The hybrid runner
@@ -21,7 +24,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[1 TERM]**
 
-"2027 is the year of the hybrid runner, who runs half the week but lifts the other half."
+"If you've signed up for a HYROX, you're 2027's biggest trend, the hybrid runner, who runs half the week but lifts the other half."
 
 **[2 EXAMPLES]**
 
@@ -45,7 +48,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[7 FORWARD]**
 
-"I think hybrid becomes how everyone trains. Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
+"Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a road race beside a gym floor

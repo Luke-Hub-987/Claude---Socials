@@ -1,6 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: top (4 Dec, the comment fix, P266)
+title: HALF-TIME ORANGES / LEAVE YOUR LEGS / 26G SHORT
+red: SHORT
+frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: HALF-TIME ORANGES ARE
 term: Fuel theatre
@@ -21,11 +24,11 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[1 TERM]**
 
-"Half-time oranges are fuel theatre, because they look like fuel but there's barely anything in them."
+"If your team hands round orange slices at half-time on a Sunday, your legs are getting about 4 grams of carbs, when they need 30."
 
 **[2 EXAMPLES]**
 
-"A slice of orange has about 2 grams of carbs, so the 2 slices you'd grab at half-time come to about 4. In one study, players who took 30 grams of carbs after the warm-up and again at half-time were quicker on the ball from the hour mark."
+"I call that fuel theatre, because it looks like fuel but 2 slices come to about 4 grams. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 
@@ -45,7 +48,7 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[7 FORWARD]**
 
-"I'd bet the orange bag is gone in a few years. What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
+"What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
 
 ## On screen
 1. Kicker HALF-TIME ORANGES ARE over the serif term Fuel theatre; a cut-out of an orange bag on the bench
