@@ -1,0 +1,74 @@
+---
+type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
+kicker: 2027 RUNNING PREDICTION
+term: The hybrid runner
+examples: HYROX says its 2026/27 season is planned for about 2 million athletes over 107 races; Strava 2026, strength training the third most common activity, up about 50%
+want: #6 winning, #8 approval
+tension: everyone at work is doing HYROX and you're still only running
+facts: in hand (FACTS 2027 trends; Snacks)
+funnel: top
+format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+generated_at: 2026-12-04
+---
+
+# 2027 RUNNING PREDICTION / The hybrid runner
+
+## Script
+
+**[1 TERM]**
+
+"2027 is the year of the hybrid runner, who spends half the week running but the other half lifting."
+
+**[2 EXAMPLES]**
+
+"HYROX says its 2026 to 2027 season is planned for about 2 million athletes over 107 races. On Strava, strength training is now the third most common activity, up about 50 percent in a year."
+
+**[3 MISUNDERSTANDING]**
+
+"The misunderstanding is that a gym race is a strength test, not an endurance one."
+
+**[4 OLD WAY]**
+
+"So you eat like it's leg day, a protein shake at the gym, but you go light on the carbs before you race."
+
+**[5 REVERSAL]**
+
+"Fuel it like an endurance effort, with about 1 to 4 grams of carbs per kilo, 1 to 4 hours before."
+
+**[6 WHY]**
+
+"It works because an hour or more of hard work runs on stored carbs, whatever the venue."
+
+**[7 FORWARD]**
+
+"My bet is the hybrid runner is normal by the end of 2027. Comment HYBRID and we'll email a race-day fuel plan for your weight."
+
+## On screen
+1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a split image, a road race and a gym floor
+2. News headline screenshots: HYROX 2 MILLION ATHLETES, 107 RACES; Strava's report cover
+3. Full-screen: a barbell, caption 'a strength test'
+4. Full-screen: a plate of chicken and rice, caption 'light on carbs'
+5. The card: 1 TO 4G PER KG, 1 TO 4 HOURS BEFORE
+6. Luke
+7. The comment word
+
+## Caption
+Our 2027 prediction: the hybrid runner. HYROX says its 2026/27 season is planned for about 2 million athletes over 107 races, and in Strava's 2026 Year in Sport, strength training is now the third most common activity, up about 50% on 2025.
+
+For an hour or more of hard work, the sports nutrition guidelines give about 1 to 4 grams of carbs per kilo, 1 to 4 hours before. At 75 kg, the short end is about 75 grams a couple of hours out.
+
+Comment HYBRID and we'll email a race-day fuel plan for your weight.
+
+## Pinned comment
+Running, lifting or both in 2027? Comment HYBRID for a fuel plan for your weight.
+
+## Facts check
+| Claim | Source | Status |
+|---|---|---|
+| HYROX about 2 million athletes, 107 races planned 2026/27 | FACTS 2027 trends (HYROX via BoxRox; not audited, said as 'HYROX says') | Pass |
+| Strava 2026: strength third most common, up about 50% | FACTS 2027 trends (secondary write-up) | Pass |
+| 1 to 4 g/kg, 1 to 4 h before, sessions over an hour | FACTS Snacks (2016 position) | Pass |
+
+## Known risks
+- Soccer only: FACTS has nothing on GAA or rugby yet, so no claims about them.

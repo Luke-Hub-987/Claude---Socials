@@ -16,6 +16,8 @@ Read this first, every reel. `principles.md` (P1 to P251) and `GATE.md` stay as 
 
 - **Miranda Shanahan's shape (Luke, 3 Dec, P263):** the script runs coined term as a fact about now → two famous examples on screen → the misunderstanding → the old way as a picture → the reversal → why it works → the forward call (about 110 words). The OST is a small capitals kicker over a big serif coined term ("INFLUENCERS ARE / Effort Signalling"); the examples float around her as cut-outs. Trends, not events, so it's evergreen. Her format beats our recent titles; use it for the top-of-funnel pillar.
 
+- **Her edit (Luke, 4 Dec, P264):** frame one is you cut out, sharp, in front of 2 or 3 borrowed images, the kicker and serif term above; full-screen real photos for the old way, with 1 to 3 spoken words in white at the centre; proof as stacked headline or label screenshots; cut-out examples beside you. Film against a plain wall so you can be cut out. Guide: `ideas/engine-room-nutrition/2026-12-04-production-guide-miranda.md`.
+
 ## The niche and the counter-position (Luke, 2 Dec; council `ideas/2026-12-02-council-niche.md`)
 **Niche:** pro methods, shrunk to fit a working day: exactly what to eat and how to train, for runners and players with a full-time job.
 **Counter-position:** the others show you a life (lifestyle and epic-event runners), a plan built for 10 free hours (coaches and apps, in jargon), a body (macros, protein and low-carb fitness) or a product (gel and supplement brands). We take what the pros and the research actually do and shrink it to your goal, your weight and your clock: one number you use on your next session, around a 9-to-5. Carbs for training, not fear of them; precise, not motivational; relatable, not elite.

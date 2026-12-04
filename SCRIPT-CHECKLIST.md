@@ -596,3 +596,4 @@ twice without being checked against the winners (P99).
 - [ ] **P261:** the title borrows interest (a person, brand or product they already care about), shows a known idea through a new lens, and compresses it into a 2-to-4-word name.
 - [ ] **P262:** a repeated payoff is fine with new packaging (title, line one, frame one); never cut an idea for repeating, only for copying a past title's wording.
 - [ ] **P263:** top-of-funnel posts use Miranda's 7 beats and a kicker + coined-term OST with the named examples shown on screen; team sport first off season.
+- [ ] **P264:** every term script lists its images (frame one backdrop, cutaways, proof screenshots, cut-outs); filmed on a plain wall; press photos licensed or Commons only.

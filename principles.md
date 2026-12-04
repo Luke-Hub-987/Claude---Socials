@@ -6879,3 +6879,9 @@ Luke: "watch an entire video of hers... her OSTs have phrases you may not have h
 - Off season, the priority audience is team-sport players and coaches; marathon content waits for its dates.
 - Pillars by funnel (4:2:1): top = fuel trends (coined terms) and the pro's plate; middle = the match clock and the carb check; bottom = their kick-off or team sheet by email.
 - ost_check and the ost-reviewer score the 3-line capitals title; a kicker + coined-term mode is needed before they can judge this format.
+
+## P264 — Edit in Miranda's style (Luke, 4 Dec)
+Luke sent her frames (`research/title-examples/2026-12-04-miranda-edit-*.png`): "she looks really well, images behind her but she's in front of them, on-screen text above, very clear, very visual, then an overlay of the image of what she's talking about... we should be gathering the same kind of images."
+- Frame one: Luke cut out in front of borrowed images, kicker + serif term above. Cutaways: full-screen real photos with 1 to 3 words in white. Proof: stacked headline or label screenshots. Examples as cut-outs beside him.
+- Recording: plain wall, upright 4K, eye level, top third empty, soft front light, lav mic, a beat after line one.
+- Every script file lists its images; press photos only licensed, Commons with credit, or headline screenshots.
