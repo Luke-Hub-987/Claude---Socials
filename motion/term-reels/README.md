@@ -34,4 +34,4 @@ For the next 8 takes: film against a plain wall if possible (the car worked, but
   - the moss bar (greenwashing)
 - On Luke: THE SWAP / *Carbs before, protein after*; Sonia O'Sullivan and an Ireland footballer as photo panels at "the best athletes"; 3 real search results stacking in at "people will start checking"; then the comment box with the machine.
 - Images: Luke's Gemini set and screenshots (Drive folder, IMG_0722 to 0735), kept outside the repo.
-- Rights: the athlete photos are press photos, so they need a licence or a swap before posting.
+- Athlete panels (final): Sonia O'Sullivan with the tricolour and Johnny Sexton, from Luke (IMG_0736, 0737).
