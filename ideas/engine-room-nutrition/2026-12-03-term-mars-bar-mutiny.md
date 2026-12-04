@@ -1,7 +1,7 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: middle (4 Dec, the comment fix, P266)
-title: CUTTING CARBS COSTS / YOUR LAST 20 MINS / OF THE MATCH
+title: CUTTING CARBS COSTS / YOUR HARD RUNNING / A QUARTER (FOOTBALL)
 red: COSTS
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
@@ -24,7 +24,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[1 TERM]**
 
-"If you skip the pasta to look lean before a match, you're repeating the Mars bar mutiny at Wenger's Arsenal."
+"If you cut carbs to look lean before a match, you're repeating the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
@@ -44,7 +44,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[6 WHY]**
 
-"In one small study, players who ate high-carb for 2 days did about a third more hard running in a match than when they ate low-carb."
+"In one small study, players on low-carb did about a quarter less hard running in a match than after 2 days of high-carb."
 
 **[7 FORWARD]**
 

@@ -1,8 +1,8 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: bottom (4 Dec, the comment fix, P266)
-title: 3PM KICK-OFF? YOUR / MAIN MEAL IS AT NOON / (NOT A 2PM ROLL)
-red: NOON
+title: YOUR 3PM KICK-OFF IS / LOST AT NOON / (NOT AT 2PM)
+red: LOST
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WHAT TO EAT FOR A 3PM KICK-OFF
@@ -36,7 +36,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[4 OLD WAY]**
 
-"So you have a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
+"So your main meal is a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
 
 **[5 REVERSAL]**
 

@@ -1,8 +1,8 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: middle (4 Dec, the comment fix, P266)
-title: YOUR HYROX DIES IF / YOU FUEL IT LIKE / LEG DAY (75G AT 75KG)
-red: DIES
+title: HYROX ISN'T LEG DAY. / FUEL IT LIKE YOUR / LONG RUN (2 HRS OUT)
+red: ISN'T
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION

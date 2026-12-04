@@ -1,9 +1,9 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: top (4 Dec, the comment fix, P266)
-title: NO LONDON PLACE? / YOUR 16 WEEKS / START 11 JANUARY
-red: NO
-frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+title: none
+red: none
+frame_one: HELD 4 Dec (best title 6/9 in the cold review; the rejection is months old)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: Ballot FOMO

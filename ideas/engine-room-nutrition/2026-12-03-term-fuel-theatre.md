@@ -1,8 +1,8 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: top (4 Dec, the comment fix, P266)
-title: HALF-TIME ORANGES / LEAVE YOUR LEGS / 26G SHORT
-red: SHORT
+title: YOUR LEGS NEED TWO / WHOLE ORANGES AT / HALF-TIME, NOT A SLICE
+red: WHOLE
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: HALF-TIME ORANGES ARE
@@ -40,7 +40,7 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[5 REVERSAL]**
 
-"Swap the oranges for 6 jelly babies each, after the warm-up and again at half-time. That's about 30 grams a player, so a squad of 15 needs 90 jelly babies each time."
+"Get 30 grams into each player, after the warm-up and again at half-time. That's 2 whole oranges or 6 jelly babies, so a squad of 15 needs 90 jelly babies each time."
 
 **[6 WHY]**
 

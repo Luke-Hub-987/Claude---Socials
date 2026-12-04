@@ -1,8 +1,8 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 funnel: top (4 Dec, the comment fix, P266)
-title: YOUR PROTEIN BAR HAS / 10.5G CARBS. TEAM / TRAINING NEEDS 75G
-red: 10.5G
+title: PROTEIN BARS STARVE / YOUR LEGS BEFORE / A MATCH (10.5G CARBS)
+red: STARVE
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: PROTEIN BAR BEFORE TRAINING?
