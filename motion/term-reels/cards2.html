@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Term reel overlays v2</title>
+<!-- v2 (Luke 4 Dec, P267, P268): Luke's real background stays. Miranda's frame: a thin sans capitals kicker over a bold serif
+     term at the top, 2 cut-outs floating either side of the head, white headline boxes, stacked search-result cards,
+     square-edged photo panels. ?c=<layer>&b=<dir of cut-outs> renders one transparent 1080x1920 layer. -->
+<style>
+@font-face{font-family:DMSerif;src:url(../fonts/DMSerifDisplay-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;src:url(../fonts/Inter-400-normal.woff2) format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;font-family:Inter,sans-serif;overflow:hidden}
+.kick{position:absolute;left:40px;right:40px;text-align:center;color:#fff;font-weight:500;font-size:58px;letter-spacing:.5px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.term{position:absolute;left:10px;right:10px;text-align:center;color:#fff;font-family:DMSerif;line-height:1.02;text-shadow:0 3px 24px rgba(0,0,0,.35)}
+.img{position:absolute;filter:drop-shadow(0 18px 30px rgba(0,0,0,.28))}
+.box{position:absolute;background:#fff;color:#0b0b0b;font-weight:700;border-radius:26px;padding:20px 30px;text-align:center;line-height:1.2;font-size:46px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.box b{color:#d9473f;font-weight:900}
+.panel{position:absolute;object-fit:cover;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.card{position:absolute;width:1000px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+</style></head><body><script>
+const Q=new URLSearchParams(location.search), c=Q.get('c'), B='file://'+Q.get('b')+'/';
+const add=h=>document.body.insertAdjacentHTML('beforeend',h);
+const img=(f,x,y,w,cls='img')=>add(`<img class="${cls}" src="${B}${f}" style="left:${x}px;top:${y}px;width:${w}px">`);
+const box=(t,x,y,w,fs=46)=>add(`<div class="box" style="left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px">${t}</div>`);
+const L={
+ title:()=>{add(`<div class="kick" style="top:250px">PROTEIN BAR BEFORE TRAINING?</div><div class="term" style="top:325px;font-size:128px">Protein-washing</div>`);},
+ fo:()=>{img('trophy.png',-40,470,370);img('machine.png',715,540,390);},
+ nv1:()=>{box('Nature Valley Protein bar: <b>10.5g</b> of carbs',90,300,900);img('nvp.png',20,480,330);},
+ nv2:()=>{box('Nature Valley Protein bar: <b>10.5g</b> of carbs',90,300,900);img('nvp.png',20,480,330);
+   box('2 Oats &amp; Honey bars: <b>27g</b>',700,840,370,38);img('nv.png',730,480,330);},
+ ful1:()=>{box('Fulfil bar: <b>15.9g</b> of carbs',190,290,700);img('fulfil.png',150,450,780);},
+ ful2:()=>{box('Fulfil bar: <b>15.9g</b> of carbs<br><b>13.1g</b> of it is sweeteners',140,270,800,44);img('fulfil.png',150,470,780);},
+ swap:()=>{add(`<div class="kick" style="top:250px">THE SWAP</div><div class="term" style="top:320px;font-size:118px">Carbs before,<br>protein after</div>`);},
+ ath:()=>{img('0733.jpg',-20,380,420,'panel');img('0735.jpg',690,400,410,'panel');},
+ h1:()=>{img('h1.png',20,110,1000,'card');}, h2:()=>{img('h4.png',70,560,960,'card');},
+ h3:()=>{img('h2.png',0,1400,1000,'card');}, h4:()=>{},
+ ask:()=>{box('Comment your snack.<br>I\'ll reply with its carbs.',190,320,700,50);img('machine.png',780,560,260);},
+};
+L[c]();
+</script></body></html>

@@ -19,3 +19,19 @@ Photo credits (Wikimedia Commons; put in the post caption):
 - Product photos: SuperValu Ireland (Luke OK'd, 3 Dec).
 
 For the next 8 takes: film against a plain wall if possible (the car worked, but the cut-out is cleaner on a plain wall), top third empty, and a card set per reel in `cards.html`.
+
+## v2 (4 Dec, Luke: "dark, dreary... not a full green screen"; P267, P268): `cards2.html` + `cards2.js` + `build2.py`
+- Luke's car footage kept and graded brighter and warmer. No background swap.
+- Frame one: PROTEIN BAR BEFORE TRAINING? over *Protein-washing*, the trophy arm (left) and the washing machine (right) either side of his head.
+- Examples: Nature Valley and Fulfil cut-outs beside his head, with white headline boxes.
+- Full-screen moments, hard cuts with a slow push-in:
+  - petrol station (the mistake)
+  - Dublin desk at 5pm
+  - concrete legs at 7pm
+  - Tesco aisle (turn it over)
+  - the gallery (the big P word)
+  - sparks (what your legs burn)
+  - the moss bar (greenwashing)
+- On Luke: THE SWAP / *Carbs before, protein after*; Sonia O'Sullivan and an Ireland footballer as photo panels at "the best athletes"; 3 real search results stacking in at "people will start checking"; then the comment box with the machine.
+- Images: Luke's Gemini set and screenshots (Drive folder, IMG_0722 to 0735), kept outside the repo.
+- Rights: the athlete photos are press photos, so they need a licence or a swap before posting.
