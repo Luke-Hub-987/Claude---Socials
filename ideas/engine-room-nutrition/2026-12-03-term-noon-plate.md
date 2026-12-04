@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: bottom (4 Dec, the comment fix, P266)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WHAT TO EAT FOR A 3PM KICK-OFF
 term: The noon plate
@@ -24,7 +25,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[2 EXAMPLES]**
 
-"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. On top of that, they add about 30 grams of carbs after the warm-up and another 30 at half-time."
+"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. They add about 30 grams of carbs after the warm-up and another 30 at half-time."
 
 **[3 MISUNDERSTANDING]**
 
@@ -44,7 +45,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes the normal habit for a 3pm kick-off. Comment KICK-OFF with your time and we'll email you your own match-day clock."
+"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
 
 ## On screen
 1. Kicker WHAT TO EAT FOR A 3PM KICK-OFF over the serif term The noon plate; a clock at 12

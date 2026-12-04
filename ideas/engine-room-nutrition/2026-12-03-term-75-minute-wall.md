@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: middle (4 Dec, the comment fix, P266)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: SUNDAY LEAGUE PLAYERS HIT
 term: The 75-minute wall
@@ -44,7 +45,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[7 FORWARD]**
 
-"I think the next big edge in Sunday league is food, not fitness. Comment WALL and we'll email you a match-day plan for your weight."
+"I think Sunday league's next edge is food, not fitness. Comment what you ate before your last match, and I'll reply with whether it was enough."
 
 ## On screen
 1. Kicker SUNDAY LEAGUE PLAYERS HIT over the serif term The 75-minute wall; a cut-out of a player bent double

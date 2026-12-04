@@ -1,12 +1,13 @@
 # Teleprompter: the final 9 (4 Dec), Miranda Shanahan's shape
 v2, 4 Dec: rewritten in Luke's own spoken words after 'what fuel? what is small?' (P265). Every line makes sense heard once, with no pictures.
+v3, 4 Dec: every ask now gets them something back, a reply in the comments with their own answer (P266). Reply to every comment within the first hour with the real number.
 Plain wall behind you, phone upright at eye level, top third of the frame empty, mic in hand. A beat after line one. One reel per take; pause and restart a fluffed line. Upload to Drive as 01 to 09. Full guide: `ideas/engine-room-nutrition/2026-12-04-production-guide-miranda.md`.
 
 ---
 
 ## 01. PROTEIN BAR BEFORE TRAINING? / Protein-washing
 
-On screen: **PROTEIN BAR BEFORE TRAINING?** over ***Protein-washing***. 167 words.
+On screen: **PROTEIN BAR BEFORE TRAINING?** over ***Protein-washing***. 171 words. Funnel: top.
 
 **[1 TERM]**
 
@@ -34,13 +35,13 @@ On screen: **PROTEIN BAR BEFORE TRAINING?** over ***Protein-washing***. 167 word
 
 **[7 FORWARD]**
 
-"I think protein-washing is the next greenwashing, so people will start checking. Comment SNACK and we'll email you the carbs in your snack against your weight."
+"I think protein-washing is the next greenwashing, so people will start checking. Comment the snack you grab before training, and I'll reply with how many carbs are actually in it."
 
 ---
 
 ## 02. HALF-TIME ORANGES ARE / Fuel theatre
 
-On screen: **HALF-TIME ORANGES ARE** over ***Fuel theatre***. 172 words.
+On screen: **HALF-TIME ORANGES ARE** over ***Fuel theatre***. 175 words. Funnel: top.
 
 **[1 TERM]**
 
@@ -68,13 +69,13 @@ On screen: **HALF-TIME ORANGES ARE** over ***Fuel theatre***. 172 words.
 
 **[7 FORWARD]**
 
-"I'd bet the orange bag is gone from most dressing rooms in a few years. Comment BAG and we'll email the half-time list for your squad."
+"I'd bet the orange bag is gone in a few years. What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
 
 ---
 
 ## 03. SUNDAY LEAGUE PLAYERS HIT / The 75-minute wall
 
-On screen: **SUNDAY LEAGUE PLAYERS HIT** over ***The 75-minute wall***. 172 words.
+On screen: **SUNDAY LEAGUE PLAYERS HIT** over ***The 75-minute wall***. 173 words. Funnel: middle.
 
 **[1 TERM]**
 
@@ -102,13 +103,13 @@ On screen: **SUNDAY LEAGUE PLAYERS HIT** over ***The 75-minute wall***. 172 word
 
 **[7 FORWARD]**
 
-"I think the next big edge in Sunday league is food, not fitness. Comment WALL and we'll email you a match-day plan for your weight."
+"I think Sunday league's next edge is food, not fitness. Comment what you ate before your last match, and I'll reply with whether it was enough."
 
 ---
 
 ## 04. WENGER'S ARSENAL HAD / The Mars bar mutiny
 
-On screen: **WENGER'S ARSENAL HAD** over ***The Mars bar mutiny***. 158 words.
+On screen: **WENGER'S ARSENAL HAD** over ***The Mars bar mutiny***. 163 words. Funnel: middle.
 
 **[1 TERM]**
 
@@ -136,13 +137,13 @@ On screen: **WENGER'S ARSENAL HAD** over ***The Mars bar mutiny***. 158 words.
 
 **[7 FORWARD]**
 
-"I think the smart teams will cut the sweets, not the pasta. Comment PLATE and we'll email you a match-day plate for your weight."
+"I think the smart teams will cut the sweets, not the pasta, so what's banned in your dressing room? Comment it, and I'll tell you if it should be."
 
 ---
 
 ## 05. WHAT TO EAT FOR A 3PM KICK-OFF / The noon plate
 
-On screen: **WHAT TO EAT FOR A 3PM KICK-OFF** over ***The noon plate***. 171 words.
+On screen: **WHAT TO EAT FOR A 3PM KICK-OFF** over ***The noon plate***. 172 words. Funnel: bottom.
 
 **[1 TERM]**
 
@@ -150,7 +151,7 @@ On screen: **WHAT TO EAT FOR A 3PM KICK-OFF** over ***The noon plate***. 171 wor
 
 **[2 EXAMPLES]**
 
-"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. On top of that, they add about 30 grams of carbs after the warm-up and another 30 at half-time."
+"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. They add about 30 grams of carbs after the warm-up and another 30 at half-time."
 
 **[3 MISUNDERSTANDING]**
 
@@ -170,13 +171,13 @@ On screen: **WHAT TO EAT FOR A 3PM KICK-OFF** over ***The noon plate***. 171 wor
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes the normal habit for a 3pm kick-off. Comment KICK-OFF with your time and we'll email you your own match-day clock."
+"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
 
 ---
 
 ## 06. 2027 RUNNING PREDICTION / Protein fatigue
 
-On screen: **2027 RUNNING PREDICTION** over ***Protein fatigue***. 174 words.
+On screen: **2027 RUNNING PREDICTION** over ***Protein fatigue***. 174 words. Funnel: top.
 
 **[1 TERM]**
 
@@ -204,13 +205,13 @@ On screen: **2027 RUNNING PREDICTION** over ***Protein fatigue***. 174 words.
 
 **[7 FORWARD]**
 
-"So in 2027, I think people turn the bar over and read the carbs. Comment CARBS and we'll email you the carbs in your go-to snack against your weight."
+"So in 2027, I think people turn the bar over and read the carbs. Which protein product has gone too far? Comment it, and I'll reply with its carbs."
 
 ---
 
 ## 07. 2027 RUNNING PREDICTION / Ballot FOMO
 
-On screen: **2027 RUNNING PREDICTION** over ***Ballot FOMO***. 159 words.
+On screen: **2027 RUNNING PREDICTION** over ***Ballot FOMO***. 166 words. Funnel: top.
 
 **[1 TERM]**
 
@@ -238,13 +239,13 @@ On screen: **2027 RUNNING PREDICTION** over ***Ballot FOMO***. 159 words.
 
 **[7 FORWARD]**
 
-"I think more runners skip the lottery altogether next year. Comment SPRING and we'll email you the races still open, with your start dates."
+"I think more runners skip the lottery altogether next year. Did you get into London? Comment yes or no, and if it's no, I'll reply with a race that's still open."
 
 ---
 
 ## 08. 2027 RUNNING PREDICTION / The hybrid runner
 
-On screen: **2027 RUNNING PREDICTION** over ***The hybrid runner***. 174 words.
+On screen: **2027 RUNNING PREDICTION** over ***The hybrid runner***. 173 words. Funnel: middle.
 
 **[1 TERM]**
 
@@ -272,13 +273,13 @@ On screen: **2027 RUNNING PREDICTION** over ***The hybrid runner***. 174 words.
 
 **[7 FORWARD]**
 
-"By the end of 2027, I think hybrid is just how people train. Comment HYBRID and we'll email you a fuel plan for your race and your weight."
+"I think hybrid becomes how everyone trains. Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
 
 ---
 
 ## 09. 2027 RUNNING PREDICTION / The last stretch
 
-On screen: **2027 RUNNING PREDICTION** over ***The last stretch***. 165 words.
+On screen: **2027 RUNNING PREDICTION** over ***The last stretch***. 173 words. Funnel: top.
 
 **[1 TERM]**
 
@@ -306,5 +307,5 @@ On screen: **2027 RUNNING PREDICTION** over ***The last stretch***. 165 words.
 
 **[7 FORWARD]**
 
-"Next year, I think the post-run stretch turns into 10 minutes of squats. Comment STRONG and we'll email you the 6-week routine."
+"I think the post-run stretch turns into squats. Stretch or strength after a run, which one are you? Comment it, and I'll reply with the first week of our routine."
 

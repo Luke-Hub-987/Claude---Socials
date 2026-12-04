@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: top (4 Dec, the comment fix, P266)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: Ballot FOMO
@@ -44,7 +45,7 @@ fixed_after_review: G21/G22 (1.8% dropped, 'about a million from the UK'; captio
 
 **[7 FORWARD]**
 
-"I think more runners skip the lottery altogether next year. Comment SPRING and we'll email you the races still open, with your start dates."
+"I think more runners skip the lottery altogether next year. Did you get into London? Comment yes or no, and if it's no, I'll reply with a race that's still open."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term Ballot FOMO; Luke cut out in front of a marathon start crowd

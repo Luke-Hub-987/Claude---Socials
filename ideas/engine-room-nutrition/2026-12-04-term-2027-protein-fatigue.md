@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: top (4 Dec, the comment fix, P266)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: Protein fatigue
@@ -44,7 +45,7 @@ fixed_after_review: G29 (rebuilt with its own examples: KP peanuts, Coke, Tayto;
 
 **[7 FORWARD]**
 
-"So in 2027, I think people turn the bar over and read the carbs. Comment CARBS and we'll email you the carbs in your go-to snack against your weight."
+"So in 2027, I think people turn the bar over and read the carbs. Which protein product has gone too far? Comment it, and I'll reply with its carbs."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term Protein fatigue; Luke cut out in front of a wall of protein packs

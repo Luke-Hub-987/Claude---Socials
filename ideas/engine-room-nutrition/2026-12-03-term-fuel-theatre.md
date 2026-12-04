@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: top (4 Dec, the comment fix, P266)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: HALF-TIME ORANGES ARE
 term: Fuel theatre
@@ -44,7 +45,7 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[7 FORWARD]**
 
-"I'd bet the orange bag is gone from most dressing rooms in a few years. Comment BAG and we'll email the half-time list for your squad."
+"I'd bet the orange bag is gone in a few years. What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
 
 ## On screen
 1. Kicker HALF-TIME ORANGES ARE over the serif term Fuel theatre; a cut-out of an orange bag on the bench

@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: top (4 Dec, the comment fix, P266)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: The last stretch
@@ -44,7 +45,7 @@ fixed_after_review: G21/G22 (routine named as ours, built on the trials, not tes
 
 **[7 FORWARD]**
 
-"Next year, I think the post-run stretch turns into 10 minutes of squats. Comment STRONG and we'll email you the 6-week routine."
+"I think the post-run stretch turns into squats. Stretch or strength after a run, which one are you? Comment it, and I'll reply with the first week of our routine."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term The last stretch; Luke cut out in front of a runner stretching against a wall

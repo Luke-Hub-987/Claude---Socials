@@ -6893,3 +6893,10 @@ Luke on the final 9: "it still feels heavily AI written with no humanizer behind
 - **Miranda's beats in plain speech:** say "Most people think..." aloud, never "The misunderstanding is...". Never read a beat's label out as if it were a line.
 - **Cashvertising copy:** short, specific and concrete. Use the number, the product, the time and the place. Every metaphor has to be something you can picture, never a clever turn of phrase.
 - Before Luke sees a script, read it aloud once. Any line where a stranger would ask "what's that?" gets rewritten.
+
+## P266 — A comment ask has to give them something back (Luke, 4 Dec)
+Luke: "the carousel we posted... got no replies nor comments... it's clear that just asking to comment without nothing really valuable or differentiated doesn't get comments." On Windsor, the carb-check carousel got 375 reach and 0 comments. The 4pm reel got 4 comments from 826 reach: it asked about their own 6pm run, and the answer was personal to them.
+- Every ask names what they get back, personal to them and answered in public: "comment your snack and I'll reply with its carbs." Never "comment X and we'll email you" on its own.
+- Make the ask something they can answer without thinking: their snack, their kick-off time, their team's half-time food, a yes or no, or stretch versus strength.
+- Match the ask to the funnel. Top of funnel asks for an identity or opinion (what does your team eat at half-time?). The middle asks for their situation, and we reply with their answer. Only the bottom asks for an email, and it names the thing we send (a match-day clock with every meal on it).
+- Someone answers every comment within the first hour with the real number, so the replies prove the value to the next person who reads them.

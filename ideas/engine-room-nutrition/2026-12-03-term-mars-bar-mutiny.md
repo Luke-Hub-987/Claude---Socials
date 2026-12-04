@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: middle (4 Dec, the comment fix, P266)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WENGER'S ARSENAL HAD
 term: The Mars bar mutiny
@@ -44,7 +45,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[7 FORWARD]**
 
-"I think the smart teams will cut the sweets, not the pasta. Comment PLATE and we'll email you a match-day plate for your weight."
+"I think the smart teams will cut the sweets, not the pasta, so what's banned in your dressing room? Comment it, and I'll tell you if it should be."
 
 ## On screen
 1. Kicker WENGER'S ARSENAL HAD over the serif term The Mars bar mutiny; a 1996 team bus cut-out and a Mars bar

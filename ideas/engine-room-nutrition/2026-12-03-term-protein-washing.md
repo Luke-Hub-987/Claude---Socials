@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: top (4 Dec, the comment fix, P266)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: PROTEIN BAR BEFORE TRAINING?
 term: Protein-washing
@@ -44,7 +45,7 @@ fixed_after_review: G22 ('with no protein on the box' and 'hides' cut), G29 (kic
 
 **[7 FORWARD]**
 
-"I think protein-washing is the next greenwashing, so people will start checking. Comment SNACK and we'll email you the carbs in your snack against your weight."
+"I think protein-washing is the next greenwashing, so people will start checking. Comment the snack you grab before training, and I'll reply with how many carbs are actually in it."
 
 ## On screen
 1. Kicker DEAD LEGS AT 7PM TRAINING? over the serif term Protein-washing; the Nature Valley Protein bar cut out

@@ -1,5 +1,6 @@
 ---
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
+funnel: middle (4 Dec, the comment fix, P266)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: The hybrid runner
@@ -44,7 +45,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[7 FORWARD]**
 
-"By the end of 2027, I think hybrid is just how people train. Comment HYBRID and we'll email you a fuel plan for your race and your weight."
+"I think hybrid becomes how everyone trains. Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a road race beside a gym floor
