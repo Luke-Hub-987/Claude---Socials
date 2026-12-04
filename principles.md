@@ -6907,3 +6907,15 @@ Luke on the first Miranda edit: "the photos are dreadful and it's very dark... n
 - Some lines are just Luke on camera with captions and nothing else, the way she does it in her sitting room.
 - Full-screen cutaways are bright, editorial photos you'd want to look at (daylight, cream, warm, clean). Nothing dark or dreary, and no low-quality Commons snapshots. Grade Luke's footage brighter, not darker.
 - Images come from Luke's picks (Unsplash, Pexels or generated), named by slot, so we never fall back on whatever a free search happens to turn up.
+
+## P268 — Images that make you feel something, with brands people know (Luke, 4 Dec)
+Luke on my Gemini prompts: "all bland, generic... nobody's office looks like that... she puts in brands that people know, use and love every day. We can put them in... no logos is dog shit, the images come up for seconds... look exactly what the artistic direction is."
+- Miranda's art direction:
+  - **A visual metaphor that makes the idea felt.** Phones held up at the Mona Lisa (attention). A mirror where a face should be (illusion). A man at a computer in a vortex of books (overload). Moss growing on a jumper (greenwashing).
+  - **Real, famous things.** Sex and the City, Kim Kardashian with a headline box, Adidas, real news results stacked.
+  - **Editorial taste.** 90s and 2000s magazine flash, black-and-white art photography, warm film colour.
+- For us:
+  - Every image is one felt metaphor for its line, or a real moment from our viewer's life drawn exactly as it is (the Dublin desk at 5pm in December, rain on the window, Teams open, a Tesco meal deal).
+  - Name real brands they buy (Nature Valley, Fulfil, Grenade, Tesco, Circle K, Costa). Logos are allowed in images that are on screen for seconds.
+  - Never generate a real, named person. Real people come from real photos or headline screenshots.
+- This replaces the "Avoid: logos, brand names" line for images inside videos. Covers stay under C12.
