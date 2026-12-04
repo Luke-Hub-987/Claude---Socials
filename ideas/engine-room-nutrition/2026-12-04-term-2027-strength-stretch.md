@@ -9,6 +9,7 @@ tension: the calf stretch after every run and the niggle anyway
 facts: in hand (FACTS 2027 trends; the never-stretch reel's sources)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-04
 fixed_after_review: G21/G22 (routine named as ours, built on the trials, not tested by them), G12 (term renamed The last stretch, line one ends on 'so what replaces it?'), P239 ('club runs' cut), G29 (openers varied); routine still needs Luke's OK; trial only, 7+ days from 02
 ---
@@ -19,15 +20,15 @@ fixed_after_review: G21/G22 (routine named as ours, built on the trials, not tes
 
 **[1 TERM]**
 
-"2027 is the last stretch for runners, so what replaces it?"
+"I think 2027 is the year runners stop stretching after a run, so I call it the last stretch."
 
 **[2 EXAMPLES]**
 
-"On Strava, strength training is now the third most common activity, and the number of Gen Z athletes logging it more than doubled. In a review of trials in sport, strength training cut injuries to about a third, but stretching made no difference."
+"On Strava, strength training is now the third most common thing people log, and the number of Gen Z athletes doing it more than doubled. In a review of trials across sport, strength training cut injuries to about a third, but stretching made no difference."
 
 **[3 MISUNDERSTANDING]**
 
-"We were all taught that the stretch after a run keeps you injury-free."
+"Most of us were taught that stretching after a run keeps you injury-free."
 
 **[4 OLD WAY]**
 
@@ -35,15 +36,15 @@ fixed_after_review: G21/G22 (routine named as ours, built on the trials, not tes
 
 **[5 REVERSAL]**
 
-"Our swap is 10 minutes of squats, lunges and calf raises, twice a week, straight after an easy run."
+"Our swap is 10 minutes of leg strength twice a week, things like squats and calf raises, straight after an easy run."
 
 **[6 WHY]**
 
-"It isn't the trials' exact programme, but it's built on what they found, that the strength groups got injured far less."
+"It's not the exact programme from the trials, but the people doing strength work in them had about a third of the injuries."
 
 **[7 FORWARD]**
 
-"Next year, the post-run stretch turns into 10 minutes of squats. Comment STRONG and we'll email the 6-week routine."
+"Next year, I think the post-run stretch turns into 10 minutes of squats. Comment STRONG and we'll email you the 6-week routine."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term The last stretch; Luke cut out in front of a runner stretching against a wall

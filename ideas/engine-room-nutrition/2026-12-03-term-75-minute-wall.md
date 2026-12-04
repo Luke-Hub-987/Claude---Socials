@@ -9,6 +9,7 @@ tension: a yard short at 80 minutes on Sunday after a sandwich at 1
 facts: in hand (FACTS Match day fuel, soccer)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-03
 fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no claim that laps are wrong), G29 (the 30/30 sentence and the CTA reworded), BEATS (beat 6 now why: Balsom's third more running; beat 5's 'so' gone)
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[1 TERM]**
 
-"Sunday league players hit the 75-minute wall, but it isn't just fitness."
+"Sunday league players hit the 75-minute wall every week, the point where your legs just stop going."
 
 **[2 EXAMPLES]**
 
-"Across 28 Premier League matches, every position did about a fifth less hard running in the last 15 minutes than in the first 15. But after matches in the Danish fourth division, about half the fibres in players' legs were nearly empty of stored carbs."
+"In 28 Premier League matches, every position did about a fifth less hard running in the last 15 minutes than in the first 15. After matches in the Danish fourth division, about half the muscle fibres in players' legs had almost no stored carbs left."
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that the fade is only a fitness problem."
+"Most people think it's only a fitness problem."
 
 **[4 OLD WAY]**
 
-"So you add extra running on Tuesday, eat a sandwich at 1 on Sunday, but you're still a yard short at 80 minutes."
+"So you do extra laps on a Tuesday, then a sandwich at 1 on Sunday, but you're still a yard off the ball at 80 minutes."
 
 **[5 REVERSAL]**
 
-"Start filling up the day before instead, with carbs at every meal, then keep 30 grams in your bag for half-time."
+"Start fuelling the day before instead, with pasta, rice or potatoes at every meal. Keep 30 grams in your bag for half-time, which is about 6 jelly babies."
 
 **[6 WHY]**
 
-"That works because in a small study, players on 2 high-carb days did about a third more hard running than on low-carb ones."
+"In one small study, players who ate high-carb for 2 days did about a third more hard running than when they ate low-carb."
 
 **[7 FORWARD]**
 
-"Watch for it, because the next edge in Sunday league is on the plate. Comment WALL for a match-day plan for your weight, sent by email."
+"I think the next big edge in Sunday league is food, not fitness. Comment WALL and we'll email you a match-day plan for your weight."
 
 ## On screen
 1. Kicker SUNDAY LEAGUE PLAYERS HIT over the serif term The 75-minute wall; a cut-out of a player bent double

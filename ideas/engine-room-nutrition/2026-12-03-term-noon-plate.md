@@ -9,6 +9,7 @@ tension: a chicken roll at 2pm and heavy legs in the warm-up
 facts: in hand (FACTS Match day fuel; Food amounts)
 funnel: middle
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-03
 fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp', no conflict with the 1 to 4 hour guideline), G12 (line one names the 80-minute payoff), G29 (30/30 sentence unique to this script), BEATS (forward call added), ASK (screenshot line cut: one ask)
 ---
@@ -19,15 +20,15 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[1 TERM]**
 
-"For a 3pm kick-off, eat the noon plate, so your legs still have fuel at 80 minutes."
+"If you're kicking off at 3, your main meal should be at noon, so I call it the noon plate."
 
 **[2 EXAMPLES]**
 
-"UEFA's expert group puts the main meal 3 to 4 hours before kick-off, about 1 to 3 grams of carbs per kilo you weigh. On top of that, you take about 30 grams after the warm-up, then 30 more at half-time."
+"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. On top of that, they add about 30 grams of carbs after the warm-up and another 30 at half-time."
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that a light lunch keeps you sharp."
+"Most players think a light lunch keeps them sharp."
 
 **[4 OLD WAY]**
 
@@ -35,15 +36,15 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[5 REVERSAL]**
 
-"Make it about 2 grams per kilo at noon. At 75 kilos that's 150 grams, about 400 grams of cooked pasta with 2 slices of toast with jam."
+"At noon, aim for about 2 grams of carbs per kilo. If you're 75 kilos, that's 150 grams, which is about 400 grams of cooked pasta with 2 slices of toast and jam."
 
 **[6 WHY]**
 
-"It works because 3 hours gives the meal time to settle, so it's fuel by the warm-up, not a weight in your stomach."
+"Eating 3 hours out gives the food time to settle, so it's digested by the warm-up and not sitting in your stomach."
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes the habit for every 3pm kick-off. Comment KICK-OFF with your time and we'll email your match-day clock."
+"I reckon the noon plate becomes the normal habit for a 3pm kick-off. Comment KICK-OFF with your time and we'll email you your own match-day clock."
 
 ## On screen
 1. Kicker WHAT TO EAT FOR A 3PM KICK-OFF over the serif term The noon plate; a clock at 12

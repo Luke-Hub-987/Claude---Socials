@@ -9,6 +9,7 @@ tension: the protein bar in your gear bag at 5pm before 7pm training
 facts: in hand (FACTS Irish labels, SuperValu Ireland)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec) + Luke personal TikTok the same day (the page test)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-03
 fixed_after_review: G22 ('with no protein on the box' and 'hides' cut), G29 (kicker DEAD LEGS... changed to PROTEIN BAR BEFORE TRAINING?; openers varied); brand names: Luke chose these products and their photos on 3 Dec, flagged again in chat
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G22 ('with no protein on the box' and 'hides' cut), G29 (kic
 
 **[1 TERM]**
 
-"A protein bar before training can be protein-washing, the word on the front doing the work while the fuel inside stays small."
+"Snack brands are protein-washing you, with protein in big letters on the front but hardly any carbs inside."
 
 **[2 EXAMPLES]**
 
-"Nature Valley's protein bar has 10.5 grams of carbs, but a pack of their Oats with Honey has 27. A Fulfil bar has 15.9, but 13.1 of those are polyols, the sweeteners."
+"Nature Valley's protein bar has 10.5 grams of carbs, but 2 bars of their normal Oats and Honey have 27. A Fulfil bar has 15.9 grams of carbs, but 13.1 of those are sweeteners called polyols."
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that protein is what fuels a session."
+"One of the biggest mistakes I see is thinking protein gives you energy for training."
 
 **[4 OLD WAY]**
 
-"So you grab the protein bar at 5 o'clock, but by the warm-up at 7 your legs already feel heavy."
+"So you grab the protein bar at 5 o'clock, but your legs are already heavy in the warm-up at 7."
 
 **[5 REVERSAL]**
 
-"Flip the order, carbs before and protein after, so you read the carbs line on the back, not the word on the front."
+"Have your carbs before training and your protein after. When you pick up a bar, turn it over and look at the carbs line, not the big word on the front."
 
 **[6 WHY]**
 
-"That works because protein helps you rebuild afterwards, but carbs are the fuel your legs burn when you're chasing the ball."
+"Protein helps you recover after the session, but carbs are what your legs actually burn while you're running."
 
 **[7 FORWARD]**
 
-"My guess is players start turning the pack over before they buy. Comment SNACK and we'll email the carbs in yours against your weight."
+"I think protein-washing is the next greenwashing, so people will start checking. Comment SNACK and we'll email you the carbs in your snack against your weight."
 
 ## On screen
 1. Kicker DEAD LEGS AT 7PM TRAINING? over the serif term Protein-washing; the Nature Valley Protein bar cut out

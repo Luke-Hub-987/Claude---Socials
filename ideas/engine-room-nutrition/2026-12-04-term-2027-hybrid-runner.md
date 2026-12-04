@@ -9,6 +9,7 @@ tension: everyone at work is doing HYROX and you're still only running
 facts: in hand (FACTS 2027 trends; Snacks)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-04
 fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours before, 75 g at 75 kg), G29 (opener and ask reworded)
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[1 TERM]**
 
-"The hybrid runner takes over in 2027, running half the week but lifting the other half."
+"2027 is the year of the hybrid runner, who runs half the week but lifts the other half."
 
 **[2 EXAMPLES]**
 
-"HYROX says its 2026 to 2027 season is planned for about 2 million athletes over 107 races. On Strava, strength training is now the third most common activity, up about 50 percent in a year."
+"HYROX says it's planning for about 2 million athletes over 107 races this season. On Strava, strength training is now the third most common thing people log, up about 50 percent in a year."
 
 **[3 MISUNDERSTANDING]**
 
-"The trap is treating a gym race as a strength test, not an endurance one."
+"The trap is treating a gym race like a strength test, but if it takes you an hour or more, it's an endurance race."
 
 **[4 OLD WAY]**
 
-"So you eat like it's leg day, a protein shake at the gym, but you go light on the carbs before you race."
+"So you eat like it's leg day, a protein shake after the gym, but hardly any carbs before you race."
 
 **[5 REVERSAL]**
 
-"Fuel it like an endurance effort, with about 1 gram of carbs per kilo a couple of hours before, so 75 grams at 75 kilos."
+"Fuel it like a long run, with about 1 gram of carbs for every kilo you weigh, a couple of hours before. If you're 75 kilos, that's 75 grams."
 
 **[6 WHY]**
 
-"An hour or more of hard work runs on stored carbs, whatever the venue."
+"If you work hard for an hour or more, you're running on stored carbs, on the road or in a gym."
 
 **[7 FORWARD]**
 
-"By the end of 2027, hybrid will just be how people train. Comment HYBRID and we'll email the plan for your race and your weight."
+"By the end of 2027, I think hybrid is just how people train. Comment HYBRID and we'll email you a fuel plan for your race and your weight."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a road race beside a gym floor

@@ -6885,3 +6885,11 @@ Luke sent her frames (`research/title-examples/2026-12-04-miranda-edit-*.png`): 
 - Frame one: Luke cut out in front of borrowed images, kicker + serif term above. Cutaways: full-screen real photos with 1 to 3 words in white. Proof: stacked headline or label screenshots. Examples as cut-outs beside him.
 - Recording: plain wall, upright 4K, eye level, top third empty, soft front light, lav mic, a beat after line one.
 - Every script file lists its images; press photos only licensed, Commons with credit, or headline screenshots.
+
+## P265 — Heard once, in Luke's words (Luke, 4 Dec)
+Luke on the final 9: "it still feels heavily AI written with no humanizer behind it and how I speak myself... 'whilst the fuel inside stays small', I read it and was like what fuel? What is small? Fuel from the bar? Or the fuel I have in me? More clearer language... how he speaks in Cashvertising and how Miranda speaks."
+- **The heard-once test:** every spoken line has to make sense to someone who hears it once, with no picture on screen. Name the thing: carbs, grams, the bar, your legs. Never a vague noun ("the fuel inside", "the word doing the work", "stays small", "barely are").
+- **Luke's voice, taken from his own takes (01 to 03, 1 Dec):** "you've probably got a protein bar", "the guidelines would say", "about 1g of carbs for every kilo you weigh", "one of the biggest mistakes I see", "I reckon", "but what if...". Blunt, first person, matter-of-fact.
+- **Miranda's beats in plain speech:** say "Most people think..." aloud, never "The misunderstanding is...". Never read a beat's label out as if it were a line.
+- **Cashvertising copy:** short, specific and concrete. Use the number, the product, the time and the place. Every metaphor has to be something you can picture, never a clever turn of phrase.
+- Before Luke sees a script, read it aloud once. Any line where a stranger would ask "what's that?" gets rewritten.

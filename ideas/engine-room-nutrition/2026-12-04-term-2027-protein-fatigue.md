@@ -9,6 +9,7 @@ tension: a cupboard of protein snacks and flat legs at every session
 facts: in hand (FACTS Irish labels)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-04
 fixed_after_review: G29 (rebuilt with its own examples: KP peanuts, Coke, Tayto; its own fix: count carbs like protein, 1 g/kg; post 7+ days from protein-washing), openers varied
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G29 (rebuilt with its own examples: KP peanuts, Coke, Tayto;
 
 **[1 TERM]**
 
-"In 2027, I think runners get protein fatigue, tired of a word that's on every pack but doesn't fuel the run."
+"I think 2027 is the year runners get protein fatigue, because protein is on every snack, but it's not what fuels your run."
 
 **[2 EXAMPLES]**
 
-"A 50-gram bag of KP peanuts has 2.8 grams of carbs, while a 500-millilitre Coke has 53. And Nature Valley's protein bar has 10.5, less than a 25-gram bag of Tayto at 13.1."
+"A 50-gram bag of KP peanuts has 2.8 grams of carbs, while a 500-millilitre Coke has 53. Nature Valley's protein bar has 10.5, which is less than a 25-gram bag of Tayto at 13.1."
 
 **[3 MISUNDERSTANDING]**
 
-"People assume the high-protein snack is the fit choice before a session."
+"Most people think the high-protein snack is the healthy choice before a run."
 
 **[4 OLD WAY]**
 
-"So you pick the bar with the biggest protein number, but the first kilometre feels like the last."
+"So you pick the bar with the biggest protein number on it, but the first kilometre feels like the last."
 
 **[5 REVERSAL]**
 
-"Next year runners start counting carbs the way they count protein, about 1 gram per kilo a couple of hours before."
+"Next year, I think runners start counting carbs the way they count protein. Before a run of an hour or more, that's about 1 gram of carbs per kilo, a couple of hours before."
 
 **[6 WHY]**
 
-"That matters because carbs are what your legs burn on the run, and protein does its job afterwards."
+"Carbs are what your legs burn on the run, but protein is what helps you recover after it."
 
 **[7 FORWARD]**
 
-"Here's my forecast, 2027 is the year the carbs line gets read. Comment CARBS and we'll email the carbs in your go-to snack against your weight."
+"So in 2027, I think people turn the bar over and read the carbs. Comment CARBS and we'll email you the carbs in your go-to snack against your weight."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term Protein fatigue; Luke cut out in front of a wall of protein packs

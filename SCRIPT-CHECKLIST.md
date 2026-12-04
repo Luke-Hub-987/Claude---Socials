@@ -597,3 +597,4 @@ twice without being checked against the winners (P99).
 - [ ] **P262:** a repeated payoff is fine with new packaging (title, line one, frame one); never cut an idea for repeating, only for copying a past title's wording.
 - [ ] **P263:** top-of-funnel posts use Miranda's 7 beats and a kicker + coined-term OST with the named examples shown on screen; team sport first off season.
 - [ ] **P264:** every term script lists its images (frame one backdrop, cutaways, proof screenshots, cut-outs); filmed on a plain wall; press photos licensed or Commons only.
+- [ ] **P265:** the heard-once test. Each line makes sense heard once with no visuals: name the thing (carbs, grams, the bar, your legs), no vague nouns, no beat labels read aloud ("The misunderstanding is"). Use Luke's spoken phrases from his own takes, and read the script aloud before he sees it.

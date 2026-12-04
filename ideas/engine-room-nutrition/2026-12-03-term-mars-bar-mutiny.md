@@ -9,6 +9,7 @@ tension: skipping the pasta on Saturday to stay lean before Sunday's match
 facts: in hand (FACTS The Arsenal story; Match day fuel)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-03
 fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BEATS (line one now about players today; beat 3 matches the story; Balsom 1999 as the second example), G29 (CTA reworded)
 ---
@@ -19,19 +20,19 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[1 TERM]**
 
-"Players cutting carbs to look lean are re-running the Mars bar mutiny at Wenger's Arsenal."
+"Players cutting carbs to look lean are repeating the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
-"On his first away trip in 1996, he took the chocolate away, so the players chanted for their Mars bars. At half-time his physio told him the dressing room was quiet because they were hungry."
+"When Wenger took over in 1996, he took the chocolate away, so on his first away trip the players chanted for their Mars bars. At half-time, his physio told him the dressing room was quiet because the players were hungry."
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that cutting carbs is the same as eating better."
+"Most players think cutting carbs is the same as eating healthy."
 
 **[4 OLD WAY]**
 
-"It's the Sunday league player who skips the pasta on Saturday to stay lean, so there's nothing left for the last 20 minutes."
+"So you skip the pasta on Saturday to stay lean, but you've nothing left for the last 20 minutes on Sunday."
 
 **[5 REVERSAL]**
 
@@ -39,11 +40,11 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[6 WHY]**
 
-"It works because in a small study, players on 2 high-carb days did about a third more hard running in a match than on low-carb days."
+"In one small study, players who ate high-carb for 2 days did about a third more hard running in a match than when they ate low-carb."
 
 **[7 FORWARD]**
 
-"Expect the smart teams to cut the sweets, not the pasta. Comment PLATE and we'll email a match-day plate for your weight."
+"I think the smart teams will cut the sweets, not the pasta. Comment PLATE and we'll email you a match-day plate for your weight."
 
 ## On screen
 1. Kicker WENGER'S ARSENAL HAD over the serif term The Mars bar mutiny; a 1996 team bus cut-out and a Mars bar

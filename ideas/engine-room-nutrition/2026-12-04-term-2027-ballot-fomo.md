@@ -9,6 +9,7 @@ tension: the ballot rejection email, and your mates got in
 facts: in hand (FACTS 2027 trends; Spring 2027 dates)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-04
 fixed_after_review: G21/G22 (1.8% dropped, 'about a million from the UK'; caption 'some still open'; on screen 1.34), G23 (Belfast 2 May, start Mon 11 Jan, not a vague count-back), BEATS (Manchester as the second example), G29 (openers varied)
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G21/G22 (1.8% dropped, 'about a million from the UK'; captio
 
 **[1 TERM]**
 
-"Ballot FOMO will define 2027, because getting into a marathon is now the hard part."
+"2027 is going to be the year of ballot FOMO, because getting into a big marathon is now the hard part."
 
 **[2 EXAMPLES]**
 
-"A record 1.34 million people applied for London 2027, and about a million of them were in the UK. Manchester filled all 40,000 of its places in about 10 days."
+"A record 1.34 million people applied for London 2027, and about a million of them were from the UK. Manchester filled all 40,000 of its places in about 10 days."
 
 **[3 MISUNDERSTANDING]**
 
-"Most people think a rejection means sitting the year out."
+"Most people think that if you miss the ballot, you sit the year out."
 
 **[4 OLD WAY]**
 
-"So the result says no, your mates got in, but you go back to running with no date to aim at."
+"So the result comes in and your mates got in, but you didn't, so you go back to running with nothing to aim for."
 
 **[5 REVERSAL]**
 
-"Pick a race that's still open instead. Belfast is on 2 May, so your 16 weeks start on Monday 11 January."
+"Pick a race that's still open. Belfast is on the 2nd of May, so your 16 weeks of training would start on Monday the 11th of January."
 
 **[6 WHY]**
 
-"A plan needs a start date more than it needs a famous finish line."
+"You don't need a famous finish line to train well, but you do need a start date."
 
 **[7 FORWARD]**
 
-"I'd say more runners skip the lottery altogether next year. Comment SPRING and we'll email the races still open, with your start dates."
+"I think more runners skip the lottery altogether next year. Comment SPRING and we'll email you the races still open, with your start dates."
 
 ## On screen
 1. Kicker 2027 RUNNING PREDICTION over the serif term Ballot FOMO; Luke cut out in front of a marathon start crowd

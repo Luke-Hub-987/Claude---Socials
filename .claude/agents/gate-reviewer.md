@@ -27,6 +27,7 @@ Grade only the tests listed under "Grade these tests". PASS or FAIL. Quote the
 words each verdict rests on.
 - **G22:** check every spoken number and claim against FACTS; work the maths. Also read the title, line one and the last stage together: if the payoff does what the title says to stop, FAIL (P201).
 - **G29:** check the hook lines and send line against the last 3 scripts'.
+- **Heard once (P265):** quote any line a stranger would have to ask 'what's that?' about after hearing it once with no visuals (a vague noun, an unnamed 'it', a clever turn of phrase). FAIL it under G21.
 - **G8, G9, G16, G31** (only when listed, i.e. the brief wasn't OK'd): a
   repeat of a posted reel, an unsourced premise, a guessable gap, a turn
   they'd nod along to.

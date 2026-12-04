@@ -9,6 +9,7 @@ tension: the bag of orange slices handed round at half-time on Sunday
 facts: in hand (FACTS Match day fuel; An orange's carbs)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
+rewritten: 4 Dec, Luke ('feels heavily AI written... what fuel? what is small?'): every line rewritten in Luke's spoken voice (from his 01 to 03 takes), Miranda's plain declaratives, Cashvertising's concrete words; the heard-once test (P265)
 generated_at: 2026-12-03
 fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's full dose, after the warm-up and at half-time; 'about 2 bags' cut), BEATS (study named as 15 players; beat 6 now why it works: the study's dose, about 7 times 2 slices), G29 (beat openers varied)
 ---
@@ -19,31 +20,31 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[1 TERM]**
 
-"Half-time oranges are fuel theatre, because they look like fuel but barely are."
+"Half-time oranges are fuel theatre, because they look like fuel but there's barely anything in them."
 
 **[2 EXAMPLES]**
 
-"A slice of orange is about 2 grams of carbs, so 2 slices come to about 4. But in a study of 15 players, 30 grams after the warm-up and again at half-time made them quicker on the ball from the hour mark."
+"A slice of orange has about 2 grams of carbs, so the 2 slices you'd grab at half-time come to about 4. In one study, players who took 30 grams of carbs after the warm-up and again at half-time were quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 
-"The mistake is thinking anything sweet at half-time counts as fuel."
+"Most teams think anything sweet at half-time counts as fuel."
 
 **[4 OLD WAY]**
 
-"So the bag of oranges goes round, everyone takes a slice, but by 75 minutes the legs are going."
+"So the bag of oranges goes round the dressing room, but by 75 minutes your legs are going."
 
 **[5 REVERSAL]**
 
-"Swap the oranges for 6 jelly babies a player, about 30 grams, after the warm-up and at half-time, so 90 for a squad of 15."
+"Swap the oranges for 6 jelly babies each, after the warm-up and again at half-time. That's about 30 grams a player, so a squad of 15 needs 90 jelly babies each time."
 
 **[6 WHY]**
 
-"It works because that's the dose the study used, about 7 times what 2 slices of orange give you."
+"It works because that's the amount the players in the study got, about 7 times what 2 slices of orange give you."
 
 **[7 FORWARD]**
 
-"My bet is the orange bag goes the way of Wenger's Mars bars. Comment BAG and we'll email the half-time list for your squad."
+"I'd bet the orange bag is gone from most dressing rooms in a few years. Comment BAG and we'll email the half-time list for your squad."
 
 ## On screen
 1. Kicker HALF-TIME ORANGES ARE over the serif term Fuel theatre; a cut-out of an orange bag on the bench
