@@ -1,83 +1,86 @@
-# Teleprompter: filming 5 Dec, 5 reels (v4, after the protein-washing trial)
-Rebuilt 4 Dec (P270, ledger row 35). Each reel opens with the viewer's own problem, the titles are in our white band with the red word, and frame one is you alone for 3 seconds. Everything Miranda-style starts from 0:03.
+# Teleprompter: filming 5 Dec, 5 reels (v5, after the pre-mortem)
+Pre-mortem: `ideas/engine-room-nutrition/2026-12-05-premortem-5-reels.md`. Posting order: 05, 08, 04, 02, 03, one a day, all ERN trial reels plus ERN TikTok.
 
-**How to film each one:** plain wall if you can (the car is fine), phone upright at eye level, top third of the frame empty for the title band. Look straight down the lens for line one and don't move your hands for the first 3 seconds. Pause a beat after line one. If you fluff a line, stop, pause, and say the whole line again. Upload them to the same Drive folder named 02, 03, 04, 05, 08.
-
-Held: 01 is re-cut from the existing take with no filming (new title: PROTEIN BARS STARVE / YOUR LEGS BEFORE / A MATCH (10.5G CARBS)). 06 repeats that payoff. 07's best title scored 6 out of 9. 09 repeats the 2 Dec stretch reel.
-
----
-
-## 02. YOUR LEGS NEED TWO / WHOLE ORANGES AT / HALF-TIME, NOT A SLICE
-
-On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SLICE** (WHOLE in red). Card: `motion/term-reels/titles/02-*-overlay-9x16.png`. Named concept inside the video: *Fuel theatre*. 167 words, about 54 seconds.
-
-**[1 TERM]**
-
-"If your team hands round orange slices at half-time on a Sunday, your legs are getting about 4 grams of carbs, when they need 30."
-
-**[2 EXAMPLES]**
-
-"I call that fuel theatre, because it looks like fuel but 2 slices come to about 4 grams. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
-
-**[3 MISUNDERSTANDING]**
-
-"Most teams think anything sweet at half-time counts as fuel."
-
-**[4 OLD WAY]**
-
-"So the bag of oranges goes round the dressing room, but by 75 minutes your legs are going."
-
-**[5 REVERSAL]**
-
-"Get 30 grams into each player, after the warm-up and again at half-time. That's 2 whole oranges or 6 jelly babies, so a squad of 15 needs 90 jelly babies each time."
-
-**[6 WHY]**
-
-"It works because that's the amount the players in the study got, about 7 times what 2 slices of orange give you."
-
-**[7 FORWARD]**
-
-"What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
+**Before you press record:**
+- **Wear team kit:** a club, GAA, rugby or football training top. For 08, a gym top.
+- **Light:** face a window in daylight, or a plain bright wall. Phone upright at eye level, with the top third of the frame empty for the title.
+- **Line one:** start talking straight away, about 10% faster than normal, eyes on the lens, hands still for the first 3 seconds.
+- **Fluffs and uploads:** if you fluff a line, pause and say the whole line again. Stop 1 second after the last word. Upload them named 05, 08, 04, 02, 03.
+- **After posting:** reply to every comment in the first hour with the real number.
 
 ---
 
-## 03. YOUR LEGS ARE HALF / EMPTY BY FULL TIME / (SUNDAY LEAGUE)
+## 05. YOUR 3PM KICK-OFF IS / LOST AT NOON / (NOT AT 2PM)
 
-On screen: **YOUR LEGS ARE HALF** / **EMPTY BY FULL TIME** / **(SUNDAY LEAGUE)** (EMPTY in red). Card: `motion/term-reels/titles/03-*-overlay-9x16.png`. Named concept inside the video: *The 75-minute wall*. 175 words, about 56 seconds.
+On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST in red). Named concept: *The noon plate*. Keep card (edit only): NOON, 2G CARBS PER KG: 60KG 120G | 75KG 150G | 90KG 180G | +30G AFTER THE WARM-UP | +30G AT HALF-TIME. 174 words, about 56 seconds.
 
 **[1 TERM]**
 
-"If your legs go at 75 minutes on a Sunday, you've hit what I call the 75-minute wall, and extra laps won't fix it."
+"Your 3pm kick-off is won or lost by what you eat at noon, so I call it the noon plate."
 
 **[2 EXAMPLES]**
 
-"In 28 Premier League matches, every position did a fifth less hard running in the last 15 minutes than the first 15. After matches in the Danish fourth division, about half the muscle fibres in players' legs had almost no stored carbs."
+"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. They add about 30 grams of carbs after the warm-up and another 30 at half-time."
 
 **[3 MISUNDERSTANDING]**
 
-"Most people think it's only a fitness problem."
+"Most players think a light lunch keeps them sharp."
 
 **[4 OLD WAY]**
 
-"So you do extra laps on a Tuesday, then a sandwich at 1 on Sunday, but you're still a yard off the ball at 80 minutes."
+"So your main meal is a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
 
 **[5 REVERSAL]**
 
-"Start fuelling the day before instead, with pasta, rice or potatoes at every meal. Keep 30 grams in your bag for half-time, which is about 6 jelly babies."
+"At noon, aim for about 2 grams of carbs per kilo. If you're 75 kilos, that's 150 grams, which is about 400 grams of cooked pasta with 2 slices of toast and jam."
 
 **[6 WHY]**
 
-"In one small study, players who ate high-carb for 2 days did about a third more hard running than on low-carb."
+"Eating 3 hours out gives the food time to settle, so it's digested by the warm-up and not sitting in your stomach."
 
 **[7 FORWARD]**
 
-"I think Sunday league's next edge is food, not fitness. Comment what you ate before your last match, and I'll reply with whether it was enough."
+"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
+
+---
+
+## 08. HYROX ISN'T LEG DAY. / FUEL IT LIKE YOUR / LONG RUN (2 HRS OUT)
+
+On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS OUT)** (ISN'T in red). Named concept: *The hybrid runner*. Keep card (edit only): 2 HOURS OUT, 1G CARBS PER KG: 60KG 60G | 75KG 75G | 90KG 90G | ANY RACE OVER 1 HOUR. 165 words, about 53 seconds.
+
+**[1 TERM]**
+
+"Fuelling your HYROX like leg day is the biggest mistake in 2027's biggest trend, the hybrid runner."
+
+**[2 EXAMPLES]**
+
+"HYROX says it's planning for about 2 million athletes over 107 races this season. On Strava, strength training is now the third most common thing people log, up about 50 percent in a year."
+
+**[3 MISUNDERSTANDING]**
+
+"The trap is treating a gym race like a strength test, but if it takes you an hour or more, it's an endurance race."
+
+**[4 OLD WAY]**
+
+"So you eat like it's leg day, a protein shake after the gym, but hardly any carbs before you race."
+
+**[5 REVERSAL]**
+
+"Fuel it like a long run, with about 1 gram of carbs for every kilo you weigh, a couple of hours before. If you're 75 kilos, that's 75 grams."
+
+**[6 WHY]**
+
+"If you work hard for an hour or more, you're running on stored carbs, on the road or in a gym."
+
+**[7 FORWARD]**
+
+"Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
 
 ---
 
 ## 04. CUTTING CARBS COSTS / YOUR HARD RUNNING / A QUARTER (FOOTBALL)
 
-On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBALL)** (COSTS in red). Card: `motion/term-reels/titles/04-*-overlay-9x16.png`. Named concept inside the video: *The Mars bar mutiny*. 164 words, about 53 seconds.
+On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBALL)** (COSTS in red). Named concept: *The Mars bar mutiny*. Keep card (edit only): DAY BEFORE: RICE, PASTA OR POTATOES ON EVERY PLATE | CUT: SWEETS, NOT PASTA | LOW-CARB: ABOUT A QUARTER LESS HARD RUNNING (1 SMALL STUDY). 164 words, about 53 seconds.
 
 **[1 TERM]**
 
@@ -109,70 +112,70 @@ On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBA
 
 ---
 
-## 05. YOUR 3PM KICK-OFF IS / LOST AT NOON / (NOT AT 2PM)
+## 02. YOUR LEGS NEED TWO / WHOLE ORANGES AT / HALF-TIME, NOT A SLICE
 
-On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST in red). Card: `motion/term-reels/titles/05-*-overlay-9x16.png`. Named concept inside the video: *The noon plate*. 174 words, about 56 seconds.
+On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SLICE** (WHOLE in red). Named concept: *Fuel theatre*. Keep card (edit only): HALF-TIME: 30G CARBS = 2 WHOLE ORANGES = 6 JELLY BABIES | AFTER THE WARM-UP: 30G MORE | SQUAD OF 15: 90 JELLY BABIES EACH TIME. 164 words, about 53 seconds.
 
 **[1 TERM]**
 
-"If you're kicking off at 3, your main meal should be at noon, so I call it the noon plate."
+"What does your team eat at half-time? If it's orange slices, your legs are getting about 4 grams of carbs, when they need 30."
 
 **[2 EXAMPLES]**
 
-"UEFA's guidance is your main meal 3 to 4 hours before kick-off, with about 1 to 3 grams of carbs per kilo you weigh. They add about 30 grams of carbs after the warm-up and another 30 at half-time."
+"I call that fuel theatre, because it looks like fuel but there's barely anything in it. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 
-"Most players think a light lunch keeps them sharp."
+"Most teams think anything sweet at half-time counts as fuel."
 
 **[4 OLD WAY]**
 
-"So your main meal is a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
+"So the bag of oranges goes round the dressing room, but by 75 minutes your legs are going."
 
 **[5 REVERSAL]**
 
-"At noon, aim for about 2 grams of carbs per kilo. If you're 75 kilos, that's 150 grams, which is about 400 grams of cooked pasta with 2 slices of toast and jam."
+"Get 30 grams into each player, after the warm-up and again at half-time. That's 2 whole oranges or 6 jelly babies, so a squad of 15 needs 90 jelly babies each time."
 
 **[6 WHY]**
 
-"Eating 3 hours out gives the food time to settle, so it's digested by the warm-up and not sitting in your stomach."
+"It works because that's the amount the players in the study got, about 7 times what 2 slices of orange give you."
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
+"What does your team eat at half-time? Comment it, and I'll tell you if it's fuel or theatre."
 
 ---
 
-## 08. HYROX ISN'T LEG DAY. / FUEL IT LIKE YOUR / LONG RUN (2 HRS OUT)
+## 03. YOUR LEGS ARE HALF / EMPTY BY FULL TIME / (SUNDAY LEAGUE)
 
-On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS OUT)** (ISN'T in red). Card: `motion/term-reels/titles/08-*-overlay-9x16.png`. Named concept inside the video: *The hybrid runner*. 172 words, about 55 seconds.
+On screen: **YOUR LEGS ARE HALF** / **EMPTY BY FULL TIME** / **(SUNDAY LEAGUE)** (EMPTY in red). Named concept: *The 75-minute wall*. Keep card (edit only): DAY BEFORE: PASTA, RICE OR POTATOES AT EVERY MEAL | AFTER THE WARM-UP: 30G (6 JELLY BABIES) | HALF-TIME: 30G (6 JELLY BABIES). 175 words, about 56 seconds.
 
 **[1 TERM]**
 
-"If you've signed up for a HYROX, you're 2027's biggest trend, the hybrid runner, who runs half the week but lifts the other half."
+"Your legs go at 75 minutes on a Sunday, and extra laps won't fix it, because you've hit what I call the 75-minute wall."
 
 **[2 EXAMPLES]**
 
-"HYROX says it's planning for about 2 million athletes over 107 races this season. On Strava, strength training is now the third most common thing people log, up about 50 percent in a year."
+"In 28 Premier League matches, every position did a fifth less hard running in the last 15 minutes than the first 15. After matches in the Danish fourth division, about half the muscle fibres in players' legs had almost no stored carbs."
 
 **[3 MISUNDERSTANDING]**
 
-"The trap is treating a gym race like a strength test, but if it takes you an hour or more, it's an endurance race."
+"Most people think it's only a fitness problem."
 
 **[4 OLD WAY]**
 
-"So you eat like it's leg day, a protein shake after the gym, but hardly any carbs before you race."
+"So you do extra laps on a Tuesday, then a sandwich at 1 on Sunday, but you're still a yard off the ball at 80 minutes."
 
 **[5 REVERSAL]**
 
-"Fuel it like a long run, with about 1 gram of carbs for every kilo you weigh, a couple of hours before. If you're 75 kilos, that's 75 grams."
+"Start fuelling the day before instead, with pasta, rice or potatoes at every meal. Keep 30 grams in your bag for half-time, which is about 6 jelly babies."
 
 **[6 WHY]**
 
-"If you work hard for an hour or more, you're running on stored carbs, on the road or in a gym."
+"In one small study, players who ate high-carb for 2 days did about a third more hard running than on low-carb."
 
 **[7 FORWARD]**
 
-"Comment your next race and how long it takes you, and I'll reply with the carbs to eat before it."
+"I think Sunday league's next edge is food, not fitness. Comment what you ate before your last match, and I'll reply with whether it was enough."
 
 ---

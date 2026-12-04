@@ -4,6 +4,7 @@ funnel: middle (4 Dec, the comment fix, P266)
 title: HYROX ISN'T LEG DAY. / FUEL IT LIKE YOUR / LONG RUN (2 HRS OUT)
 red: ISN'T
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: 2 HOURS OUT, 1G CARBS PER KG: 60KG 60G | 75KG 75G | 90KG 90G | ANY RACE OVER 1 HOUR (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only; saves come from numbers to keep, P224)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
 term: The hybrid runner
@@ -24,7 +25,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[1 TERM]**
 
-"If you've signed up for a HYROX, you're 2027's biggest trend, the hybrid runner, who runs half the week but lifts the other half."
+"Fuelling your HYROX like leg day is the biggest mistake in 2027's biggest trend, the hybrid runner."
 
 **[2 EXAMPLES]**
 

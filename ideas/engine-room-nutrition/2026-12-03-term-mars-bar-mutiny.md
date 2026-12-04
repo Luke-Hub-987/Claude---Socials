@@ -4,6 +4,7 @@ funnel: middle (4 Dec, the comment fix, P266)
 title: CUTTING CARBS COSTS / YOUR HARD RUNNING / A QUARTER (FOOTBALL)
 red: COSTS
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: DAY BEFORE: RICE, PASTA OR POTATOES ON EVERY PLATE | CUT: SWEETS, NOT PASTA | LOW-CARB: ABOUT A QUARTER LESS HARD RUNNING (1 SMALL STUDY) (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only; saves come from numbers to keep, P224)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WENGER'S ARSENAL HAD
 term: The Mars bar mutiny

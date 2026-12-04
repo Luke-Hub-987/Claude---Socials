@@ -4,6 +4,7 @@ funnel: middle (4 Dec, the comment fix, P266)
 title: YOUR LEGS ARE HALF / EMPTY BY FULL TIME / (SUNDAY LEAGUE)
 red: EMPTY
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: DAY BEFORE: PASTA, RICE OR POTATOES AT EVERY MEAL | AFTER THE WARM-UP: 30G (6 JELLY BABIES) | HALF-TIME: 30G (6 JELLY BABIES) (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only; saves come from numbers to keep, P224)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: SUNDAY LEAGUE PLAYERS HIT
 term: The 75-minute wall
@@ -24,7 +25,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[1 TERM]**
 
-"If your legs go at 75 minutes on a Sunday, you've hit what I call the 75-minute wall, and extra laps won't fix it."
+"Your legs go at 75 minutes on a Sunday, and extra laps won't fix it, because you've hit what I call the 75-minute wall."
 
 **[2 EXAMPLES]**
 

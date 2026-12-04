@@ -4,6 +4,7 @@ funnel: top (4 Dec, the comment fix, P266)
 title: YOUR LEGS NEED TWO / WHOLE ORANGES AT / HALF-TIME, NOT A SLICE
 red: WHOLE
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: HALF-TIME: 30G CARBS = 2 WHOLE ORANGES = 6 JELLY BABIES | AFTER THE WARM-UP: 30G MORE | SQUAD OF 15: 90 JELLY BABIES EACH TIME (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only; saves come from numbers to keep, P224)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: HALF-TIME ORANGES ARE
 term: Fuel theatre
@@ -24,11 +25,11 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[1 TERM]**
 
-"If your team hands round orange slices at half-time on a Sunday, your legs are getting about 4 grams of carbs, when they need 30."
+"What does your team eat at half-time? If it's orange slices, your legs are getting about 4 grams of carbs, when they need 30."
 
 **[2 EXAMPLES]**
 
-"I call that fuel theatre, because it looks like fuel but 2 slices come to about 4 grams. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
+"I call that fuel theatre, because it looks like fuel but there's barely anything in it. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 

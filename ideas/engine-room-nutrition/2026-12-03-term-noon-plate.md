@@ -4,6 +4,7 @@ funnel: bottom (4 Dec, the comment fix, P266)
 title: YOUR 3PM KICK-OFF IS / LOST AT NOON / (NOT AT 2PM)
 red: LOST
 frame_one: Luke alone with the white band (make_title.js) for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: NOON, 2G CARBS PER KG: 60KG 120G | 75KG 150G | 90KG 180G | +30G AFTER THE WARM-UP | +30G AT HALF-TIME (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only; saves come from numbers to keep, P224)
 brief_ok: Luke 3 Dec ("Go - script the top 5 for batch filming"), from the cold review of the term batch
 kicker: WHAT TO EAT FOR A 3PM KICK-OFF
 term: The noon plate
@@ -24,7 +25,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[1 TERM]**
 
-"If you're kicking off at 3, your main meal should be at noon, so I call it the noon plate."
+"Your 3pm kick-off is won or lost by what you eat at noon, so I call it the noon plate."
 
 **[2 EXAMPLES]**
 
