@@ -2,7 +2,7 @@
 type: script (term format, P263; gate/check_term.py + one gate-reviewer pass)
 brief_ok: Luke 4 Dec ("give me the final scripts"), the 2027 predictions
 kicker: 2027 RUNNING PREDICTION
-term: Strength is the new stretch
+term: The last stretch
 examples: Strava 2026, strength the third most common activity, Gen Z logging it more than doubled; a review of trials in sport, strength training cut injuries to about a third, stretching made no difference (Lauersen 2014)
 want: #3 injury, #1 a longer life
 tension: the calf stretch after every run and the niggle anyway
@@ -10,15 +10,16 @@ facts: in hand (FACTS 2027 trends; the never-stretch reel's sources)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-04
+fixed_after_review: G21/G22 (routine named as ours, built on the trials, not tested by them), G12 (term renamed The last stretch, line one ends on 'so what replaces it?'), P239 ('club runs' cut), G29 (openers varied); routine still needs Luke's OK; trial only, 7+ days from 02
 ---
 
-# 2027 RUNNING PREDICTION / Strength is the new stretch
+# 2027 RUNNING PREDICTION / The last stretch
 
 ## Script
 
 **[1 TERM]**
 
-"In 2027, strength is the new stretch for runners."
+"2027 is the last stretch for runners, so what replaces it?"
 
 **[2 EXAMPLES]**
 
@@ -26,7 +27,7 @@ generated_at: 2026-12-04
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that the stretch after a run is what keeps you injury-free."
+"We were all taught that the stretch after a run keeps you injury-free."
 
 **[4 OLD WAY]**
 
@@ -34,20 +35,20 @@ generated_at: 2026-12-04
 
 **[5 REVERSAL]**
 
-"Swap it for 10 minutes of squats, lunges and calf raises, twice a week, straight after an easy run."
+"Our swap is 10 minutes of squats, lunges and calf raises, twice a week, straight after an easy run."
 
 **[6 WHY]**
 
-"It works because that's what the trials found, with far fewer injuries in the strength groups."
+"It isn't the trials' exact programme, but it's built on what they found, that the strength groups got injured far less."
 
 **[7 FORWARD]**
 
-"Expect the stretch circle after club runs to turn into a squat rack. Comment STRONG and we'll email the 6-week routine."
+"Next year, the post-run stretch turns into 10 minutes of squats. Comment STRONG and we'll email the 6-week routine."
 
 ## On screen
-1. Kicker 2027 RUNNING PREDICTION over the serif term Strength is the new stretch; Luke cut out in front of a runner stretching against a wall
-2. Strava report cover; the review: INJURIES CUT TO ABOUT A THIRD / STRETCHING: NO DIFFERENCE
-3. Full-screen: a calf stretch against a wall, caption 'injury-free'
+1. Kicker 2027 RUNNING PREDICTION over the serif term The last stretch; Luke cut out in front of a runner stretching against a wall
+2. The Strava report cover; the review: INJURIES CUT TO ABOUT A THIRD / STRETCHING: NO DIFFERENCE
+3. Full-screen: a calf stretch on a wall, caption 'injury-free'
 4. Full-screen: a calendar at week 6, caption 'the niggle'
 5. SQUATS / LUNGES / CALF RAISES, 10 MINUTES, 2 A WEEK
 6. Luke
@@ -71,4 +72,4 @@ Do you stretch or lift after a run? Comment STRONG for the 6-week routine.
 | 10 minutes, squats, lunges, calf raises, twice a week | The never-stretch reel's routine (our version; Luke to OK) | Pass |
 
 ## Known risks
-- Soccer only: FACTS has nothing on GAA or rugby yet, so no claims about them.
+- Runners' reel; repeats allowed with new packaging (P262).

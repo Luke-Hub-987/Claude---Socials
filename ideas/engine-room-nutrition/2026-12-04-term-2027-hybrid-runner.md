@@ -10,6 +10,7 @@ facts: in hand (FACTS 2027 trends; Snacks)
 funnel: top
 format: ERN IG trial reel + ERN TikTok (council 3 Dec)
 generated_at: 2026-12-04
+fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours before, 75 g at 75 kg), G29 (opener and ask reworded)
 ---
 
 # 2027 RUNNING PREDICTION / The hybrid runner
@@ -18,7 +19,7 @@ generated_at: 2026-12-04
 
 **[1 TERM]**
 
-"2027 is the year of the hybrid runner, who spends half the week running but the other half lifting."
+"The hybrid runner takes over in 2027, running half the week but lifting the other half."
 
 **[2 EXAMPLES]**
 
@@ -26,7 +27,7 @@ generated_at: 2026-12-04
 
 **[3 MISUNDERSTANDING]**
 
-"The misunderstanding is that a gym race is a strength test, not an endurance one."
+"The trap is treating a gym race as a strength test, not an endurance one."
 
 **[4 OLD WAY]**
 
@@ -34,22 +35,22 @@ generated_at: 2026-12-04
 
 **[5 REVERSAL]**
 
-"Fuel it like an endurance effort, with about 1 to 4 grams of carbs per kilo, 1 to 4 hours before."
+"Fuel it like an endurance effort, with about 1 gram of carbs per kilo a couple of hours before, so 75 grams at 75 kilos."
 
 **[6 WHY]**
 
-"It works because an hour or more of hard work runs on stored carbs, whatever the venue."
+"An hour or more of hard work runs on stored carbs, whatever the venue."
 
 **[7 FORWARD]**
 
-"My bet is the hybrid runner is normal by the end of 2027. Comment HYBRID and we'll email a race-day fuel plan for your weight."
+"By the end of 2027, hybrid will just be how people train. Comment HYBRID and we'll email the plan for your race and your weight."
 
 ## On screen
-1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a split image, a road race and a gym floor
-2. News headline screenshots: HYROX 2 MILLION ATHLETES, 107 RACES; Strava's report cover
+1. Kicker 2027 RUNNING PREDICTION over the serif term The hybrid runner; Luke cut out in front of a road race beside a gym floor
+2. Headline screenshots: HYROX 2 MILLION ATHLETES, 107 RACES; the Strava report cover
 3. Full-screen: a barbell, caption 'a strength test'
-4. Full-screen: a plate of chicken and rice, caption 'light on carbs'
-5. The card: 1 TO 4G PER KG, 1 TO 4 HOURS BEFORE
+4. Full-screen: a protein shake, caption 'light on carbs'
+5. Card: 1G PER KG, 2 HOURS BEFORE (75KG = 75G)
 6. Luke
 7. The comment word
 
@@ -71,4 +72,4 @@ Running, lifting or both in 2027? Comment HYBRID for a fuel plan for your weight
 | 1 to 4 g/kg, 1 to 4 h before, sessions over an hour | FACTS Snacks (2016 position) | Pass |
 
 ## Known risks
-- Soccer only: FACTS has nothing on GAA or rugby yet, so no claims about them.
+- Runners' reel; repeats allowed with new packaging (P262).

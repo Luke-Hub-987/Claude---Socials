@@ -11,8 +11,8 @@
 | 6 | 2027 RUNNING PREDICTION / *Protein fatigue* | Top | 2026-12-04-term-2027-protein-fatigue | 26 Dec to 3 Jan |
 | 7 | 2027 RUNNING PREDICTION / *Ballot FOMO* | Top | 2026-12-04-term-2027-ballot-fomo | 26 Dec to 3 Jan |
 | 8 | 2027 RUNNING PREDICTION / *The hybrid runner* | Top | 2026-12-04-term-2027-hybrid-runner | 26 Dec to 3 Jan |
-| 9 | 2027 RUNNING PREDICTION / *Strength is the new stretch* | Top | 2026-12-04-term-2027-strength-stretch | 26 Dec to 3 Jan |
-Spacing: 2 to 5 at least 2 days apart (same day-before and half-time payoff); 1 and 6 at least 7 days apart (same labels).
+| 9 | 2027 RUNNING PREDICTION / *The last stretch* | Top | 2026-12-04-term-2027-strength-stretch | 26 Dec to 3 Jan (trial, 7+ days from 02) |
+Spacing: 2 to 5 at least 2 days apart (same day-before and half-time payoff); 1 and 6 at least 7 days apart (both on protein labels). Belfast entry (7) rechecked before posting.
 
 ## How to record (one session, about 45 minutes)
 - **Background:** a plain wall behind you, nothing on it, a metre or more away. It lets the edit cut you out cleanly and put the images behind you.
