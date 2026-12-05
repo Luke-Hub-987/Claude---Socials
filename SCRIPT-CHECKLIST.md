@@ -605,3 +605,4 @@ twice without being checked against the winners (P99).
 - [ ] **P270:** a new format never gets a lighter gate. It runs ost_check plus the ost-reviewer and the first-3-seconds gate, and has a ledger pre-mortem written in the file before Luke films or posts.
 - [ ] **P271:** a team-sport reel names a public moment in line one or the old-way beat (hooked, your man past you, on the grass, last in the run), in their words from the 5 Dec research. The grams are the fix, never the hook.
 - [ ] **P272:** every title run tries the series shape first: the series tag + WHAT/WHEN/HOW/WHY + their exact situation + (the pain or twist). Question words need a specific situation and a twist; a bare question flops.
+- [ ] **P273:** no single-sport slang in titles or series names (series: DEAD LEGS). The title names the private worry he'd only type anonymously, with a powerful visual word in red. Test: 'that's exactly me', and he wouldn't say it at training.

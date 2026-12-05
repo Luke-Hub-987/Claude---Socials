@@ -1,0 +1,58 @@
+---
+type: script (DEAD LEGS series ep 5, term format; gate/check_term.py + one gate-reviewer pass)
+series: DEAD LEGS (tag on screen above the band: DEAD LEGS · 5)
+funnel: top
+title: HOW NOT TO BLOW AT / PRE-SEASON AFTER / 2 WEEKS OFF AT XMAS
+red: BLOW
+frame_one: Luke alone with the white band (make_title.js) and the series tag for 3 s; images and cut-outs from 0:03 (rows 22, 35)
+keep: OVER CHRISTMAS: 2 SESSIONS A WEEK | SAME EFFORT AS NOW | E.G. TUE 22 DEC + TUE 29 DEC | 14 DAYS OFF: ABOUT 9% LESS ON A TREADMILL TEST (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
+brief_ok: Luke 5 Dec ("give me 5 scripts and on-screen text to post based on this feedback"), topics from research/topic-map/2026-12-05-gemini-team-sport-voc.md
+term: The Christmas tax
+want: #3 freedom from fear (blowing at the back in front of the panel), #8 approval
+tension: blowing at the back of the first session back in January, hands on your knees
+facts: in hand (see the facts check)
+format: ERN IG trial reel + ERN TikTok, one a day
+generated_at: 2026-12-05
+---
+
+# HOW NOT TO BLOW AT / PRE-SEASON AFTER / 2 WEEKS OFF AT XMAS
+
+The visceral moment (P271): blowing at the back of the first session back in January, hands on your knees.
+
+## Script
+
+**[1 TERM]**
+
+"You're the one blowing at the back of the first session back in January, hands on your knees, while the whole panel watches."
+
+**[2 EXAMPLES]**
+
+"I call it the Christmas tax, because in one study, 12 trained runners who stopped for 14 days lasted about 9% less on a treadmill test. Their heart rate at the same pace was about 6% higher."
+
+**[3 MISUNDERSTANDING]**
+
+"Most people think it's either train all Christmas or lose it all."
+
+**[4 OLD WAY]**
+
+"So you do nothing from the 20th, or you go mad on Stephen's Day, but you're still sick on the hill in January."
+
+**[5 REVERSAL]**
+
+"Do 2 sessions a week over Christmas, at the same effort as your normal training, like Tuesday the 22nd and Tuesday the 29th."
+
+**[6 WHY]**
+
+"In another study, people cut to 2 sessions a week kept their fitness test score for 15 weeks, because the effort stayed the same."
+
+**[7 FORWARD]**
+
+"Comment the dates you're off, and I'll reply with the 2 sessions to keep."
+
+
+## Facts check
+| Claim | Source | Status |
+|---|---|---|
+| 12 trained runners, 14 days off: about 9% less time on the treadmill test, heart rate about 6% higher | FACTS Two weeks off (Houmard 1992) | Pass |
+| 2 sessions a week at the same intensity held VO2max for 15 weeks | FACTS Two weeks off (Hickson and Rosenkoetter 1981) | Pass |
+| 22 and 29 Dec are Tuesdays | Calendar 2026 | Pass |
