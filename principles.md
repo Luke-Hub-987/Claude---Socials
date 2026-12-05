@@ -6952,3 +6952,9 @@ Luke: "'hooked' only really applies to hurling, that's one sport... the visceral
 - No single-sport slang in a series name or title ("hooked" is hurling). The series is DEAD LEGS: the podcast's name, a phrase from every sport.
 - Each title names the private worry they'd type into a search bar but wouldn't say in the dressing room (calves locking, too sick with nerves to eat, legs in bits at work, blowing at the back), using a powerful visual word from Cashvertising (lock, concrete, in bits, blow, sick) in red.
 - The test before any title: would a player read it and think "that's exactly me", and is it something he'd only admit anonymously? If he'd say it out loud at training, it's not deep enough.
+
+## P274 — The pain opens the script, not the middle (Luke, 5 Dec)
+Luke: "I think you updated 1 or 2 lines within those scripts, but we probably need to get that in at the start or earlier... to evoke the pain, the really specific pain."
+- Line one is the moment in front of the team, in their words: your legs gone at 70 minutes while your man runs past, dying at the back of every run, legs gone by the wall balls, being subbed off. The named concept comes in the same breath, or the next.
+- The old-way beat then shows the habit behind the moment (the 2pm roll, the extra laps, the protein shake), so the pain is never said twice.
+- When a rule changes, rewrite the openings of every unfilmed script that day, not only the scripts written after it.

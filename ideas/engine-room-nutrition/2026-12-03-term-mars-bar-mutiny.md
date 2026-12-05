@@ -25,7 +25,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[1 TERM]**
 
-"If you've cut out bread and spuds to drop a stone before pre-season, you're repeating the Mars bar mutiny at Wenger's Arsenal."
+"You've cut out bread and spuds to drop a stone before pre-season, but now you're dying at the back of every run. That's the Mars bar mutiny from Wenger's Arsenal all over again."
 
 **[2 EXAMPLES]**
 
@@ -37,7 +37,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[4 OLD WAY]**
 
-"So you live on chicken and salad in January, but you're at the back of every run on a Tuesday."
+"So it's chicken and salad all January, but your legs have nothing left for the sprints."
 
 **[5 REVERSAL]**
 

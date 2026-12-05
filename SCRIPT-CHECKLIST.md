@@ -606,3 +606,4 @@ twice without being checked against the winners (P99).
 - [ ] **P271:** a team-sport reel names a public moment in line one or the old-way beat (hooked, your man past you, on the grass, last in the run), in their words from the 5 Dec research. The grams are the fix, never the hook.
 - [ ] **P272:** every title run tries the series shape first: the series tag + WHAT/WHEN/HOW/WHY + their exact situation + (the pain or twist). Question words need a specific situation and a twist; a bare question flops.
 - [ ] **P273:** no single-sport slang in titles or series names (series: DEAD LEGS). The title names the private worry he'd only type anonymously, with a powerful visual word in red. Test: 'that's exactly me', and he wouldn't say it at training.
+- [ ] **P274:** line one is the public moment of pain in their words. The old-way beat shows the habit behind it, and never repeats the pain. When a rule changes, update every unfilmed script that day.

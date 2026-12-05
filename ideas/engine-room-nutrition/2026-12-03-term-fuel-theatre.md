@@ -25,11 +25,11 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[1 TERM]**
 
-"What does your team eat at half-time? If it's orange slices, your legs are getting about 4 grams of carbs, when they need 30."
+"Your man's sprinting past you in the second half, and the 2 orange slices you had at half-time gave your legs about 4 grams of carbs."
 
 **[2 EXAMPLES]**
 
-"I call that fuel theatre, because it looks like fuel but there's barely anything in it. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
+"They needed 30, so I call it fuel theatre, because it looks like fuel but there's barely anything in it. In one study, players who took 30 grams after the warm-up and again at half-time were quicker on the ball from the hour mark."
 
 **[3 MISUNDERSTANDING]**
 
@@ -37,7 +37,7 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[4 OLD WAY]**
 
-"So the bag of oranges goes round the dressing room, but at 75 minutes your man sprints past you and your legs won't answer."
+"So the bag of oranges goes round the dressing room, but nobody has actually refuelled."
 
 **[5 REVERSAL]**
 

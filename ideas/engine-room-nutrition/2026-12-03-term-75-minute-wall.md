@@ -25,7 +25,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[1 TERM]**
 
-"Your legs go at 75 minutes on a Sunday, and extra laps won't fix it, because you've hit what I call the 75-minute wall."
+"At 75 minutes on a Sunday your touch goes, your legs won't go, and you're the one being subbed off. Extra laps won't fix it, because it's what I call the 75-minute wall."
 
 **[2 EXAMPLES]**
 
@@ -37,7 +37,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[4 OLD WAY]**
 
-"So you do extra laps on Tuesday, but at 80 minutes on Sunday your touch goes, so you're the one getting hooked."
+"So you do extra laps on a Tuesday, but you're still empty by 80 minutes on Sunday."
 
 **[5 REVERSAL]**
 

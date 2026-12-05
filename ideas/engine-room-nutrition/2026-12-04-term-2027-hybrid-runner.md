@@ -25,7 +25,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[1 TERM]**
 
-"Fuelling your HYROX like leg day is the biggest mistake in 2027's biggest trend, the hybrid runner."
+"Your legs are gone by the wall balls in your HYROX, but the clock keeps running while you stand there. It's the biggest mistake the hybrid runner makes, fuelling a race like leg day."
 
 **[2 EXAMPLES]**
 
@@ -33,11 +33,11 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[3 MISUNDERSTANDING]**
 
-"The trap is treating a gym race like a strength test, but if it takes you an hour or more, it's an endurance race."
+"Most people treat a gym race like a strength test, but over an hour, it's an endurance race."
 
 **[4 OLD WAY]**
 
-"So you eat like it's leg day, with hardly any carbs before you race, so your legs are gone by the wall balls."
+"So you eat like it's leg day, a protein shake but hardly any carbs before you race."
 
 **[5 REVERSAL]**
 

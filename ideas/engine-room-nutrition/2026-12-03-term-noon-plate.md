@@ -25,7 +25,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[1 TERM]**
 
-"Your 3pm kick-off is won or lost by what you eat at noon, so I call it the noon plate."
+"Your legs are gone at 70 minutes of a 3pm kick-off, while your man runs past you. It was decided at noon, so I call it the noon plate."
 
 **[2 EXAMPLES]**
 
@@ -37,7 +37,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[4 OLD WAY]**
 
-"So your main meal is a chicken roll at 2, or nothing at all, but at 70 minutes you're the one getting hooked."
+"So your main meal is a chicken roll at 2, or nothing at all, but you blame your fitness when the legs go."
 
 **[5 REVERSAL]**
 
