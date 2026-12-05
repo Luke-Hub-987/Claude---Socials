@@ -6939,3 +6939,10 @@ Luke: "saying you should have carbs before a match is like saying tie your shoel
 - The grams are the fix inside the video, never the hook. If the line would work as "tie your laces", it isn't a hook.
 - Use their own words from `research/topic-map/2026-12-05-gemini-team-sport-voc.md` ("getting hooked", "your man", "legs do be in bits", "blowing", "gassed by half-time").
 - Fight the myths they defend: salt fixes cramp, fasting keeps you sharp, cut bread to get fit, oranges at half-time. Every fight needs a FACTS line behind it.
+
+## P272 — Question-word titles and a series viewers can settle into (Luke, 5 Dec)
+Luke: "I quite like the videos where they're how to, when to, what to... on our own videos the how, when, what, where, why perform quite well... for a series you just enter Gator mode: I know exactly what's coming, I can listen in." Consider this before any title, OST or topic run.
+- **Our numbers:** question-word titles work when they carry a specific situation and a twist. HOW TO RUN A SUB-4 MARATHON (SECRETLY) got 10.4K views and 2.3% saves. WHY SO MANY MARATHONERS FINISH AT 3:59 got 6.2K and 24s average watch. Statements with a feeling word won the most (4-HOUR MARATHONS DIE IN HOUR 4: 18K, 26.9% skip), and a question word with no twist flopped (the SUB-4:30 sequel, 51.3% skip). So: the question word + their exact situation + the pain or twist in the bracket.
+- **Search:** the 5 Dec research's search strings are all question-shaped ("what to eat before a GAA match", "how to stop calf cramps football", "what do you eat before Hyrox"). A title that matches what they type also gets found in Instagram and TikTok search, long after posting.
+- **The series:** one name, one tag on screen, and the same opening shape every episode, so a returning viewer knows what's coming. Inside a named series, a repeated opening shape is deliberate; ledger row 16 still applies outside one.
+- Every title run from 5 Dec tries this shape first: the series tag + WHAT TO / WHEN TO / HOW TO / WHY + the situation + (the pain in their words).
