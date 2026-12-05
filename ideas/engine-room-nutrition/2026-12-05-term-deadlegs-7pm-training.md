@@ -2,8 +2,8 @@
 type: script (DEAD LEGS series ep 2, term format; gate/check_term.py + one gate-reviewer pass)
 series: DEAD LEGS (tag on screen above the band: DEAD LEGS · 2)
 funnel: top
-title: WHY YOUR LEGS ARE / CONCRETE AT 7PM / TRAINING (IT'S LUNCH)
-red: CONCRETE
+title: WHY YOUR LEGS DIE / AT 7PM TRAINING / (DON'T BLAME AGE)
+red: DIE
 frame_one: Luke alone with the white band (make_title.js) and the series tag for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 keep: 5PM TOP-UP, 1G CARBS PER KG | 60KG: BANANA + 2 TOAST & JAM | 75KG: + 2 JELLY BABIES | 90KG: 2 BANANAS + 2 TOAST (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
 brief_ok: Luke 5 Dec ("give me 5 scripts and on-screen text to post based on this feedback"), topics from research/topic-map/2026-12-05-gemini-team-sport-voc.md
@@ -15,7 +15,7 @@ format: ERN IG trial reel + ERN TikTok, one a day
 generated_at: 2026-12-05
 ---
 
-# WHY YOUR LEGS ARE / CONCRETE AT 7PM / TRAINING (IT'S LUNCH)
+# WHY YOUR LEGS DIE / AT 7PM TRAINING / (DON'T BLAME AGE)
 
 The visceral moment (P271): legs like concrete in the first run at 7pm training, at the back of the group.
 
@@ -27,11 +27,11 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 
 **[2 EXAMPLES]**
 
-"I call it the light lunch trap, because you ate light to feel sharp, so your legs have little to run on. The guidelines put carbs 1 to 4 hours before training, and a protein bar can have as little as 11 grams."
+"I call it the light lunch trap, because you ate light to feel sharp, so your legs have little to run on. The guidelines put carbs 1 to 4 hours before training, and some protein bars have just 11 grams."
 
 **[3 MISUNDERSTANDING]**
 
-"Most people think eating light keeps you fast."
+"Most people blame their age, or think eating light keeps them fast."
 
 **[4 OLD WAY]**
 
@@ -43,7 +43,7 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 
 **[6 WHY]**
 
-"A lunch at 1 is 6 hours before a 7pm session, so the top-up fills the gap the guidelines leave."
+"Lunch at 1 is 6 hours before 7pm, so the top-up fills the gap."
 
 **[7 FORWARD]**
 

@@ -2,7 +2,7 @@
 type: script (DEAD LEGS series ep 3, term format; gate/check_term.py + one gate-reviewer pass)
 series: DEAD LEGS (tag on screen above the band: DEAD LEGS · 3)
 funnel: top
-title: TOO SICK WITH NERVES / TO EAT BEFORE A / 10AM MATCH? (DO THIS)
+title: HOW TO EAT WHEN / NERVES MAKE YOU SICK / (10AM MATCH)
 red: SICK
 frame_one: Luke alone with the white band (make_title.js) and the series tag for 3 s; images and cut-outs from 0:03 (rows 22, 35)
 keep: 10AM KICK-OFF: 1G CARBS PER KG | HALF ON WAKING, HALF ON THE DRIVE | 75KG: BANANA + 2 TOAST & JAM + 2 JELLY BABIES | NOTHING GOES DOWN: 30G AFTER THE WARM-UP + 30G AT HALF-TIME (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
@@ -15,7 +15,7 @@ format: ERN IG trial reel + ERN TikTok, one a day
 generated_at: 2026-12-05
 ---
 
-# TOO SICK WITH NERVES / TO EAT BEFORE A / 10AM MATCH? (DO THIS)
+# HOW TO EAT WHEN / NERVES MAKE YOU SICK / (10AM MATCH)
 
 The visceral moment (P271): stomach in knots before a 10am match, turning up on a coffee.
 
