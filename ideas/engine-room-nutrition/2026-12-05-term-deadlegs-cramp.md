@@ -4,14 +4,15 @@ series: DEAD LEGS (tag on screen above the band: DEAD LEGS · 1)
 funnel: top
 title: WHY YOUR CALVES / LOCK AT 70 MINUTES / OF A MATCH (NOT SALT)
 red: LOCK
-frame_one: Luke alone with the white band (make_title.js) and the series tag for 3 s; images and cut-outs from 0:03 (rows 22, 35)
-keep: STRETCH IT ON THE SPOT | 30G CARBS AFTER THE WARM-UP | 30G AT HALF-TIME (6 JELLY BABIES) | CALF RAISES 2 TIMES A WEEK (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
+frame_one: Luke alone with the white band (make_title.js) for 3 s; the DEAD LEGS · n tag, images and cut-outs from 0:03 (rows 22, 35; G2)
+keep: STRETCH IT ON THE SPOT | 30G CARBS AFTER THE WARM-UP + AT HALF-TIME (6 JELLY BABIES) | 3 X 15 CALF RAISES EACH LEG, 2 TIMES A WEEK (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
 brief_ok: Luke 5 Dec ("give me 5 scripts and on-screen text to post based on this feedback"), topics from research/topic-map/2026-12-05-gemini-team-sport-voc.md
 term: The 70-minute lock
 want: #3 freedom from fear (on the grass in front of the team), #6 winning
 tension: flat on the grass with a locked calf at 70 minutes while the team watches
 facts: in hand (see the facts check)
 format: ERN IG trial reel + ERN TikTok, one a day
+fixed_after_review: G2 (series tag held to 0:03; title alone for 3 s), G21 (bananas set up as the thing players eat for cramp), G22 (calf raises now the 3 x 15 each leg from the routine in the 2 Dec stretch reel's caption, posted by Luke)
 generated_at: 2026-12-05
 ---
 
@@ -23,11 +24,11 @@ The visceral moment (P271): flat on the grass with a locked calf at 70 minutes w
 
 **[1 TERM]**
 
-"Your calf locks at 70 minutes, so you're flat on the grass while your whole team watches you try to stretch it out."
+"Your calf locks at 70 minutes, so you're flat on the grass while your whole team watches."
 
 **[2 EXAMPLES]**
 
-"I call it the 70-minute lock, but the leading explanation in sports medicine reviews is tired muscle, not a lack of salt. In one study, bananas barely nudged blood potassium, and only 30 to 60 minutes after eating them."
+"I call it the 70-minute lock, but sports medicine reviews put it down to tired muscle, not salt. Players eat bananas for cramp, but in one study they barely nudged blood potassium, and only 30 to 60 minutes after eating them."
 
 **[3 MISUNDERSTANDING]**
 
@@ -39,7 +40,7 @@ The visceral moment (P271): flat on the grass with a locked calf at 70 minutes w
 
 **[5 REVERSAL]**
 
-"When it goes, stretch it out on the spot, because that works in the moment. After that, make your legs tire later, with 30 grams of carbs after the warm-up and at half-time, plus calf raises twice a week."
+"When it goes, stretch it out on the spot. After that, make your legs tire later, with 30 grams of carbs after the warm-up and at half-time. Add 3 rounds of 15 calf raises on each leg, twice a week."
 
 **[6 WHY]**
 
@@ -58,4 +59,4 @@ The visceral moment (P271): flat on the grass with a locked calf at 70 minutes w
 | Stretch the cramping muscle: the best acute treatment | FACTS Cramp (Muscle Nerve 2016) | Pass |
 | Delay fatigue: fuel and strength work | FACTS Cramp (prevention means delaying fatigue; Miller 2021: strength and plyometrics where fatigue is the factor; no prevention consistently effective, so 'best chance') | Pass |
 | 30 g after the warm-up and at half-time (6 jelly babies) | FACTS Match day (UEFA 2021, Harper 2017) | Pass |
-| Calf raises twice a week | Our coaching (strength where fatigue is the factor) | Pass |
+| 3 x 15 calf raises each leg, twice a week | The 2 Dec stretch reel's routine (posted by Luke) + FACTS Cramp (strength where fatigue is the factor) | Pass |

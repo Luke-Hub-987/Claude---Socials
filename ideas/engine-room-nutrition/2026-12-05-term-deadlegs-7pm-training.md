@@ -4,14 +4,15 @@ series: DEAD LEGS (tag on screen above the band: DEAD LEGS · 2)
 funnel: top
 title: WHY YOUR LEGS DIE / AT 7PM TRAINING / (DON'T BLAME AGE)
 red: DIE
-frame_one: Luke alone with the white band (make_title.js) and the series tag for 3 s; images and cut-outs from 0:03 (rows 22, 35)
-keep: 5PM TOP-UP, 1G CARBS PER KG | 60KG: BANANA + 2 TOAST & JAM | 75KG: + 2 JELLY BABIES | 90KG: 2 BANANAS + 2 TOAST (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
+frame_one: Luke alone with the white band (make_title.js) for 3 s; the DEAD LEGS · n tag, images and cut-outs from 0:03 (rows 22, 35; G2)
+keep: 5PM TOP-UP, ABOUT 1G CARBS PER KG | 60KG: BANANA + FLAPJACK + 3 JELLY BABIES | 75KG: + 6 JELLY BABIES | 90KG: + 9 JELLY BABIES (white card at about 0:25 to 0:35 with SCREENSHOT THIS, on screen only, P224)
 brief_ok: Luke 5 Dec ("give me 5 scripts and on-screen text to post based on this feedback"), topics from research/topic-map/2026-12-05-gemini-team-sport-voc.md
 term: The light lunch trap
 want: #3 freedom from fear (last in the first run), #6 winning
 tension: legs like concrete in the first run at 7pm training, at the back of the group
 facts: in hand (see the facts check)
 format: ERN IG trial reel + ERN TikTok, one a day
+fixed_after_review: G2 (tag at 0:03), G12 (bracket now DON'T BLAME AGE, not the answer), G21 (the gap line says the 1 to 4 hours plainly), G23 (5pm top-up a banana, a flapjack and 6 jelly babies, desk-friendly), G29 (myth now the protein bar at 5, not the noon plate's light lunch)
 generated_at: 2026-12-05
 ---
 
@@ -23,7 +24,7 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 
 **[1 TERM]**
 
-"Your legs are concrete in the first run at 7pm training, and you're at the back of the group before the ball's even out."
+"Your legs are concrete in the first run at 7pm training, so you're at the back before the ball's even out."
 
 **[2 EXAMPLES]**
 
@@ -31,7 +32,7 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 
 **[3 MISUNDERSTANDING]**
 
-"Most people blame their age, or think eating light keeps them fast."
+"Most people blame their age, or think the protein bar at 5 has them covered."
 
 **[4 OLD WAY]**
 
@@ -39,11 +40,11 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 
 **[5 REVERSAL]**
 
-"Eat a proper lunch with carbs, but top up around 5 too, with about 1 gram of carbs per kilo. At 75 kilos that's a banana, 2 slices of toast with jam and 2 jelly babies."
+"Eat a proper lunch with carbs, but top up around 5 too, with about 1 gram of carbs per kilo. At 75 kilos that's a banana, a flapjack and 6 jelly babies."
 
 **[6 WHY]**
 
-"Lunch at 1 is 6 hours before 7pm, so the top-up fills the gap."
+"Lunch at 1 is 6 hours before 7pm, outside the 1 to 4 hours, so the top-up gets you back inside them."
 
 **[7 FORWARD]**
 
@@ -55,5 +56,5 @@ The visceral moment (P271): legs like concrete in the first run at 7pm training,
 |---|---|---|
 | Carbs 1 to 4 g/kg, 1 to 4 hours before exercise over 60 min | FACTS Snacks (2016 joint position) | Pass |
 | A protein bar with 11 g of carbs | FACTS Snacks (the bar in Luke's snack video, label) | Pass |
-| Top-up about 1 g/kg: 75 kg banana + 2 toast with jam + 2 jelly babies, about 75 g | FACTS Snacks (top-up by weight) | Pass |
+| Top-up about 1 g/kg: banana 25 g + flapjack 21 g + 6 jelly babies 30 g = about 76 g | FACTS Snacks (banana, jelly babies), Snack labels (Flahavan's 40 g flapjack 21 g) | Pass |
 | Lunch at 1 is 6 hours before 7pm, outside 1 to 4 | Arithmetic + FACTS Snacks | Pass |
