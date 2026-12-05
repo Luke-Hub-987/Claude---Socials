@@ -32,3 +32,11 @@ Stand-ins (CC, credit in the post caption if used):
 - Protein shake: Sandstein, CC BY 3.0 (Wikimedia Commons).
 - City of Arts and Sciences, Valencia (Museo Príncipe Felipe x2, Àgora): Diego Delso, CC BY-SA 3.0 (Wikimedia Commons).
 - Runner alone on a road (stand-in for 31K): William Murphy, Dublin Marathon 2009, CC BY-SA 2.0 (Wikimedia Commons). It isn't Valencia.
+
+## Real photos from the web (Luke, 5 Dec: "I will worry about licensing later")
+Found via web search, taken from each article's own photos (`pg.py` in the scratchpad: og:image + article images). Bing image results are unreliable from here, and the DuckDuckGo image API was refused by the permission check, so it isn't used.
+- Valencia: valenciaciudaddelrunning.com race photos (runners in the streets, the blue line, runners at the City of Arts, the aerial over the course).
+- 05: a player down with cramp being stretched (fourfourtwo.com cramp article).
+- 02: a kid with an orange slice and the Lidl bag of oranges (scotsman.com / spond.com half-time orange pieces).
+- 04: Wenger watching his first game, Blackburn v Arsenal, 12 Oct 1996 (Action Images, via shoot.co.uk; the caption strip cropped off).
+- HYROX: article photos are posed, not pain, so G10 and G11 (Gemini) are still the way to show the wall-ball moment.

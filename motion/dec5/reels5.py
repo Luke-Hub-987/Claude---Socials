@@ -8,7 +8,7 @@ LOGO_MARS = I + '/mars/03.jpg'
 REELS = {}
 
 REELS['05'] = dict(work=S + '/1W9eiU', out='05-noon-plate.mp4', title=TT + '05-noon-overlay-9x16.png',
- full=[('whilst your man', 'decided at', 'G1|' + LEGS, 'tagA'),
+ full=[('whilst your man', 'decided at', 'G1|' + S + '/web/foot2/00.jpg', 'tagA'),
        ('so your main meal', 'but you blame', 'G2|', None),
        ('which is roughly', 'eating 3 hours', 'G3|' + I + '/food/01.jpg', 'tagP')],
  over=[('decided at', 'uefa', 'term'), ('uefa', 'they even add', 'uefa'), ('they even add', 'where most people', 'top'),
@@ -29,12 +29,12 @@ REELS['05'] = dict(work=S + '/1W9eiU', out='05-noon-plate.mp4', title=TT + '05-n
   ask=dict(type='ask', text='FREE MATCH-DAY PLAN<br>SEND ME A <r>DM</r>')))
 
 REELS['02'] = dict(work=S + '/17R2vK', out='02-fuel-theatre.mp4', title=TT + '02-oranges-overlay-9x16.png',
- full=[('so i call it', 'in one study', 'G5|' + I + '/orange/00.jpg', 'tagT'),
+ full=[('so i call it', 'in one study', 'G5|' + S + '/web/orange2/05.jpg', 'tagT'),
        ('were crooked', 'most teams', SPARKS, 'tagQ'),
-       ('so the bag', 'instead get', 'G4|', 'tagR'),
+       ('so the bag', 'instead get', 'G4|' + S + '/web/orange2/00.jpg', 'tagR'),
        ('that comes as', 'so a squad', 'G6|', None)],
  over=[('but those two', 'they actually needed', 'vsA'), ('they actually needed', 'so i call it', 'vsB'),
-       ('in one study', 'were crooked', 'study'), ('most teams', 'so the bag', 'myth'), ('so the bag', 'instead get', 'myth', 'G4'),
+       ('in one study', 'were crooked', 'study'), ('most teams', 'so the bag', 'myth'),
        ('instead get', 'that comes as', 'when'), ('that comes as', 'it works because', 'table'),
        ('it works because', 'if you or', 'why'), ('if you or', 'END', 'ask')],
  cards=dict(
@@ -52,7 +52,7 @@ REELS['02'] = dict(work=S + '/17R2vK', out='02-fuel-theatre.mp4', title=TT + '02
 
 REELS['04'] = dict(work=S + '/1KIF2W', out='04-mars-bar-mutiny.mp4', title=TT + '04-cutting-carbs-overlay-9x16.png',
  full=[('but now youre', 'this cutting', 'G7|' + LEGS, 'tagD'),
-       ('when arsene', 'so on his', I + '/mars/06.jpg', 'tagW'),
+       ('when arsene', 'so on his', S + '/web/wenger/14c.jpg', 'tagW'),
        ('so on his', 'at half time', 'G8|' + LOGO_MARS, 'tagC'),
        ('so its non stop', 'instead cut', 'G9|', None),
        ('so rice pasta', 'in one small', I + '/food/01.jpg', None)],
@@ -100,10 +100,10 @@ S2 = [['PACE', '4:45–4:50 /K', 1], ['GELS', 'EVERY 30 MIN + SIPS']]; S2b = S2 
 S2c = S2 + [['20K SIGN', '1:39:30', 1]]; S2d = S2c + [['30K SIGN', '≈ 2:28', 1]]
 S4 = [['COURSE GEL', '≈ 2:47'], ['YOURS', '2:50, KEEP THEIRS SPARE', 1]]; S4b = S4 + [['40K SIGN', '≈ 3:16']]; S4c = S4b + [['FINISH', '≈ 3:27', 1]]
 REELS['val'] = dict(work=S + '/1JTvVq', out='valencia-sub-330.mp4', title='/home/user/Claude---Socials/motion/valencia/valencia-330-pace-overlay-9x16.png',
- full=[('but run it', 'heres your clock', I + '/val/01.jpg', 'tagPass'),
-       ('from 27k', 'at the 30k sign', I + '/val/03.jpg', 'tag27'),
-       ('from 31k', 'home hold 4', I + '/val/05.jpg', 'tag31'),
-       ('so youll cross', 'i really hope', 'G12|' + I + '/val/00.jpg', 'tagFin')],
+ full=[('but run it', 'heres your clock', S + '/web/vreal/01.jpg', 'tagPass'),
+       ('from 27k', 'at the 30k sign', S + '/web/vreal/29.jpg', 'tag27'),
+       ('from 31k', 'home hold 4', S + '/web/vreal/39.jpg', 'tag31'),
+       ('so youll cross', 'i really hope', 'G12|' + S + '/web/vreal/02.jpg', 'tagFin')],
  over=[('try buying', 'but run it', 'bank'), ('heres your clock', 'for the first', 'clock'),
        ('for the first', 'the course is flat', 's1a'), ('the course is flat', 'take your first', 's1b'), ('take your first', 'the course has', 's1c'),
        ('the course has', 'look for about', 's1d'), ('look for about', 'you can save', 's1e'), ('you can save', 'from 10k pick', 'clock'),
