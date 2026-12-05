@@ -7,3 +7,6 @@ gate/packets/
 research/topic-map/raw/*.json
 motion/term-reels/*.mp4
 motion/term-reels/seg.tflite
+motion/dec5/raw/
+motion/dec5/work/
+motion/dec5/*.mp4

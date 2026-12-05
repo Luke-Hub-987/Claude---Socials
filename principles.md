@@ -6958,3 +6958,10 @@ Luke: "I think you updated 1 or 2 lines within those scripts, but we probably ne
 - Line one is the moment in front of the team, in their words: your legs gone at 70 minutes while your man runs past, dying at the back of every run, legs gone by the wall balls, being subbed off. The named concept comes in the same breath, or the next.
 - The old-way beat then shows the habit behind the moment (the 2pm roll, the extra laps, the protein shake), so the pain is never said twice.
 - When a rule changes, rewrite the openings of every unfilmed script that day, not only the scripts written after it.
+
+## P275 — Edits: no captions, cards that answer why and when, pictures that hurt (Luke, 5 Dec)
+Luke: "capture really vivid, really strong, catching, vivid, and touching imagery to make people feel exactly as they feel that pain... cards for like race times... why, or what to do, when to take... Make sure the captions don't cover my body... Leave the captions off, actually, I'll put them in myself."
+- No burned-in captions on Luke's reels unless he asks: he adds them himself.
+- Every instruction he says gets a card in the top band, above his head: WHAT / WHEN / HOW MUCH / WHY as rows, the keep table with a row per weight or goal, and race-time cards (pace band, gel times, the time at each sign) for race reels. Cards never cover his face or body.
+- The pain beats (line one, the old way) cut to a full-screen picture of the exact moment, not a generic sports photo. Free stock rarely has it, so Luke's Gemini images (prompts in the reel-01 style: real brands, bright, 9:16) are the default, with stand-ins only until his land.
+- Frame one is still Luke alone under the white title for 3 s (row 35).
