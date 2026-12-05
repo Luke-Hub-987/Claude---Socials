@@ -37,7 +37,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[4 OLD WAY]**
 
-"So your main meal is a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
+"So your main meal is a chicken roll at 2, or nothing at all, but at 70 minutes you're the one getting hooked."
 
 **[5 REVERSAL]**
 
@@ -49,7 +49,7 @@ fixed_after_review: G22 (the misunderstanding now 'a light lunch keeps you sharp
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
+"Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
 
 ## On screen
 1. Kicker WHAT TO EAT FOR A 3PM KICK-OFF over the serif term The noon plate; a clock at 12

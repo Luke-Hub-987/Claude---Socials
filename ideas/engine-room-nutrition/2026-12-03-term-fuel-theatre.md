@@ -37,7 +37,7 @@ fixed_after_review: G22 (the 'last 15 is where matches go' line cut; the study's
 
 **[4 OLD WAY]**
 
-"So the bag of oranges goes round the dressing room, but by 75 minutes your legs are going."
+"So the bag of oranges goes round the dressing room, but at 75 minutes your man sprints past you and your legs won't answer."
 
 **[5 REVERSAL]**
 

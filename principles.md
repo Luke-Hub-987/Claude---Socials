@@ -6932,3 +6932,10 @@ Luke: "you have diagnosed the problem quickly with this reel, but didn't update 
 - Any new format, borrowed look or new checker still runs the full title gate (`ost_check.py`, and the scorecard through the ost-reviewer) and the first-3-seconds gate (P189: Luke alone with the white band, the viewer in line one).
 - `check_term.py` now does both: T9 runs `ost_check.py` on the white-band title, T10 checks for you or your in line one's first 12 words, T11 checks the `frame_one:` field.
 - Before Luke films or posts anything in a new format, run a pre-mortem against the failure ledger: read each row and ask "would this post repeat it?". The answer goes in the file.
+
+## P271 — Lead with the pain they feel in front of the panel, not the fuel advice (Luke, 5 Dec)
+Luke: "saying you should have carbs before a match is like saying tie your shoelaces before a game. It's completely obvious, there's no pain involved... what's keeping these people up at night... the visceral pain... it's not good enough to say have 6 grams of carbs before a game." The 5 Dec research agrees: the deepest fear is being exposed in front of teammates.
+- Every team-sport reel names a public moment, in line one or the old-way beat: getting hooked, your man sprinting past you, on the grass with cramp, last in the run, sick on the hill, dreading Tuesday, legs in bits for work on Monday.
+- The grams are the fix inside the video, never the hook. If the line would work as "tie your laces", it isn't a hook.
+- Use their own words from `research/topic-map/2026-12-05-gemini-team-sport-voc.md` ("getting hooked", "your man", "legs do be in bits", "blowing", "gassed by half-time").
+- Fight the myths they defend: salt fixes cramp, fasting keeps you sharp, cut bread to get fit, oranges at half-time. Every fight needs a FACTS line behind it.

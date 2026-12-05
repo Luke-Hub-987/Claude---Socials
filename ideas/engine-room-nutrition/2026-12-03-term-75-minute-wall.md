@@ -37,7 +37,7 @@ fixed_after_review: G22 (the misunderstanding now 'only a fitness problem', no c
 
 **[4 OLD WAY]**
 
-"So you do extra laps on a Tuesday, then a sandwich at 1 on Sunday, but you're still a yard off the ball at 80 minutes."
+"So you do extra laps on Tuesday, but at 80 minutes on Sunday your touch goes, so you're the one getting hooked."
 
 **[5 REVERSAL]**
 

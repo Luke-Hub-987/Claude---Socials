@@ -1,4 +1,4 @@
-# Teleprompter: filming 5 Dec, 5 reels (v5, after the pre-mortem)
+# Teleprompter: filming 5 Dec, 5 reels (v6, after the pre-mortem and the 5 Dec research)
 Pre-mortem: `ideas/engine-room-nutrition/2026-12-05-premortem-5-reels.md`. Posting order: 05, 08, 04, 02, 03, one a day, all ERN trial reels plus ERN TikTok.
 
 **Before you press record:**
@@ -8,11 +8,14 @@ Pre-mortem: `ideas/engine-room-nutrition/2026-12-05-premortem-5-reels.md`. Posti
 - **Fluffs and uploads:** if you fluff a line, pause and say the whole line again. Stop 1 second after the last word. Upload them named 05, 08, 04, 02, 03.
 - **After posting:** reply to every comment in the first hour with the real number.
 
+
+v6 (P271): the old-way line in each script now names the moment in front of your teammates (getting hooked, your man past you, at the back of every run, legs gone by the wall balls), in the players' own words from the research.
+
 ---
 
 ## 05. YOUR 3PM KICK-OFF IS / LOST AT NOON / (NOT AT 2PM)
 
-On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST in red). Named concept: *The noon plate*. Keep card (edit only): NOON, 2G CARBS PER KG: 60KG 120G | 75KG 150G | 90KG 180G | +30G AFTER THE WARM-UP | +30G AT HALF-TIME. 174 words, about 56 seconds.
+On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST in red). Named concept: *The noon plate*. Keep card (edit only): NOON, 2G CARBS PER KG: 60KG 120G | 75KG 150G | 90KG 180G | +30G AFTER THE WARM-UP | +30G AT HALF-TIME. 166 words, about 54 seconds.
 
 **[1 TERM]**
 
@@ -28,7 +31,7 @@ On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST 
 
 **[4 OLD WAY]**
 
-"So your main meal is a chicken roll at 2, or nothing at all, but you're empty by 70 minutes."
+"So your main meal is a chicken roll at 2, or nothing at all, but at 70 minutes you're the one getting hooked."
 
 **[5 REVERSAL]**
 
@@ -40,13 +43,13 @@ On screen: **YOUR 3PM KICK-OFF IS** / **LOST AT NOON** / **(NOT AT 2PM)** (LOST 
 
 **[7 FORWARD]**
 
-"I reckon the noon plate becomes normal for a 3pm kick-off. Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
+"Comment KICK-OFF with your time and weight, so we can email you a match-day clock with every meal on it."
 
 ---
 
 ## 08. HYROX ISN'T LEG DAY. / FUEL IT LIKE YOUR / LONG RUN (2 HRS OUT)
 
-On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS OUT)** (ISN'T in red). Named concept: *The hybrid runner*. Keep card (edit only): 2 HOURS OUT, 1G CARBS PER KG: 60KG 60G | 75KG 75G | 90KG 90G | ANY RACE OVER 1 HOUR. 165 words, about 53 seconds.
+On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS OUT)** (ISN'T in red). Named concept: *The hybrid runner*. Keep card (edit only): 2 HOURS OUT, 1G CARBS PER KG: 60KG 60G | 75KG 75G | 90KG 90G | ANY RACE OVER 1 HOUR. 168 words, about 54 seconds.
 
 **[1 TERM]**
 
@@ -62,7 +65,7 @@ On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS 
 
 **[4 OLD WAY]**
 
-"So you eat like it's leg day, a protein shake after the gym, but hardly any carbs before you race."
+"So you eat like it's leg day, with hardly any carbs before you race, so your legs are gone by the wall balls."
 
 **[5 REVERSAL]**
 
@@ -80,11 +83,11 @@ On screen: **HYROX ISN'T LEG DAY.** / **FUEL IT LIKE YOUR** / **LONG RUN (2 HRS 
 
 ## 04. CUTTING CARBS COSTS / YOUR HARD RUNNING / A QUARTER (FOOTBALL)
 
-On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBALL)** (COSTS in red). Named concept: *The Mars bar mutiny*. Keep card (edit only): DAY BEFORE: RICE, PASTA OR POTATOES ON EVERY PLATE | CUT: SWEETS, NOT PASTA | LOW-CARB: ABOUT A QUARTER LESS HARD RUNNING (1 SMALL STUDY). 164 words, about 53 seconds.
+On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBALL)** (COSTS in red). Named concept: *The Mars bar mutiny*. Keep card (edit only): DAY BEFORE: RICE, PASTA OR POTATOES ON EVERY PLATE | CUT: SWEETS, NOT PASTA | LOW-CARB: ABOUT A QUARTER LESS HARD RUNNING (1 SMALL STUDY). 166 words, about 54 seconds.
 
 **[1 TERM]**
 
-"If you cut carbs to look lean before a match, you're repeating the Mars bar mutiny at Wenger's Arsenal."
+"If you've cut out bread and spuds to drop a stone before pre-season, you're repeating the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
@@ -96,7 +99,7 @@ On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBA
 
 **[4 OLD WAY]**
 
-"So you have a salad on Saturday to stay lean, but you've nothing left for the last 20 minutes on Sunday."
+"So you live on chicken and salad in January, but you're at the back of every run on a Tuesday."
 
 **[5 REVERSAL]**
 
@@ -114,7 +117,7 @@ On screen: **CUTTING CARBS COSTS** / **YOUR HARD RUNNING** / **A QUARTER (FOOTBA
 
 ## 02. YOUR LEGS NEED TWO / WHOLE ORANGES AT / HALF-TIME, NOT A SLICE
 
-On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SLICE** (WHOLE in red). Named concept: *Fuel theatre*. Keep card (edit only): HALF-TIME: 30G CARBS = 2 WHOLE ORANGES = 6 JELLY BABIES | AFTER THE WARM-UP: 30G MORE | SQUAD OF 15: 90 JELLY BABIES EACH TIME. 164 words, about 53 seconds.
+On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SLICE** (WHOLE in red). Named concept: *Fuel theatre*. Keep card (edit only): HALF-TIME: 30G CARBS = 2 WHOLE ORANGES = 6 JELLY BABIES | AFTER THE WARM-UP: 30G MORE | SQUAD OF 15: 90 JELLY BABIES EACH TIME. 170 words, about 55 seconds.
 
 **[1 TERM]**
 
@@ -130,7 +133,7 @@ On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SL
 
 **[4 OLD WAY]**
 
-"So the bag of oranges goes round the dressing room, but by 75 minutes your legs are going."
+"So the bag of oranges goes round the dressing room, but at 75 minutes your man sprints past you and your legs won't answer."
 
 **[5 REVERSAL]**
 
@@ -148,7 +151,7 @@ On screen: **YOUR LEGS NEED TWO** / **WHOLE ORANGES AT** / **HALF-TIME, NOT A SL
 
 ## 03. YOUR LEGS ARE HALF / EMPTY BY FULL TIME / (SUNDAY LEAGUE)
 
-On screen: **YOUR LEGS ARE HALF** / **EMPTY BY FULL TIME** / **(SUNDAY LEAGUE)** (EMPTY in red). Named concept: *The 75-minute wall*. Keep card (edit only): DAY BEFORE: PASTA, RICE OR POTATOES AT EVERY MEAL | AFTER THE WARM-UP: 30G (6 JELLY BABIES) | HALF-TIME: 30G (6 JELLY BABIES). 175 words, about 56 seconds.
+On screen: **YOUR LEGS ARE HALF** / **EMPTY BY FULL TIME** / **(SUNDAY LEAGUE)** (EMPTY in red). Named concept: *The 75-minute wall*. Keep card (edit only): DAY BEFORE: PASTA, RICE OR POTATOES AT EVERY MEAL | AFTER THE WARM-UP: 30G (6 JELLY BABIES) | HALF-TIME: 30G (6 JELLY BABIES). 171 words, about 55 seconds.
 
 **[1 TERM]**
 
@@ -164,7 +167,7 @@ On screen: **YOUR LEGS ARE HALF** / **EMPTY BY FULL TIME** / **(SUNDAY LEAGUE)**
 
 **[4 OLD WAY]**
 
-"So you do extra laps on a Tuesday, then a sandwich at 1 on Sunday, but you're still a yard off the ball at 80 minutes."
+"So you do extra laps on Tuesday, but at 80 minutes on Sunday your touch goes, so you're the one getting hooked."
 
 **[5 REVERSAL]**
 

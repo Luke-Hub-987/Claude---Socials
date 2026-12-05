@@ -37,7 +37,7 @@ fixed_after_review: G23 (one number to act on: about 1 g/kg a couple of hours be
 
 **[4 OLD WAY]**
 
-"So you eat like it's leg day, a protein shake after the gym, but hardly any carbs before you race."
+"So you eat like it's leg day, with hardly any carbs before you race, so your legs are gone by the wall balls."
 
 **[5 REVERSAL]**
 

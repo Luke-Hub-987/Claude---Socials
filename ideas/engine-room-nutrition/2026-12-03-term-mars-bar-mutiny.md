@@ -25,7 +25,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[1 TERM]**
 
-"If you cut carbs to look lean before a match, you're repeating the Mars bar mutiny at Wenger's Arsenal."
+"If you've cut out bread and spuds to drop a stone before pre-season, you're repeating the Mars bar mutiny at Wenger's Arsenal."
 
 **[2 EXAMPLES]**
 
@@ -37,7 +37,7 @@ fixed_after_review: G22 (bus, 'what Wenger learned', 'the lesson stuck' cut), BE
 
 **[4 OLD WAY]**
 
-"So you have a salad on Saturday to stay lean, but you've nothing left for the last 20 minutes on Sunday."
+"So you live on chicken and salad in January, but you're at the back of every run on a Tuesday."
 
 **[5 REVERSAL]**
 
