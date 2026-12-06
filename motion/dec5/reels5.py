@@ -8,25 +8,28 @@ LOGO_MARS = I + '/mars/03.jpg'
 REELS = {}
 
 REELS['05'] = dict(work=S + '/1W9eiU', out='05-noon-plate.mp4', title=TT + '05-noon-overlay-9x16.png',
+ # v2 (6 Dec review): the take reordered in base5.py ("12.0,28.1,42.6,55.8,63.9|0,2,3,1,4,5"): line one and the noon plate,
+ # then the 2pm roll and 'you blame your fitness', then the noon fix and the plate, then UEFA as the proof, why, the ask
  full=[('whilst your man', 'decided at', 'G1|' + S + '/web/foot2/00.jpg', 'tagA'),
-       ('so your main meal', 'but you blame', 'G2|', None),
-       ('which is roughly', 'eating 3 hours', 'G3|' + I + '/food/01.jpg', 'tagP')],
- over=[('decided at', 'uefa', 'term'), ('uefa', 'they even add', 'uefa'), ('they even add', 'where most people', 'top'),
-       ('where most people', 'so your main meal', 'myth'), ('so your main meal', 'but you blame', 'roll', 'G2'),
-       ('but you blame', 'instead at noon', 'fit'), ('instead at noon', 'which is roughly', 'table'),
+       ('so your main meal', 'but you blame', 'G2|', 'tagRoll'),
+       ('which is roughly', 'uefa', 'G3|' + I + '/food/01.jpg', 'tagP')],
+ over=[('decided at', 'where most people', 'term'), ('where most people', 'so your main meal', 'myth'),
+       ('so your main meal', 'but you blame', 'roll', 'G2'), ('but you blame', 'instead at noon', 'fit'),
+       ('instead at noon', 'which is roughly', 'table'), ('uefa', 'they even add', 'uefa'), ('they even add', 'eating 3 hours', 'top'),
        ('eating 3 hours', 'if youd like', 'why'), ('if youd like', 'END', 'ask')],
  cards=dict(
   tagA=dict(type='tag', text='70 MINUTES IN.<br>YOUR LEGS ARE <r>GONE</r>'),
   term=dict(type='term', kicker='DECIDED AT 12PM, NOT AT 2PM', term='THE <r>NOON</r> PLATE'),
-  uefa=dict(type='info', head='UEFA (THE CHAMPIONS LEAGUE) SAYS', rows=[['WHEN', '3–4 HRS BEFORE KICK-OFF'], ['HOW MUCH', '1–3G CARBS PER KG', 1]], src='UEFA expert group statement on nutrition in football, 2021'),
-  top=dict(type='info', head='THEN TOP UP', rows=[['WARM-UP', '+30G CARBS'], ['HALF-TIME', '+30G CARBS', 1]]),
   myth=dict(type='term', kicker='THE MISTAKE', term='“A <r>LIGHT</r> LUNCH<br>KEEPS ME SHARP”'),
+  tagRoll=dict(type='tag', text='2PM: A CHICKEN ROLL<br>(OR <r>NOTHING</r> AT ALL)'),
   roll=dict(type='info', rows=[['2PM', 'A CHICKEN ROLL'], ['OR', 'NOTHING AT ALL', 1]]),
   fit=dict(type='term', kicker='WHEN THE LEGS GO', term='IT’S NOT YOUR <r>FITNESS</r>'),
   table=dict(type='table', head='NOON: <r>2G</r> CARBS PER KG', rows=[['60KG', '120G'], ['75KG', '150G'], ['90KG', '180G']], foot='+30G AFTER THE WARM-UP · +30G AT HALF-TIME'),
   tagP=dict(type='tag', text='75KG = <r>150G</r> CARBS<br>400G COOKED PASTA<br>+ 2 TOAST AND JAM'),
-  why=dict(type='info', head='WHY NOON?', rows=[['12PM', 'EAT THE BIG MEAL'], ['3 HOURS', 'IT’S DIGESTED BY THE WARM-UP', 1], ['3PM', 'KICK-OFF, LEGS FULL']]),
-  ask=dict(type='ask', text='FREE MATCH-DAY PLAN<br>SEND ME A <r>DM</r>')))
+  uefa=dict(type='info', head='THE PROOF: UEFA (THE CHAMPIONS LEAGUE)', rows=[['WHEN', '3–4 HRS BEFORE'], ['HOW MUCH', '1–3G CARBS PER KG', 1]], src='UEFA expert group statement on nutrition in football, 2021'),
+  top=dict(type='info', head='THEN TOP UP', rows=[['WARM-UP', '+30G CARBS'], ['HALF-TIME', '+30G CARBS', 1]]),
+  why=dict(type='info', head='WHY NOON?', rows=[['12PM', 'EAT THE BIG MEAL'], ['3 HOURS', 'DIGESTED BY THE WARM-UP', 1], ['3PM', 'KICK-OFF, LEGS FULL']]),
+  ask=dict(type='ask', text='DM OR COMMENT YOUR<br>KICK-OFF TIME + WEIGHT<br>I’LL REPLY WITH YOUR <r>NOON PLATE</r>')))
 
 REELS['02'] = dict(work=S + '/17R2vK', out='02-fuel-theatre.mp4', title=TT + '02-oranges-overlay-9x16.png',
  full=[('so i call it', 'in one study', 'G5|' + S + '/web/orange2/05.jpg', 'tagT'),
@@ -63,7 +66,7 @@ REELS['04'] = dict(work=S + '/1KIF2W', out='04-mars-bar-mutiny.mp4', title=TT + 
   tagD=dict(type='tag', text='DYING AT THE <r>BACK</r><br>OF EVERY RUN'),
   term=dict(type='term', kicker='ARSENAL, 1996', term='THE <r>MARS BAR</r><br>MUTINY'),
   tagW=dict(type='tag', text='WENGER TOOK THE<br><r>CHOCOLATE</r> AWAY'),
-  tagC=dict(type='tag', text='THE PLAYERS CHANTED<br>FOR <r>MARS BARS</r>'),
+  tagC=dict(type='tag', y=1560, text='THE PLAYERS CHANTED<br>FOR <r>MARS BARS</r>'),
   quiet=dict(type='info', head='HALF-TIME', rows=[['THE ROOM', 'DEAD QUIET'], ['WHY', 'THE PLAYERS WERE <r>STARVING</r>', 1]]),
   myth=dict(type='term', kicker='THE MISTAKE', term='“NO CARBS<br>= <r>HEALTHY</r>”'),
   jan=dict(type='info', rows=[['JANUARY', 'CHICKEN, SALAD, BROCCOLI'], ['SPRINTS', 'NOTHING LEFT', 1]]),

@@ -22,6 +22,16 @@ for a, b in cuts:
 if t < END: keep.append((t, END))
 keep = [(a, b) for a, b in keep if b - a > 0.05]
 keep = [(a, b) for a, b in keep if any(w['s'] < b - 0.02 and w['e'] > a + 0.02 for w in words)]   # no wordless stretches (P269)
+# optional 4th arg "t1,t2,...|i,j,..." : split the take at raw times t1.. into sections, then play them in the order given
+if len(sys.argv) > 4 and sys.argv[4]:
+    cut, order = sys.argv[4].split('|'); cut = [float(x) for x in cut.split(',')]; order = [int(x) for x in order.split(',')]
+    edges = [-1.0] + cut + [1e9]; parts = []
+    for a, b in keep:
+        for e0, e1 in zip(edges, edges[1:]):
+            lo, hi = max(a, e0), min(b, e1)
+            if hi - lo > 0.05: parts.append((lo, hi))
+    sec = lambda r: sum(1 for c in cut if r[0] >= c)
+    keep = [r for k in order for r in parts if sec(r) == k]
 fc = [f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS[a{i}]" for i, (a, b) in enumerate(keep)]
 fc.append(''.join(f'[v{i}][a{i}]' for i in range(len(keep))) + f'concat=n={len(keep)}:v=1:a=1[vc][ac];[vc]scale=1080:1920:flags=lanczos,setsar=1[v];[ac]highpass=f=70,loudnorm=I=-14:TP=-1.5:LRA=11[a]')
 open('pass1.txt', 'w').write(';'.join(fc))
