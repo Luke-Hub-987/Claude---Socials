@@ -178,6 +178,12 @@ with the date.
 - The email reel (30 Oct): 3 TikTok DMs; list past 600.
 
 ## Luke's own race facts (4 Nov)
+- Dublin 2026 splits (Luke's results screenshot, 6 Dec; Wave 2, start 08:48:47): 5K 26:28, 10K 52:48,
+  15K 1:18:41, 20K 1:44:54, half 1:50:45, 25K 2:11:06, 30K 2:37:04, 35K 3:03:54, 40K 3:31:59,
+  finish 3:44:13. Per 10K: 52:48, 52:06, 52:10, 54:55, then 12:14 for the last 2.2K. Goal was 3:30
+  for both Luke and Jamie (Luke, 6 Dec); 3:30 pace is 4:58.6/K, so behind by 3:02 at 10K, 5:22 at
+  20K, 7:46 at 30K, 12:55 at 40K, 14:13 at the finish; the 35-40K 5K took 28:05. Jamie finished in
+  the same 3:44:13 (Luke, 6 Dec). Luke surprised Jamie by running; it happened as planned (Luke, 6 Dec).
 - Dublin 2026: **chip 3:44:13, gun 3:47:58** (Luke, 4 Nov); passed
   a lot of runners wearing carbon-plated "super shoes" (Luke's own
   observation, usable in a script).

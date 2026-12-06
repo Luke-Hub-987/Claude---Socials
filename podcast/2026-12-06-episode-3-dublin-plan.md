@@ -1,55 +1,70 @@
 ---
-type: podcast episode 3 plan (Dead Legs), the Dublin Marathon told 10K by 10K
+type: podcast episode 3 plan v2 (Dead Legs), the Dublin Marathon told 10K by 10K
 date: 2026-12-06
-basis: podcast/2026-10-27-episode-1-plan.md (the three questions at every 10K), FACTS (Luke: chip 3:44:13, gun 3:47:58; passed runners in carbon super shoes), clip results to 6 Dec (screenshots), Paddy Galloway's CCN, P127, P134/P237 (the bar), P214
+basis: FACTS "Dublin 2026 splits" (Luke's results screenshot, 6 Dec); Luke 6 Dec: both aimed for 3:30, both ran 3:44:13, the surprise happened as planned; clip results to 6 Dec; Paddy Galloway's CCN; P127, P237; ost_check on every clip title
 ---
 
 # Episode 3: the Dublin Marathon, 10K by 10K
 
-## What the clips say (Dead Legs, IG views / TikTok views, to 6 Dec)
-| Clip | IG | TikTok | What it had |
+## Title (CCN)
+Luke's working title, WHAT HAPPENED AT EACH 10K OF THE DUBLIN MARATHON, only speaks to the core (runners who ran or follow Dublin), and two months after the race that's a small crowd. CCN keeps "every 10K" for the core, adds a failure anyone gets for casual viewers, and a number nobody's heard for new viewers:
+- **We Missed a 3:30 Marathon by 14 Minutes (Every 10K)** (51 characters). Dublin goes in the thumbnail and the first line of the description.
+- If you want Dublin in the title: **Dublin Marathon: We Missed 3:30 by 14 Minutes (Every 10K)** (57, slightly long for phones).
+
+## The numbers on the card (FACTS)
+| Section | Time | Pace | Behind 3:30 |
 |---|---|---|---|
-| My worst marathon: signed up to lose 3kg | 1,638 | 198 | a personal confession with a number, a picture |
-| Hyrox or a marathon: which hurts more? | 840 | 171 (lunge) | a debate the viewer has an opinion on |
-| Before or after work | 494 | 225 | their daily dilemma |
-| Watch/Strava, lunge, backyard | 157 to 178 | 171 to 240 | explanation, or a title TikTok's UI covered |
-Rule for this episode: plan for **confessions with a number** ("the K I nearly walked") and **Luke vs Jamie debates** ("whose race was worse"). Explanations clip worst. TikTok is flat at ~200 on a cold account; Instagram is where clips travel.
+| 0-10K | 52:48 | 5:17/K | 3:02 |
+| 10-20K | 52:06 | 5:13/K | 5:22 |
+| 20-30K | 52:10 | 5:13/K | 7:46 (halfway 1:50:45) |
+| 30-40K | 54:55 | 5:30/K | 12:55 (35-40K took 28:05) |
+| 40K-finish | 12:14 | 5:34/K | 14:13, both on 3:44:13 |
+3:30 pace is 4:58.6/K. You were behind from the first 5K (26:28) and the gap grew every 10K; the biggest jump was 35-40K.
 
-## Title (CCN: core runners, casual viewers, new viewers)
-1. **My Co-Founder Didn't Know I Was Running His Marathon** (51 characters; recommended if the Dublin surprise happened as planned). Core: a marathon, Dublin in the thumbnail and description. Casual: a secret and a reveal anyone gets. New: nobody else has this story.
-2. **We Ran Dublin: The 10K Where It Went Wrong** (core-heavy; only if one of you had a real bad patch).
-3. **What Actually Happens at Every 10K of a Marathon** (evergreen and searchable, but generic; banks on the Dublin detail inside).
-
-## Run of show (~30 min). The same 3 questions at every 10K:
-(1) what was the plan, in a number; (2) what actually happened, in a number; (3) what you'd tell someone running their first, one action and one number, said to camera in one breath. Then "say that again, to someone who's never met us": the second take is the clip.
+## Run of show (~32 min)
+Every 10K: the 3 questions. (1) What was the plan, in a number? (2) What actually happened, in a number? (3) What would you tell someone running their first, in one breath? Then "say that again, to someone who's never met us": the second take is the clip.
 
 | Time | Segment | What's said | Clip |
 |---|---|---|---|
-| 0:00 | Cold open | Picked in the edit: Jamie's moment of seeing Luke, or the worst K | Yes |
-| 0:30 | The surprise | How Luke hid the entry and the training; Jamie's side: when he saw him, what went through his head, did it change his race | **Yes, the lead clip** |
-| 5:00 | Race morning | What and when you ate (grams of carbs), the pen; gun 3:47:58 vs chip 3:44:13 = nearly 4 minutes just to reach the start line | Maybe |
-| 8:00 | 0 to 10K | The 3 questions. Did you hold back? Debate: who went out too fast? | Yes |
-| 12:00 | 10 to 20K | The 3 questions. First gel: what time, how many grams an hour | Yes |
-| 16:00 | 20 to 30K | The 3 questions. Halfway against goal; how it felt against what the watch said | Yes |
-| 20:00 | 30 to 40K | The 3 questions. The worst K, and what you did in it; passing people in £250 shoes | **Yes, the likely cold open** |
-| 24:00 | The last 2K | Short: the finish against the goal, said once | No |
-| 25:00 | One change each | One change per 10K, as a number: the table in the description | Yes |
-| 27:00 | Your questions | 3 from the Instagram story box, first names only | Yes, each one |
-| 29:00 | Close | Jamie's race decision (or when it's coming); Art O'Neill: 5 weeks out, one number; "comment your marathon time" | No |
+| 0:00 | Cold open | Picked in the edit: the reveal, or 35-40K | yes |
+| 0:30 | The surprise | Jamie's side first: when he saw Luke, what went through his head, did it change his plan | **lead clip** |
+| 4:00 | Race morning | What and when you ate (grams of carbs); Wave 2; nearly 4 min to cross the start (gun 3:47:58, chip 3:44:13) | maybe |
+| 6:00 | 0-10K: 52:48 | 3 min behind 3:30 already. Was 3:30 still the plan? | yes |
+| 9:00 | 10-20K: 52:06 | Your quickest 10K. Gels: when, grams an hour | yes |
+| 12:00 | 20-30K: 52:10 | Halfway 1:50:45. When did 3:30 go, and did you say it out loud? | yes |
+| 15:00 | 30-40K: 54:55 | 35-40K took 28:05: the worst 5K. What happened in it? | **likely cold open** |
+| 18:00 | The last 2.2K | Crossing on the same 3:44:13 | yes |
+| 19:00 | **Luke asks Jamie** | 3 questions below, Jamie answers, no interrupting | yes |
+| 22:00 | **Jamie asks Luke** | 3 questions below | yes |
+| 25:00 | One change each | One change per 10K, as a number: the table in the description | yes |
+| 27:00 | Your questions | 3 from the Instagram story box, first names only | yes, each |
+| 30:00 | Close | Jamie's race pick (or when); Art O'Neill 5 weeks out, one number; "comment your marathon time and your goal" | no |
+
+## Luke asks Jamie
+1. When you saw me on the start line, what did you actually think, and did it change your plan?
+2. At what K did you know 3:30 was gone, and why didn't you say it?
+3. Honestly: would you have run quicker or slower than 3:44 without me there?
+
+## Jamie asks Luke
+1. How did you hide the entry and the training from me?
+2. Was 3:30 ever realistic for you, or was it my goal you borrowed?
+3. What hurt more: 35 to 40K in Dublin, or the worst hour of an ultra?
 
 ## Debate prompts (the 840-view shape)
-- Whose Dublin went worse, and why?
-- Was going out fast worth it?
-- Super shoes for a 3:45 runner: worth £250 or not?
+- Was 3:30 the wrong goal, or the right goal on the wrong day?
+- Should you have dropped to 3:40 pace at 10K instead of chasing?
 - Gels by the clock or by feel?
 
-## Rules on the day
-- Fuel as grams an hour first, then the count.
-- Nothing that contradicts a reel; a mistake is said as a mistake, with what it cost.
-- No bar during the race: it's a training bar (P237). Don't mention it unless asked.
-- Don't guess a number on air: say "I'll check the watch" and we put the real one on a card.
-- Recording: say the question back before every answer (clips need it); 1080p, captions off.
+## Clips to cut (titles through ost_check; the reveal one needs `luke_said`: "the surprise happened as planned", Luke 6 Dec)
+| # | Moment | Title band | Red |
+|---|---|---|---|
+| 1 | The surprise | MY CO-FOUNDER NEVER / KNEW I WAS RUNNING / THE DUBLIN MARATHON | NEVER |
+| 2 | 0-10K, 3 min behind | 3 MINUTES BEHIND / AT 10K OF DUBLIN / (WE NEVER GOT IT BACK) | NEVER |
+| 3 | 35-40K | THE 5K THAT COST / US 3 MINUTES / AT THE DUBLIN MARATHON | COST |
+| 4 | The gap card | WE MISSED A 3:30 / MARATHON BY 14 MINUTES / (HERE'S EVERY 10K) | MISSED |
+| 5 | The finish | SAME DUBLIN MARATHON / TIME TO THE SECOND / (3:44:13) | SECOND |
+| 6+ | Each listener question | their question as the title | |
+Expect 1 and 3 to lead (a confession with a number, and a secret).
 
-## Needed before or on the day
-- Jamie's Dublin time (chip) and goal, both of your halfway splits, and each of your worst K.
-- Confirm the surprise happened as planned (it decides title 1).
+## Rules on the day
+Say the question back before every answer. Fuel in grams an hour first. Don't guess numbers: "I'll check the watch". No bar talk. 1080p, captions off.
