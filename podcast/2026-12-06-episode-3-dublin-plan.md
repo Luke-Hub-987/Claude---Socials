@@ -6,10 +6,13 @@ basis: FACTS "Dublin 2026 splits" (Luke's results screenshot, 6 Dec); Luke 6 Dec
 
 # Episode 3: the Dublin Marathon, 10K by 10K
 
-## Title (CCN)
-Luke's working title, WHAT HAPPENED AT EACH 10K OF THE DUBLIN MARATHON, only speaks to the core (runners who ran or follow Dublin), and two months after the race that's a small crowd. CCN keeps "every 10K" for the core, adds a failure anyone gets for casual viewers, and a number nobody's heard for new viewers:
-- **We Missed a 3:30 Marathon by 14 Minutes (Every 10K)** (51 characters). Dublin goes in the thumbnail and the first line of the description.
-- If you want Dublin in the title: **Dublin Marathon: We Missed 3:30 by 14 Minutes (Every 10K)** (57, slightly long for phones).
+## Title (v3, 6 Dec: built for search, Luke: people searching a topic should find it and stay for the answer)
+Formula: **[the question runners type, as the title's start] + (our proof: a real race and a number)**. The search phrase brings the core in from YouTube search; "you" plus a failure everyone fears brings casual viewers; our 14 minutes is the new bit. Research basis: "why you can't hold marathon pace" is a 4.7x to 5x outlier topic on YouTube (topic map #5); the wall and slowing at 30K are our winners (the fourth hour 18K, the 30K brain 7.2K).
+- **Why You Can't Hold Marathon Pace (We Lost 14 Minutes in Dublin)** (60 characters; recommended)
+- How to Pace a Marathon: What Went Wrong at Every 10K of Dublin (searchable "how to pace a marathon")
+- Why You Slow Down After 30K of a Marathon (Our Dublin Splits)
+Chapters are written as search questions too (YouTube indexes them): How fast should your first 10K be? / When do you take your first gel? / Why does pace feel harder at halfway? / Why you slow down after 30K / How to pick a marathon goal you can hold. Description line one: "Why can't you hold your marathon pace? We both aimed for 3:30 at the Dublin Marathon and both ran 3:44:13. Here's where the 14 minutes went, 10K by 10K, and the goal pace you can actually hold."
+The episode must pay the title off: the answer segment (each: 3 reasons you slowed, one rule for choosing a goal, as a number) is the end of the episode, not optional.
 
 ## The numbers on the card (FACTS)
 | Section | Time | Pace | Behind 3:30 |
