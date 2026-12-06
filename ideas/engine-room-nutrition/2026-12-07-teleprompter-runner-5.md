@@ -1,63 +1,77 @@
-# Teleprompter, Mon 7 Dec: 5 runner reels (the trial-reel data, 6 Dec)
+# Teleprompter, Mon 7 Dec: 3 running + 2 team sport (v2, Luke: not marathon-only)
 
-Why these 5: our reels that reached people all handed a runner a clock or table for their goal time (fourth hour 21.7K, walking 6.7K, sub-4 5.1K, Valencia 5.0K, Almgren 3.8K). The 6 team-sport and HYROX trials stayed at 150 to 820 views, even with a good front (HYROX skip 31.9%). So tomorrow is the runner lane only, with the team-sport scripts held until the spring blocks start. All 5 passed check.py again on 6 Dec and each had its one review.
+Why these 5: our reels that reached people all handed a runner a clock or table for their goal time (fourth hour 21.7K, walking 6.7K, sub-4 5.1K, Valencia 5.0K, Almgren 3.8K). The 6 team-sport and HYROX trials stayed at 150 to 820 views, even with a good front (HYROX skip 31.9%). v2 (Luke, 6 Dec: we can't peg everything to marathon season): 3 running reels that aren't tied to an event (a working week, the first run back, the pre-run coffee), and 2 team-sport reels in the shape the oranges reel proved (a minute on the match clock, the private pain, a number), not the coined-term and history formats that flopped. The no-gels and NYC fuel clock scripts are banked for the spring build (first week of January). All 5 passed check.py again on 6 Dec and each had its one review.
 
 **Every take:** you alone, eyes on the lens, for the first 3 seconds (the white title goes on in the edit). Start talking straight away. Plain wall or the kitchen, daylight. Say the number before each take. No captions; Claude adds the cards.
 
 **The ask (on screen and pinned, not spoken):** comment your goal time, and I'll reply with your clock. Reply to every one in the first hour.
 
-## 1. 'I DON'T NEED GELS' / KILLS 4-HOUR MARATHONS / (THE FIRST 2 HOURS LIE)
+## 1. WHY YOUR CALVES / LOCK AT 70 MINUTES / OF A MATCH (NOT SALT)
 
-On screen: **'I DON'T NEED GELS' / KILLS 4-HOUR MARATHONS / (THE FIRST 2 HOURS LIE)** (KILLS in red). Trial. Sibling of the fourth hour (21.7K, 32 s): the same tank, the opposite belief.
+On screen: **WHY YOUR CALVES / LOCK AT 70 MINUTES / OF A MATCH (NOT SALT)** (LOCK in red; DEAD LEGS series kicker). Trial. Team sport in the oranges shape (2.5K, 17 s): a minute on the match clock, the moment in front of the team, a number.
 
-"If you've said 'I don't need gels', the first 2 hours of a 4-hour marathon agree with you, and that's the lie. By 2 hours about half your stored carbs are gone. The next 2 hours pay for it, but the fix starts early."
+**[1 TERM]**
 
-**[HOURS 1 AND 2]**
+"Your calf locks at 70 minutes, so you're flat on the grass while your whole team watches."
 
-"By 2 hours you've burned about half the carbs you store, but you feel completely fine. That's with no carbs at all, so no gels, no drink mix and no sweets. At this pace you burn over 100 grams an hour, but you only start with about 500. Save this and screenshot the gel clock, so you've got your times."
+**[2 EXAMPLES]**
 
-**[HOUR 3]**
+"I call it the 70-minute lock, but sports medicine reviews put it down to tired muscle, not salt. Players eat bananas for cramp, but in one study they barely nudged blood potassium, and only 30 to 60 minutes after eating them."
 
-"About 3 hours in, around 32K, the stores in your legs run short. You're trying just as hard, but the pace on your watch keeps sliding. In one lab study, trained cyclists with no carbs were done at about 3 hours, but fed carbs, they lasted about 4."
+**[3 MISUNDERSTANDING]**
 
-**[HOUR 4]**
+"Most players think cramp means you're low on salt."
 
-"Your head goes next, because blood sugar drops too. In a 3-hour study with no sugar, it fell by almost half, so the same effort felt harder. The first 2 hours feel free, but the last hour sends the bill."
+**[4 OLD WAY]**
 
-"So the fix has to start while you still feel great."
+"So you're necking electrolyte tabs and pickle juice all week, but your calf still goes at 70 minutes, right when your man makes his run."
 
-**[THE FIX]**
+**[5 REVERSAL]**
 
-"Take your first gel at 20 minutes, then one every 30 minutes, with a few sips of water. With 30 gram gels that's 60 grams an hour, but drink mix or sweets count too. The sugar burns alongside your stores, so there's still some left when you reach 32K. On a 4-hour marathon your last one goes in at 3:20. If you miss one, let it go, and never take 2 at once."
+"When it goes, stretch it out on the spot. After that, make your legs tire later, with 30 grams of carbs after the warm-up and at half-time. Add 3 rounds of 15 calf raises on each leg, twice a week."
 
-"If your running mate always has a spare gel for you, send them this, because they've been right all along."
+**[6 WHY]**
 
----
+"Cramp is mostly tired muscle sending the wrong signals, so holding off the tiredness is your best chance of holding off the cramp."
 
-## 2. STEAL THE NYC / MARATHON WINNER'S / FUEL CLOCK (SUB-4)
+**[7 FORWARD]**
 
-On screen: **STEAL THE NYC / MARATHON WINNER'S / FUEL CLOCK (SUB-4)** (STEAL in red). Trial. Sibling of Almgren (3.8K, 65 saves, our best trial): the pro scaled, with a clock to keep.
-
-"You take your first gel at 10K on a long run, because that's what everyone does. The NYC marathon winner starts fuelling in the first minutes, and his breath test shows why. Your goal time on the card shows the K where each gel lands."
-
-**[WHY HE STARTS EARLY]**
-
-"So why does a world-class runner start that early? At the start of his long runs, the drink was only 2 to 3% of the carbs he burned. By 50 minutes it was over a quarter. It takes up to an hour before what you take in counts, so a gel at 10K is already running late. Before your next long run, screenshot the card and save this, because your goal's gel Ks are on it."
-
-**[WHAT YOU STEAL]**
-
-"So do you copy what he takes? No, because he planned 36 grams every 15 minutes. That's far more than an amateur stomach is trained for. You steal the timing instead, and your first one goes in at 20 minutes. After that, it's 30 grams every half hour until you finish. That's one gel, or 6 jelly babies from the bag. Copy his early start, but not his amounts."
-
-"So what does that look like on a Sunday?"
-
-**[YOUR SUNDAY CLOCK]**
-
-"On a 2-hour long run, that's 3 stops. The first one's at 20 minutes. Write the times on the back of your hand, because you won't remember at 80 minutes. If 20 minutes feels too early, that's the point, because the fuel needs that head start. It costs you a gel when you feel fresh, but the last 20 minutes stop falling apart. Skip any gel in the last 20 minutes, because it won't count before you stop."
-
-"If your training partner waits until halfway, send this to them, because they're 40 minutes behind."
+"Comment the minute your calves go, and I'll reply with where to put your carbs."
 
 ---
+## 2. WHY 6 PINTS AFTER A / MATCH PUT YOUR LEGS / IN BITS ON MONDAY
 
+On screen: **WHY 6 PINTS AFTER A / MATCH PUT YOUR LEGS / IN BITS ON MONDAY** (IN BITS in red; DEAD LEGS series kicker). Trial. Team sport, the Monday-at-work pain (P273): every amateur player, any sport, any season.
+
+**[1 TERM]**
+
+"You had 6 pints after the match instead of dinner, so on Monday your legs are in bits at work."
+
+**[2 EXAMPLES]**
+
+"I call it the liquid dinner. In one study, when about 6 pints' worth of alcohol replaced the carbs after hard exercise, the muscles stored about half the fuel 8 hours later."
+
+**[3 MISUNDERSTANDING]**
+
+"Most people think it's the pints alone that wreck your legs."
+
+**[4 OLD WAY]**
+
+"So it's straight from the pitch to the bar with a bag of Tayto, but Monday feels like a bus hit you."
+
+**[5 REVERSAL]**
+
+"Before the first pint, eat about 1 gram of carbs per kilo, so about 250 grams of cooked pasta at 75 kilos, with protein. In another small study, alcohol with carbs alone cut muscle rebuilding by over a third, but with protein, by a quarter."
+
+**[6 WHY]**
+
+"In that first study, when people ate the carbs as well as drinking, their fuel stores had caught up by the next day."
+
+**[7 FORWARD]**
+
+"Nobody's saying skip the pints, so comment what you eat after a match, and I'll reply with what to swap."
+
+---
 ## 3. HOW TO STEAL 4 RUNS / FROM A 9-TO-5 / (WITHOUT 5AM ALARMS)
 
 On screen: **HOW TO STEAL 4 RUNS / FROM A 9-TO-5 / (WITHOUT 5AM ALARMS)** (STEAL in red). Trial first (P276), then the profile if it reads. The positioning reel: a working week, run by run.

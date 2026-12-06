@@ -6971,3 +6971,9 @@ Luke: "if I post them on TikTok... I can't just repost it... trial reels, then c
 - New reels go out as Instagram trial reels first. Several on the same day is fine: each is tested on its own non-follower audience, so they don't eat each other's reach. Space them an hour or two apart so every comment gets a reply in its first hour.
 - Read each at about 24 h. A winner (3K+ and climbing, skip under 35%) gets shared to the profile, not reposted. A loser gets re-edited from the same take and goes out again as a new trial; the old one can come down.
 - TikTok only gets the version that read well on Instagram, because a TikTok post can't be cleanly redone. Race-dated reels (race week) skip the test and go to the profile and TikTok the same day.
+
+## P277 — Not marathon-only: running all year, team sport in the shape that worked (Luke, 6 Dec)
+Luke: "we can't just be running all year round, because if we're pegging just towards running events... they're only really like marathon season."
+- Running isn't seasonal; marathons are. Most running reels are tied to a working week, a first run back, parkrun or a long run, not a race date. Race-specific reels go in race week (P225).
+- Team sport is the year-round second leg. A run of weak team-sport trials isn't a reason to drop it: check the format first. The one that reached people (oranges, 2.5K) had a minute on the match clock, the moment in front of the team, and a number; the flops were coined terms, history and a rule as the first beat.
+- Every filming day mixes them: 3 running, 2 team sport by default.

@@ -24,3 +24,6 @@ Sources: Luke's trial-reel grid and the noon plate v2 insights (20:22, 6 Dec); W
 - Tomorrow's 5 to film are all runner reels, already gated: no gels, steal the NYC winner's fuel clock, 4 runs from a 9-to-5, old pace on your first run back, the pre-run coffee (`ideas/engine-room-nutrition/2026-12-07-teleprompter-runner-5.md`).
 - Team sport and HYROX are paused for filming. The DEAD LEGS scripts are banked until the trial data says otherwise; 02 fuel theatre (edited) can still go out as one trial.
 - The comment ask moves to an on-screen end card and the pinned comment ("comment your goal time and I'll reply with your clock"), so it offers a reply instead of asking for an opinion.
+
+## Luke's correction (same evening, P277)
+"We can't just be running all year round... marathon season." Running isn't seasonal, marathons are, and team sport is the year-round second leg. The flops were the format (coined term, history, a rule as the first beat), not the audience: the oranges reel reached 2.5K with the winning shape. Tomorrow: 3 running reels not tied to an event + DL1 (calves lock at 70 minutes) and DL4 (6 pints), both in the oranges shape. No gels and the NYC fuel clock wait for the first week of January.
