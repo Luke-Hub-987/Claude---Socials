@@ -23,13 +23,13 @@ import argparse, glob, os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-EVENTS = r"(?<![\w-])(PRE-)?RUNS?\b|\bGYM\b|MARATHONS?|\bRUNNERS?\b|\bRUNNING\b|LONG[- ]RUNS?|MARATHONERS?|HALF[- ]MARATHONS?|PARKRUNS?|(?<![\d.])5K\b|(?<![\d.])10K\b|ULTRAS?|ULTRARUNNERS?|SUNDAY LEAGUE|FOOTBALL|SOCCER|\bMATCH(ES)?\b|KICK-OFF|HALF-TIME|TEAM TRAINING|\bGAA\b|HURLING|RUGBY|PREMIER LEAGUE|LONG RUNS?|RACE DAY|RACE WEEK|SEVILLE|VALENCIA|LONDON|DUBLIN|BERLIN|MANCHESTER"
+EVENTS = r"(?<![\w-])(PRE-)?RUNS?\b|\bGYM\b|MARATHONS?|\bRUNNERS?\b|\bRUNNING\b|LONG[- ]RUNS?|MARATHONERS?|HALF[- ]MARATHONS?|PARKRUNS?|(?<![\d.])5K\b|(?<![\d.])10K\b|ULTRAS?|ULTRARUNNERS?|SUNDAY LEAGUE|FOOTBALL|HYROX|\bTRAINING\b|PRE-SEASON|SOCCER|\bMATCH(ES)?\b|KICK-OFF|HALF-TIME|TEAM TRAINING|\bGAA\b|HURLING|RUGBY|PREMIER LEAGUE|LONG RUNS?|RACE DAY|RACE WEEK|SEVILLE|VALENCIA|LONDON|DUBLIN|BERLIN|MANCHESTER"
 PULSE = r"\bDIES?\b|\bDEAD\b|\bQUITS?\b|\bKILLS?\b|\bBRUTAL\b|\bSTOP\b|\bWON'T\b|\bNEVER\b|\bSECRETLY\b|\bACTUALLY\b|\bLI(E|ES|ING)\b|\bTRAP\b|\bSTARVES?\b|\bEMPTY\b|\bRUINS?\b|\bWRONG\b|\bLAZY\b|\bSLOWER\b|\bPANIC\b|\bCRASH(ES)?\b|\bWALL\b|\bBREAKS?\b|\bCOSTS?\b|\bSTEAL\b|\bAGGRESSIVE\b|\bRARE\b|\bFAIL(S|ED)?\b|\bSHOT\b|\bGONE\b|\bWASTED?\b|\bKILLING\b|\bAMAZING\b|\bUNDERFED\b|\bMEANER\b|\bLETHAL\b|\bNOBODY\b|\bSLOWS?\b|\bLATE\b|\bSHORT\b"
 HEDGES = r"\bSOME\b|\bMOST\b(?!\s+(IMPORTANT|OVERLOOKED|UNDERRATED|COMMON|BRUTAL|DANGEROUS))|\bMAY\b|\bMIGHT\b|\bCAN\b(?!'T)|\bCOULD\b|\bOFTEN\b|\bSOMETIMES\b|\bPROBABLY\b|\bMAYBE\b|\bPERHAPS\b"
 VAGUE_GROUPS = r"\bPROS'?\b|\bEXPERTS\b|\bTHEY\b|\bPEOPLE\b|\bSCIENCE\b|\bSTUDIES\b|\bRESEARCH\b"
 VIEWER = r"\bYOU\b|\bYOUR\b|\bYOU'LL\b|\bYOU'RE\b|\b\d+(:\d\d)?-HOUR\b|\bSUB-\d|MARATHONERS?|\bRUNNERS?\b|SUNDAY LEAGUE|\bPLAYERS?\b|FIRST-TIMERS?"
 # a number is fine when it carries its unit or counts a plural noun ("3 HABITS", "5 STAGES")
-UNIT_AFTER = r"(K|KM|KG|G|M|MI|MILES?|MINS?|MINUTES?|HOURS?|HRS?|H|SECONDS?|SECS?|S|%|WEEKS?|DAYS?|YEARS?|-HOURS?|-MINS?|-MINUTES?|-SECONDS?|-DAYS?|-WEEKS?|ST|ND|RD|TH|')"
+UNIT_AFTER = r"(K|KM|KG|G|ML|L|M|MI|MILES?|MINS?|MINUTES?|HOURS?|HRS?|H|SECONDS?|SECS?|S|%|WEEKS?|DAYS?|YEARS?|-HOURS?|-MINS?|-MINUTES?|-SECONDS?|-DAYS?|-WEEKS?|ST|ND|RD|TH|')"
 SPICE = r"\bTOP 1%|\bELITE\b|\bDNA\b|\bPARADOX\b|\bMETHOD\b|\bLETHAL\b|\bDISGUSTINGLY\b|\bBRUTAL(LY)?\b|\bPERFECT\b|\bMOST IMPORTANT\b|\bUNDERRATED\b|\bOVERLOOKED\b|\bSECRET(LY)?\b|\bNOBODY\b|\bNEVER\b|\bSTOP\b|\bACTUALLY\b|\bREAL\b|\bHARDER\b|\bBEAT\b|\bRANKING\b|\bTIER\b|\bMASTERCLASS\b|\bDESTROY(ING|S)?\b|\bPROOF\b|\bFREAK\b|\bGAS TANK\b|\bUNFIT\b|\bUNDERFED\b|\bRARE\b|\bYET\b|\bEVEN\b|\bWITHOUT\b"
 SAFE = r"^(HOW TO (PACE|TRAIN|PREPARE|FUEL|RUN) (A|YOUR) MARATHON$|WHAT TO (DO|EAT)\b|.*\bTIPS\b|.*\bGUIDE\b|WHERE .* GOES WRONG|THE [A-Z0-9 ]+ TRAP$)"
 STOP = set("THE A AN AND OR OF IN AT ON TO FOR IS IT ITS IT'S YOUR YOU YOU'LL YOU'RE WITH BY FROM THIS THAT ARE BE NOT NO EVEN SO BUT ONE ONES HOW WHY WHAT".split())
@@ -150,6 +150,8 @@ def check(title, red=None, stranger=None, luke_said=None, hook=None, render=True
             continue
         if nxt and nxt.group(1).endswith("S") and not nxt.group(1).startswith("MIN") and m.start() < len(body) and not re.match(r"(AT|IN|BY)$", prev):
             continue  # a count: 3 HABITS, 5 STAGES, 8 WAYS
+        if m.group(1) == "1" and nxt and not re.match(r"(AT|IN|BY|TO|OF|ON|FOR|AND|OR|A|AN|THE)$", nxt.group(1)):
+            continue  # a singular count: 1 GEL, 1 CHANGE (3 Dec)
         bad.append(m.group(1) + (" (after " + prev + ")" if prev else ""))
     add("T6 of what?", not bad, "every number has its unit" if not bad else f"bare number {bad}: 75 of what? add MINS, K, MINUTES...")
 

@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Term reel cards</title>
+<!-- Miranda Shanahan's look (P263, P264): small sans capitals kicker over a big serif coined term; examples as product
+     cut-outs with a white caption box; everything in the top 41% (y < 790) so Luke's head stays clear.
+     ?c=<card> renders one transparent 1080x1920 overlay. Cards for reel 01 (protein-washing). -->
+<style>
+@font-face{font-family:DMSerif;src:url(../fonts/DMSerifDisplay-400-normal.woff2) format('woff2')}
+@font-face{font-family:DMSerif;font-style:italic;src:url(../fonts/DMSerifDisplay-400-italic.woff2) format('woff2')}
+@font-face{font-family:Inter;src:url(../fonts/Inter-400-normal.woff2) format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;font-family:Inter,sans-serif;overflow:hidden}
+.kick{position:absolute;left:60px;right:60px;text-align:center;color:#fff;font-weight:800;font-size:46px;letter-spacing:4px;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.term{position:absolute;left:30px;right:30px;text-align:center;color:#fff;font-family:DMSerif;font-size:172px;line-height:1;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.box{position:absolute;background:#fff;color:#0b0b0b;font-weight:700;border-radius:22px;padding:18px 28px;text-align:center;line-height:1.22;box-shadow:0 8px 30px rgba(0,0,0,.28)}
+.box b{color:#d9473f;font-weight:900}
+.prod{position:absolute;background:#fff;border-radius:34px;box-shadow:0 10px 40px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.prod img{max-width:88%;max-height:88%;object-fit:contain}
+.big{position:absolute;font-family:DMSerif;color:#fff;text-shadow:0 4px 26px rgba(0,0,0,.55);text-align:center}
+.pill{position:absolute;border-radius:999px;font-weight:900;font-size:58px;padding:22px 44px;letter-spacing:2px}
+.strike{position:absolute;left:0;right:0;top:50%;height:16px;background:#d9473f;transform:rotate(-8deg);border-radius:8px}
+</style></head><body><script>
+const c=new URLSearchParams(location.search).get('c');
+const add=h=>document.body.insertAdjacentHTML('beforeend',h);
+const kick=(t,y)=>add(`<div class="kick" style="top:${y}px">${t}</div>`);
+const term=(t,y,s=172)=>add(`<div class="term" style="top:${y}px;font-size:${s}px">${t}</div>`);
+const box=(t,x,y,w,fs=44)=>add(`<div class="box" style="left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px">${t}</div>`);
+const prod=(img,x,y,w,h)=>add(`<div class="prod" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src="../carousel-carbcheck/photos/${img}.jpg"></div>`);
+const C={
+ title:()=>{kick('PROTEIN BAR BEFORE TRAINING?',250);term('Protein-washing',330);},
+ nv1:()=>{prod('nature-valley-protein',290,110,500,470);box('Nature Valley Protein bar:<br><b>10.5g</b> of carbs',190,560,700);},
+ nv2:()=>{prod('nature-valley-protein',70,110,440,420);prod('nature-valley',570,110,440,420);
+   box('Protein bar<br><b>10.5g</b> carbs',90,560,400,40);box('2 Oats &amp; Honey bars<br><b>27g</b> carbs',560,560,460,40);},
+ ful1:()=>{prod('fulfil',190,110,700,430);box('Fulfil bar: <b>15.9g</b> of carbs',140,580,800);},
+ ful2:()=>{prod('fulfil',190,110,700,430);box('Fulfil bar: <b>15.9g</b> of carbs<br><b>13.1g</b> of it is sweeteners (polyols)',90,580,900,42);},
+ pm5:()=>{box('<b>5PM</b> &nbsp;the protein bar',230,170,620,54);},
+ pm7:()=>{box('<b>5PM</b> &nbsp;the protein bar',230,170,620,54);box('<b>7PM</b> &nbsp;legs heavy in the warm-up',140,330,800,54);},
+ order:()=>{add(`<div class="pill" style="left:110px;top:250px;background:#fff;color:#0b0b0b">CARBS <span style="color:#d9473f">BEFORE</span></div>`);
+   add(`<div class="pill" style="left:290px;top:420px;background:#0b0b0b;color:#fff;border:3px solid #fff">PROTEIN AFTER</div>`);},
+ label:()=>{add(`<div class="box" style="left:140px;top:150px;width:800px;text-align:left;padding:34px 44px;font-size:40px;font-weight:600">
+   <div style="font-weight:900;font-size:46px;border-bottom:8px solid #0b0b0b;padding-bottom:10px;margin-bottom:12px">Nutrition, per 40g bar</div>
+   <div style="position:relative;display:flex;justify-content:space-between;font-weight:900;font-size:52px;padding:10px 0">
+     <span>Carbohydrate</span><span>10.5g</span>
+     <div style="position:absolute;left:-26px;right:-26px;top:-12px;bottom:-12px;border:7px solid #d9473f;border-radius:50px"></div></div>
+   <div style="font-size:30px;color:#5d6676;margin-top:16px">Nature Valley Protein, from the pack label</div></div>`);},
+ bigp:()=>{add(`<div style="position:absolute;left:0;right:0;top:250px;text-align:center"><span style="position:relative;display:inline-block;font-family:DMSerif;font-size:200px;color:#fff;text-shadow:0 4px 26px rgba(0,0,0,.55);padding:0 20px">PROTEIN<div class="strike"></div></span></div>`);},
+ why:()=>{box('<span style="font-family:DMSerif;font-weight:400;font-size:64px">Protein</span><br>helps you recover after',120,140,840,46);
+   box('<span style="font-family:DMSerif;font-weight:400;font-size:64px;color:#d9473f">Carbs</span><br>are what your legs burn',120,440,840,46);},
+ fwd:()=>{kick('PROTEIN-WASHING IS THE NEW',250);term('greenwashing',335,150);},
+ ask:()=>{add(`<div class="box" style="left:80px;top:150px;width:920px;text-align:left;font-size:40px;font-weight:600;padding:30px 36px">
+   <div style="display:flex;gap:22px;align-items:flex-start"><div style="width:84px;height:84px;border-radius:50%;background:#c7cfd9;flex:none"></div>
+   <div><div style="font-weight:900;font-size:34px">you</div><div>Nature Valley protein bar before training 👀</div></div></div>
+   <div style="display:flex;gap:22px;align-items:flex-start;margin:28px 0 0 70px"><img src="../brand/ern-logo.png" style="width:84px;height:84px;border-radius:50%;object-fit:contain;background:#fff;border:2px solid #e3e7ec;flex:none">
+   <div><div style="font-weight:900;font-size:34px">engineroomnutrition</div><div><b>10.5g</b> of carbs. Have it after, and eat your carbs before.</div></div></div></div>`);
+   box('Comment your snack. We reply with its carbs.',140,640,800,40);},
+};
+C[c]();
+</script></body></html>

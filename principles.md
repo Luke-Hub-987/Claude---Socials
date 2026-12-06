@@ -6846,3 +6846,128 @@ Luke: "at the very top third of the screen, that's where I keep the on-screen te
 Luke: "look at how Briar structured some of his OSTs and adjust all of these based on how our reels performed, what they said, what the OST was and the script... Is a series needed?"
 - Every title borrows a proven shape, ours or Briar's: HOW TO + their number + (twist) (SUB-4 SECRETLY, 18.5% skip); [IDENTITY] DIE AT [MOMENT] (EVEN THE FIT ONES) (18K); [TRADITION] WON'T (oranges, 27.8%); STEAL THE [PRO]'S [THING] (FOR SUB-4) (3.8K, 1.7% saves); Briar's HOW TO + number + (without the cost), the N stages + (the journey in numbers), a decision with choices, format tags. Question-only titles stay a minority until batch 1 tests them.
 - Series by pillar, each with a fixed title shape and a spoken series line: STEAL THE PRO'S (pillar 1), DESK-JOB ATHLETE (pillar 2), MATCH DAY (pillar 4, match), AGAIN (restarters). A series is kept at 2,500+ views an entry and dropped after 2 entries under 1,000.
+
+## P259 — Before anything is drawn: why now, why us, why reply (Luke, 3 Dec)
+Luke, on the 10K fuel carousel: "We posted one of these before and it didn't perform... how is it counter positioned... what makes people want to reply... the fuel videos worked because marathons were coming; what urgency is here?" The council I ran checked the format (slide order, ask placement, look) and never asked the three questions that decide whether anyone stops. The carousel failed all three: no race for months (no urgency), 60 g an hour is the gel brands' own message with a cartoon runner holding a gel (the counter-position we said we're against), and "comment 0, 1 or 2" gave no reason to reply.
+- **Every post, before drawing or scripting, answers in one line each:** (1) **Why now?** A date or moment inside the next 2 weeks for the people who'll see it. (2) **Why us?** What the others (lifestyle, 10-free-hours plans, macros, gel brands) wouldn't say, in the niche: pro methods shrunk to a working day. (3) **Why reply?** Something personal they only get by commenting (their own number, their week), not a poll. (4) **Why stop?** What on the cover is about *their* life this week, not a stat about strangers.
+- A fail on any one is a hold, not a fix: bank it for the date it becomes true (the 10K carousel goes to the week spring blocks start, 28 Dec to 4 Jan).
+- The council runs these four as its first questions, before format.
+
+## P260 — Tension, desire, action from the Life-Force 8; carbs for every sport (Luke, 3 Dec, Cashvertising)
+Luke: "waiting around for marathons every year is not good enough... we need to generate demand... to understand what people want we look at psychology and human desires, the LF8... I want this recorded so I don't have to remind you again." Recorded at the top of CORE.md ("FIRST: tension, desire, action"); book pages in `research/cashvertising/`.
+- Every title, cover and script names one Life-Force 8 want, the tension (a need not met, as a scene they've lived), the mental movie of getting the want, and the action we hand over (method, email, later the bar).
+- Off season we create the tension; close to big marathons the race creates it.
+- ERN's lane is carbs for every sport and session: the people who check the carbs in what you eat so you have the energy to perform. Protein is not our story.
+- Headlines name the want head-on and specifically (Haldeman-Julius: the same book sold 0 as *Art of Controversy* and 30,000 as *How to Argue Logically*).
+
+## P261 — Attention literacy: borrow interest, the illusion of novelty, compress the idea (Luke, 3 Dec)
+Luke sent a marketing creator's grid (`research/title-examples/2026-12-03-attention-literacy-grid-*.png`; 220K to 2.6M views a post) and her three principles. Recorded in CORE.md next to P260.
+- **Borrow interest:** wrap the point in something they already care about: a famous person, brand or product (real Irish products, a pro, a club). Every title names one when a true one fits.
+- **The illusion of novelty:** a known message through a new lens (what it means for X, who it's really about, the same brand without the label).
+- **Compress the idea:** a 2-to-4-word name for the concept they can repeat (the healthy halo, the fourth hour, the 4pm top-up).
+- **Her covers:** the creator in the lower third looking at the lens, a borrowed image (celebrity, product, painting) filling the frame behind, one white rectangle with the title in sentence case; a series line in big display type over the borrowed name ("CELEBRITY BRANDS I WISH EXISTED / Charli XCX").
+
+## P262 — Repeats are allowed; packaging decides (Luke, 3 Dec)
+Luke: "it can repeat something we have said in the last few weeks - remember how that nerves of steel video was posted a few days apart but just the packaging and OST was changed and performed well... cut that rule you have until we can get the topic to perform."
+- Paused: G8 (repeat payoff), ledger rows 26 and 31 as fails, and the ost-reviewer's repeat fail. A repeat is noted, never a reason to cut.
+- A repeated payoff gets new packaging: a new title, line one and frame one. A title never copies a past title's wording.
+- Winners get repackaged first (the fourth hour, 3:59, the NYC long run, 30K, oranges, sub-4 secretly).
+
+## P263 — Miranda Shanahan's shape for top-of-funnel; team sport where people are now (Luke, 3 Dec)
+Luke: "watch an entire video of hers... her OSTs have phrases you may not have heard of and then show you exactly what it is with imagery... our recent OSTs don't look anything like hers but hers do better"; "no point posting marathon or much running stuff at the moment unless we can manufacture the LF8... people playing and coaching team sports (GAA, rugby, soccer)... split into pillars and adjust for the funnel."
+- The 7-beat script and the kicker + coined-term OST are recorded in CORE.md; screenshots `research/title-examples/2026-12-03-miranda-shanahan-*.png`.
+- Off season, the priority audience is team-sport players and coaches; marathon content waits for its dates.
+- Pillars by funnel (4:2:1): top = fuel trends (coined terms) and the pro's plate; middle = the match clock and the carb check; bottom = their kick-off or team sheet by email.
+- ost_check and the ost-reviewer score the 3-line capitals title; a kicker + coined-term mode is needed before they can judge this format.
+
+## P264 — Edit in Miranda's style (Luke, 4 Dec)
+Luke sent her frames (`research/title-examples/2026-12-04-miranda-edit-*.png`): "she looks really well, images behind her but she's in front of them, on-screen text above, very clear, very visual, then an overlay of the image of what she's talking about... we should be gathering the same kind of images."
+- Frame one: Luke cut out in front of borrowed images, kicker + serif term above. Cutaways: full-screen real photos with 1 to 3 words in white. Proof: stacked headline or label screenshots. Examples as cut-outs beside him.
+- Recording: plain wall, upright 4K, eye level, top third empty, soft front light, lav mic, a beat after line one.
+- Every script file lists its images; press photos only licensed, Commons with credit, or headline screenshots.
+
+## P265 — Heard once, in Luke's words (Luke, 4 Dec)
+Luke on the final 9: "it still feels heavily AI written with no humanizer behind it and how I speak myself... 'whilst the fuel inside stays small', I read it and was like what fuel? What is small? Fuel from the bar? Or the fuel I have in me? More clearer language... how he speaks in Cashvertising and how Miranda speaks."
+- **The heard-once test:** every spoken line has to make sense to someone who hears it once, with no picture on screen. Name the thing: carbs, grams, the bar, your legs. Never a vague noun ("the fuel inside", "the word doing the work", "stays small", "barely are").
+- **Luke's voice, taken from his own takes (01 to 03, 1 Dec):** "you've probably got a protein bar", "the guidelines would say", "about 1g of carbs for every kilo you weigh", "one of the biggest mistakes I see", "I reckon", "but what if...". Blunt, first person, matter-of-fact.
+- **Miranda's beats in plain speech:** say "Most people think..." aloud, never "The misunderstanding is...". Never read a beat's label out as if it were a line.
+- **Cashvertising copy:** short, specific and concrete. Use the number, the product, the time and the place. Every metaphor has to be something you can picture, never a clever turn of phrase.
+- Before Luke sees a script, read it aloud once. Any line where a stranger would ask "what's that?" gets rewritten.
+
+## P266 — A comment ask has to give them something back (Luke, 4 Dec)
+Luke: "the carousel we posted... got no replies nor comments... it's clear that just asking to comment without nothing really valuable or differentiated doesn't get comments." On Windsor, the carb-check carousel got 375 reach and 0 comments. The 4pm reel got 4 comments from 826 reach: it asked about their own 6pm run, and the answer was personal to them.
+- Every ask names what they get back, personal to them and answered in public: "comment your snack and I'll reply with its carbs." Never "comment X and we'll email you" on its own.
+- Make the ask something they can answer without thinking: their snack, their kick-off time, their team's half-time food, a yes or no, or stretch versus strength.
+- Match the ask to the funnel. Top of funnel asks for an identity or opinion (what does your team eat at half-time?). The middle asks for their situation, and we reply with their answer. Only the bottom asks for an email, and it names the thing we send (a match-day clock with every meal on it).
+- Someone answers every comment within the first hour with the real number, so the replies prove the value to the next person who reads them.
+
+## P267 — Her images, not a green screen (Luke, 4 Dec)
+Luke on the first Miranda edit: "the photos are dreadful and it's very dark... not aesthetic, not nice to look at... she just has 2 or 3 images around her, it's not full green screen behind her. We can keep my imagery of me in the car... tasteful ERN imagery and headline."
+- Keep Luke's real background (the car). On frame one and the example beats, 2 or 3 cut-out images float beside his head, under the kicker and serif term. Never replace the whole background.
+- Some lines are just Luke on camera with captions and nothing else, the way she does it in her sitting room.
+- Full-screen cutaways are bright, editorial photos you'd want to look at (daylight, cream, warm, clean). Nothing dark or dreary, and no low-quality Commons snapshots. Grade Luke's footage brighter, not darker.
+- Images come from Luke's picks (Unsplash, Pexels or generated), named by slot, so we never fall back on whatever a free search happens to turn up.
+
+## P268 — Images that make you feel something, with brands people know (Luke, 4 Dec)
+Luke on my Gemini prompts: "all bland, generic... nobody's office looks like that... she puts in brands that people know, use and love every day. We can put them in... no logos is dog shit, the images come up for seconds... look exactly what the artistic direction is."
+- Miranda's art direction:
+  - **A visual metaphor that makes the idea felt.** Phones held up at the Mona Lisa (attention). A mirror where a face should be (illusion). A man at a computer in a vortex of books (overload). Moss growing on a jumper (greenwashing).
+  - **Real, famous things.** Sex and the City, Kim Kardashian with a headline box, Adidas, real news results stacked.
+  - **Editorial taste.** 90s and 2000s magazine flash, black-and-white art photography, warm film colour.
+- For us:
+  - Every image is one felt metaphor for its line, or a real moment from our viewer's life drawn exactly as it is (the Dublin desk at 5pm in December, rain on the window, Teams open, a Tesco meal deal).
+  - Name real brands they buy (Nature Valley, Fulfil, Grenade, Tesco, Circle K, Costa). Logos are allowed in images that are on screen for seconds.
+  - Never generate a real, named person. Real people come from real photos or headline screenshots.
+- This replaces the "Avoid: logos, brand names" line for images inside videos. Covers stay under C12.
+
+## P269 — Miranda's structure in our house style (Luke, 4 Dec, on reel 01)
+"the captions are going over my mouth... the searches on a blank background, not covering me... the headline in the format we've always used, the red keyword... you can see me reach for the camera, that should be taken out."
+- Captions sit on the chest (y about 1530), never on the mouth or face. On a light page they turn dark.
+- Stacked search results go on their own blank cream page, with Luke off screen, never on top of him.
+- The title and other headline text use our white band: black bold capitals with the keyword in red (`make_title.js`), not Miranda's serif.
+- `base.py` drops every kept stretch with no words in it (reaching for the phone, a breath between takes).
+
+## P270 — No new format gets a lighter gate (Luke, 4 Dec)
+Luke: "you have diagnosed the problem quickly with this reel, but didn't update for these problems before posting and wasting time?" Every cause in the protein-washing review was already a ledger row (22, 27, 30). The new term format had its own checker, which skipped our title check and the first-3-seconds rules.
+- Any new format, borrowed look or new checker still runs the full title gate (`ost_check.py`, and the scorecard through the ost-reviewer) and the first-3-seconds gate (P189: Luke alone with the white band, the viewer in line one).
+- `check_term.py` now does both: T9 runs `ost_check.py` on the white-band title, T10 checks for you or your in line one's first 12 words, T11 checks the `frame_one:` field.
+- Before Luke films or posts anything in a new format, run a pre-mortem against the failure ledger: read each row and ask "would this post repeat it?". The answer goes in the file.
+
+## P271 — Lead with the pain they feel in front of the panel, not the fuel advice (Luke, 5 Dec)
+Luke: "saying you should have carbs before a match is like saying tie your shoelaces before a game. It's completely obvious, there's no pain involved... what's keeping these people up at night... the visceral pain... it's not good enough to say have 6 grams of carbs before a game." The 5 Dec research agrees: the deepest fear is being exposed in front of teammates.
+- Every team-sport reel names a public moment, in line one or the old-way beat: getting hooked, your man sprinting past you, on the grass with cramp, last in the run, sick on the hill, dreading Tuesday, legs in bits for work on Monday.
+- The grams are the fix inside the video, never the hook. If the line would work as "tie your laces", it isn't a hook.
+- Use their own words from `research/topic-map/2026-12-05-gemini-team-sport-voc.md` ("getting hooked", "your man", "legs do be in bits", "blowing", "gassed by half-time").
+- Fight the myths they defend: salt fixes cramp, fasting keeps you sharp, cut bread to get fit, oranges at half-time. Every fight needs a FACTS line behind it.
+
+## P272 — Question-word titles and a series viewers can settle into (Luke, 5 Dec)
+Luke: "I quite like the videos where they're how to, when to, what to... on our own videos the how, when, what, where, why perform quite well... for a series you just enter Gator mode: I know exactly what's coming, I can listen in." Consider this before any title, OST or topic run.
+- **Our numbers:** question-word titles work when they carry a specific situation and a twist. HOW TO RUN A SUB-4 MARATHON (SECRETLY) got 10.4K views and 2.3% saves. WHY SO MANY MARATHONERS FINISH AT 3:59 got 6.2K and 24s average watch. Statements with a feeling word won the most (4-HOUR MARATHONS DIE IN HOUR 4: 18K, 26.9% skip), and a question word with no twist flopped (the SUB-4:30 sequel, 51.3% skip). So: the question word + their exact situation + the pain or twist in the bracket.
+- **Search:** the 5 Dec research's search strings are all question-shaped ("what to eat before a GAA match", "how to stop calf cramps football", "what do you eat before Hyrox"). A title that matches what they type also gets found in Instagram and TikTok search, long after posting.
+- **The series:** one name, one tag on screen, and the same opening shape every episode, so a returning viewer knows what's coming. Inside a named series, a repeated opening shape is deliberate; ledger row 16 still applies outside one.
+- Every title run from 5 Dec tries this shape first: the series tag + WHAT TO / WHEN TO / HOW TO / WHY + the situation + (the pain in their words). Series name: DEAD LEGS (P273; 'don't get hooked' was dropped as hurling-only).
+
+## P273 — Powerful visual words for the private worry, in a sport-neutral series (Luke, 5 Dec)
+Luke: "'hooked' only really applies to hurling, that's one sport... the visceral pain has to be so strong, so vivid, so PVA, powerful visual adjectives, that as soon as they read it they're like, that is exactly me... something they don't really say to other people, they might type it out anonymously... like 'I don't run a sub 3:30' people were so worried about."
+- No single-sport slang in a series name or title ("hooked" is hurling). The series is DEAD LEGS: the podcast's name, a phrase from every sport.
+- Each title names the private worry they'd type into a search bar but wouldn't say in the dressing room (calves locking, too sick with nerves to eat, legs in bits at work, blowing at the back), using a powerful visual word from Cashvertising (lock, concrete, in bits, blow, sick) in red.
+- The test before any title: would a player read it and think "that's exactly me", and is it something he'd only admit anonymously? If he'd say it out loud at training, it's not deep enough.
+
+## P274 — The pain opens the script, not the middle (Luke, 5 Dec)
+Luke: "I think you updated 1 or 2 lines within those scripts, but we probably need to get that in at the start or earlier... to evoke the pain, the really specific pain."
+- Line one is the moment in front of the team, in their words: your legs gone at 70 minutes while your man runs past, dying at the back of every run, legs gone by the wall balls, being subbed off. The named concept comes in the same breath, or the next.
+- The old-way beat then shows the habit behind the moment (the 2pm roll, the extra laps, the protein shake), so the pain is never said twice.
+- When a rule changes, rewrite the openings of every unfilmed script that day, not only the scripts written after it.
+
+## P275 — Edits: no captions, cards that answer why and when, pictures that hurt (Luke, 5 Dec)
+Luke: "capture really vivid, really strong, catching, vivid, and touching imagery to make people feel exactly as they feel that pain... cards for like race times... why, or what to do, when to take... Make sure the captions don't cover my body... Leave the captions off, actually, I'll put them in myself."
+- No burned-in captions on Luke's reels unless he asks: he adds them himself.
+- Every instruction he says gets a card in the top band, above his head: WHAT / WHEN / HOW MUCH / WHY as rows, the keep table with a row per weight or goal, and race-time cards (pace band, gel times, the time at each sign) for race reels. Cards never cover his face or body.
+- The pain beats (line one, the old way) cut to a full-screen picture of the exact moment, not a generic sports photo. Free stock rarely has it, so Luke's Gemini images (prompts in the reel-01 style: real brands, bright, 9:16) are the default, with stand-ins only until his land.
+- Frame one is still Luke alone under the white title for 3 s (row 35).
+
+## P276 — Trial reels are the test lab; TikTok gets the version that read (Luke, 6 Dec)
+Luke: "if I post them on TikTok... I can't just repost it... trial reels, then can delete them or can put them back up with the edits."
+- New reels go out as Instagram trial reels first. Several on the same day is fine: each is tested on its own non-follower audience, so they don't eat each other's reach. Space them an hour or two apart so every comment gets a reply in its first hour.
+- Read each at about 24 h. A winner (3K+ and climbing, skip under 35%) gets shared to the profile, not reposted. A loser gets re-edited from the same take and goes out again as a new trial; the old one can come down.
+- TikTok only gets the version that read well on Instagram, because a TikTok post can't be cleanly redone. Race-dated reels (race week) skip the test and go to the profile and TikTok the same day.

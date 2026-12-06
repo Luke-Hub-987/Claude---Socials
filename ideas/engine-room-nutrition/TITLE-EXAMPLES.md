@@ -139,3 +139,21 @@ adding more: when Luke sends a new example, save it to research/title-examples/N
 | # | Title | Likes / saves / shares | The move |
 |---|---|---|---|
 | 46 | How Genius Entrepreneurs Market (This is why they are beating you) — Dante Brunelli, TikTok | 297 / **201 saves (68% of likes)** / 31 | The elite group's secret + a bracket that puts the viewer's loss on screen (status and fear, Seth Godin); line one "a little known secret the best... use, and in this video I'll give you their framework"; the body "sells to the point of deprivation": explain their pain better than they can, give the what and why, leave their own implementation as the gap (P256) |
+
+## Added 3 Dec (Luke: Cashvertising, the Life-Force 8; `research/cashvertising/`)
+| # | Title | Result | The move |
+|---|---|---|---|
+| 47 | *Ten O'Clock* → *What Art Should Mean to You* (Haldeman-Julius, 1920s, title change only) | 2,000 → 9,000 a year | Social approval (LF8 #8) named head-on |
+| 48 | *Art of Controversy* → *How to Argue Logically* | 0 → 30,000 | Winning (LF8 #6), a HOW TO with the outcome |
+| 49 | *Fleece of Gold* → *Quest for a Blonde Mistress* | 5,000 → 50,000 | The most basic want, as a picture |
+| 50 | "Can you shake your desire to eat?" / "How easily can you quash your desire for physical comfort?" (Cashvertising's examples) | n/a | A question aimed at one want they can't say no to |
+
+## Added 3 Dec (Luke: attention literacy; a marketing creator's grid, `research/title-examples/2026-12-03-attention-literacy-grid-*.png`)
+| # | Title | Views | The move |
+|---|---|---|---|
+| 51 | Are manicures still a status symbol? | 2.6M | Borrowed interest (a Rolex and red nails in frame) + status (LF8 #6) as a question |
+| 52 | Fresh food is the new aesthetic of aspiration | 1.9M | The illusion of novelty: a known trend through a new lens |
+| 53 | Why marketing is being masculinized | 1.2M | A compressed named shift |
+| 54 | Why most celebrity brands actually fail | 1.1M | Borrowed interest (Ivy Park) + ACTUALLY |
+| 55 | CELEBRITY BRANDS I WISH EXISTED / Dua Lipa | 549K | A series line over a borrowed name |
+| 56 | Marketing trend: Effort Signalling content | 431K | Compression: a 2-word name for a trend |
