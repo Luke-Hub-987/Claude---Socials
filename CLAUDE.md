@@ -228,6 +228,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**6 Dec, posting rule (P276): new reels go out as IG trial reels first, several a day allowed (an hour or two apart for replies); TikTok only gets the version that read at 24 h; winners shared to the profile, losers re-edited as new trials; race-week reels skip the test. Today: 05 v2, 04, 08 as trials.**
+
 **6 Dec, Luke's 5 Gemini images in (G2, G7, G8, G10, G11; `motion/dec5/gem/`): 05 noon plate v2 re-edited for the body (take reordered: the 2pm roll and 'you blame your fitness' straight after line one, UEFA moved after the plate as proof, ask = DM or comment kick-off time + weight), 04 and 08 rebuilt; all three sent. Luke takes the old noon-plate trial down and reposts v2 as a trial.**
 
 **6 Dec review (`ideas/2026-12-06-valencia-noon-stretch-review.md`): Valencia sub-3:30 (profile) 4,658 IG, skip 37.9%, 21 s on 88 s, the week's best: keep the pace-card format for every spring race week. Noon plate trial 1,623, skip 39.3% Lower (protein-washing 60.1%): the frame-one fix worked, the body didn't (half gone by 0:05, 10 s, 0 comments). Stretch reel on the profile 2,145, saves 1.3% and shares 0.9% Higher, skip 45.4%: a keeper, not reach. Next: 04 Mars bar trial today; 08 waits for G10/G11.**
