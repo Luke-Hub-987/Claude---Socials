@@ -58,7 +58,7 @@ REELS['04'] = dict(work=S + '/1KIF2W', out='04-mars-bar-mutiny.mp4', title=TT + 
        ('when arsene', 'so on his', S + '/web/wenger/14c.jpg', 'tagW'),
        ('so on his', 'at half time', 'G8|' + LOGO_MARS, 'tagC'),
        ('so its non stop', 'instead cut', 'G9|', None),
-       ('so rice pasta', 'in one small', I + '/food/01.jpg', None)],
+       ('so rice pasta', 'in one small', '/home/user/Claude---Socials/motion/dec5/gem/G3.jpg', None)],
  over=[('this cutting', 'when arsene', 'term'), ('at half time', 'most players', 'quiet'), ('most players', 'so its non stop', 'myth'),
        ('so its non stop', 'instead cut', 'jan', 'G9'), ('instead cut', 'in one small', 'what'), ('in one small', 'if youre a', 'study'),
        ('if youre a', 'so whats banned', 'cut'), ('so whats banned', 'END', 'ask')],
