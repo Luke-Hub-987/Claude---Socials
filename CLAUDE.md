@@ -228,6 +228,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**6 Dec evening review (`ideas/2026-12-06-trial-reels-team-sport-review.md`): team-sport and HYROX trials 150 to 820 views, 8 to 12 s watched (noon v2 820, skip 41.4%, 9 s; HYROX 597, skip 31.9%; Mars 405); runner clock reels 3.8K to 21.7K. Team sport paused for filming. Filming 7 Dec: 5 gated runner reels, `ideas/engine-room-nutrition/2026-12-07-teleprompter-runner-5.md` (no gels, NYC fuel clock, 4 runs from a 9-to-5, old pace first run back, pre-run coffee); ask on an end card + pinned: comment your goal time, I'll reply with your clock.**
+
 **6 Dec, posting rule (P276): new reels go out as IG trial reels first, several a day allowed (an hour or two apart for replies); TikTok only gets the version that read at 24 h; winners shared to the profile, losers re-edited as new trials; race-week reels skip the test. Today: 05 v2, 04, 08 as trials.**
 
 **6 Dec, Luke's 5 Gemini images in (G2, G7, G8, G10, G11; `motion/dec5/gem/`): 05 noon plate v2 re-edited for the body (take reordered: the 2pm roll and 'you blame your fitness' straight after line one, UEFA moved after the plate as proof, ask = DM or comment kick-off time + weight), 04 and 08 rebuilt; all three sent. Luke takes the old noon-plate trial down and reposts v2 as a trial.**
