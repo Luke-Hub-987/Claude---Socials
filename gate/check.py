@@ -577,8 +577,8 @@ def git(*args):
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True).stdout
 
 
-def is_script(p):
-    return re.search(r"(^|/)ideas/.*script[^/]*\.md$", p) is not None
+def is_script(p):   # the Working Athlete OS (7 Dec) retired this gate for new work in ideas/working-athlete/
+    return re.search(r"(^|/)ideas/.*script[^/]*\.md$", p) is not None and "/working-athlete/" not in p
 
 
 def gated_or_new(paths, new):

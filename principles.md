@@ -6977,3 +6977,10 @@ Luke: "we can't just be running all year round, because if we're pegging just to
 - Running isn't seasonal; marathons are. Most running reels are tied to a working week, a first run back, parkrun or a long run, not a race date. Race-specific reels go in race week (P225).
 - Team sport is the year-round second leg. A run of weak team-sport trials isn't a reason to drop it: check the format first. The one that reached people (oranges, 2.5K) had a minute on the match clock, the moment in front of the team, and a number; the flops were coined terms, history and a rule as the first beat.
 - Every filming day mixes them: 3 running, 2 team sport by default.
+
+## P278 — The Working Athlete Cashvertising OS replaces the defensive gate (Luke, 7 Dec)
+Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate and lecture rules protected us from repeats, but boxed us into Secondary-Want classroom lectures (1.5K–4K views) and outlawed the exact mechanics behind our 153K and 189K car videos."
+- The master rules are `rules/working-athlete-cashvertising-os.md`. They override every conflicting rule in this file.
+- Retired: P190 and P270 (the 33-test gate), the 300 to 330 word stack, P199, P202, P215.
+- Modified: P127, P224, P138 and P245 (study cards optional, 1 in 4 at most; mental movies first); P238 (honest pre-launch R&D storytelling allowed, through WIIFM, never "on sale"); rows 22, 33 and 35, P205, P222 and P275 (a 5 to 8 word sentence-case pill near the chin, captions on, everyday props in frame one).
+- The new gate is 4 questions: LF8 mate-share, the mental movie, plain-talk rhythm, the world signal.

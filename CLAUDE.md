@@ -11,6 +11,9 @@ Claude Code loads this file automatically. It is the handover between
 chats. Keep it current: update **Current state** after every review and
 every posted video.
 
+## ABOVE EVERYTHING: the Working Athlete Cashvertising OS (Luke, 7 Dec, P278)
+**`rules/working-athlete-cashvertising-os.md` is the master operating system. Where anything below conflicts with it, the OS wins.** Retired: the 33-test gate (P190, P270) and the 300 to 330 word lecture stack (replaced by the 4-question LF8 gate), P199 and P202, P215. Modified: the study cards (P127, P224, P138, P245) are optional, 1 reel in 4 at most; P238 now allows honest pre-launch R&D storytelling (never "on sale"); frame one is a 5 to 8 word sentence-case pill near the chin, with burned-in captions on and everyday props allowed. Formats: A, the car peer-tension sit-down (60%); B, the two-hand prop inoculation (25%); C, Food Scientist #5 / Kitchen Audit (15%). New work goes in `ideas/working-athlete/`; `gate/wa_check.py` advises.
+
 ## FIRST OF ALL: `CORE.md` (Luke, 1 Dec; its top section, tension -> desire -> action from the Life-Force 8, is Luke's 3 Dec rule, P260)
 **Then `SCRIPT-CORE.md` (Luke, 1 Dec): the 10 script rules (their question as line one, the question chain, pain better than they can say it, sell to the point of deprivation). Batch workflow: `ideas/2026-12-01-batch-workflow.md`.**
 **The 10 rules our own numbers back, with the winners and losers table. Read it before every title, script or edit; it decides.** `principles.md` and `GATE.md` stay as the archive and the automatic checks.
@@ -21,7 +24,7 @@ every posted video.
 ## FIRST: where the bar is, and the true-fans lens (P238, P239, Luke 22 Nov: "record this and not to ask me again")
 **The bar is not available and has no date. Never ask Luke about launch, batch size, samples or packaging again; he'll say when it changes.** As of 22 Nov: still with the food scientist; no packaging; nothing confirmed. The hope is to hand bars out from a table at the Art O'Neill Challenge (Fri 15 Jan), but nobody has asked the organisers yet, so it's a hope, not a plan. So: no founding-list numbers, no "first batch" scarcity, no pre-orders, no copy that implies it exists. The job until then is **emails**: every piece of content earns an address (the comment word -> email, P220), so the list is there to email when the bar lands. **Seth Godin's three wants, in Luke's words** (`ideas/2026-11-22-seth-godin-true-fans-plan.md`): **status** = run fast, win something, and tell everyone; **freedom from fear** = not looking bad or unfit in front of people they respect; **affiliation** = being part of a team or group. **Many runners train alone (P239):** never assume a run club or training partner; belonging comes from "people like us" (other restarters, other 4-hour runners, the list, the podcast). Year-round demand comes from the **"again" series** (P236, rory.bingethinking's shape): people in their 30s and 40s who let themselves go, see everyone running halves and marathons and want to start; the list is the easy save and the first-step feeling. North star: true fans (replied, came on a call, sent a result), target 100 by 31 Jan; Luke does 10 fan calls, which double as a podcast segment.
 
-## FIRST: the gate (P190, built 4 Nov)
+## RETIRED 7 Dec by the Working Athlete OS (kept as the record): the gate (P190, built 4 Nov)
 **Every script passes `GATE.md` before Luke sees it. No exceptions, no self-grading.**
 1. `python3 gate/check.py <script file>`: the AUTO tests. Hooks run it on every
    edit, on every commit (`.githooks/pre-commit`, set by the SessionStart hook)
@@ -227,6 +230,8 @@ a new cause becomes a new row in the same turn.**
 ## Current state (update this every session; older entries in `ideas/state-archive.md`)
 
 **As of 4 November 2026.**
+
+**7 Dec: the Working Athlete Cashvertising OS adopted (P278, `rules/working-athlete-cashvertising-os.md`); the audit behind it is `ideas/2026-12-07-content-audit-diagnostic.md`. The 33-test gate is retired for new work (hooks skip `ideas/working-athlete/`). First output: 6 concepts, `ideas/working-athlete/2026-12-07-concepts.md`.**
 
 **6 Dec evening review (`ideas/2026-12-06-trial-reels-team-sport-review.md`): team-sport and HYROX trials 150 to 820 views, 8 to 12 s watched (noon v2 820, skip 41.4%, 9 s; HYROX 597, skip 31.9%; Mars 405); runner clock reels 3.8K to 21.7K. Filming 7 Dec (v2, Luke: not marathon-only, P277): `ideas/engine-room-nutrition/2026-12-07-teleprompter-runner-5.md`: 3 running reels not tied to an event (4 runs from a 9-to-5, old pace first run back, pre-run coffee) + 2 team-sport in the oranges shape (DL1 calves lock at 70 minutes, DL4 6 pints); no gels and NYC fuel clock banked for the first week of January; ask on an end card + pinned: comment your goal time, I'll reply with your clock.**
 
