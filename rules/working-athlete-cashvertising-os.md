@@ -56,3 +56,10 @@ Before any concept goes to Luke, check only these 4:
 4. **World signal:** does the setting, prop or a line signal "Working Athlete" without extra filming time?
 
 `python3 gate/wa_check.py <file>` measures the mechanical parts (OST length and case, word count for the format, average sentence length, the share of one-syllable words). It advises; it doesn't block. Questions 1, 2 and 4 are judgement. New work lives in `ideas/working-athlete/`, which the old gate hooks skip.
+
+## 5. The open-loop OST rule (Luke, 7 Dec, added to P278)
+Our winners open a loop: "Where the marathon wall actually starts" (189K), "What to do 7 days before a marathon" (153K), "Can't face another gel in a marathon?" (13.8K).
+- Every OST opens a curiosity or WIIFM benefit loop: "Where... actually...", "Why you feel...", "How to... without...", "Can't face...?"
+- Never a two-sentence choppy symptom statement ("6 pints Sunday. Legs in bits Monday.").
+- Never spoil the mechanism ("...Not salt").
+- Never put an internal R&D tag in it for cold viewers ("(Batch 5)"); the props on the counter tease the R&D instead.

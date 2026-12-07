@@ -6984,3 +6984,4 @@ Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate 
 - Retired: P190 and P270 (the 33-test gate), the 300 to 330 word stack, P199, P202, P215.
 - Modified: P127, P224, P138 and P245 (study cards optional, 1 in 4 at most; mental movies first); P238 (honest pre-launch R&D storytelling allowed, through WIIFM, never "on sale"); rows 22, 33 and 35, P205, P222 and P275 (a 5 to 8 word sentence-case pill near the chin, captions on, everyday props in frame one).
 - The new gate is 4 questions: LF8 mate-share, the mental movie, plain-talk rhythm, the world signal.
+- **Open-loop OSTs (Luke, 7 Dec, same day):** every OST opens a curiosity or benefit loop ("Where... actually...", "Why you feel...", "How to... without...", "Can't face...?"). Never two choppy symptom sentences, never the mechanism given away ("Not salt"), never an internal R&D tag like "(Batch 5)" for cold viewers.
