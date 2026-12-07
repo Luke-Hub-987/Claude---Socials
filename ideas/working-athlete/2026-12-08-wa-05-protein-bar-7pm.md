@@ -25,4 +25,4 @@ set: The car: a Fulfil bar in the left hand, a shop rice crispy square in the ri
 
 "Your legs don't care what the wrapper says. They care what's in it."
 
-"Send this to the lad with a protein bar in every pocket."
+"Send this to whoever has a protein bar in every pocket."

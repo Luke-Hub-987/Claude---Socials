@@ -13,7 +13,7 @@ set: The kitchen at 9pm: work-shirt sleeves rolled up, 5 foil packs labelled 1 t
 
 "We've binned four batches trying to build something you'd actually want to eat there."
 
-"I'm Luke, that's Jamie. We work in tax by day and run marathons and ultras around it. This is our kitchen counter at nine at night."
+"I'm Luke. Jamie and I work in tax by day and run marathons and ultras around it. This is our kitchen counter at nine at night."
 
 "Batches 1 to 4? [LUKE: 1 or 2 sentences on what went wrong, e.g. 'Batch 2 went rock hard in the cold. Batch 3 tasted like a gel with a crunch.']"
 

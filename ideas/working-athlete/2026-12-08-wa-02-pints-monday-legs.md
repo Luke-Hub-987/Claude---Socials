@@ -15,12 +15,12 @@ set: The car, Monday 8:40am in the office car park: work shirt, lanyard, a takea
 
 "So you blame the pints. But the real problem is the pints were your dinner."
 
-"After a match your legs refuel on carbs. In one study, when about 6 pints' worth of alcohol replaced those carbs, the muscles stored about half the fuel 8 hours later."
+"After a match your legs refuel on carbs. In one study, when people drank about 6 pints' worth instead of eating the carbs, their muscles stored about half the fuel 8 hours later."
 
 "But when people ate the carbs as well as drinking, their stores had caught up by the next day."
 
-"So nobody's saying skip the pints. Eat first. Before the first one, get a proper plate in. About 250 grams of cooked pasta if you're 75 kilos, with some chicken."
+"So nobody's saying skip the pints. Eat first. Before the first one, get a proper plate of pasta and chicken in."
 
-"Even a chipper on the way beats a bag of Tayto at the bar."
+"Honestly, even a chipper on the way beats three bags of Tayto at the bar."
 
-"Send this to the lad who goes straight from the pitch to the bar."
+"Send this to whoever goes straight from the pitch to the bar."

@@ -1,6 +1,6 @@
 # Teleprompter: 6 Working Athlete reels (P278, open-loop OSTs)
 
-Say the number before each take. Start talking straight away, eyes on the lens. Captions go on in the edit, with the OST as a sentence-case pill near your chin.
+Say the number before each take. Glance at two lines, then deliver them straight down the lens like a mate; jump-cut between beats. Captions go on in the edit, with the OST as a sentence-case pill near your chin.
 
 ## 01. Where 70-minute calf cramp actually starts  (Format A)
 
@@ -10,17 +10,17 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "Then some lad jogs over with a banana."
 
-"The banana won't save you. In one study, bananas barely moved potassium, and only 30 to 60 minutes after eating them."
+"The banana won't save you. It takes 30 to 60 minutes to move your potassium, and barely at that. The final whistle's gone by then."
 
 "And it's not the salt. Your cramp starts long before 70 minutes. Your legs tire from the first half on, and nobody refuels them."
 
 "Tired muscle sends the wrong signals. That's the lock."
 
-"So when it goes, stretch it out on the spot. Then fix the real cause. 30 grams of carbs after the warm-up. Another 30 at half-time. That's 6 jelly babies each time, not a slice of orange."
+"When it goes, stretch it on the spot. Then fix the cause. 30 grams of carbs after the warm-up. Another 30 at half-time. 6 jelly babies each time, not a slice of orange."
 
-"Twice a week, do 3 rounds of 15 calf raises on each leg."
+"And to toughen the calf itself, twice a week, do 3 rounds of 15 calf raises on each leg."
 
-"Send this to the lad who brings the bananas."
+"Send this to whoever brings the bananas."
 
 ---
 
@@ -34,15 +34,15 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "So you blame the pints. But the real problem is the pints were your dinner."
 
-"After a match your legs refuel on carbs. In one study, when about 6 pints' worth of alcohol replaced those carbs, the muscles stored about half the fuel 8 hours later."
+"After a match your legs refuel on carbs. In one study, when people drank about 6 pints' worth instead of eating the carbs, their muscles stored about half the fuel 8 hours later."
 
 "But when people ate the carbs as well as drinking, their stores had caught up by the next day."
 
-"So nobody's saying skip the pints. Eat first. Before the first one, get a proper plate in. About 250 grams of cooked pasta if you're 75 kilos, with some chicken."
+"So nobody's saying skip the pints. Eat first. Before the first one, get a proper plate of pasta and chicken in."
 
-"Even a chipper on the way beats a bag of Tayto at the bar."
+"Honestly, even a chipper on the way beats three bags of Tayto at the bar."
 
-"Send this to the lad who goes straight from the pitch to the bar."
+"Send this to whoever goes straight from the pitch to the bar."
 
 ---
 
@@ -56,13 +56,13 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "So you think you're unfit. You're not. You're empty."
 
-"Eating light all day feels sharp at your desk. But by seven that wrap is six hours gone, and the guidelines want carbs in you 1 to 4 hours before you train."
+"Eating light all day feels sharp at your desk. But by seven that wrap is six hours gone, and you're running on fumes before you've laced your boots."
 
-"So keep lunch, and make it a real one. Then top up at five, right here in the car. A banana and a flapjack is a good start. Nothing heavy, nothing that sits."
+"So keep lunch, and make it a real one. Then top up at five, right here in the car. A banana, a handful of jellies or a crispy square. Nothing heavy, nothing that sits."
 
 "Light lunch, heavy legs. Fuel the drive, and you're first to the ball at seven."
 
-"Send this to the lad who's saving himself for training."
+"Be honest. What's the latest you'll eat before a 7pm session?"
 
 ---
 
@@ -78,13 +78,13 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "Overnight, the small carb store in your liver runs low. An easy run on empty? Grand. But a hard class, intervals or a HYROX session on empty feels harder than it should."
 
-"So keep something on the dash. A banana or a crispy square, 30 minutes before you start. Fast carbs. Nothing heavy, nothing that sits."
+"Keep something on the dash. A banana or a crispy square, 30 minutes before you start. Fast carbs. Nothing heavy, nothing that sits."
 
 "Easy jog? Go as you are. Hard session? Eat in the car."
 
 "Shirt on, at your desk for nine, and the lad beside you is wondering what you're on."
 
-"Send this to whoever you train with at six."
+"6am crew, training on empty, or eating in the car?"
 
 ---
 
@@ -108,7 +108,7 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "Your legs don't care what the wrapper says. They care what's in it."
 
-"Send this to the lad with a protein bar in every pocket."
+"Send this to whoever has a protein bar in every pocket."
 
 ---
 
@@ -120,7 +120,7 @@ Say the number before each take. Start talking straight away, eyes on the lens. 
 
 "We've binned four batches trying to build something you'd actually want to eat there."
 
-"I'm Luke, that's Jamie. We work in tax by day and run marathons and ultras around it. This is our kitchen counter at nine at night."
+"I'm Luke. Jamie and I work in tax by day and run marathons and ultras around it. This is our kitchen counter at nine at night."
 
 "Batches 1 to 4? [LUKE: 1 or 2 sentences on what went wrong, e.g. 'Batch 2 went rock hard in the cold. Batch 3 tasted like a gel with a crunch.']"
 

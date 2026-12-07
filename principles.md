@@ -6985,3 +6985,11 @@ Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate 
 - Modified: P127, P224, P138 and P245 (study cards optional, 1 in 4 at most; mental movies first); P238 (honest pre-launch R&D storytelling allowed, through WIIFM, never "on sale"); rows 22, 33 and 35, P205, P222 and P275 (a 5 to 8 word sentence-case pill near the chin, captions on, everyday props in frame one).
 - The new gate is 4 questions: LF8 mate-share, the mental movie, plain-talk rhythm, the world signal.
 - **Open-loop OSTs (Luke, 7 Dec, same day):** every OST opens a curiosity or benefit loop ("Where... actually...", "Why you feel...", "How to... without...", "Can't face...?"). Never two choppy symptom sentences, never the mechanism given away ("Not salt"), never an internal R&D tag like "(Batch 5)" for cold viewers.
+
+## P279 — Pub talk, not dietitian talk; one world across the set (Luke, 7 Dec, vetting a second model's notes on the 6 P278 scripts)
+- No kitchen-scale weights in a pub or post-match line ("250 grams of cooked pasta"): name the plate (pasta and chicken). Grams stay only where the viewer reads them off a label in hand (#05).
+- No guideline-speak in the audio ("the guidelines want carbs in you 1 to 4 hours before"): say what it feels like, and never overclaim it (running on fumes, not "bone dry").
+- Never recommend in one script the food another script attacks (a flapjack, heavy on butter and oats, in #03 while #05 attacks slow fat and fibre).
+- Vary the endings in a set: never the same "Send this to the lad who..." five times. Send lines go to "whoever", not "the lad" (women play GAA, LGFA, HYROX and run marathons). Some reels end on a comment question instead.
+- An intro line has to work whether Jamie is in frame or not ("I'm Luke. Jamie and I work in tax...").
+- Rejected from the same notes: made-up scarcity ("Batch 1 is a small first run", "30 tasting packs") unless Luke confirms it's true (P238); failure reasons Luke hasn't given; "heavy at marathon pace" (the bar is a training bar, P237).
