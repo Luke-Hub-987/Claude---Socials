@@ -6998,3 +6998,9 @@ Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate 
 No top band, cards or cutaways; tight glance cuts with breath left in; prop beats kept; a blue sentence-case OST pill for 4 s; captions on; 5% punch-ins on the turns only; -14 LUFS, no music; QA stills before handover. Full spec: `rules/working-athlete-cashvertising-os.md` section 6. Placement follows the face, not fixed pixels: in the car takes the pill and captions sit in the headroom above Luke's head (Luke to confirm on reel #05).
 
 - **v2 (Luke, 8 Dec):** hflip the selfie takes first; the 3-zone stack (a top visual card at y 210 to 590 filling the sun visor with literal proof synced to the words, a persistent blue OST pill at y 615 to 765, captions on the chest just under the chin); OST copy made Ogilvy-specific (e.g. 'Why a 5pm protein bar ruins 7pm training'). Full spec in the OS file, section 6.
+
+## P281: Template v3 for Working Athlete reels (Luke, 8 Dec)
+1. **No clipped endings:** every phrase keeps a 0.14 to 0.16 s tail after its last sound before a jump-cut (cuts.py v3, checked by `--report`).
+2. **No blue box above the blue pill:** rules, timelines and comparisons in the top zone are white cards with navy text, real photos and tick/cross badges; split a long beat into before/after cards.
+3. **3:4 grid safe zone:** top card y 245 to 550, pill y 568 to 695, so the profile grid (240 px off the top) never clips the card.
+Also: real photos only (no AI text, no artefacts), the concrete-legs image is retired, and a reel ends on its question (#03 ends at "...before a 7pm session?").

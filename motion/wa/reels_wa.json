@@ -7,7 +7,7 @@
    "Why a 5pm protein bar",
    "ruins 7pm training"
   ],
-  "cap_y": 1500,
+  "cap_y": 1425,
   "face": [
    555,
    1100
@@ -144,7 +144,8 @@
     "So swap them around",
     "c4"
    ]
-  ]
+  ],
+  "dy": -95
  },
  "01": {
   "src": "1xVCeym4HHROI7kPNCXG3yAgQpousS_fb.mov",
@@ -154,8 +155,8 @@
    "Where 70-minute calf cramp",
    "actually starts"
   ],
-  "cap_y": 1478,
-  "dy": 45,
+  "cap_y": 1413,
+  "dy": -18,
   "face": [
    545,
    1060
@@ -206,10 +207,10 @@
    "c3": [
     "photo",
     {
-     "path": "legs-floodlit.jpg",
+     "path": "tired-player.jpg",
      "focus": [
       0.5,
-      0.62
+      0.6
      ],
      "label": "Tired from the first half"
     }
@@ -281,12 +282,13 @@
    "Post-match pints without",
    "dead legs on Monday"
   ],
-  "cap_y": 1462,
+  "cap_y": 1370,
   "face": [
    545,
    1100
   ],
   "punch": [
+   5.54,
    12.86,
    40.54
   ],
@@ -311,6 +313,10 @@
    [
     "pulp",
     "pub"
+   ],
+   [
+    "pints worth",
+    "pints' worth"
    ]
   ],
   "cards": {
@@ -321,21 +327,31 @@
      "label": "Sunday pints"
     }
    ],
-   "c2": [
-    "text",
+   "c2a": [
+    "compare",
     {
-     "big": "Half the fuel",
-     "small": "stored 8 hours later, when pints replaced dinner"
+     "paths": "pint-tayto-l.jpg",
+     "title": "6 pints, no food",
+     "sub": "Half the muscle fuel stored, 8 hours later",
+     "ok": false
+    }
+   ],
+   "c2b": [
+    "compare",
+    {
+     "paths": [
+      "penne.jpg",
+      "pint-tayto-l.jpg"
+     ],
+     "title": "Dinner + pints",
+     "sub": "Muscle fuel caught up by Monday",
+     "ok": true
     }
    ],
    "c3": [
     "photo",
     {
      "path": "penne.jpg",
-     "focus": [
-      0.5,
-      0.5
-     ],
      "label": "Pasta + chicken, before the first pint"
     }
    ],
@@ -360,7 +376,11 @@
    ],
    [
     "After a match your legs",
-    "c2"
+    "c2a"
+   ],
+   [
+    "But when people ate",
+    "c2b"
    ],
    [
     "Just eat first",
@@ -370,7 +390,8 @@
     "Honestly a chipper",
     "c4"
    ]
-  ]
+  ],
+  "dy": -88
  },
  "03": {
   "src": "13bLlU5Nww4teC0j4k_Jn0AbLwlRC1m4X.mov",
@@ -380,7 +401,7 @@
    "Why you feel unfit",
    "at 7pm training"
   ],
-  "cap_y": 1450,
+  "cap_y": 1371,
   "face": [
    545,
    1090
@@ -412,10 +433,10 @@
    "c1": [
     "photo",
     {
-     "path": "wrap.jpg",
+     "path": "meal-deal-desk.jpg",
      "focus": [
       0.5,
-      0.45
+      0.5
      ],
      "label": "1pm: a sad wrap"
     }
@@ -423,19 +444,45 @@
    "c2": [
     "photo",
     {
-     "path": "legs-floodlit.jpg",
+     "path": "floodlit-sprint-b.jpg",
      "focus": [
       0.5,
-      0.62
+      0.92
      ],
-     "label": "7pm: first sprint"
+     "label": "7pm: first sprint",
+     "label_pos": "tl"
     }
    ],
    "c3": [
-    "text",
+    "timeline",
     {
-     "big": "1pm to 7pm",
-     "small": "6 hours with nothing going in"
+     "items": [
+      {
+       "img": "meal-deal-desk.jpg",
+       "focus": [
+        0.2,
+        0.5
+       ],
+       "label": "1pm wrap"
+      },
+      {
+       "gauge": 0.08,
+       "label": "6 hours empty",
+       "color": [
+        220,
+        38,
+        38
+       ]
+      },
+      {
+       "img": "floodlit-sprint-b.jpg",
+       "focus": [
+        0.6,
+        0.95
+       ],
+       "label": "7pm on fumes"
+      }
+     ]
     }
    ],
    "c4": [
@@ -455,10 +502,23 @@
     }
    ],
    "c5": [
-    "text",
+    "duo",
     {
-     "big": "Light lunch,\nheavy legs",
-     "small": "Fuel the drive"
+     "a": "meal-deal-desk.jpg",
+     "b": [
+      "penne.jpg",
+      "banana.jpg"
+     ],
+     "ta": "Light lunch only",
+     "sa": "Heavy legs",
+     "oka": false,
+     "tb": "Real lunch + 5pm snack",
+     "sb": "First to the ball",
+     "okb": true,
+     "modes_b": [
+      "cover",
+      "contain"
+     ]
     }
    ]
   },
@@ -483,7 +543,8 @@
     "Just remember that",
     "c5"
    ]
-  ]
+  ],
+  "dy": -74
  },
  "04": {
   "src": "1RNfhWIPnlAEq4iHg5GghLqCRJu6kSx20.mov",
@@ -493,12 +554,12 @@
    "Where your 6am run",
    "actually goes wrong"
   ],
-  "cap_y": 1488,
+  "cap_y": 1370,
   "face": [
    540,
    1110
   ],
-  "grade": "curves=all='0/0 0.25/0.28 0.5/0.55 0.75/0.78 1/1'",
+  "grade": "exposure=exposure=-0.25",
   "punch": [
    17.52,
    47.14
@@ -538,10 +599,10 @@
    "c1": [
     "photo",
     {
-     "path": "dark-run.jpg",
+     "path": "street-runner.jpg",
      "focus": [
-      0.4,
-      0.5
+      0.5,
+      0.45
      ],
      "label": "6:05am, in the dark"
     }
@@ -549,19 +610,16 @@
    "c2": [
     "photo",
     {
-     "path": "watch.jpg",
-     "focus": [
-      0.5,
-      0.5
-     ],
+     "path": "watch-run-crop.jpg",
      "label": "3K in"
     }
    ],
    "c3": [
-    "text",
+    "gauge",
     {
-     "big": "Overnight",
-     "small": "the carbs stored in your liver run low"
+     "title": "Overnight",
+     "sub": "the carbs stored in your liver run low",
+     "level": 0.12
     }
    ],
    "c4": [
@@ -581,10 +639,34 @@
     }
    ],
    "c5": [
-    "text",
+    "duo",
     {
-     "big": "Fast run?\nEat first.",
-     "small": "Easy jog: out the door on empty"
+     "a": "street-runner.jpg",
+     "b": [
+      "banana.jpg",
+      "square-photo.jpg"
+     ],
+     "ta": "Easy 5K jog",
+     "sa": "Go out on empty",
+     "oka": true,
+     "tb": "Fast run or intervals",
+     "sb": "Eat 30g of fast carbs first",
+     "okb": true,
+     "modes_b": [
+      "contain",
+      "cover"
+     ]
+    }
+   ],
+   "c6": [
+    "photo",
+    {
+     "path": "desk-coffee.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "label": "9am: at your desk, run banked"
     }
    ]
   },
@@ -608,7 +690,12 @@
    [
     "If you have an easy jog",
     "c5"
+   ],
+   [
+    "You finish showered",
+    "c6"
    ]
-  ]
+  ],
+  "dy": -116
  }
 }

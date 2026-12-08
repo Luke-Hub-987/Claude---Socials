@@ -615,3 +615,4 @@ twice without being checked against the winners (P99).
 - [ ] **P279:** no gram weights or guideline-speak in pub talk; no food recommended that another script in the set attacks; endings varied (send lines to "whoever", some comment questions); intros work solo or with Jamie; no scarcity or R&D facts Luke hasn't confirmed.
 - [ ] **P280:** WA render: no band, cards or cutaways; glance cuts with breath; props kept; blue pill 0 to 4 s inside x 90 to 940; captions on, off the face; punch-ins only on turns, never on a prop beat; -14 LUFS; QA stills at 0.5, 2.0, 15.0 s and every prop beat.
 - [ ] **P280 v2:** selfie takes hflipped; top card y 210 to 590 with literal proof per beat; pill y 615 to 765 for the whole reel; captions on the chest under the chin; QA stills at 1, 16 and 32 s.
+- [ ] **P281:** cut report clean (0.15 s tails, no loud tail); no solid-blue top card (white cards only); card y 245 to 550, pill y 568 to 695; real photos only; end on the question.

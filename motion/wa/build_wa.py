@@ -2,7 +2,7 @@
 """Working Athlete car reels (P278 render rules, 8 Dec).
 
 v2 (Luke, 8 Dec, P280): the raw selfie video is un-mirrored first (hflip);
-3-zone stack: top visual card y 210-590, persistent blue OST pill y 615-765,
+3-zone stack (v3): top visual card y 245-550 (clear of the 3:4 grid crop), persistent blue OST pill y 568-695,
 Luke's face, captions on the chest just under the chin; no stat lectures;
 subtle punch-ins on the turns; -14 LUFS, no music.
 
@@ -151,13 +151,13 @@ def main():
     out_dir = os.path.join(work, "out"); os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(work, f"tmp{rid}"); os.makedirs(tmp, exist_ok=True)
 
-    # OST pill: persistent, y 615-765
-    for fs_ in range(54, 40, -2):       # shrink until the pill fits the card width (800 px)
-        pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", cfg.get("pill", "#0095F6"), 34, 18, 18, gap=8)
-        if pill.width <= 800:
+    # OST pill: persistent, y 568-695 (127 px)
+    for fs_ in range(52, 36, -2):       # shrink until the pill fits 800 x 127
+        pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", cfg.get("pill", "#0095F6"), 30, 13, 18, gap=6)
+        if pill.width <= 800 and pill.height <= 127:
             break
-    assert pill.height <= 150, pill.height
-    place(pill, 690).save(f"{tmp}/pill.png")
+    assert pill.height <= 127, pill.height
+    place(pill, 631).save(f"{tmp}/pill.png")
     # captions: chest zone, just under the chin
     caps = captions(cfg, words, keep)
     cf = ImageFont.truetype(BOLD, 48)
@@ -194,7 +194,7 @@ def main():
         vl.append(f"[v{i}][a{i}]")
     n = len(keep)
     fc.append("".join(vl) + f"concat=n={n}:v=1:a=1[vc][ac]")
-    dy = cfg.get("dy", 0)               # move the take down so the hair clears the pill (blurred fill above)
+    dy = cfg.get("dy", 0)               # move the take up or down so the hair sits just under the pill (blurred fill)
     if dy:
         fc.append(f"[vc]split[va][vb0];[va]boxblur=40:4[vbg];[vbg][vb0]overlay=0:{dy}[vd]")
     else:

@@ -64,17 +64,19 @@ Our winners open a loop: "Where the marathon wall actually starts" (189K), "What
 - Never spoil the mechanism ("...Not salt").
 - Never put an internal R&D tag in it for cold viewers ("(Batch 5)"); the props on the counter tease the R&D instead.
 
-## 6. Render rules for Working Athlete reels (Luke, 8 Dec, v2; pipeline `motion/wa/build_wa.py` + `cards_wa.py`)
+## 6. Render rules for Working Athlete reels (Luke, 8 Dec, v3; pipeline `motion/wa/build_wa.py` + `cards_wa.py` + `cuts.py`)
 These override rows 22, 33 and 35, P205, P222, P275 and the stat-card rules (P127, P224, P138, P245) for every P278 reel.
 - **Un-mirror first:** the car takes are front-camera selfies, so the raw video gets `hflip` before anything else is added, and wrappers and logos read left to right.
 - **The 3-zone stack (1080 x 1920), matching the 189K and 153K winners:**
-  - **Top zone, y 210 to 590:** a card 800 x 380 (x 140 to 940), rounded 16 px, subtle border and shadow, holding literal visual proof synced to the words: the product, the label crop, the food swap, the moment (the cramp, the pint, the 6am dark). Photos and labels, never a 4-number lecture slide. The grey sun visor is never left empty.
-  - **Upper-mid zone, y 615 to 765:** the blue OST pill (#0095F6, white Inter Bold, sentence case, 1 or 2 lines), on screen for the whole video.
-  - **Then Luke's face**, hair just under the pill. A take that sits higher is moved down (blurred fill above, behind the card).
+  - **Top zone, y 245 to 550 (v3: clear of the 3:4 profile-grid crop, which takes 240 px off the top):** a card 800 x 305 (x 140 to 940), rounded 16 px, subtle border and shadow, holding literal visual proof synced to the words: the product, the label crop, the food swap, the moment (the cramp, the pint, the 6am dark). Photos and labels, never a 4-number lecture slide. The grey sun visor is never left empty.
+  - **Upper-mid zone, y 568 to 695 (v3):** the blue OST pill (#0095F6, white Inter Bold, sentence case, 1 or 2 lines), on screen for the whole video.
+  - **Then Luke's face**, hair just under the pill (about y 715): each take is moved up or down to sit there (blurred fill at the edge it leaves).
   - **Captions:** on the chest, just under the chin (about y 1410 to 1540, set per take from the chin), white Inter Bold on a soft dark box, sentence case, 3 to 6 words, never over the mouth or eyes, bottom edge at or above y 1540. Luke's brief said y 1340 to 1440; in these takes his chin sits at about y 1370 to 1440, so 1340 to 1440 would cover his mouth, and they sit just below it instead.
-- **Cuts:** every downward glance at the script, false start and dead pause goes; about 0.1 s of breath is left either side of each cut. Prop actions are never trimmed. The "give us a follow, have a good one" outro is cut so the reel ends on the send line or the comment question.
+- **Cuts (v3, no clipped endings):** every downward glance at the script, false start and dead pause goes. Each phrase keeps a 0.15 s tail after its last sound, soft final consonants (s, t, f) included, and the next starts 0.08 s before its first sound; a cut never starts while the word is still sounding. `cuts.py --report` lists every cut with the time after the last word and flags any loud tail; none may remain before handover. Prop actions are never trimmed. The "give us a follow, have a good one" outro is cut so the reel ends on the send line or the comment question.
 - **No white top band, no ALL CAPS title, no red word, no full-screen cutaways.**
+- **No blue box on the blue pill (v3):** never a solid #0095F6 text card in the top zone. A rule, timeline or comparison is a WHITE card (#FFFFFF, navy or charcoal text) with real product or food photos, a gauge or tick/cross badges, like the 5pm top-up card. A card stays up only while it matches the words: split a long beat into two cards (the before and the after) rather than leave one up for 14 s.
 - **Punch-ins:** 5%, centred on the face, only on the turn lines, never while a prop is held near the frame edge.
 - **Grade and audio:** natural car look; lift the face on dark takes and keep the window dark. High-pass, light denoise, -14 LUFS, no music.
 - **Cover:** the frame at 0.5 s, with the card and pill.
-- **QA before handover:** stills at 1.0, 16.0 and 32.0 s and at every prop beat: wrappers not mirrored; card, pill, face and captions stacked with no overlap and no empty grey band.
+- **Photos:** real photographs only in the top card: no AI images with garbled text (watch faces, labels), no stray artefacts, and never the floodlit concrete-legs image again.
+- **QA before handover:** stills at 1.0, 12.0, 28.0 (and 16 and 32) s and at every prop beat: wrappers read forward; card, pill, face and captions stacked with no overlap; no blue-on-blue; plus the cut report (no clipped endings).
