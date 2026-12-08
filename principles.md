@@ -6993,3 +6993,6 @@ Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate 
 - Vary the endings in a set: never the same "Send this to the lad who..." five times. Send lines go to "whoever", not "the lad" (women play GAA, LGFA, HYROX and run marathons). Some reels end on a comment question instead.
 - An intro line has to work whether Jamie is in frame or not ("I'm Luke. Jamie and I work in tax...").
 - Rejected from the same notes: made-up scarcity ("Batch 1 is a small first run", "30 tasting packs") unless Luke confirms it's true (P238); failure reasons Luke hasn't given; "heavy at marathon pace" (the bar is a training bar, P237).
+
+## P280 — Render rules for Working Athlete reels (Luke, 8 Dec)
+No top band, cards or cutaways; tight glance cuts with breath left in; prop beats kept; a blue sentence-case OST pill for 4 s; captions on; 5% punch-ins on the turns only; -14 LUFS, no music; QA stills before handover. Full spec: `rules/working-athlete-cashvertising-os.md` section 6. Placement follows the face, not fixed pixels: in the car takes the pill and captions sit in the headroom above Luke's head (Luke to confirm on reel #05).

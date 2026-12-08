@@ -1,0 +1,73 @@
+{
+ "05": {
+  "src": "1sPB-eXKUhXyMYRUh1h1M1jpIB5KBeKHv.mov",
+  "tx": "txm/1sPB-e.json",
+  "slug": "protein-bar-7pm",
+  "ost": [
+   "Why your 5pm protein bar",
+   "kills 7pm legs"
+  ],
+  "pill_y": 640,
+  "cap_y": 790,
+  "face": [
+   515,
+   1170
+  ],
+  "punch": [
+   12.5,
+   41.8,
+   61.5
+  ],
+  "fix": [
+   [
+    "5 o'clock",
+    "five o'clock"
+   ],
+   [
+    "7 p.m.",
+    "7pm"
+   ],
+   [
+    "7 p.m",
+    "7pm"
+   ],
+   [
+    "fiber",
+    "fibre"
+   ],
+   [
+    "rice crisps",
+    "rice crispies"
+   ],
+   [
+    "rice crisp bar",
+    "rice crispy bar"
+   ],
+   [
+    "Rice crisps",
+    "Rice crispies"
+   ],
+   [
+    "send us",
+    "send this"
+   ]
+  ],
+  "lower": [
+   "Rice",
+   "Crispy",
+   "Square",
+   "Crisp",
+   "Protein",
+   "Bar"
+  ],
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every"
+  ]
+ }
+}
