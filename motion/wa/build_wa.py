@@ -195,8 +195,11 @@ def main():
     n = len(keep)
     fc.append("".join(vl) + f"concat=n={n}:v=1:a=1[vc][ac]")
     dy = cfg.get("dy", 0)               # move the take up or down so the hair sits just under the pill (blurred fill)
-    if dy:
-        fc.append(f"[vc]split[va][vb0];[va]boxblur=40:4[vbg];[vbg][vb0]overlay=0:{dy}[vd]")
+    if dy < 0:                          # move up: drop the top rows, mirror the bottom rows into the gap
+        k = -dy
+        fc.append(f"[vc]split[va][vb0];[va]crop={W}:{H - k}:0:{k}[vtop];[vb0]crop={W}:{k}:0:{H - k},vflip[vref];[vtop][vref]vstack[vd]")
+    elif dy > 0:                        # move down: mirror the top rows into the gap
+        fc.append(f"[vc]split[va][vb0];[va]crop={W}:{dy}:0:0,vflip[vref];[vb0]crop={W}:{H - dy}:0:0[vbot];[vref][vbot]vstack[vd]")
     else:
         fc.append("[vc]null[vd]")
     grade = cfg.get("grade", "")
