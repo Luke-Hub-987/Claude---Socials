@@ -46,6 +46,6 @@ Name and shame: which gel flavour makes you gag?
 |---|---|
 | Every gel with 3 or 4 sips | Every gel with 3 or 4 sips (100 to 150 ml) of water (FACTS race plan). |
 | Start at 30 minutes: our fuel clock | Start at 30 minutes: our fuel clock (gels every 30 min from 0:20 to 0:30). |
-| Two weeks of daily carb practice cut stomach symptoms by 60% | Two weeks of daily carb practice cut stomach symptoms by 60% (FACTS: Costa 2017, 25 runners). Said as a result, not 'in one study' (P282). |
+| Two weeks of daily carb practice cut stomach symptoms by 60% | Two weeks of daily carb practice cut stomach symptoms by 60% (FACTS: Costa 2017, 25 runners). Said as a result, not 'in one study' (P283). |
 | 'Thick, dry and too late' is our stance, not a measured cause: Luke's call. | 'Thick, dry and too late' is our stance, not a measured cause: Luke's call. |
 | The bar is not mentioned | The bar is not mentioned (P238); a shop crispy square is fine on a training long run (P237). |

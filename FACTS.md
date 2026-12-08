@@ -195,6 +195,29 @@ with the date.
   (21 Feb), Rome (14 Mar), Barcelona, Athlone (11 Apr), Brighton (4 Apr)
   and Belfast (2 May).
 
+## The founders and the bar (Luke, 7 and 8 Dec, P278, P282)
+- **Luke and Jamie are both full-time tax professionals in Ireland**, about 10 years
+  filing tax returns; Luke is an Associate Tax Director. They train around 9-to-5 jobs
+  and build Engine Room Nutrition after hours (the 9pm kitchen).
+- **The bar:** a nostalgic rice-crisp carb bar. Multi-source carbs, sea salt, and
+  glycerol so it stays soft and chewy (two bites) and doesn't freeze into a brick in a
+  cold car or pocket. No heavy protein or fibre; Luke said "stripped of fat" on 8 Dec, but the
+  7 Dec ingredient list (rules/working-athlete-cashvertising-os.md) has coconut oil, so say
+  "low in fat" at most until Luke confirms. A training bar (P237).
+- **R&D:** Batches 1 to 4 were binned across four food scientists; Batch 5 is being
+  tested now with Food Scientist #5. Not on sale, no launch date (P238).
+- **Claims (EU Reg 1924/2006):** never a hydration claim about glycerol; describe
+  ingredients and texture only; never "makes you faster" or "stops the wall".
+
+## Dublin Marathon course (looked up 8 Dec, P214; same course since 2023, organisers plan to keep it)
+- Climb of about 3K along Clonskeagh and Roebuck Roads in the final 10K, up to what
+  the organisers call Irish Heartbreak Hill at about 35K; then downhill on Fosters
+  Avenue and the run-in along Merrion Road and Northumberland Road (Irish Times, 20 Oct
+  2025: https://www.irishtimes.com/sport/athletics/2025/10/20/dublin-marathon-2025-start-times-route-map-and-race-number-rules).
+- Finish: Mount Street Upper (the Pepper Canister Church). Merrion Square South is the
+  bag drop, not the finish (https://fatmarathoner.com/?p=7947).
+- So Luke's 30-35K (26:50) holds the climb, and his 28:05 (35-40K) came after it.
+
 ## Luke and Jamie's next races (Luke, 17 Nov; event facts looked up 17 Nov, P214)
 **Luke's goals (Luke):** top 10 at the Art O'Neill and top 10 at the Norn Iron
 100. **Jamie's (Luke):** top 10 at Western Yards Backyard. Luke says he isn't fit

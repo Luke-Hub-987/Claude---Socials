@@ -1,73 +1,48 @@
 ---
-type: podcast episode 3 plan v2 (Dead Legs), the Dublin Marathon told 10K by 10K
-date: 2026-12-06
-basis: FACTS "Dublin 2026 splits" (Luke's results screenshot, 6 Dec); Luke 6 Dec: both aimed for 3:30, both ran 3:44:13, the surprise happened as planned; clip results to 6 Dec; Paddy Galloway's CCN; P127, P237; ost_check on every clip title
+type: podcast episode 3 plan v4 (Dead Legs), the Dublin Marathon; record Wed 9 Dec
+date: 2026-12-08 (v1 to v3: 6 Dec, in git history)
+basis: Luke's edits 8 Dec (P282, P278 applied: story before numbers, no syllabus rules on the podcast, honest Batch 5 R&D allowed, the 9-to-5 is core); FACTS "Dublin 2026 splits" and "Dublin Marathon course"; clip results to 6 Dec (confessions with a number and debates won)
+card: motion/dead-legs/ep3/ep3-cue-card.png (from cue-card.html)
+packaging: podcast/2026-12-08-youtube-ep3-package.md (3-way title + thumbnail test, show notes, the [SIGN-UP LINK] flag)
 ---
 
-# Episode 3: the Dublin Marathon, 10K by 10K
+# Episode 3: Why you can't hold marathon pace
 
-## Title (v3, 6 Dec: built for search, Luke: people searching a topic should find it and stay for the answer)
-Formula: **[the question runners type, as the title's start] + (our proof: a real race and a number)**. The search phrase brings the core in from YouTube search; "you" plus a failure everyone fears brings casual viewers; our 14 minutes is the new bit. Research basis: "why you can't hold marathon pace" is a 4.7x to 5x outlier topic on YouTube (topic map #5); the wall and slowing at 30K are our winners (the fourth hour 18K, the 30K brain 7.2K).
-- **Why You Can't Hold Marathon Pace (We Lost 14 Minutes in Dublin)** (60 characters; recommended)
-- How to Pace a Marathon: What Went Wrong at Every 10K of Dublin (searchable "how to pace a marathon")
-- Why You Slow Down After 30K of a Marathon (Our Dublin Splits)
-Chapters are written as search questions too (YouTube indexes them): How fast should your first 10K be? / When do you take your first gel? / Why does pace feel harder at halfway? / Why you slow down after 30K / How to pick a marathon goal you can hold. Description line one: "Why can't you hold your marathon pace? We both aimed for 3:30 at the Dublin Marathon and both ran 3:44:13. Here's where the 14 minutes went, 10K by 10K, and the goal pace you can actually hold."
-The episode must pay the title off: the answer segment (each: 3 reasons you slowed, one rule for choosing a goal, as a number) is the end of the episode, not optional.
+**What changed from v3 (Luke, 8 Dec):** the syllabus came out. No "rule at every 10K", no saying questions back, no retakes, no "so for you, that means...". The asks-each-other questions moved out of the boxes after the finish and into the race, where the tension is. 8 clip tags became 2. The textbook promise line ("By the end you'll know...") is cut. The bar's R&D gets 60 honest seconds (P282).
 
-## The numbers on the card (FACTS)
+## How we tell it
+Visual scene and feeling before numbers. Don't repeat questions back. Zero mid-episode retakes. One blind question each at the end.
+
+## The numbers (FACTS)
 | Section | Time | Pace | Behind 3:30 |
 |---|---|---|---|
 | 0-10K | 52:48 | 5:17/K | 3:02 |
 | 10-20K | 52:06 | 5:13/K | 5:22 |
-| 20-30K | 52:10 | 5:13/K | 7:46 (halfway 1:50:45) |
-| 30-40K | 54:55 | 5:30/K | 12:55 (35-40K took 28:05) |
-| 40K-finish | 12:14 | 5:34/K | 14:13, both on 3:44:13 |
-3:30 pace is 4:58.6/K. You were behind from the first 5K (26:28) and the gap grew every 10K; the biggest jump was 35-40K.
+| 20-30K (half 1:50:45) | 52:10 | 5:13/K | 7:46 |
+| 30-40K (35-40K: 28:05) | 54:55 | 5:30/K | 12:55 |
+| Last 2.2K | 12:14 | 5:34/K | 14:13 |
 
-## Run of show (~32 min)
-Every 10K: the 3 questions. (1) What was the plan, in a number? (2) What actually happened, in a number? (3) What would you tell someone running their first, in one breath? Then "say that again, to someone who's never met us": the second take is the clip.
+**The two-stage maths:** 3:30 pace is 4:58.6/K. We lost 7:46 before 30K running about 5:14/K in silent denial, then another 6:27 from 30K to the finish on Mount Street Upper. 30-35K (the climb up Clonskeagh and Roebuck to Heartbreak Hill at about 35K) took 26:50. **The 28:05 was 35-40K, after the hill:** Fosters Avenue downhill and the run-in along Merrion Road.
 
-| Time | Segment | What's said | Clip |
-|---|---|---|---|
-| 0:00 | Cold open | Picked in the edit: the reveal, or 35-40K | yes |
-| 0:30 | The surprise | Jamie's side first: when he saw Luke, what went through his head, did it change his plan | **lead clip** |
-| 4:00 | Race morning | What and when you ate (grams of carbs); Wave 2; nearly 4 min to cross the start (gun 3:47:58, chip 3:44:13) | maybe |
-| 6:00 | 0-10K: 52:48 | 3 min behind 3:30 already. Was 3:30 still the plan? | yes |
-| 9:00 | 10-20K: 52:06 | Your quickest 10K. Gels: when, grams an hour | yes |
-| 12:00 | 20-30K: 52:10 | Halfway 1:50:45. When did 3:30 go, and did you say it out loud? | yes |
-| 15:00 | 30-40K: 54:55 | 35-40K took 28:05: the worst 5K. What happened in it? | **likely cold open** |
-| 18:00 | The last 2.2K | Crossing on the same 3:44:13 | yes |
-| 19:00 | **Luke asks Jamie** | 3 questions below, Jamie answers, no interrupting | yes |
-| 22:00 | **Jamie asks Luke** | 3 questions below | yes |
-| 25:00 | One change each | One change per 10K, as a number: the table in the description | yes |
-| 27:00 | Your questions | 3 from the Instagram story box, first names only | yes, each |
-| 30:00 | Close | Jamie's race pick (or when); Art O'Neill 5 weeks out, one number; "comment your marathon time and your goal" | no |
+**Two corrections to Luke's draft (course facts, FACTS):** (1) the 28:05 wasn't "up Roebuck": the climb is 30-35K and the worst 5K came after it, on the way down, which is the better story (the hill sent the bill later). (2) The finish is Mount Street Upper (the Pepper Canister); Merrion Square is the bag drop, so "30K to Merrion Square" became "30K to the finish".
 
-## Luke asks Jamie
-1. When you saw me on the start line, what did you actually think, and did it change your plan?
-2. At what K did you know 3:30 was gone, and why didn't you say it?
-3. Honestly: would you have run quicker or slower than 3:44 without me there?
+## Run of show (32-34 min)
+| Time | Segment | What's in it |
+|---|---|---|
+| 0:00 | Cold open (30s) | First 7 s: the 14 minutes, the 28:05 5K, the warm gel turning the stomach (pulled in the edit or recorded warm at the end). By 0:30: Jamie didn't know Luke was in the race until 4 minutes before the gun, and we still crossed in 3:44:13 to the same second |
+| 0:40 | The start-line ambush + 6am fuel **(clip 1)** | Jamie asks Luke: how did you hide the entry and the long runs for months, alongside work? Luke asks Jamie: seeing me in the pen 4 minutes before the gun, buzzing, or rattled because now you couldn't bail? Scene first: 6am breakfast, nearly 4 minutes shuffling to the start line (gun 3:47:58, chip 3:44:13). Then the carbs in grams |
+| 6:00 | 0-20K and halfway (1:50:45): the silent lie | 52:48 (3:02 behind), 52:06, our quickest (5:22 down). Jamie asks Luke: was 3:30 ever realistic off our 9-to-5 weeks, or did you borrow my goal? Luke asks Jamie: at what exact K did you know 3:30 was gone, and why didn't either of us say it out loud? Early gels, 10-20K, grams an hour |
+| 14:00 | 30K to the finish: the 28:05 Roebuck tax **(clip 2)** | 5:13/K to 30K (7:46 down); 26:50 up Clonskeagh and Roebuck; 28:05 for 35-40K after the hill; 12:14 for the last 2.2K. Mental movie first: warm gel after 30K, quads locking on the climb, the gap doubling to 14:13. Jamie asks Luke: what hurt more, 35-40K in Dublin or the worst hour of an ultra? Luke asks Jamie: without me beside you, quicker or slower than 3:44? |
+| 21:00 | The working athlete audit (the fix) | The 2 real reasons: (1) an ego 3:30 against what our 9-to-5 training paces said; (2) under-fuelling early, the gut shutting down late. One rule, as one number or check, for picking a pace you can hold: the table in the description |
+| 25:00 | The 9pm kitchen: Batch 5 | Warm gels at 32K and a 5pm protein bar like cement, to testing in our kitchen at 9pm. 60 s: why Batches 1-4 went in the bin across 4 food scientists, what Food Scientist #5 is dialling in (soft, two bites, rice crisp). Not on sale, no date, no hydration claims. Bridge: when Batch 5 passes, plain silver-foil samples go to the working athletes on our list first, not to 22-year-old influencers; first link in the show notes for the Founding Tasting Panel |
+| 28:30 | Story box + 1 blind question each | 2 or 3 listener questions, first names only, chat answers. One question each the other hasn't seen (kept off the card and out of this file) |
+| 32:30 | 15-second close | "Drop your last marathon time, or your worst 35K blow-up, in the comments: the best disaster is Dead Leg of the Week next Sunday. First link in the description for the Batch 5 Founding Tasting Panel." |
 
-## Jamie asks Luke
-1. How did you hide the entry and the training from me?
-2. Was 3:30 ever realistic for you, or was it my goal you borrowed?
-3. What hurt more: 35 to 40K in Dublin, or the worst hour of an ultra?
-
-## Debate prompts (the 840-view shape)
-- Was 3:30 the wrong goal, or the right goal on the wrong day?
-- Should you have dropped to 3:40 pace at 10K instead of chasing?
-- Gels by the clock or by feel?
-
-## Clips to cut (titles through ost_check; the reveal one needs `luke_said`: "the surprise happened as planned", Luke 6 Dec)
-| # | Moment | Title band | Red |
-|---|---|---|---|
-| 1 | The surprise | MY CO-FOUNDER NEVER / KNEW I WAS RUNNING / THE DUBLIN MARATHON | NEVER |
-| 2 | 0-10K, 3 min behind | 3 MINUTES BEHIND / AT 10K OF DUBLIN / (WE NEVER GOT IT BACK) | NEVER |
-| 3 | 35-40K | THE 5K THAT COST / US 3 MINUTES / AT THE DUBLIN MARATHON | COST |
-| 4 | The gap card | WE MISSED A 3:30 / MARATHON BY 14 MINUTES / (HERE'S EVERY 10K) | MISSED |
-| 5 | The finish | SAME DUBLIN MARATHON / TIME TO THE SECOND / (3:44:13) | SECOND |
-| 6+ | Each listener question | their question as the title | |
-Expect 1 and 3 to lead (a confession with a number, and a secret).
+## Before the tasting-panel promise goes on air (Luke's call, flagged 8 Dec)
+- Say it as a condition ("when Batch 5 passes"), never as a date: if Batch 5 fails, the promise still holds.
+- Posting food samples to the public needs the food business registered with the FSAI (or the local authority), and an allergen label on the foil. Check that before the first sample leaves.
+- Postal addresses are a separate ask from an email sign-up (GDPR): collect them when the samples exist, not now.
+- "Dead Leg of the Week next Sunday" commits the segment: pick one from the comments before EP4.
 
 ## Rules on the day
-Say the question back before every answer. Fuel in grams an hour first. Don't guess numbers: "I'll check the watch". No bar talk. 1080p, captions off.
+Story before numbers. Don't guess numbers. Honest Batch 5 R&D allowed (not on sale, no dates, no glycerol or hydration claims). 1080p, captions off.

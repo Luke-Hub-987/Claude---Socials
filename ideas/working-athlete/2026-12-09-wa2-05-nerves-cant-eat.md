@@ -47,4 +47,4 @@ Nerves before a match: do you eat, or go out empty?
 | Smoothie 250 ml about 27 to 30 g | Smoothie 250 ml about 27 to 30 g (innocent strawberry and banana, 11 to 12 g per 100 ml: Sainsbury's, Waitrose, Morrisons listings). |
 | Lucozade Sport Orange 500 ml about 32 g | Lucozade Sport Orange 500 ml about 32 g (6.3 to 6.5 g per 100 ml: Sainsbury's and Tesco listings). |
 | 6 jelly babies about 30 g; UEFA 30 g after the warm-up | 6 jelly babies about 30 g; UEFA 30 g after the warm-up (FACTS). |
-| Luke's OST 'What to do if you can't eat before a match' is 10 words, over P282's 5 to 8; shortened to 8 in the same syntax. Swap back if he prefers. | Luke's OST 'What to do if you can't eat before a match' is 10 words, over P282's 5 to 8; shortened to 8 in the same syntax. Swap back if he prefers. |
+| Luke's OST 'What to do if you can't eat before a match' is 10 words, over P283's 5 to 8; shortened to 8 in the same syntax. Swap back if he prefers. | Luke's OST 'What to do if you can't eat before a match' is 10 words, over P283's 5 to 8; shortened to 8 in the same syntax. Swap back if he prefers. |

@@ -42,6 +42,7 @@ consistent with the personal brand.
   personal brand) — "Feeling slow asf at Parkrun," "the morning that
   produced my fastest ever 5k, it shouldn't have." Not flagged as a
   problem — fine to keep cross-posting.
+- **Reopened by P278 (Luke, 8 Dec):** the founders' 9-to-5 (two tax professionals building ERN at 9pm) is core to the podcast. Still out: "running makes you better at work" (P215).
 - ~~Pillar 6: Workplace tie-in humor~~ — **retired**, not just the
   crossover from the personal brand ("most interesting at work,"
   "falling behind at work had nothing to do with my job"), the theme

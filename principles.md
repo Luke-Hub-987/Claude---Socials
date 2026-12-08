@@ -6252,6 +6252,8 @@ long-form and the reels. Out: the career angle (ultras or hard things make you
 better at your job, discipline that transfers to work, productivity). The
 voice.md hard rule now means that angle only.
 
+**Reversed by P278 (Luke, 8 Dec):** the 9-to-5 (two tax professionals, 10 years of tax returns) is core to the show, not a footnote.
+
 *Source: Luke, 17 Nov, podcast chat.*
 
 ## P216 — Two co-hosts, two bets, a light cue card, no crew (Luke, 17 Nov)
@@ -6689,6 +6691,8 @@ packaging; he'll say when it changes. No numbered founding list, no scarcity,
 no pre-orders, and no copy that implies the bar exists. Until it does, every
 piece of content earns an email so the list is there when it lands.
 
+**Amended by P278 (Luke, 8 Dec):** "no bar talk" is deleted. The R&D story (Batches 1 to 4 binned, Batch 5 in testing with Food Scientist #5) is allowed on air and in copy. Not on sale, no dates, no pre-orders, no fake scarcity, no hydration claims about glycerol.
+
 
 ## P239 — Many runners train alone; affiliation isn't the run club (Luke, 22 Nov)
 Luke: "I don't think that run clubs are actually as popular as you made them out
@@ -7005,7 +7009,16 @@ No top band, cards or cutaways; tight glance cuts with breath left in; prop beat
 3. **3:4 grid safe zone:** top card y 245 to 550, pill y 568 to 695, so the profile grid (240 px off the top) never clips the card.
 Also: real photos only (no AI text, no artefacts), the concrete-legs image is retired, and a reel ends on its question (#03 ends at "...before a 7pm session?").
 
-## P282: Batch 1 lessons for Working Athlete reels (Luke, 8 Dec; `ideas/2026-12-08-wa-batch1-trial-review.md`)
+## P282 — P278 applied to the podcast: our 9-to-5 is the show, the bar's R&D is the story, no syllabus (Luke, 8 Dec)
+Luke, after the podcast audit: the show risked sounding like an audio textbook. **The rules:**
+- **The founders (FACTS, "The founders and the bar"):** both full-time tax professionals in Ireland, about 10 years of tax returns, Luke an Associate Tax Director, training 5-to-9 and building ERN after hours at 9pm. **Reverses P215's ban:** the 9-to-5 is core to the show, not just a scheduling fact. (P215 note and the retired workplace pillar are amended to match.)
+- **The bar's R&D (the 9pm kitchen):** Batches 1 to 4 binned across four food scientists, Batch 5 in testing with Food Scientist #5. Telling the failures and the Batch 5 testing is explicitly allowed. **Amends P238:** "no bar talk" is deleted. Still strict: not on sale, no launch dates, no pre-orders, no fake scarcity, EU Reg 1924/2006 compliance, never a hydration claim about glycerol.
+- **The podcast drops the reel machinery:** no saying every question back, no mid-episode retakes ("say that again to someone who's never met us"), no forcing an anecdote to end on "so for you, that means...". Scene and feeling before numbers. Clip moments come from the conversation (2 an episode), not from tags. GATE.md and P158's "lesson" spillover stay with the reels.
+- The Working Athlete OS (P278, `rules/working-athlete-cashvertising-os.md`) is the master; this is its podcast version. Where the OS describes the bar as "solved" or glycerol "for hydration", this rule wins: Batch 5 is in testing, and no hydration claims.
+
+*Source: Luke, 8 Dec, podcast chat (EP3 cue card rebuild).*
+
+## P283: Batch 1 lessons for Working Athlete reels (Luke, 8 Dec; `ideas/2026-12-08-wa-batch1-trial-review.md`)
 1. No branded product or logo in frame one (0 to 5 s): a raw sport/match/race/life photo up top, empty or unbranded hands; props from 7 s. (#05: 65.9% skip, read as a Fulfil ad.)
 2. 80 to 105 words, 26 to 33 s: disaster 0-5 s, myth kill 5-12 s, one exact-number swap 12-25 s, punchline 25-30 s; never "In one study..." (#02 dropped at 9 s right there); no follow tails.
 3. OSTs from the proven open loops: "Where ... actually starts", "Where ... actually goes wrong", "What to eat before ..."; no soft "Why..." unless it's a sharp myth kill (#03 45.4% skip).

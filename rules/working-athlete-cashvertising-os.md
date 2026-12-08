@@ -43,7 +43,7 @@ Set: seated, holding 2 real everyday Irish or UK foods or products in frame one.
 **Format C (15%): the "Food Scientist #5 / Kitchen Audit" (now 80 to 105 words, section 7).**
 Set: the kitchen counter at 9pm (solo or with Jamie), holding foil test batches.
 - Never open with "Startup update". Open with the viewer's LF8 fuel problem.
-- Then extreme specificity on why scientists 1 to 4 failed and how scientist 5 solved it (fast multi-source carbs; sea salt and glycerol for hydration and chew; no fat, fibre or protein brick).
+- Then extreme specificity on why scientists 1 to 4 failed and how scientist 5 solved it (fast multi-source carbs; sea salt, and glycerol for the chew (never a hydration claim about glycerol: Luke, 8 Dec, P282); no fat, fibre or protein brick).
 - Then a natural mid-to-late pull to the list: "We're sending beta packs from Scientist #5's run to our Working Athlete list before launch, link in bio to get on the tasting panel."
 
 **The bar, for Format C (Luke, 7 Dec):** rice crisp; fast carbs from sugar, glucose syrup, honey and rice crispies; sea salt; glycerol; gelatin; coconut oil; no heavy protein or fibre; the nostalgic texture. Batches 1 to 4 failed (the Rice Crisp Graveyard); we're now working with our 5th food scientist. Never say it's on sale.
@@ -81,7 +81,7 @@ These override rows 22, 33 and 35, P205, P222, P275 and the stat-card rules (P12
 - **Photos:** real photographs only in the top card: no AI images with garbled text (watch faces, labels), no stray artefacts, and never the floodlit concrete-legs image again.
 - **QA before handover:** stills at 1.0, 12.0, 28.0 (and 16 and 32) s and at every prop beat: wrappers read forward; card, pill, face and captions stacked with no overlap; no blue-on-blue; plus the cut report (no clipped endings).
 
-## 7. Batch 1 lessons (Luke, 8 Dec, P282; results in `ideas/2026-12-08-wa-batch1-trial-review.md`)
+## 7. Batch 1 lessons (Luke, 8 Dec, P283; results in `ideas/2026-12-08-wa-batch1-trial-review.md`)
 #01 calf cramp won (1,879 views, 15 s, 9 saves); #05 protein bar died (65.9% skip, 4 s) because frame one read as a Fulfil ad. These four rules override sections 3 to 6 where they conflict; `gate/wa_check.py` checks them.
 1. **No branded products or logos in frame one (0 to 5 s).** Editorial camouflage: the top card is a raw, real sport, match, race or life photo, never a branded packshot or a static lunch plate, and Luke's hands hold no branded wrapper in seconds 0 to 5. Props come in from second 7, after the hook has landed. Script front matter: `frame1:` (the card) and `props_from:` (7 or later).
 2. **26 to 33 seconds, 80 to 105 words, every format.** 0 to 5 s (15 to 20 words): the mental movie of an acute physical or clock disaster. 5 to 12 s (20 to 25 words): the contrarian twist or myth kill, never "In one study..." or textbook background. 12 to 25 s (35 to 45 words): one crisp, exact-number swap with real Irish/UK foods, the thing they save or send. 25 to 30 s (8 to 12 words): a hard punchline or a sharp either/or. No polite ad-lib tails ("give us a follow, have a good one").

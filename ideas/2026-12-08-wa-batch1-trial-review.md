@@ -18,7 +18,7 @@ All five went out as Instagram trial reels (P276) in the v3 template (P281): top
 5. **#05 is the critical lesson:** a branded Fulfil wrapper next to Luke's face, under a Fulfil packshot in the top card, read as a sponsored ad in frame one and was swiped instantly (65.9% skip, 4 s). Also our error: Luke's numbers (15.9 g carbs, 13.1 g polyols) are the **Peanut & Caramel** bar (FACTS, SuperValu label read 3 Dec), but the card showed the Salted Caramel packshot.
 6. **0 comments on all five,** even #03, whose last line was a question. The question needs a pinned comment to start the thread.
 
-## Rules this turned into (P282, OS section 7, `gate/wa_check.py`)
+## Rules this turned into (P283, OS section 7, `gate/wa_check.py`)
 1. No branded product or logo in frame one (0 to 5 s): the top card is a raw sport, match, race or life photo; Luke's hands hold nothing branded; props come in from 7 s.
 2. 26 to 33 s, 80 to 105 words: disaster (0 to 5 s), myth killed (5 to 12 s), one exact-number swap (12 to 25 s), punchline (25 to 30 s). Never "In one study...", no polite tails.
 3. Proven open-loop OSTs only: "Where [failure] actually starts", "Where [session] actually goes wrong", "What to eat before [time or event]". "Why..." only for an ultra-sharp myth kill.

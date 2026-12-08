@@ -4,7 +4,7 @@ Advisory only, never blocks. python3 gate/wa_check.py <file>
 
 Reads front matter: format (A|B|C), ost, frame1, props_from, caption, pinned.
 Spoken lines are the paragraphs in straight double quotes.
-P282 (Luke, 8 Dec, batch 1 lessons): 80 to 105 words for every format; proven open-loop
+P283 (Luke, 8 Dec, batch 1 lessons): 80 to 105 words for every format; proven open-loop
 OSTs; no "In one study"; no brand in frame one, props from 7 s; a 2-sentence sport-keyword
 caption and a 1-line pinned comment."""
 import re, sys
