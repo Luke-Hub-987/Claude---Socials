@@ -1,37 +1,46 @@
 {
-  "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "cd \"$CLAUDE_PROJECT_DIR\" && git config core.hooksPath .githooks && echo 'GATE.md is live (P190): every script passes python3 gate/check.py and the gate-reviewer agent before Luke sees it.'"
-          }
-        ]
-      }
-    ],
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/pre_bash.py\"" }
-        ]
-      }
-    ],
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit|MultiEdit",
-        "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/post_edit.py\"" }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/on_stop.py\"" }
-        ]
-      }
+ "hooks": {
+  "SessionStart": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "cd \"$CLAUDE_PROJECT_DIR\" && git config core.hooksPath .githooks && echo 'The Working Athlete OS is live (rules/working-athlete-cashvertising-os.md, 7 Dec): the 4-question LF8 gate; new work in ideas/working-athlete/ (gate/wa_check.py advises). The 33-test gate is retired for new work.'"
+     }
     ]
-  }
+   }
+  ],
+  "PreToolUse": [
+   {
+    "matcher": "Bash",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/pre_bash.py\""
+     }
+    ]
+   }
+  ],
+  "PostToolUse": [
+   {
+    "matcher": "Write|Edit|MultiEdit",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/post_edit.py\""
+     }
+    ]
+   }
+  ],
+  "Stop": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/gate/hooks/on_stop.py\""
+     }
+    ]
+   }
+  ]
+ }
 }

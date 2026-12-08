@@ -6976,11 +6976,44 @@ Luke: "if I post them on TikTok... I can't just repost it... trial reels, then c
 - Read each at about 24 h. A winner (3K+ and climbing, skip under 35%) gets shared to the profile, not reposted. A loser gets re-edited from the same take and goes out again as a new trial; the old one can come down.
 - TikTok only gets the version that read well on Instagram, because a TikTok post can't be cleanly redone. Race-dated reels (race week) skip the test and go to the profile and TikTok the same day.
 
-## P278 — The working athlete: our 9-to-5 is the show, the bar's R&D is the story, no syllabus on the podcast (Luke, 8 Dec)
+## P277 — Not marathon-only: running all year, team sport in the shape that worked (Luke, 6 Dec)
+Luke: "we can't just be running all year round, because if we're pegging just towards running events... they're only really like marathon season."
+- Running isn't seasonal; marathons are. Most running reels are tied to a working week, a first run back, parkrun or a long run, not a race date. Race-specific reels go in race week (P225).
+- Team sport is the year-round second leg. A run of weak team-sport trials isn't a reason to drop it: check the format first. The one that reached people (oranges, 2.5K) had a minute on the match clock, the moment in front of the team, and a number; the flops were coined terms, history and a rule as the first beat.
+- Every filming day mixes them: 3 running, 2 team sport by default.
+
+## P278 — The Working Athlete Cashvertising OS replaces the defensive gate (Luke, 7 Dec)
+Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate and lecture rules protected us from repeats, but boxed us into Secondary-Want classroom lectures (1.5K–4K views) and outlawed the exact mechanics behind our 153K and 189K car videos."
+- The master rules are `rules/working-athlete-cashvertising-os.md`. They override every conflicting rule in this file.
+- Retired: P190 and P270 (the 33-test gate), the 300 to 330 word stack, P199, P202, P215.
+- Modified: P127, P224, P138 and P245 (study cards optional, 1 in 4 at most; mental movies first); P238 (honest pre-launch R&D storytelling allowed, through WIIFM, never "on sale"); rows 22, 33 and 35, P205, P222 and P275 (a 5 to 8 word sentence-case pill near the chin, captions on, everyday props in frame one).
+- The new gate is 4 questions: LF8 mate-share, the mental movie, plain-talk rhythm, the world signal.
+- **Open-loop OSTs (Luke, 7 Dec, same day):** every OST opens a curiosity or benefit loop ("Where... actually...", "Why you feel...", "How to... without...", "Can't face...?"). Never two choppy symptom sentences, never the mechanism given away ("Not salt"), never an internal R&D tag like "(Batch 5)" for cold viewers.
+
+## P279 — Pub talk, not dietitian talk; one world across the set (Luke, 7 Dec, vetting a second model's notes on the 6 P278 scripts)
+- No kitchen-scale weights in a pub or post-match line ("250 grams of cooked pasta"): name the plate (pasta and chicken). Grams stay only where the viewer reads them off a label in hand (#05).
+- No guideline-speak in the audio ("the guidelines want carbs in you 1 to 4 hours before"): say what it feels like, and never overclaim it (running on fumes, not "bone dry").
+- Never recommend in one script the food another script attacks (a flapjack, heavy on butter and oats, in #03 while #05 attacks slow fat and fibre).
+- Vary the endings in a set: never the same "Send this to the lad who..." five times. Send lines go to "whoever", not "the lad" (women play GAA, LGFA, HYROX and run marathons). Some reels end on a comment question instead.
+- An intro line has to work whether Jamie is in frame or not ("I'm Luke. Jamie and I work in tax...").
+- Rejected from the same notes: made-up scarcity ("Batch 1 is a small first run", "30 tasting packs") unless Luke confirms it's true (P238); failure reasons Luke hasn't given; "heavy at marathon pace" (the bar is a training bar, P237).
+
+## P280 — Render rules for Working Athlete reels (Luke, 8 Dec; v2 the same day)
+No top band, cards or cutaways; tight glance cuts with breath left in; prop beats kept; a blue sentence-case OST pill for 4 s; captions on; 5% punch-ins on the turns only; -14 LUFS, no music; QA stills before handover. Full spec: `rules/working-athlete-cashvertising-os.md` section 6. Placement follows the face, not fixed pixels: in the car takes the pill and captions sit in the headroom above Luke's head (Luke to confirm on reel #05).
+
+- **v2 (Luke, 8 Dec):** hflip the selfie takes first; the 3-zone stack (a top visual card at y 210 to 590 filling the sun visor with literal proof synced to the words, a persistent blue OST pill at y 615 to 765, captions on the chest just under the chin); OST copy made Ogilvy-specific (e.g. 'Why a 5pm protein bar ruins 7pm training'). Full spec in the OS file, section 6.
+
+## P281: Template v3 for Working Athlete reels (Luke, 8 Dec)
+1. **No clipped endings:** every phrase keeps a 0.14 to 0.16 s tail after its last sound before a jump-cut (cuts.py v3, checked by `--report`).
+2. **No blue box above the blue pill:** rules, timelines and comparisons in the top zone are white cards with navy text, real photos and tick/cross badges; split a long beat into before/after cards.
+3. **3:4 grid safe zone:** top card y 245 to 550, pill y 568 to 695, so the profile grid (240 px off the top) never clips the card.
+Also: real photos only (no AI text, no artefacts), the concrete-legs image is retired, and a reel ends on its question (#03 ends at "...before a 7pm session?").
+
+## P282 — P278 applied to the podcast: our 9-to-5 is the show, the bar's R&D is the story, no syllabus (Luke, 8 Dec)
 Luke, after the podcast audit: the show risked sounding like an audio textbook. **The rules:**
 - **The founders (FACTS, "The founders and the bar"):** both full-time tax professionals in Ireland, about 10 years of tax returns, Luke an Associate Tax Director, training 5-to-9 and building ERN after hours at 9pm. **Reverses P215's ban:** the 9-to-5 is core to the show, not just a scheduling fact. (P215 note and the retired workplace pillar are amended to match.)
 - **The bar's R&D (the 9pm kitchen):** Batches 1 to 4 binned across four food scientists, Batch 5 in testing with Food Scientist #5. Telling the failures and the Batch 5 testing is explicitly allowed. **Amends P238:** "no bar talk" is deleted. Still strict: not on sale, no launch dates, no pre-orders, no fake scarcity, EU Reg 1924/2006 compliance, never a hydration claim about glycerol.
 - **The podcast drops the reel machinery:** no saying every question back, no mid-episode retakes ("say that again to someone who's never met us"), no forcing an anecdote to end on "so for you, that means...". Scene and feeling before numbers. Clip moments come from the conversation (2 an episode), not from tags. GATE.md and P158's "lesson" spillover stay with the reels.
-- Number: Luke called this P278; P277 is unassigned.
+- The Working Athlete OS (P278, `rules/working-athlete-cashvertising-os.md`) is the master; this is its podcast version. Where the OS describes the bar as "solved" or glycerol "for hydration", this rule wins: Batch 5 is in testing, and no hydration claims.
 
 *Source: Luke, 8 Dec, podcast chat (EP3 cue card rebuild).*

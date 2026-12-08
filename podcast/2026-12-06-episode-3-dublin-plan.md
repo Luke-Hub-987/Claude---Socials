@@ -1,14 +1,14 @@
 ---
 type: podcast episode 3 plan v4 (Dead Legs), the Dublin Marathon; record Wed 9 Dec
 date: 2026-12-08 (v1 to v3: 6 Dec, in git history)
-basis: Luke's edits 8 Dec (P278: story before numbers, no syllabus rules on the podcast, honest Batch 5 R&D allowed, the 9-to-5 is core); FACTS "Dublin 2026 splits" and "Dublin Marathon course"; clip results to 6 Dec (confessions with a number and debates won)
+basis: Luke's edits 8 Dec (P282, P278 applied: story before numbers, no syllabus rules on the podcast, honest Batch 5 R&D allowed, the 9-to-5 is core); FACTS "Dublin 2026 splits" and "Dublin Marathon course"; clip results to 6 Dec (confessions with a number and debates won)
 card: motion/dead-legs/ep3/ep3-cue-card.png (from cue-card.html)
 packaging: podcast/2026-12-08-youtube-ep3-package.md (3-way title + thumbnail test, show notes, the [SIGN-UP LINK] flag)
 ---
 
 # Episode 3: Why you can't hold marathon pace
 
-**What changed from v3 (Luke, 8 Dec):** the syllabus came out. No "rule at every 10K", no saying questions back, no retakes, no "so for you, that means...". The asks-each-other questions moved out of the boxes after the finish and into the race, where the tension is. 8 clip tags became 2. The textbook promise line ("By the end you'll know...") is cut. The bar's R&D gets 60 honest seconds (P278).
+**What changed from v3 (Luke, 8 Dec):** the syllabus came out. No "rule at every 10K", no saying questions back, no retakes, no "so for you, that means...". The asks-each-other questions moved out of the boxes after the finish and into the race, where the tension is. 8 clip tags became 2. The textbook promise line ("By the end you'll know...") is cut. The bar's R&D gets 60 honest seconds (P282).
 
 ## How we tell it
 Visual scene and feeling before numbers. Don't repeat questions back. Zero mid-episode retakes. One blind question each at the end.

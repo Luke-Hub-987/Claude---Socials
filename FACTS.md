@@ -195,13 +195,15 @@ with the date.
   (21 Feb), Rome (14 Mar), Barcelona, Athlone (11 Apr), Brighton (4 Apr)
   and Belfast (2 May).
 
-## The founders and the bar (Luke, 8 Dec, P278)
+## The founders and the bar (Luke, 7 and 8 Dec, P278, P282)
 - **Luke and Jamie are both full-time tax professionals in Ireland**, about 10 years
   filing tax returns; Luke is an Associate Tax Director. They train around 9-to-5 jobs
   and build Engine Room Nutrition after hours (the 9pm kitchen).
 - **The bar:** a nostalgic rice-crisp carb bar. Multi-source carbs, sea salt, and
   glycerol so it stays soft and chewy (two bites) and doesn't freeze into a brick in a
-  cold car or pocket. Stripped of fat, fibre and heavy protein. A training bar (P237).
+  cold car or pocket. No heavy protein or fibre; Luke said "stripped of fat" on 8 Dec, but the
+  7 Dec ingredient list (rules/working-athlete-cashvertising-os.md) has coconut oil, so say
+  "low in fat" at most until Luke confirms. A training bar (P237).
 - **R&D:** Batches 1 to 4 were binned across four food scientists; Batch 5 is being
   tested now with Food Scientist #5. Not on sale, no launch date (P238).
 - **Claims (EU Reg 1924/2006):** never a hydration claim about glycerol; describe

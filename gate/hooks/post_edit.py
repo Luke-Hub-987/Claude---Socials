@@ -4,7 +4,7 @@ import json, os, re, subprocess, sys
 
 data = json.load(sys.stdin)
 path = (data.get("tool_input") or {}).get("file_path", "")
-if not re.search(r"/ideas/.*script[^/]*\.md$", path) or not os.path.exists(path):
+if not re.search(r"/ideas/.*script[^/]*\.md$", path) or "/working-athlete/" in path or not os.path.exists(path):
     sys.exit(0)
 if "gate:" not in open(path, encoding="utf-8").read()[:600]:
     if re.search(r"/ideas/engine-room-nutrition/\d{4}-\d\d-\d\d-script-", path):

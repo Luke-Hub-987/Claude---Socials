@@ -1,6 +1,6 @@
 # Dead Legs EP3: YouTube and Spotify package (8 Dec, record Wed 9 Dec)
 
-Basis: Luke's edits 8 Dec (P278); FACTS "Dublin 2026 splits" and "Dublin Marathon course"; cue card `motion/dead-legs/ep3/ep3-cue-card.png`.
+Basis: Luke's edits 8 Dec (P282, P278 applied to the podcast); FACTS "Dublin 2026 splits" and "Dublin Marathon course"; cue card `motion/dead-legs/ep3/ep3-cue-card.png`.
 
 ## ⚠ BEFORE PUBLISHING: `[SIGN-UP LINK]` IS A PLACEHOLDER
 **Luke: send the live Klaviyo attribution URL for the tasting panel form (a link only YouTube/Spotify use, so we can count podcast sign-ups).** Nothing below goes live with a raw placeholder. Patch the same link into **EP1** ("I'm Not Fit Enough for This 62K Night Race") and **EP2** ("Hyrox, ATHX or a Backyard Ultra?"): both packages were delivered with `[SIGN-UP LINK]` in them.
@@ -50,5 +50,5 @@ Your last marathon time, or your worst 35K blow-up? The best disaster is Dead Le
 2. The 28:05 Roebuck tax (14:00): the bill that came after the hill.
 Titles through `gate/ost_check.py` once they're cut from the real audio (the card tags them; no titles written in advance).
 
-## Claims check for the 9pm kitchen segment (EU Reg 1924/2006, P278)
+## Claims check for the 9pm kitchen segment (EU Reg 1924/2006, P282)
 Allowed on air: what's in it (rice crisp, multi-source carbs, sea salt, glycerol), the texture (soft, two bites, doesn't go rock hard in a cold car), the batches that failed and why, the fact that it isn't on sale. **Never:** a hydration claim about glycerol, "makes you faster", "stops the wall", a date, a price, a pre-order.
