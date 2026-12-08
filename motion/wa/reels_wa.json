@@ -4,19 +4,35 @@
   "tx": "txm/1sPB-e.json",
   "slug": "protein-bar-7pm",
   "ost": [
-   "Why your 5pm protein bar",
-   "kills 7pm legs"
+   "Why a 5pm protein bar",
+   "ruins 7pm training"
   ],
-  "pill_y": 640,
-  "cap_y": 790,
+  "cap_y": 1500,
   "face": [
-   515,
-   1170
+   555,
+   1100
   ],
   "punch": [
-   12.5,
-   41.8,
-   61.5
+   13.04,
+   41.9,
+   61.2
+  ],
+  "lower": [
+   "Rice",
+   "Crispy",
+   "Square",
+   "Crisp",
+   "Protein",
+   "Bar"
+  ],
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every"
   ],
   "fix": [
    [
@@ -40,25 +56,113 @@
     "rice crispies"
    ],
    [
-    "rice crisp bar",
-    "rice crispy bar"
-   ],
-   [
     "Rice crisps",
     "Rice crispies"
+   ],
+   [
+    "rice crisp bar",
+    "rice crispy bar"
    ],
    [
     "send us",
     "send this"
    ]
   ],
-  "lower": [
-   "Rice",
-   "Crispy",
-   "Square",
-   "Crisp",
-   "Protein",
-   "Bar"
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "fulfil-crop.jpg",
+     "mode": "contain",
+     "label": "The 5pm protein bar"
+    }
+   ],
+   "c2": [
+    "label",
+    {
+     "rows": [
+      [
+       "Carbohydrate",
+       "15.9g",
+       true,
+       false
+      ],
+      [
+       "of which polyols",
+       "13.1g",
+       true,
+       true
+      ],
+      [
+       "The rest: protein, fat, fibre",
+       "",
+       false,
+       false
+      ]
+     ],
+     "head": "Turn it over: per bar"
+    }
+   ],
+   "c3": [
+    "photo",
+    {
+     "path": "square-photo.jpg",
+     "mode": "cover",
+     "label": "Fast carbs, light in your stomach"
+    }
+   ],
+   "c4": [
+    "split",
+    {
+     "a": "square-photo.jpg",
+     "b": "fulfil-crop.jpg",
+     "la": "5pm",
+     "lb": "After training",
+     "oka": true,
+     "okb": true,
+     "modes": [
+      "cover",
+      "contain"
+     ]
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "If you turn the bar over",
+    "c2"
+   ],
+   [
+    "Now this a plain",
+    "c3"
+   ],
+   [
+    "So swap them around",
+    "c4"
+   ]
+  ]
+ },
+ "01": {
+  "src": "1xVCeym4HHROI7kPNCXG3yAgQpousS_fb.mov",
+  "tx": "txm/1xVCey.json",
+  "slug": "calf-cramp-70",
+  "ost": [
+   "Where 70-minute calf cramp",
+   "actually starts"
+  ],
+  "cap_y": 1478,
+  "dy": 45,
+  "face": [
+   545,
+   1060
+  ],
+  "punch": [
+   37.6,
+   43.4
   ],
   "noend": [
    "Fulfil",
@@ -68,6 +172,443 @@
    "send",
    "whilst",
    "every"
+  ],
+  "fix": [
+   [
+    "send us on",
+    "send this on"
+   ],
+   [
+    "warm up",
+    "warm-up"
+   ],
+   [
+    "half time",
+    "half-time"
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "cramp.jpg",
+     "label": "70 minutes in"
+    }
+   ],
+   "c2": [
+    "photo",
+    {
+     "path": "banana.jpg",
+     "mode": "contain",
+     "label": "30 to 60 minutes to work"
+    }
+   ],
+   "c3": [
+    "photo",
+    {
+     "path": "legs-floodlit.jpg",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "label": "Tired from the first half"
+    }
+   ],
+   "c4": [
+    "photo",
+    {
+     "path": "cramp.jpg",
+     "label": "Stretch it on the spot"
+    }
+   ],
+   "c5": [
+    "split",
+    {
+     "a": "jelly-babies.jpg",
+     "b": "orange.jpg",
+     "la": "6 jelly babies",
+     "lb": "A slice of orange",
+     "modes": [
+      "contain",
+      "cover"
+     ]
+    }
+   ],
+   "c6": [
+    "photo",
+    {
+     "path": "calf-raise.jpg",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "label": "3 x 15 each leg, twice a week"
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "Then some lad",
+    "c2"
+   ],
+   [
+    "And salt is not",
+    "c3"
+   ],
+   [
+    "When you feel your calf",
+    "c4"
+   ],
+   [
+    "30 grams of carbs after",
+    "c5"
+   ],
+   [
+    "And to toughen the calf",
+    "c6"
+   ]
+  ]
+ },
+ "02": {
+  "src": "16dclpXgTzIsenj75Yf6_Oopu7nEhZSwL.mov",
+  "tx": "txm/16dclp.json",
+  "slug": "pints-monday-legs",
+  "ost": [
+   "Post-match pints without",
+   "dead legs on Monday"
+  ],
+  "cap_y": 1462,
+  "face": [
+   545,
+   1100
+  ],
+  "punch": [
+   12.86,
+   40.54
+  ],
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every"
+  ],
+  "fix": [
+   [
+    "8.40am",
+    "8:40am"
+   ],
+   [
+    "8.40",
+    "8:40"
+   ],
+   [
+    "pulp",
+    "pub"
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "pint-tayto-l.jpg",
+     "label": "Sunday pints"
+    }
+   ],
+   "c2": [
+    "text",
+    {
+     "big": "Half the fuel",
+     "small": "stored 8 hours later, when pints replaced dinner"
+    }
+   ],
+   "c3": [
+    "photo",
+    {
+     "path": "penne.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "label": "Pasta + chicken, before the first pint"
+    }
+   ],
+   "c4": [
+    "split",
+    {
+     "a": "chips.jpg",
+     "b": "tayto.jpg",
+     "la": "A chipper",
+     "lb": "3 bags of Tayto",
+     "modes": [
+      "cover",
+      "contain"
+     ]
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "After a match your legs",
+    "c2"
+   ],
+   [
+    "Just eat first",
+    "c3"
+   ],
+   [
+    "Honestly a chipper",
+    "c4"
+   ]
+  ]
+ },
+ "03": {
+  "src": "13bLlU5Nww4teC0j4k_Jn0AbLwlRC1m4X.mov",
+  "tx": "txm/13bLlU.json",
+  "slug": "unfit-at-7pm",
+  "ost": [
+   "Why you feel unfit",
+   "at 7pm training"
+  ],
+  "cap_y": 1450,
+  "face": [
+   545,
+   1090
+  ],
+  "punch": [
+   13.28,
+   40.22
+  ],
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every"
+  ],
+  "fix": [
+   [
+    "5.30",
+    "5:30"
+   ],
+   [
+    "you do want",
+    "you don't want"
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "wrap.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "label": "1pm: a sad wrap"
+    }
+   ],
+   "c2": [
+    "photo",
+    {
+     "path": "legs-floodlit.jpg",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "label": "7pm: first sprint"
+    }
+   ],
+   "c3": [
+    "text",
+    {
+     "big": "1pm to 7pm",
+     "small": "6 hours with nothing going in"
+    }
+   ],
+   "c4": [
+    "trio",
+    {
+     "paths": [
+      "banana.jpg",
+      "jelly-babies.jpg",
+      "square-photo.jpg"
+     ],
+     "labels": [
+      "Banana",
+      "Jellies",
+      "Crispy square"
+     ],
+     "title": "5pm top-up, in the car"
+    }
+   ],
+   "c5": [
+    "text",
+    {
+     "big": "Light lunch,\nheavy legs",
+     "small": "Fuel the drive"
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "You have your first sprint",
+    "c2"
+   ],
+   [
+    "Eating light all day",
+    "c3"
+   ],
+   [
+    "Then have a small top",
+    "c4"
+   ],
+   [
+    "Just remember that",
+    "c5"
+   ]
+  ]
+ },
+ "04": {
+  "src": "1RNfhWIPnlAEq4iHg5GghLqCRJu6kSx20.mov",
+  "tx": "txm/1RNfhW.json",
+  "slug": "6am-run",
+  "ost": [
+   "Where your 6am run",
+   "actually goes wrong"
+  ],
+  "cap_y": 1488,
+  "face": [
+   540,
+   1110
+  ],
+  "grade": "curves=all='0/0 0.25/0.28 0.5/0.55 0.75/0.78 1/1'",
+  "punch": [
+   17.52,
+   47.14
+  ],
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every"
+  ],
+  "fix": [
+   [
+    "6.05am",
+    "6:05am"
+   ],
+   [
+    "temple run",
+    "tempo run"
+   ],
+   [
+    "Clamour 3",
+    "kilometre 3"
+   ],
+   [
+    "In 3K in",
+    "3K in"
+   ],
+   [
+    "jetties",
+    "jellies"
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "dark-run.jpg",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "label": "6:05am, in the dark"
+    }
+   ],
+   "c2": [
+    "photo",
+    {
+     "path": "watch.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "label": "3K in"
+    }
+   ],
+   "c3": [
+    "text",
+    {
+     "big": "Overnight",
+     "small": "the carbs stored in your liver run low"
+    }
+   ],
+   "c4": [
+    "trio",
+    {
+     "paths": [
+      "banana.jpg",
+      "jelly-babies.jpg",
+      "square-photo.jpg"
+     ],
+     "labels": [
+      "Banana",
+      "Jellies",
+      "Crispy square"
+     ],
+     "title": "20 minutes before you run"
+    }
+   ],
+   "c5": [
+    "text",
+    {
+     "big": "Fast run?\nEat first.",
+     "small": "Easy jog: out the door on empty"
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "look down at your watch",
+    "c2"
+   ],
+   [
+    "Overnight your liver",
+    "c3"
+   ],
+   [
+    "So eat 20 minutes",
+    "c4"
+   ],
+   [
+    "If you have an easy jog",
+    "c5"
+   ]
   ]
  }
 }

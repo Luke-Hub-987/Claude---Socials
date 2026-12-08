@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Working Athlete car reels (P278 render rules, 8 Dec).
 
-No top band, no stat cards, no cutaways: Luke's take, cut tight, a blue
-sentence-case OST pill for the first 4 s, clean burned-in captions, subtle
-punch-ins on the turns, -14 LUFS, no music.
+v2 (Luke, 8 Dec, P280): the raw selfie video is un-mirrored first (hflip);
+3-zone stack: top visual card y 210-590, persistent blue OST pill y 615-765,
+Luke's face, captions on the chest just under the chin; no stat lectures;
+subtle punch-ins on the turns; -14 LUFS, no music.
 
 usage: build_wa.py <reel id> <work dir>
   <work dir> holds raw/<src>.mov, the transcript json and <id>.keep.json
   (keep segments from cuts.py, source seconds).
 """
 import json, os, subprocess, sys
+import cards_wa, find
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,7 +19,7 @@ REELS = json.load(open(os.path.join(HERE, "reels_wa.json")))
 BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 W, H = 1080, 1920
 SAFE_X0, SAFE_X1 = 90, 940          # right 140 px clear of IG action icons
-CX = (SAFE_X0 + SAFE_X1) // 2
+CX = 540                            # card, pill and captions share the card's centre (x 140-940)
 
 
 def rounded(text_lines, font, fg, bg, pad_x, pad_y, radius, gap=8):
@@ -43,6 +45,17 @@ def place(img, cy):
     assert x >= SAFE_X0 - 10 and x + img.width <= SAFE_X1 + 10, ("outside safe zone", img.width)
     f.paste(img, (x, cy - img.height // 2), img)
     return f
+
+
+def to_out(t, keep):
+    acc = 0.0
+    for a, b in keep:
+        if t < a:
+            return acc
+        if t <= b:
+            return acc + (t - a)
+        acc += b - a
+    return acc
 
 
 def captions(cfg, words, keep):
@@ -138,51 +151,72 @@ def main():
     out_dir = os.path.join(work, "out"); os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(work, f"tmp{rid}"); os.makedirs(tmp, exist_ok=True)
 
-    # OST pill
-    pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, 60), "white", cfg.get("pill", "#0095F6"), 34, 20, 20, gap=10)
-    place(pill, cfg["pill_y"]).save(f"{tmp}/pill.png")
-    # captions
+    # OST pill: persistent, y 615-765
+    for fs_ in range(54, 40, -2):       # shrink until the pill fits the card width (800 px)
+        pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", cfg.get("pill", "#0095F6"), 34, 18, 18, gap=8)
+        if pill.width <= 800:
+            break
+    assert pill.height <= 150, pill.height
+    place(pill, 690).save(f"{tmp}/pill.png")
+    # captions: chest zone, just under the chin
     caps = captions(cfg, words, keep)
-    cf = ImageFont.truetype(BOLD, 52)
+    cf = ImageFont.truetype(BOLD, 48)
     for i, (s, e, t) in enumerate(caps):
-        img = rounded([t], cf, "white", (0, 0, 0, 150), 22, 12, 14)
-        if img.width > SAFE_X1 - SAFE_X0:
+        img = rounded([t], cf, "white", (0, 0, 0, 165), 22, 12, 14)
+        if img.width > 800:
             ws_ = t.split(); h = (len(ws_) + 1) // 2
-            img = rounded([" ".join(ws_[:h]), " ".join(ws_[h:])], cf, "white", (0, 0, 0, 150), 22, 12, 14, gap=6)
+            img = rounded([" ".join(ws_[:h]), " ".join(ws_[h:])], cf, "white", (0, 0, 0, 165), 22, 12, 14, gap=6)
         place(img, cfg["cap_y"]).save(f"{tmp}/c{i:03d}.png")
     json.dump(caps, open(f"{tmp}/captions.json", "w"), indent=0)
+    # top cards, synced to spoken anchors
+    cards_wa.build(cfg["cards"], os.path.join(work, "img"), f"{tmp}/cards")
+    total = sum(b - a for a, b in keep)
+    starts = []
+    for anchor, name in cfg["beats"]:
+        t0 = 0.0 if anchor in (0, "0", "") else to_out(find.find(os.path.join(work, cfg["tx"]), anchor), keep)
+        starts.append((round(max(0.0, t0 - 0.1), 2), name))
+    beats = [(s0, starts[k + 1][0] if k + 1 < len(starts) else total + 1, n) for k, (s0, n) in enumerate(starts)]
+    json.dump(beats, open(f"{tmp}/beats.json", "w"), indent=0)
 
-    # video graph
+    # video graph: trim, scale, un-mirror, punch-ins
     punch = cfg.get("punch", [])        # source times inside the segments to punch in
-    fc, vl, al = [], [], []
+    fx, fy = cfg.get("face", [540, 1100])   # face centre after the flip
+    fc, vl = [], []
     for i, (a, b) in enumerate(keep):
-        v = f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H}:flags=lanczos"
+        v = f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H}:flags=lanczos,hflip"
         if any(a <= p <= b for p in punch):
             z = cfg.get("punch_zoom", 1.05)
             sw, sh = int(W * z) // 2 * 2, int(H * z) // 2 * 2
-            fx, fy = cfg.get("face", [540, 1170])
             v += f",scale={sw}:{sh}:flags=lanczos,crop={W}:{H}:{int(fx * z - fx)}:{int(fy * z - fy)}"
         fc.append(v + f"[v{i}]")
         d = b - a
         fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}]")
         vl.append(f"[v{i}][a{i}]")
     n = len(keep)
-    grade = cfg.get("grade", "")
     fc.append("".join(vl) + f"concat=n={n}:v=1:a=1[vc][ac]")
-    fc.append(f"[vc]{grade + ',' if grade else ''}unsharp=5:5:0.4,format=yuv420p[vb]")
-    inputs = ["-i", src, "-loop", "1", "-t", "4.0", "-i", f"{tmp}/pill.png"]
-    fc.append("[1:v]format=rgba,fade=t=out:st=3.75:d=0.25:alpha=1[pl]")
-    fc.append("[vb][pl]overlay=0:0:eof_action=pass[v0o]")
-    last = "v0o"
-    for i, (s, e, t) in enumerate(caps):
+    dy = cfg.get("dy", 0)               # move the take down so the hair clears the pill (blurred fill above)
+    if dy:
+        fc.append(f"[vc]split[va][vb0];[va]boxblur=40:4[vbg];[vbg][vb0]overlay=0:{dy}[vd]")
+    else:
+        fc.append("[vc]null[vd]")
+    grade = cfg.get("grade", "")
+    fc.append(f"[vd]{grade + ',' if grade else ''}unsharp=5:5:0.4,format=yuv420p[vb]")
+    inputs = ["-i", src, "-loop", "1", "-i", f"{tmp}/pill.png"]
+    fc.append("[vb][1:v]overlay=0:0:shortest=1[v0o]")
+    last, k = "v0o", 2
+    for j_, (s0, e0, name) in enumerate(beats):
+        inputs += ["-i", f"{tmp}/cards/{name}.png"]
+        fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[b{j_}]")
+        last = f"b{j_}"; k += 1
+    for i, (s0, e0, t) in enumerate(caps):
         inputs += ["-i", f"{tmp}/c{i:03d}.png"]
-        fc.append(f"[{last}][{i + 2}:v]overlay=0:0:enable='between(t,{s},{e})'[o{i}]")
-        last = f"o{i}"
+        fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[o{i}]")
+        last = f"o{i}"; k += 1
     fc.append(f"[ac]highpass=f=80,afftdn=nf=-30,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     mp4 = os.path.join(out_dir, f"{rid}-{cfg['slug']}.mp4")
     open(f"{tmp}/graph.txt", "w").write(";\n".join(fc))
     cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", f"{tmp}/graph.txt",
-           "-map", f"[{last}]", "-map", "[aout]", "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+           "-map", f"[{last}]", "-map", "[aout]", "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", mp4]
     subprocess.run(cmd, check=True)
     # cover: 0.5 s with the pill

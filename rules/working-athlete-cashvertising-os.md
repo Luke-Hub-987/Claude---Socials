@@ -64,14 +64,17 @@ Our winners open a loop: "Where the marathon wall actually starts" (189K), "What
 - Never spoil the mechanism ("...Not salt").
 - Never put an internal R&D tag in it for cold viewers ("(Batch 5)"); the props on the counter tease the R&D instead.
 
-## 6. Render rules for Working Athlete reels (Luke, 8 Dec; pipeline `motion/wa/build_wa.py`)
+## 6. Render rules for Working Athlete reels (Luke, 8 Dec, v2; pipeline `motion/wa/build_wa.py` + `cards_wa.py`)
 These override rows 22, 33 and 35, P205, P222, P275 and the stat-card rules (P127, P224, P138, P245) for every P278 reel.
-- **No white top band, no ALL CAPS title, no red word, no stat cards, no full-screen cutaways.** The viewer stays in the car conversation the whole time.
-- **Cuts:** every downward glance at the script, false start and dead pause goes; about 0.1 s of breath is left either side of each cut so no consonant is clipped. With several takes of a line, the one with the most energy and eyes on the lens wins. Prop actions (wrappers, the coffee, the tube) are never trimmed.
-- **OST pill:** blue (#0095F6), rounded, white Inter Bold, sentence case, 1 or 2 lines, from 0.0 to 4.0 s, then it fades. Text stays inside x 90 to 940 (the right 140 px is left clear for the action icons).
-- **Placement (changed from the brief on 8 Dec, Luke to confirm):** the brief put the pill at y 920 to 1060 and captions at 1200 to 1300, but in the car takes Luke's face runs from about y 840 (hair) to 1500 (chin), so those would sit on his eyes and mouth, and below the chin is Instagram's caption bar. So the pill sits in the headroom just above his head (about y 560 to 720) and the captions just under it (about y 750 to 830), set per clip from the face position. Face, wrappers and props are never covered.
-- **Captions:** on, sentence case, 3 to 6 words, white Inter Bold on a soft dark box, no emojis, no bouncing text, no sound effects. Spellings: HYROX, Tayto, Fulfil, chipper, kilometre, 70-minute, 5:15, 6:05am, 8:40.
+- **Un-mirror first:** the car takes are front-camera selfies, so the raw video gets `hflip` before anything else is added, and wrappers and logos read left to right.
+- **The 3-zone stack (1080 x 1920), matching the 189K and 153K winners:**
+  - **Top zone, y 210 to 590:** a card 800 x 380 (x 140 to 940), rounded 16 px, subtle border and shadow, holding literal visual proof synced to the words: the product, the label crop, the food swap, the moment (the cramp, the pint, the 6am dark). Photos and labels, never a 4-number lecture slide. The grey sun visor is never left empty.
+  - **Upper-mid zone, y 615 to 765:** the blue OST pill (#0095F6, white Inter Bold, sentence case, 1 or 2 lines), on screen for the whole video.
+  - **Then Luke's face**, hair just under the pill. A take that sits higher is moved down (blurred fill above, behind the card).
+  - **Captions:** on the chest, just under the chin (about y 1410 to 1540, set per take from the chin), white Inter Bold on a soft dark box, sentence case, 3 to 6 words, never over the mouth or eyes, bottom edge at or above y 1540. Luke's brief said y 1340 to 1440; in these takes his chin sits at about y 1370 to 1440, so 1340 to 1440 would cover his mouth, and they sit just below it instead.
+- **Cuts:** every downward glance at the script, false start and dead pause goes; about 0.1 s of breath is left either side of each cut. Prop actions are never trimmed. The "give us a follow, have a good one" outro is cut so the reel ends on the send line or the comment question.
+- **No white top band, no ALL CAPS title, no red word, no full-screen cutaways.**
 - **Punch-ins:** 5%, centred on the face, only on the turn lines, never while a prop is held near the frame edge.
-- **Grade and audio:** natural car look; lift the face on dark clips (#03, #04) and keep the window dark. High-pass, light denoise, -14 LUFS, no music.
-- **Cover:** the frame at 0.5 s with the pill, eyes on the lens.
-- **QA before handover:** stills at 0.5 s (eyes, pill), each prop beat, 2.0 s (pill and captions don't collide) and 15.0 s (captions clear of the Instagram UI, no band, no cards).
+- **Grade and audio:** natural car look; lift the face on dark takes and keep the window dark. High-pass, light denoise, -14 LUFS, no music.
+- **Cover:** the frame at 0.5 s, with the card and pill.
+- **QA before handover:** stills at 1.0, 16.0 and 32.0 s and at every prop beat: wrappers not mirrored; card, pill, face and captions stacked with no overlap and no empty grey band.

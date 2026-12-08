@@ -6994,5 +6994,7 @@ Luke: "that diagnostic exposed the exact bottleneck. Our 33-test defensive gate 
 - An intro line has to work whether Jamie is in frame or not ("I'm Luke. Jamie and I work in tax...").
 - Rejected from the same notes: made-up scarcity ("Batch 1 is a small first run", "30 tasting packs") unless Luke confirms it's true (P238); failure reasons Luke hasn't given; "heavy at marathon pace" (the bar is a training bar, P237).
 
-## P280 — Render rules for Working Athlete reels (Luke, 8 Dec)
+## P280 — Render rules for Working Athlete reels (Luke, 8 Dec; v2 the same day)
 No top band, cards or cutaways; tight glance cuts with breath left in; prop beats kept; a blue sentence-case OST pill for 4 s; captions on; 5% punch-ins on the turns only; -14 LUFS, no music; QA stills before handover. Full spec: `rules/working-athlete-cashvertising-os.md` section 6. Placement follows the face, not fixed pixels: in the car takes the pill and captions sit in the headroom above Luke's head (Luke to confirm on reel #05).
+
+- **v2 (Luke, 8 Dec):** hflip the selfie takes first; the 3-zone stack (a top visual card at y 210 to 590 filling the sun visor with literal proof synced to the words, a persistent blue OST pill at y 615 to 765, captions on the chest just under the chin); OST copy made Ogilvy-specific (e.g. 'Why a 5pm protein bar ruins 7pm training'). Full spec in the OS file, section 6.
