@@ -6252,6 +6252,8 @@ long-form and the reels. Out: the career angle (ultras or hard things make you
 better at your job, discipline that transfers to work, productivity). The
 voice.md hard rule now means that angle only.
 
+**Reversed by P278 (Luke, 8 Dec):** the 9-to-5 (two tax professionals, 10 years of tax returns) is core to the show, not a footnote.
+
 *Source: Luke, 17 Nov, podcast chat.*
 
 ## P216 — Two co-hosts, two bets, a light cue card, no crew (Luke, 17 Nov)
@@ -6689,6 +6691,8 @@ packaging; he'll say when it changes. No numbered founding list, no scarcity,
 no pre-orders, and no copy that implies the bar exists. Until it does, every
 piece of content earns an email so the list is there when it lands.
 
+**Amended by P278 (Luke, 8 Dec):** "no bar talk" is deleted. The R&D story (Batches 1 to 4 binned, Batch 5 in testing with Food Scientist #5) is allowed on air and in copy. Not on sale, no dates, no pre-orders, no fake scarcity, no hydration claims about glycerol.
+
 
 ## P239 — Many runners train alone; affiliation isn't the run club (Luke, 22 Nov)
 Luke: "I don't think that run clubs are actually as popular as you made them out
@@ -6971,3 +6975,12 @@ Luke: "if I post them on TikTok... I can't just repost it... trial reels, then c
 - New reels go out as Instagram trial reels first. Several on the same day is fine: each is tested on its own non-follower audience, so they don't eat each other's reach. Space them an hour or two apart so every comment gets a reply in its first hour.
 - Read each at about 24 h. A winner (3K+ and climbing, skip under 35%) gets shared to the profile, not reposted. A loser gets re-edited from the same take and goes out again as a new trial; the old one can come down.
 - TikTok only gets the version that read well on Instagram, because a TikTok post can't be cleanly redone. Race-dated reels (race week) skip the test and go to the profile and TikTok the same day.
+
+## P278 — The working athlete: our 9-to-5 is the show, the bar's R&D is the story, no syllabus on the podcast (Luke, 8 Dec)
+Luke, after the podcast audit: the show risked sounding like an audio textbook. **The rules:**
+- **The founders (FACTS, "The founders and the bar"):** both full-time tax professionals in Ireland, about 10 years of tax returns, Luke an Associate Tax Director, training 5-to-9 and building ERN after hours at 9pm. **Reverses P215's ban:** the 9-to-5 is core to the show, not just a scheduling fact. (P215 note and the retired workplace pillar are amended to match.)
+- **The bar's R&D (the 9pm kitchen):** Batches 1 to 4 binned across four food scientists, Batch 5 in testing with Food Scientist #5. Telling the failures and the Batch 5 testing is explicitly allowed. **Amends P238:** "no bar talk" is deleted. Still strict: not on sale, no launch dates, no pre-orders, no fake scarcity, EU Reg 1924/2006 compliance, never a hydration claim about glycerol.
+- **The podcast drops the reel machinery:** no saying every question back, no mid-episode retakes ("say that again to someone who's never met us"), no forcing an anecdote to end on "so for you, that means...". Scene and feeling before numbers. Clip moments come from the conversation (2 an episode), not from tags. GATE.md and P158's "lesson" spillover stay with the reels.
+- Number: Luke called this P278; P277 is unassigned.
+
+*Source: Luke, 8 Dec, podcast chat (EP3 cue card rebuild).*
