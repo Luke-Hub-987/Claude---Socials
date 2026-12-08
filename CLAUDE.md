@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**8 Dec, the 5 Working Athlete car reels edited (P280 v2, `motion/wa/`, MP4s sent in chat, not committed): 05 protein bar 49 s, 01 calf cramp 47 s, 02 pints 39 s, 03 unfit at 7pm 38 s, 04 6am run 43 s (Luke filmed the run version). Selfie takes hflipped; top proof card y 210 to 590 synced to the words; persistent blue pill with Luke's Ogilvy OSTs; captions on the chest under the chin (his y 1340 to 1440 would cover his mouth in these takes); follow outro cut; -14 LUFS. Waiting on Luke's notes. Next post rule P276: IG trial reels first.**
+
 **7 Dec, 6 P278 scripts written (Luke's open-loop OSTs, added to P278 section 5): `ideas/working-athlete/2026-12-08-wa-01..06-*.md`, teleprompter `2026-12-08-teleprompter-wa-6.md`: (1) Where 70-minute calf cramp actually starts, A, 142 words; (2) How to have Sunday pints without Monday legs, A, 145; (3) Why you feel unfit at 7pm training, A, 130 (the sad wrap, no protein bar); (4) Where your 6am session actually goes wrong, A, 145; (5) Why your 5pm protein bar kills 7pm legs, B, 164; (6) Can't face another gel at 28km?, C, two [LUKE] slots (what went wrong in batches 1 to 4; tasting packs or first access). wa_check clean on 1 to 5.**
 
 **7 Dec: the Working Athlete Cashvertising OS adopted (P278, `rules/working-athlete-cashvertising-os.md`); the audit behind it is `ideas/2026-12-07-content-audit-diagnostic.md`. The 33-test gate is retired for new work (hooks skip `ideas/working-athlete/`). First output: 6 concepts, `ideas/working-athlete/2026-12-07-concepts.md`.**
