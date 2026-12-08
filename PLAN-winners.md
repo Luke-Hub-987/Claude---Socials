@@ -113,3 +113,12 @@ signal from the Reddit research counts. **No video is held for a race
 date**: the audience's races run from 11 Oct to 1 Nov, nothing in the
 audio is dated, and videos compound for days, so post in queue order
 as soon as each is ready.
+
+## Working Athlete batch 1, IG trial reels (8 Dec; `ideas/2026-12-08-wa-batch1-trial-review.md`)
+| Reel | Views | Skip | Watch | Saves | Verdict |
+|---|---|---|---|---|---|
+| Where 70-minute calf cramp actually starts | 1,879 | 38.0% | 15 s | 9 | Winner: real pitch photo + myth killed |
+| Where your 6am run actually goes wrong | 1,296 | 33.5% | 13 s | 3 | Best hook, no shareable payoff |
+| Why you feel unfit at 7pm training | 662 | 45.4% | 10 s | 1 | Static food photo + soft "Why" |
+| Post-match pints without dead legs on Monday | 580 | 36.6% | 9 s | 0 | Dropped at "In one study" |
+| Why a 5pm protein bar ruins 7pm training | 144 | 65.9% | 4 s | 0 | Read as a Fulfil ad in frame one |

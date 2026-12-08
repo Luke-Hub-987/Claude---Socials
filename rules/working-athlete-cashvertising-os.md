@@ -31,16 +31,16 @@ People scroll past Secondary Wants (being informed, efficiency, convenience, mac
 ## 3. Three low-friction formats (rotate weekly)
 Filming stays simple for full-time jobs: seated in the car, at a desk or in the kitchen.
 
-**Format A (60%): the 35 to 45 s peer-tension sit-down (110 to 145 words).**
+**Format A (60%): the peer-tension sit-down (was 110 to 145 words; 80 to 105 words, 26 to 33 s, from 8 Dec, section 7).**
 Set: the car driver's seat (5:15pm work collar, or a weekend pre-run beanie).
 1. 0 to 8 s, the mental movie: put them inside the exact moment of LF8 fear or embarrassment ("It's 5:20pm on a Tuesday...").
 2. 8 to 25 s, the reframe: why their current habit caused it. The emotion is justified by 1 simple mechanism, with no 4-number study card.
 3. 25 to 40 s, the visual fix and punchline: make them feel or taste the simple swap tomorrow, plus a sharp line they'll send a teammate or running mate.
 
-**Format B (25%): the 45 to 55 s two-hand prop inoculation (140 to 170 words).**
+**Format B (25%): the two-hand prop inoculation (now 80 to 105 words, section 7; props from 7 s, never in frame one).**
 Set: seated, holding 2 real everyday Irish or UK foods or products in frame one. Beats: inoculation theory. Validate why everyone grabs item A (the 5pm protein bar, the half-time orange, the pre-HYROX eggs), show it sitting like a brick at a high heart rate, then demonstrate the fast-carb alternative.
 
-**Format C (15%): the 45 to 60 s "Food Scientist #5 / Kitchen Audit" (140 to 180 words).**
+**Format C (15%): the "Food Scientist #5 / Kitchen Audit" (now 80 to 105 words, section 7).**
 Set: the kitchen counter at 9pm (solo or with Jamie), holding foil test batches.
 - Never open with "Startup update". Open with the viewer's LF8 fuel problem.
 - Then extreme specificity on why scientists 1 to 4 failed and how scientist 5 solved it (fast multi-source carbs; sea salt and glycerol for hydration and chew; no fat, fibre or protein brick).
@@ -80,3 +80,10 @@ These override rows 22, 33 and 35, P205, P222, P275 and the stat-card rules (P12
 - **Cover:** the frame at 0.5 s, with the card and pill.
 - **Photos:** real photographs only in the top card: no AI images with garbled text (watch faces, labels), no stray artefacts, and never the floodlit concrete-legs image again.
 - **QA before handover:** stills at 1.0, 12.0, 28.0 (and 16 and 32) s and at every prop beat: wrappers read forward; card, pill, face and captions stacked with no overlap; no blue-on-blue; plus the cut report (no clipped endings).
+
+## 7. Batch 1 lessons (Luke, 8 Dec, P282; results in `ideas/2026-12-08-wa-batch1-trial-review.md`)
+#01 calf cramp won (1,879 views, 15 s, 9 saves); #05 protein bar died (65.9% skip, 4 s) because frame one read as a Fulfil ad. These four rules override sections 3 to 6 where they conflict; `gate/wa_check.py` checks them.
+1. **No branded products or logos in frame one (0 to 5 s).** Editorial camouflage: the top card is a raw, real sport, match, race or life photo, never a branded packshot or a static lunch plate, and Luke's hands hold no branded wrapper in seconds 0 to 5. Props come in from second 7, after the hook has landed. Script front matter: `frame1:` (the card) and `props_from:` (7 or later).
+2. **26 to 33 seconds, 80 to 105 words, every format.** 0 to 5 s (15 to 20 words): the mental movie of an acute physical or clock disaster. 5 to 12 s (20 to 25 words): the contrarian twist or myth kill, never "In one study..." or textbook background. 12 to 25 s (35 to 45 words): one crisp, exact-number swap with real Irish/UK foods, the thing they save or send. 25 to 30 s (8 to 12 words): a hard punchline or a sharp either/or. No polite ad-lib tails ("give us a follow, have a good one").
+3. **Proven open-loop OST syntax only (5 to 8 words, sentence case):** "Where [acute failure] actually starts", "Where [session/race] actually goes wrong", "What to eat before [exact time/event]" (or "What to do if..."). Avoid soft "Why..." OSTs unless testing an ultra-sharp myth kill.
+4. **Every script ships with a keyword caption and a pinned comment.** Caption: 2 sentences packed with natural Irish/UK sport keywords (GAA, Sunday league, club rugby, HYROX, marathon, half-time...) so Instagram routes the trial reel to the right people; never a 3-word title. Pinned comment: 1 cheeky line posted straight after upload, to break the 0% comment rate. Front matter: `caption:` and `pinned:`.

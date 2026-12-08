@@ -7004,3 +7004,10 @@ No top band, cards or cutaways; tight glance cuts with breath left in; prop beat
 2. **No blue box above the blue pill:** rules, timelines and comparisons in the top zone are white cards with navy text, real photos and tick/cross badges; split a long beat into before/after cards.
 3. **3:4 grid safe zone:** top card y 245 to 550, pill y 568 to 695, so the profile grid (240 px off the top) never clips the card.
 Also: real photos only (no AI text, no artefacts), the concrete-legs image is retired, and a reel ends on its question (#03 ends at "...before a 7pm session?").
+
+## P282: Batch 1 lessons for Working Athlete reels (Luke, 8 Dec; `ideas/2026-12-08-wa-batch1-trial-review.md`)
+1. No branded product or logo in frame one (0 to 5 s): a raw sport/match/race/life photo up top, empty or unbranded hands; props from 7 s. (#05: 65.9% skip, read as a Fulfil ad.)
+2. 80 to 105 words, 26 to 33 s: disaster 0-5 s, myth kill 5-12 s, one exact-number swap 12-25 s, punchline 25-30 s; never "In one study..." (#02 dropped at 9 s right there); no follow tails.
+3. OSTs from the proven open loops: "Where ... actually starts", "Where ... actually goes wrong", "What to eat before ..."; no soft "Why..." unless it's a sharp myth kill (#03 45.4% skip).
+4. Every script ships with a 2-sentence Irish/UK sport-keyword caption and a 1-line pinned comment (0 comments on all five).
+Our miss on #05: the 15.9 g / 13.1 g label is the Fulfil Peanut & Caramel bar (FACTS), but the card showed Salted Caramel.
