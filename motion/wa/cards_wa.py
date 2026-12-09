@@ -276,7 +276,10 @@ def rows(items, title=None):
     for it in items:
         cy = y + slot // 2
         x0 = 30
-        if "ok" in it:
+        if it.get("warn"):              # amber caution badge (v5)
+            r_ = 26; d.ellipse([x0, cy - r_, x0 + 2 * r_, cy + r_], fill=AMBER, outline="white", width=4)
+            fb = font(XBOLD, 36); d.text((x0 + r_, cy + 1), "!", font=fb, fill="white", anchor="mm"); x0 += 70
+        elif "ok" in it:
             mark(c, x0 + 26, cy, it["ok"], 26); x0 += 70
         lines = wrap(d, it["text"], ft, CW - x0 - 30)
         hh = len(lines) * (big + 6) + (32 if it.get("sub") else 0)

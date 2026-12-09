@@ -702,8 +702,8 @@
   "src": "1hJbAhEMA1RpYbNqH3Vz0PT1PY0PHWcUt.mov",
   "tx": "txm/1hJbAh.json",
   "slug": "5aside-first-touch",
-  "out_name": "01-5aside-first-touch.mp4",
-  "cover_name": "01-5aside-cover.png",
+  "out_name": "01-5aside-first-touch-v2.mp4",
+  "cover_name": "01-5aside-cover-v2.png",
   "cover_src_t": 2.0,
   "ost": [
    "Why your first touch goes",
@@ -712,11 +712,11 @@
   "sub": "(even when your lungs feel fine)",
   "card": {
    "cw": 880,
-   "ch": 277,
+   "ch": 280,
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1520,
+  "cap_y": 1540,
   "motion": true,
   "noend": [
    "Fulfil",
@@ -759,16 +759,28 @@
    [
     "a Rice Krispy Square.",
     "a Rice Krispies Square."
+   ],
+   [
+    "when you eat lunch",
+    "When you eat lunch"
+   ],
+   [
+    "in the fueling,",
+    "in the fuelling,"
+   ],
+   [
+    "touch crash 50 minutes",
+    "touch crash 15 minutes"
    ]
   ],
   "cards": {
    "c1": [
     "photo",
     {
-     "path": "flood-night.jpg",
+     "path": "astro-night.jpg",
      "focus": [
       0.5,
-      0.55
+      0.5
      ],
      "label": "8pm, under the lights"
     }
@@ -778,11 +790,12 @@
     {
      "items": [
       {
-       "text": "1pm lunch, 8pm astro: a 7-hour glucose gap",
+       "text": "1pm lunch → 8pm astro: 7-hour glucose drop",
        "ok": false
       },
       {
-       "text": "Muscles can run on fat. Brain and first touch need blood glucose."
+       "text": "Easy jogging uses fat — Brain & first touch need glucose",
+       "warn": true
       }
      ]
     }
@@ -799,7 +812,7 @@
       "contain"
      ],
      "title": "45 min before, in the car",
-     "sub": "30g fast carbs, 0 fat",
+     "sub": "25–30g fast carbs, 0 fat",
      "ok": true,
      "img_w": 380
     }
@@ -818,15 +831,27 @@
     "To get around this",
     "c3"
    ]
+  ],
+  "pill_v5": true,
+  "pill_box": [
+   545,
+   730
+  ],
+  "dy": 50,
+  "dropw": [
+   [
+    "happens",
+    9.32
+   ]
   ]
  },
  "b3-02": {
   "src": "1XDtqoNw8DBK174-frBQBqtVYO8vwRYNS.mov",
   "tx": "txm/1XDtqo.json",
   "slug": "hyrox-run-5",
-  "out_name": "02-hyrox-run-5.mp4",
-  "cover_name": "02-hyrox-cover.png",
-  "cover_src_t": 1.0,
+  "out_name": "02-hyrox-run-5-v2.mp4",
+  "cover_name": "02-hyrox-cover-v2.png",
+  "cover_src_t": 8.3,
   "ost": [
    "Why 10K runners blow up",
    "on HYROX Run 5"
@@ -834,11 +859,11 @@
   "sub": "(not a cardio problem)",
   "card": {
    "cw": 880,
-   "ch": 277,
+   "ch": 280,
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1520,
+  "cap_y": 1540,
   "motion": true,
   "noend": [
    "Fulfil",
@@ -889,18 +914,26 @@
    [
     "road 10k.",
     "road 10K."
+   ],
+   [
+    "you exit",
+    "You exit"
+   ],
+   [
+    "stop fueling 70 minutes",
+    "stop fuelling 70 minutes"
    ]
   ],
   "cards": {
    "c1": [
     "photo",
     {
-     "path": "sled-gym.jpg",
+     "path": "plank-floor.jpg",
      "focus": [
       0.5,
-      0.6
+      0.5
      ],
-     "label": "After the sleds"
+     "label": "Station 4: burpees"
     }
    ],
    "c2": [
@@ -908,11 +941,11 @@
     {
      "items": [
       {
-       "text": "Flat road 10K: a steady carb burn",
+       "text": "Flat road 10K: steady carb burn",
        "ok": true
       },
       {
-       "text": "Sleds + burpees: your quads burn carbs much faster",
+       "text": "Sleds + burpees: 3–4x faster quad carb burn",
        "ok": false
       }
      ]
@@ -922,22 +955,22 @@
     "duo",
     {
      "a": [
-      "bagel.jpg",
-      "banana.jpg"
+      "bagel-white.jpg",
+      "banana-honey.jpg"
      ],
-     "b": "jelly-bag.jpg",
-     "ta": "2h before the wave",
-     "sa": "Bagel + banana: 70g",
+     "b": "drink-orange.jpg",
+     "ta": "2h before wave",
+     "sa": "70g carbs",
      "oka": true,
      "tb": "Entering Run 5",
      "sb": "30g fast sugar + water",
      "okb": true,
      "modes_a": [
       "cover",
-      "contain"
+      "cover"
      ],
      "modes_b": [
-      "contain"
+      "cover"
      ]
     }
    ]
@@ -955,28 +988,42 @@
     "Instead two hours before",
     "c3"
    ]
+  ],
+  "pill_v5": true,
+  "pill_box": [
+   545,
+   730
+  ],
+  "in_fade": 0.05,
+  "dy": 50,
+  "dropw": [
+   [
+    "Then",
+    7.18
+   ]
   ]
  },
  "b3-03": {
   "src": "1adSTg1NJd5PUaR0wUqz0N9t_Q8-rqAwO.mov",
   "tx": "txm/1adSTg.json",
   "slug": "parkrun-4k",
-  "out_name": "03-parkrun-4k.mp4",
-  "cover_name": "03-parkrun-cover.png",
+  "out_name": "03-parkrun-4k-v2.mp4",
+  "cover_name": "03-parkrun-cover-v2.png",
   "cover_src_t": 7.5,
   "ost": [
-   "Why you blow up at 4K of Parkrun"
+   "Why you blow up",
+   "at 4K of parkrun"
   ],
   "sub": "(not a pacing problem)",
   "card": {
    "cw": 880,
-   "ch": 277,
+   "ch": 280,
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1560,
+  "cap_y": 1590,
   "motion": true,
-  "dy": 65,
+  "dy": 115,
   "noend": [
    "Fulfil",
    "crisp",
@@ -1000,12 +1047,8 @@
   "fix": [],
   "wordfix": [
    [
-    "A runner gets told you don't eat carbs for a 5k",
-    "Every runner gets told you don't need carbs for a 5K"
-   ],
-   [
     "your park run",
-    "your Parkrun"
+    "your parkrun"
    ],
    [
     "At kilometer four",
@@ -1030,16 +1073,20 @@
    [
     "90 minutes worth",
     "90 minutes' worth"
+   ],
+   [
+    "you rock up",
+    "You rock up"
    ]
   ],
   "cards": {
    "c1": [
     "photo",
     {
-     "path": "park-snow.jpg",
+     "path": "park-runners.jpg",
      "focus": [
       0.5,
-      0.6
+      0.5
      ],
      "label": "Saturday, 9am, cold"
     }
@@ -1055,7 +1102,7 @@
       {
        "text": "Morning liver glucose: down about half",
        "ok": false,
-       "sub": "The central governor pulls the handbrake"
+       "sub": "Your brain pulls the handbrake"
       }
      ]
     }
@@ -1074,9 +1121,9 @@
       "contain"
      ],
      "title": "30 min before the start",
-     "sub": "30g zero-fibre carbs",
+     "sub": "25–30g zero-fibre carbs",
      "ok": true,
-     "img_w": 450
+     "img_w": 420
     }
    ]
   },
@@ -1092,6 +1139,18 @@
    [
     "Instead 30 minutes before",
     "c3"
+   ]
+  ],
+  "pill_v5": true,
+  "pill_box": [
+   545,
+   730
+  ],
+  "in_fade": 0.02,
+  "dropw": [
+   [
+    "So",
+    6.48
    ]
   ]
  }

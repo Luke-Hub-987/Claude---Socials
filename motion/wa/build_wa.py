@@ -179,6 +179,10 @@ def main():
     src = os.path.join(work, "raw", cfg["src"])
     keep = json.load(open(os.path.join(work, f"{rid}.keep.json")))
     words = [tuple(w) for seg in json.load(open(os.path.join(work, cfg["tx"]))) for w in seg["w"]]
+    for wd, t0 in cfg.get("dropw", []):  # v5: words the new in-point cuts through ("Then", "So", "happens")
+        n0 = len(words)
+        words = [w for w in words if not (w[2].strip().strip(",.").lower() == wd.lower() and abs(w[0] - t0) < 0.12)]
+        assert len(words) == n0 - 1, ("dropw", wd, t0)
     out_dir = os.path.join(work, "out"); os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(work, f"tmp{rid}"); os.makedirs(tmp, exist_ok=True)
 
@@ -186,7 +190,16 @@ def main():
         cards_wa.set_geom(**cfg["card"])
     if "sub" in cfg:                    # v4 (9 Dec): blue main pill + charcoal sub-pill 8 px below, y 540-695
         top, bottom = cfg.get("pill_box", [540, 695])
-        for fs_ in range(48, 30, -1):
+        if cfg.get("pill_v5"):          # v5 (9 Dec): main font +25% (46), pill 780-840 wide; sub font +18% (34)
+            fs_ = cfg.get("pill_font", 46)
+            mf = ImageFont.truetype(BOLD, fs_)
+            tw = max(ImageDraw.Draw(Image.new("RGBA", (9, 9))).textlength(t, font=mf) for t in cfg["ost"])
+            padx = max(28, int((cfg.get("pill_w", 800) - tw) // 2))
+            main = rounded(cfg["ost"], mf, "white", "#0095F6", padx, 10, 18, gap=4)
+            sub = rounded([cfg["sub"]], ImageFont.truetype(BOLD, cfg.get("sub_font", 34)), "white", (17, 24, 39, 235), 22, 8, 14)
+            assert main.width <= 840 and main.height + 8 + sub.height <= bottom - top, (main.size, sub.size)
+        else:
+          for fs_ in range(48, 30, -1):
             main = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", "#0095F6", 28, 10, 18, gap=4)
             sub = rounded([cfg["sub"]], ImageFont.truetype(BOLD, round(fs_ * 0.78)), "white", (17, 24, 39, 235), 22, 8, 14)
             if main.width <= 800 and sub.width <= 800 and main.height + 8 + sub.height <= bottom - top:
@@ -208,10 +221,11 @@ def main():
     caps = captions(cfg, words, keep)
     cf = ImageFont.truetype(BOLD, 48)
     for i, (s, e, t) in enumerate(caps):
-        img = rounded([t], cf, "white", (0, 0, 0, 165), 22, 12, 14)
+        cbg, crad = ((0, 0, 0, 184), 10) if cfg.get("pill_v5") else ((0, 0, 0, 165), 14)   # v5: rgba(0,0,0,.72), 10 px radius
+        img = rounded([t], cf, "white", cbg, 22, 12, crad)
         if img.width > 800:
             ws_ = t.split(); h = (len(ws_) + 1) // 2
-            img = rounded([" ".join(ws_[:h]), " ".join(ws_[h:])], cf, "white", (0, 0, 0, 165), 22, 12, 14, gap=6)
+            img = rounded([" ".join(ws_[:h]), " ".join(ws_[h:])], cf, "white", cbg, 22, 12, crad, gap=6)
         place(img, cfg["cap_y"]).save(f"{tmp}/c{i:03d}.png")
     json.dump(caps, open(f"{tmp}/captions.json", "w"), indent=0)
     # top cards, synced to spoken anchors
@@ -236,7 +250,8 @@ def main():
             v += f",scale={sw}:{sh}:flags=lanczos,crop={W}:{H}:{int(fx * z - fx)}:{int(fy * z - fy)}"
         fc.append(v + f"[v{i}]")
         d = b - a
-        fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}]")
+        fin = cfg.get("in_fade", 0.012) if i == 0 else 0.012
+        fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d={fin},afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}]")
         vl.append(f"[v{i}][a{i}]")
     n = len(keep)
     fc.append("".join(vl) + f"concat=n={n}:v=1:a=1[vc][ac]")
