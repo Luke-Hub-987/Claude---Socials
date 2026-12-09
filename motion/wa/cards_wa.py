@@ -23,6 +23,13 @@ GREEN, RED, AMBER = (22, 163, 74), (220, 38, 38), (245, 158, 11)
 NAVY, GREY, BLUE = (15, 27, 51), (88, 96, 110), (0, 149, 246)
 
 
+def set_geom(cw=800, ch=305, cy0=245, r=16):
+    """Card size and position for a batch (v4, 9 Dec: 880 x 277 at y 248)."""
+    global CW, CH, CX0, CY0, R
+    CW, CH, CY0, R = cw, ch, cy0, r
+    CX0 = (W - cw) // 2
+
+
 def font(p, s):
     return ImageFont.truetype(p, s)
 
@@ -256,8 +263,36 @@ def timeline(items):
     return frame(c)
 
 
+def rows(items, title=None):
+    """White card: one row per line, each with a tick/cross badge (or none), bold text and an optional grey sub."""
+    c = Image.new("RGBA", (CW, CH), "white")
+    d = ImageDraw.Draw(c)
+    big = 40 if CH >= 300 else 34
+    ft, fs, fh = font(XBOLD, big), font(BOLD, 26 if CH < 300 else 28), font(XBOLD, 30)
+    y = 22
+    if title:
+        d.text((30, y), title, font=fh, fill=GREY); y += 48
+    n = len(items); slot = (CH - y - 14) // n
+    for it in items:
+        cy = y + slot // 2
+        x0 = 30
+        if "ok" in it:
+            mark(c, x0 + 26, cy, it["ok"], 26); x0 += 70
+        lines = wrap(d, it["text"], ft, CW - x0 - 30)
+        hh = len(lines) * (big + 6) + (32 if it.get("sub") else 0)
+        yy = cy - hh // 2
+        for l in lines:
+            d.text((x0, yy), l, font=ft, fill=(17, 24, 39)); yy += big + 6
+        if it.get("sub"):
+            d.text((x0, yy + 2), it["sub"], font=fs, fill=GREY)
+        y += slot
+        if it is not items[-1]:
+            d.line([(30, y), (CW - 30, y)], fill=(229, 231, 235), width=3)
+    return frame(c)
+
+
 KINDS = {"photo": photo, "split": split, "trio": trio, "label": label, "compare": compare,
-         "duo": duo, "gauge": gauge, "timeline": timeline}
+         "duo": duo, "gauge": gauge, "timeline": timeline, "rows": rows}
 
 
 def build(spec, img_root, out_dir):

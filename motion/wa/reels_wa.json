@@ -697,5 +697,399 @@
    ]
   ],
   "dy": -116
+ },
+ "b3-01": {
+  "src": "1hJbAhEMA1RpYbNqH3Vz0PT1PY0PHWcUt.mov",
+  "tx": "txm/1hJbAh.json",
+  "slug": "5aside-first-touch",
+  "out_name": "01-5aside-first-touch.mp4",
+  "cover_name": "01-5aside-cover.png",
+  "cover_src_t": 2.0,
+  "ost": [
+   "Why your first touch goes",
+   "at 8pm 5-a-side"
+  ],
+  "sub": "(even when your lungs feel fine)",
+  "card": {
+   "cw": 880,
+   "ch": 277,
+   "cy0": 248,
+   "r": 18
+  },
+  "cap_y": 1392,
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every",
+   "Krispies",
+   "Rice",
+   "jelly",
+   "zero-fat",
+   "zero-fibre",
+   "Station",
+   "Run",
+   "road",
+   "Sunday",
+   "fast,",
+   "blood"
+  ],
+  "fix": [],
+  "wordfix": [
+   [
+    "concentration and it isn't your cardio",
+    "concentration, and it isn't your cardio"
+   ],
+   [
+    "lunch at 1 and play Astro at 8,",
+    "lunch at 1pm and play astro at 8pm,"
+   ],
+   [
+    "a 7 hour fuel gap.",
+    "a 7-hour fuel gap."
+   ],
+   [
+    "zero fat carbs",
+    "zero-fat carbs"
+   ],
+   [
+    "a Rice Krispy Square.",
+    "a Rice Krispies Square."
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "flood-night.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "label": "8pm, under the lights"
+    }
+   ],
+   "c2": [
+    "rows",
+    {
+     "items": [
+      {
+       "text": "1pm lunch, 8pm astro: a 7-hour glucose gap",
+       "ok": false
+      },
+      {
+       "text": "Muscles can run on fat. Brain and first touch need blood glucose."
+      }
+     ]
+    }
+   ],
+   "c3": [
+    "compare",
+    {
+     "paths": [
+      "jelly-bag.jpg",
+      "squares-pack.jpg"
+     ],
+     "modes": [
+      "contain",
+      "contain"
+     ],
+     "title": "45 min before, in the car",
+     "sub": "30g fast carbs, 0 fat",
+     "ok": true,
+     "img_w": 380
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "when you eat lunch",
+    "c2"
+   ],
+   [
+    "To get around this",
+    "c3"
+   ]
+  ]
+ },
+ "b3-02": {
+  "src": "1XDtqoNw8DBK174-frBQBqtVYO8vwRYNS.mov",
+  "tx": "txm/1XDtqo.json",
+  "slug": "hyrox-run-5",
+  "out_name": "02-hyrox-run-5.mp4",
+  "cover_name": "02-hyrox-cover.png",
+  "cover_src_t": 1.0,
+  "ost": [
+   "Why 10K runners blow up",
+   "on HYROX Run 5"
+  ],
+  "sub": "(not a cardio problem)",
+  "card": {
+   "cw": 880,
+   "ch": 277,
+   "cy0": 248,
+   "r": 18
+  },
+  "cap_y": 1392,
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every",
+   "Krispies",
+   "Rice",
+   "jelly",
+   "zero-fat",
+   "zero-fibre",
+   "Station",
+   "Run",
+   "road",
+   "Sunday",
+   "fast,",
+   "blood"
+  ],
+  "fix": [],
+  "wordfix": [
+   [
+    "it's only 8k running",
+    "it's only 8K of running"
+   ],
+   [
+    "Sunday 10k.",
+    "Sunday 10K."
+   ],
+   [
+    "station 4 burpees",
+    "Station 4 burpees"
+   ],
+   [
+    "zero fiber white carbs",
+    "zero-fibre white carbs"
+   ],
+   [
+    "a white bagel of honey",
+    "a white bagel with honey"
+   ],
+   [
+    "entering run 5.",
+    "entering Run 5."
+   ],
+   [
+    "road 10k.",
+    "road 10K."
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "sled-gym.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "label": "After the sleds"
+    }
+   ],
+   "c2": [
+    "rows",
+    {
+     "items": [
+      {
+       "text": "Flat road 10K: a steady carb burn",
+       "ok": true
+      },
+      {
+       "text": "Sleds + burpees: your quads burn carbs much faster",
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "c3": [
+    "duo",
+    {
+     "a": [
+      "bagel.jpg",
+      "banana.jpg"
+     ],
+     "b": "jelly-bag.jpg",
+     "ta": "2h before the wave",
+     "sa": "Bagel + banana: 70g",
+     "oka": true,
+     "tb": "Entering Run 5",
+     "sb": "30g fast sugar + water",
+     "okb": true,
+     "modes_a": [
+      "cover",
+      "contain"
+     ],
+     "modes_b": [
+      "contain"
+     ]
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "Your cardio didn't vanish",
+    "c2"
+   ],
+   [
+    "Instead two hours before",
+    "c3"
+   ]
+  ]
+ },
+ "b3-03": {
+  "src": "1adSTg1NJd5PUaR0wUqz0N9t_Q8-rqAwO.mov",
+  "tx": "txm/1adSTg.json",
+  "slug": "parkrun-4k",
+  "out_name": "03-parkrun-4k.mp4",
+  "cover_name": "03-parkrun-cover.png",
+  "cover_src_t": 7.5,
+  "ost": [
+   "Why you blow up at 4K of Parkrun"
+  ],
+  "sub": "(not a pacing problem)",
+  "card": {
+   "cw": 880,
+   "ch": 277,
+   "cy0": 248,
+   "r": 18
+  },
+  "cap_y": 1480,
+  "dy": 65,
+  "noend": [
+   "Fulfil",
+   "crisp",
+   "crispy",
+   "us",
+   "send",
+   "whilst",
+   "every",
+   "Krispies",
+   "Rice",
+   "jelly",
+   "zero-fat",
+   "zero-fibre",
+   "Station",
+   "Run",
+   "road",
+   "Sunday",
+   "fast,",
+   "blood"
+  ],
+  "fix": [],
+  "wordfix": [
+   [
+    "A runner gets told you don't eat carbs for a 5k",
+    "Every runner gets told you don't need carbs for a 5K"
+   ],
+   [
+    "your park run",
+    "your Parkrun"
+   ],
+   [
+    "At kilometer four",
+    "At kilometre four"
+   ],
+   [
+    "At max heart rate your brain",
+    "At max heart rate, your brain"
+   ],
+   [
+    "zero fiber carbs",
+    "zero-fibre carbs"
+   ],
+   [
+    "a few haribos",
+    "a few Haribo"
+   ],
+   [
+    "even rice crispy square.",
+    "even a Rice Krispies Square."
+   ],
+   [
+    "90 minutes worth",
+    "90 minutes' worth"
+   ]
+  ],
+  "cards": {
+   "c1": [
+    "photo",
+    {
+     "path": "park-snow.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "label": "Saturday, 9am, cold"
+    }
+   ],
+   "c2": [
+    "rows",
+    {
+     "items": [
+      {
+       "text": "Leg muscles: about 90 minutes of fuel",
+       "ok": true
+      },
+      {
+       "text": "Morning liver glucose: down about half",
+       "ok": false,
+       "sub": "The central governor pulls the handbrake"
+      }
+     ]
+    }
+   ],
+   "c3": [
+    "compare",
+    {
+     "paths": [
+      "jelly-bag.jpg",
+      "haribo.jpg",
+      "squares-pack.jpg"
+     ],
+     "modes": [
+      "contain",
+      "contain",
+      "contain"
+     ],
+     "title": "30 min before the start",
+     "sub": "30g zero-fibre carbs",
+     "ok": true,
+     "img_w": 450
+    }
+   ]
+  },
+  "beats": [
+   [
+    0,
+    "c1"
+   ],
+   [
+    "At kilometer four",
+    "c2"
+   ],
+   [
+    "Instead 30 minutes before",
+    "c3"
+   ]
+  ]
  }
 }

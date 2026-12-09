@@ -71,7 +71,7 @@ def captions(cfg, words, keep):
         return acc
 
     def kept(s, e):
-        return any(a - 0.05 <= s and e <= b + 0.15 for a, b in keep) or any(a <= (s + e) / 2 <= b for a, b in keep)
+        return any(a - 0.05 <= s and e <= b + 0.15 for a, b in keep) or any(a <= (s + e) / 2 <= b for a, b in keep) or any(min(e, b) - max(s, a) > 0.3 * (e - s) for a, b in keep) or (s < keep[0][0] < e)
 
     ws = [list(w) for w in words if kept(w[0], w[1])]
     # glue tokens like ".9", "'clock", "-acting" onto the word before
@@ -142,6 +142,24 @@ def captions(cfg, words, keep):
     return out
 
 
+def fix_words(words, fixes):
+    """Replace a run of transcript words (matched loosely) with corrected words, keeping the timing span."""
+    import re as _re
+    norm = lambda t: _re.sub(r"[^a-z0-9']", "", t.lower())
+    words = list(words)
+    for old, new in fixes:
+        o = [norm(x) for x in old.split()]
+        for i in range(len(words) - len(o) + 1):
+            if [norm(w[2]) for w in words[i:i + len(o)]] == o:
+                s0, e0 = words[i][0], words[i + len(o) - 1][1]
+                nw = new.split(); step = (e0 - s0) / len(nw)
+                words[i:i + len(o)] = [(s0 + k * step, s0 + (k + 1) * step, " " + w) for k, w in enumerate(nw)]
+                break
+        else:
+            print("wordfix not found:", old)
+    return words
+
+
 def main():
     rid, work = sys.argv[1], sys.argv[2]
     cfg = REELS[rid]
@@ -151,13 +169,28 @@ def main():
     out_dir = os.path.join(work, "out"); os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(work, f"tmp{rid}"); os.makedirs(tmp, exist_ok=True)
 
-    # OST pill: persistent, y 568-695 (127 px)
-    for fs_ in range(52, 36, -2):       # shrink until the pill fits 800 x 127
-        pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", cfg.get("pill", "#0095F6"), 30, 13, 18, gap=6)
-        if pill.width <= 800 and pill.height <= 127:
-            break
-    assert pill.height <= 127, pill.height
-    place(pill, 631).save(f"{tmp}/pill.png")
+    if "card" in cfg:
+        cards_wa.set_geom(**cfg["card"])
+    if "sub" in cfg:                    # v4 (9 Dec): blue main pill + charcoal sub-pill 8 px below, y 540-695
+        top, bottom = cfg.get("pill_box", [540, 695])
+        for fs_ in range(48, 30, -1):
+            main = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", "#0095F6", 28, 10, 18, gap=4)
+            sub = rounded([cfg["sub"]], ImageFont.truetype(BOLD, round(fs_ * 0.78)), "white", (17, 24, 39, 235), 22, 8, 14)
+            if main.width <= 800 and sub.width <= 800 and main.height + 8 + sub.height <= bottom - top:
+                break
+        f = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        f.paste(main, (CX - main.width // 2, top), main)
+        f.paste(sub, (CX - sub.width // 2, top + main.height + 8), sub)
+        f.save(f"{tmp}/pill.png")
+        print("pills", fs_, main.size, sub.size, "bottom", top + main.height + 8 + sub.height)
+    else:
+        for fs_ in range(52, 36, -2):       # shrink until the pill fits 800 x 127
+            pill = rounded(cfg["ost"], ImageFont.truetype(BOLD, fs_), "white", cfg.get("pill", "#0095F6"), 30, 13, 18, gap=6)
+            if pill.width <= 800 and pill.height <= 127:
+                break
+        assert pill.height <= 127, pill.height
+        place(pill, 631).save(f"{tmp}/pill.png")
+    words = fix_words(words, cfg.get("wordfix", []))
     # captions: chest zone, just under the chin
     caps = captions(cfg, words, keep)
     cf = ImageFont.truetype(BOLD, 48)
@@ -216,15 +249,23 @@ def main():
         fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[o{i}]")
         last = f"o{i}"; k += 1
     fc.append(f"[ac]highpass=f=80,afftdn=nf=-30,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
-    mp4 = os.path.join(out_dir, f"{rid}-{cfg['slug']}.mp4")
+    mp4 = os.path.join(out_dir, cfg.get("out_name", f"{rid}-{cfg['slug']}.mp4"))
     open(f"{tmp}/graph.txt", "w").write(";\n".join(fc))
     cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", f"{tmp}/graph.txt",
            "-map", f"[{last}]", "-map", "[aout]", "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", mp4]
     subprocess.run(cmd, check=True)
-    # cover: 0.5 s with the pill
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cfg.get("cover_t", 0.5)), "-i", mp4, "-frames:v", "1",
-                    os.path.join(out_dir, f"{rid}-{cfg['slug']}-cover.png")], check=True)
+    cover = os.path.join(out_dir, cfg.get("cover_name", f"{rid}-{cfg['slug']}-cover.png"))
+    if "cover_src_t" in cfg:            # v4: a clean cover from the raw frame: face + first card + pills, no captions
+        vf = f"scale={W}:{H}:flags=lanczos,hflip"
+        if dy > 0:
+            vf += f",split[a][b];[a]crop={W}:{dy}:0:0,vflip[r];[b]crop={W}:{H - dy}:0:0[c];[r][c]vstack"
+        elif dy < 0:
+            vf += f",split[a][b];[a]crop={W}:{H + dy}:0:{-dy}[t];[b]crop={W}:{-dy}:0:{H + dy},vflip[r];[t][r]vstack"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cfg["cover_src_t"]), "-i", src, "-i", f"{tmp}/cards/{beats[0][2]}.png",
+                        "-i", f"{tmp}/pill.png", "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay[x];[x][2:v]overlay", "-frames:v", "1", cover], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cfg.get("cover_t", 0.5)), "-i", mp4, "-frames:v", "1", cover], check=True)
     print(mp4, f"{sum(b - a for a, b in keep):.1f}s", len(caps), "captions")
 
 
