@@ -38,6 +38,19 @@ def rounded(text_lines, font, fg, bg, pad_x, pad_y, radius, gap=8):
     return img
 
 
+def panel_mask(w, h, path, r=26):
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], r, fill=232)
+    m.save(path)
+
+
+def panel_chain(w, h, dur, mask_in):
+    """Dark navy panel with slow drifting light and fine moving grain (P284)."""
+    return (f"color=c=0x0b1220:s={w}x{h}:r=30:d={dur:.2f},format=rgb24,"
+            f"geq=r='14+10*sin(2*PI*(X/{w}+T/7))':g='22+12*sin(2*PI*(X/{w}*1.3-T/9)+Y/{h})':b='40+22*sin(2*PI*((X+Y)/{w}+T/6))',"
+            f"noise=alls=7:allf=t,format=rgba[pc];{mask_in}scale={w}:{h},format=gray[pm];[pc][pm]alphamerge")
+
+
 def place(img, cy):
     """Full-frame transparent PNG with img centred on (CX, cy)."""
     f = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -238,12 +251,34 @@ def main():
     grade = cfg.get("grade", "")
     fc.append(f"[vd]{grade + ',' if grade else ''}unsharp=5:5:0.4,format=yuv420p[vb]")
     inputs = ["-i", src, "-loop", "1", "-i", f"{tmp}/pill.png"]
-    fc.append("[vb][1:v]overlay=0:0:shortest=1[v0o]")
-    last, k = "v0o", 2
+    last, k = "vb", 2
+    g = cfg.get("card", {"cw": 800, "ch": 305, "cy0": 245})
+    cw, ch, cy0 = g["cw"], g["ch"], g["cy0"]
+    cx0 = (W - cw) // 2
+    if cfg.get("motion"):               # P284: textured panel behind, card floats, zooms in, snaps back every 5 s
+        px, py, pw, ph = cx0 - 40, cy0 - 26, cw + 80, ch + 36
+        panel_mask(pw, ph, f"{tmp}/panel_mask.png")
+        inputs += ["-loop", "1", "-i", f"{tmp}/panel_mask.png"]
+        fc.append(panel_chain(pw, ph, total + 1, f"[{k}:v]") + "[pn]")
+        fc.append(f"[{last}][pn]overlay={px}:{py}:shortest=1[pbg]")
+        last, k = "pbg", k + 1
+        bx, by, bw, bh = cx0 - 30, cy0 - 30, cw + 60, ch + 70
+        ccy = cy0 + ch // 2 + 5
     for j_, (s0, e0, name) in enumerate(beats):
-        inputs += ["-i", f"{tmp}/cards/{name}.png"]
-        fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[b{j_}]")
+        if cfg.get("motion"):
+            inputs += ["-loop", "1", "-framerate", "30", "-t", f"{min(e0, total + 1):.2f}", "-i", f"{tmp}/cards/{name}.png"]
+            z = f"(1+0.035*mod(t-{s0},5)/5)"
+            fc.append(f"[{k}:v]crop={bw}:{bh}:{bx}:{by},format=rgba,"
+                      f"scale=w='2*trunc({bw}*{z}/2)':h='2*trunc({bh}*{z}/2)':eval=frame,"
+                      f"rotate=a='0.006*sin(2*PI*t/3.3)':c=none:ow=rotw(0.02):oh=roth(0.02)[cm{j_}]")
+            fc.append(f"[{last}][cm{j_}]overlay=x='(W-w)/2+4*sin(2*PI*t/3.1)':y='{ccy}-h/2+5*sin(2*PI*t/2.3)':eval=frame:eof_action=pass:"
+                      f"enable='gte(t,{s0})*lt(t,{e0})'[b{j_}]")
+        else:
+            inputs += ["-i", f"{tmp}/cards/{name}.png"]
+            fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[b{j_}]")
         last = f"b{j_}"; k += 1
+    fc.append(f"[{last}][1:v]overlay=0:0:shortest=1[pill]")   # pill above the card shadow
+    last = "pill"
     for i, (s0, e0, t) in enumerate(caps):
         inputs += ["-i", f"{tmp}/c{i:03d}.png"]
         fc.append(f"[{last}][{k}:v]overlay=0:0:enable='gte(t,{s0})*lt(t,{e0})'[o{i}]")
@@ -262,8 +297,14 @@ def main():
             vf += f",split[a][b];[a]crop={W}:{dy}:0:0,vflip[r];[b]crop={W}:{H - dy}:0:0[c];[r][c]vstack"
         elif dy < 0:
             vf += f",split[a][b];[a]crop={W}:{H + dy}:0:{-dy}[t];[b]crop={W}:{-dy}:0:{H + dy},vflip[r];[t][r]vstack"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cfg["cover_src_t"]), "-i", src, "-i", f"{tmp}/cards/{beats[0][2]}.png",
-                        "-i", f"{tmp}/pill.png", "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay[x];[x][2:v]overlay", "-frames:v", "1", cover], check=True)
+        ins = ["-ss", str(cfg["cover_src_t"]), "-i", src, "-i", f"{tmp}/cards/{beats[0][2]}.png", "-i", f"{tmp}/pill.png"]
+        gr = f"[0:v]{vf}[v];"
+        if cfg.get("motion"):
+            ins += ["-i", f"{tmp}/panel_mask.png"]
+            gr += panel_chain(pw, ph, 0.2, "[3:v]") + f"[pn];[v][pn]overlay={px}:{py}[v2];[v2][1:v]overlay[x];[x][2:v]overlay"
+        else:
+            gr += "[v][1:v]overlay[x];[x][2:v]overlay"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", gr, "-frames:v", "1", cover], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cfg.get("cover_t", 0.5)), "-i", mp4, "-frames:v", "1", cover], check=True)
     print(mp4, f"{sum(b - a for a, b in keep):.1f}s", len(caps), "captions")

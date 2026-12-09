@@ -618,3 +618,4 @@ twice without being checked against the winners (P99).
 - [ ] **P281:** cut report clean (0.15 s tails, no loud tail); no solid-blue top card (white cards only); card y 245 to 550, pill y 568 to 695; real photos only; end on the question.
 - [ ] **P282 (podcast, P278 applied):** scene and feeling before numbers; no saying questions back, no retakes, no forced "so for you" lesson; the 9-to-5 is core; Batch 5 R&D allowed, never on sale, no dates, no glycerol hydration claims.
 - [ ] **P283:** frame one has no brand (raw photo up top, empty hands, `props_from:` 7+); 80 to 105 words in the 4-beat shape; OST is a proven open loop; no "study" talk; `caption:` (2 sentences, sport keywords) and `pinned:` present; `wa_check.py` clean.
+- [ ] **P284:** every graphic moves (textured panel, dark shadow, float and wobble, a zoom or size change every 5 s; `"motion": true`); captions centred at about y 1520, below the chin, never on the face.

@@ -79,6 +79,8 @@ These override rows 22, 33 and 35, P205, P222, P275 and the stat-card rules (P12
 - **Grade and audio:** natural car look; lift the face on dark takes and keep the window dark. High-pass, light denoise, -14 LUFS, no music.
 - **Cover:** the frame at 0.5 s, with the card and pill.
 - **Photos:** real photographs only in the top card: no AI images with garbled text (watch faces, labels), no stray artefacts, and never the floodlit concrete-legs image again.
+- **Constant motion (P284, Luke 9 Dec):** a still card that sits there for 5 s looks boring. Every top card floats on a dark rounded panel with slow drifting light and fine moving grain (40 px wider than the card), casts a dark shadow (alpha 170, blur 14, 10 px down), drifts 4 px sideways and 5 px up and down with a tiny wobble (0.3 degrees), and zooms in 3.5% over each 5 s, then snaps back to the base size. The same goes for arrows and badges: a slight zoom or a size change every 5 s, never steady. In `reels_wa.json`: `"motion": true`.
+- **Captions sit low (P284):** centre y about 1520 (1560 when the take moves down), on the chest below the chin, never over the mouth or the jaw; 2-line captions keep their bottom above y 1630 (the IG caption area).
 - **QA before handover:** stills at 1.0, 12.0, 28.0 (and 16 and 32) s and at every prop beat: wrappers read forward; card, pill, face and captions stacked with no overlap; no blue-on-blue; plus the cut report (no clipped endings).
 
 ## 7. Batch 1 lessons (Luke, 8 Dec, P283; results in `ideas/2026-12-08-wa-batch1-trial-review.md`)

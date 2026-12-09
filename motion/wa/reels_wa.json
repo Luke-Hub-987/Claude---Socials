@@ -716,7 +716,8 @@
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1392,
+  "cap_y": 1520,
+  "motion": true,
   "noend": [
    "Fulfil",
    "crisp",
@@ -837,7 +838,8 @@
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1392,
+  "cap_y": 1520,
+  "motion": true,
   "noend": [
    "Fulfil",
    "crisp",
@@ -972,7 +974,8 @@
    "cy0": 248,
    "r": 18
   },
-  "cap_y": 1480,
+  "cap_y": 1560,
+  "motion": true,
   "dy": 65,
   "noend": [
    "Fulfil",

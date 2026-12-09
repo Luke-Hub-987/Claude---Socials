@@ -7024,3 +7024,7 @@ Luke, after the podcast audit: the show risked sounding like an audio textbook. 
 3. OSTs from the proven open loops: "Where ... actually starts", "Where ... actually goes wrong", "What to eat before ..."; no soft "Why..." unless it's a sharp myth kill (#03 45.4% skip).
 4. Every script ships with a 2-sentence Irish/UK sport-keyword caption and a 1-line pinned comment (0 comments on all five).
 Our miss on #05: the 15.9 g / 13.1 g label is the Fulfil Peanut & Caramel bar (FACTS), but the card showed Salted Caramel.
+
+## P284: Constant motion on every graphic; captions below the chin (Luke, 9 Dec)
+Luke: "the number one reason why your videos look so boring is because it lacks consistent motion ... you cut to an image but it just sits there for like five seconds ... try adding a background with animated textures a dark shadow for more depth and the wiggle effect to make it look floating ... add a slight zoom in or cut between different sizes every five seconds ... i also find the captions sit up to high on my face."
+Rule: no graphic is ever static. The top card sits on a dark panel with an animated texture, casts a darker shadow, floats (a small drift plus a wobble), and zooms in slowly, snapping back to a new size every 5 s; arrows and badges get the same treatment. Captions are centred at about y 1520 (1560 when the take is moved down), on the chest below the chin. Built into `motion/wa/build_wa.py` (`"motion": true`), and in OS section 6.

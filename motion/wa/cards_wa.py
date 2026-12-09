@@ -100,8 +100,8 @@ def frame(card):
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, CW - 1, CH - 1], R, fill=255)
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([CX0, CY0 + 6, CX0 + CW, CY0 + CH + 6], R, fill=(0, 0, 0, 90))
-    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    ImageDraw.Draw(sh).rounded_rectangle([CX0, CY0 + 10, CX0 + CW, CY0 + CH + 10], R, fill=(0, 0, 0, 170))
+    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))   # P284: a darker shadow for depth
     c = card.convert("RGBA"); c.putalpha(mask)
     out.alpha_composite(c, (CX0, CY0))
     ImageDraw.Draw(out).rounded_rectangle([CX0, CY0, CX0 + CW - 1, CY0 + CH - 1], R, outline=(226, 230, 236, 255), width=3)

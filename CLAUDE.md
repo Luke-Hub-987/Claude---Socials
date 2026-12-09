@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**9 Dec, P284 (Luke): constant motion + lower captions. b3-01..03 re-rendered with `"motion": true` (dark animated-texture panel behind the card, darker shadow, float/wobble, 3.5% zoom-in that snaps back every 5 s, pill drawn above the card) and captions at y 1520 (03: 1560), below the chin; sent in chat.**
+
 **9 Dec, 3 car reels edited (template v4: card 880 x 277 at y 248, blue main pill + charcoal sub-pill y 540 to 695, captions y ~1392; config b3-01..03 in `motion/wa/reels_wa.json`): 01 5-a-side first touch 34 s, 02 HYROX Run 5 32 s, 03 Parkrun 4K 31 s (take moved down 65 px under the beanie); clean covers from the raw frame (face + card + pills, no captions); caption fixes via `wordfix`. Flagged to Luke: 'lungs burn fat' in the 01 audio (card says muscles), the '3 to 4x faster' sled claim softened on the 02 card, no real night 5-a-side astro photo found (floodlit GAA training used), 01 runs 34 s.**
 
 **8 Dec, Dead Legs EP3 rebuilt for Wed 9 Dec (P282, P278 applied to the podcast):** cue card `motion/dead-legs/ep3/ep3-cue-card.png` (no syllabus rules, asks-each-other inside the race, 2 clips, the 9pm kitchen Batch 5 segment, Founding Tasting Panel CTA); packaging `podcast/2026-12-08-youtube-ep3-package.md` (3-way title + thumbnail test). Course fixed: the 28:05 came after the Roebuck climb; the finish is Mount Street, not Merrion Square. **Waiting on Luke: the live Klaviyo attribution URL; EP1 and EP2 descriptions still carry `[SIGN-UP LINK]`.**
