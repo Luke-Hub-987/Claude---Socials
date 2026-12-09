@@ -43,3 +43,13 @@ Link title: Get your race plan (point it at the sign-up page, not the homepage).
 3. Spotify screenshot. Text: JAMIE'S PREDICTION FOR WHERE I FINISH IS AT 22:19. Link sticker again.
 4. (For the marathoners) Text: NOT HUNGRY AT 30K? HOW I'LL EAT AT 3AM IS AT 17:28. Link sticker.
 Show name fix: "Deadlegs Pod - By ERN" -> "Dead Legs Pod by ERN" (two words, as on the cover and as people will search it).
+
+## Socials bio (@deadlegspod IG + TikTok, 9 Dec, P278/P282: the working athlete)
+- **IG name field (searchable, 30 max):** Dead Legs | Running Podcast
+- **IG bio (134 of 150):**
+  Training around a 9-to-5? So are we.
+  2 tax lads: marathons, ultras, Hyrox, and a carb bar we're building at 9pm.
+  New episode Sundays 👇
+- **Optional line 3 until 15 Jan:** Luke's bet: top 10 at a 62K night race, 15 Jan 👇
+- **TikTok (75 of 80):** Training around a 9-to-5? So are we. 2 tax lads, running and fuel. Sundays.
+- **Links (IG allows 5):** 1. Latest episode (YouTube). 2. Tasting panel / email list (the Klaviyo attribution URL, still to come from Luke).
