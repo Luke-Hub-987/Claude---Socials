@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**9 Dec, car snack audit carousel built (Luke's spec): `motion/carousel-car-snack/` (carousel.html, render.js, out/slide-01..07.png at 2160 x 2700, contact sheet + 3:4 grid crop). 5 snacks ranked: Fulfil (15.9 g carbs, 13.2 g polyols) last, TREK flapjack, banana, SiS GO gel, Rice Krispies Square + 6 jelly babies first; slide 7 = the 60-min spec + Batch 5 founder card. Changes from the spec, flagged to Luke: no em dashes, clearing times marked (est.), TREK 'palm oils' -> 'vegetable oil' (unverified) and its takeaway softened, jelly babies 'trace salt', sea salt line without 'speeds glucose absorption' (health claim), 'test the final batch' -> 'test Batch 5'. Luke to confirm '40+ wrappers' and '6 months'.**
+
 **9 Dec, batch 3 v2 (P285, Luke's brief; publishing on hold until he OKs): `02-hyrox-run-5-v2` 26.6 s (opens "You exit Station 4..."), `03-parkrun-4k-v2` 25.7 s (opens "You rock up..."), `01-5aside-first-touch-v2` 33.9 s ("Because what happens" cut); covers `*-cover-v2.png`; pills 799 px wide at 46/34 px; frame-one Pexels photos full-height (astro 5-a-side, winter-park runners, push-up on a gym floor); card fixes (no "muscles run on fat", 3 to 4x, 25 to 30g, white bagel + honey + banana, unbranded orange drink); captions on a .72 dark pill below the chin (y 1540, parkrun 1590); takes down 50 px (parkrun 115). Sent in chat.**
 
 **9 Dec, P284 (Luke): constant motion + lower captions. b3-01..03 re-rendered with `"motion": true` (dark animated-texture panel behind the card, darker shadow, float/wobble, 3.5% zoom-in that snaps back every 5 s, pill drawn above the card) and captions at y 1520 (03: 1560), below the chin; sent in chat.**
