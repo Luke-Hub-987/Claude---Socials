@@ -242,3 +242,5 @@ Campaign 3 Dec (confessions, A/B plain vs branded): `emails/2026-12-03-confessio
 "Stopped your watch at a red light?": reply with the letters (A to H) you've done; P.S. full stories read on Dead Legs, no
 names. 50/50, plain arm reply-to luke+plain@ for counting. Klaviyo draft. 1 Dec guess-my-finish: 577 delivered, 44% open,
 2 real replies (0.3 per 100), 5 unsubs: asks about us get nothing; asks about the reader do.
+Campaign 10 Dec (Batch 5 survey, Luke's own copy, plain, A/B subject + sender): `emails/2026-12-10-batch-5-survey-campaign.md`. Klaviyo draft
+01M9CSB2YX1N7YAVSG3RTSFGZ8, 562 recipients, Thu 20:45 prefilled, not scheduled. Replies by Sun 13 Dec; each reply gets a 1-step fuel fix for its Q2 window.

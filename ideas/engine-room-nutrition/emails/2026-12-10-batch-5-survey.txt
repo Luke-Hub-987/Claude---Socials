@@ -1,0 +1,68 @@
+Hi {{ first_name|default:'there' }},
+
+You know that moment at 28K when your stomach turns at the thought of ripping open another warm gel?
+
+Or 5:15pm in the car after work, chewing a chalky protein bar that sits in your stomach like cement for your whole 7pm session?
+
+It's 9pm on a weeknight right now. My kitchen counter is covered in Sharpie-numbered foil packets.
+
+Most of you joined this list for a marathon pace plan, so you probably don't know what Jamie and I actually do all day.
+
+We've spent the last 10 years filing tax returns from 9 to 5. Training at 6am or 7pm is our mind wash. Weekends are for marathons and ultras.
+
+And for the last year, we've been working after hours on the one thing we couldn't find before training or standing in a start pen.
+
+A proper rice-crisp carb square.
+
+Fast carbs from sugar, glucose syrup, honey, and rice crispies. A hit of sea salt. Soft chew so it doesn't turn into a brick in your pocket or a freezing car.
+
+Stripped of the fat, fibre, and heavy protein that wreck your stomach when your heart rate climbs. Two bites and it's gone.
+
+It isn't for sale yet.
+
+We binned Batches 1, 2, 3, and 4 across four different food scientists. One went rock hard in the cold. One tasted like chemicals. Two sat too heavy on effort runs.
+
+Right now, we're finalising Batch #5 with Food Scientist #5.
+
+Before we lock the recipe for Batch #1, I want 10 seconds of honesty from the people already on this list—real 9-to-5 athletes, not 22-year-old influencers with four hours a day for "100-point recovery systems."
+
+Hit reply with 4 quick letters (like "1A, 2C, 3B, 4A"):
+
+1. What's on your calendar between now and summer?
+A. Spring marathon (London, Manchester, Belfast, Limerick, Cork, etc.)
+B. Half marathon, 10K, or Parkrun PB
+C. Running + pitch sports too (GAA, soccer, rugby)
+D. Running + HYROX / gym sessions
+E. No race booked—just training to stay sane after work
+
+2. Which fuel window wrecks you most right now?
+A. 28K–32K in a marathon (can't face another gel / hitting the wall)
+B. 30 mins before a start gun or throw-in when nerves kill your appetite
+C. 5:15pm in the car before 7pm training (sad wrap at 1pm, starving by 5pm)
+D. 6am out the door on nothing but black coffee
+E. Legs in bits Monday after a long Sunday session or a few pints
+
+3. What do you grab right now when you're stuck before training?
+A. Gel
+B. Fulfil / supermarket protein bar
+C. Banana, jellies, or a shop Rice Krispie square
+D. Nothing—just go empty and pay for it later
+
+4. Want one of our 25 free Batch #5 Tasting Packs to test?
+A. Yes—send me a pack and I'll give you brutal honesty
+B. No pack needed—just give me early access to Batch #1
+
+Here's the trade if you hit reply before Sunday midnight:
+
+1. Jamie or I will personally reply with the exact 1-step fuel fix we'd make for the window you picked in Question 2 (using normal shop food right now while the bar isn't out yet).
+2. You go straight onto our Founding Insider list—48-hour early access to Batch #1 before public launch, plus your name in the hat for the 25 free Batch #5 Tasting Packs leaving our kitchen once Food Scientist #5 signs off.
+
+No link to click. No second form to fill out. Just hit reply with your four letters (and stick your spring race at the end if you've booked one).
+
+We read every single one after work.
+
+Luke
+
+You're getting this because you grabbed a pace plan at engineroomnutrition.com.
+{{ organization.name }}
+{% unsubscribe %}
