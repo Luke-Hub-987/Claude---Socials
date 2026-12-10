@@ -255,7 +255,7 @@ def main():
         vl.append(f"[v{i}][a{i}]")
     n = len(keep)
     fc.append("".join(vl) + f"concat=n={n}:v=1:a=1[vc][ac]")
-    dy = cfg.get("dy", 0)               # move the take up or down so the hair sits just under the pill (blurred fill)
+    dy = cfg.get("dy", 0) // 2 * 2     # even (yuv420 crops round odd rows down, which left 1918-px frames); move the take up or down so the hair sits just under the pill (blurred fill)
     if dy < 0:                          # move up: drop the top rows, mirror the bottom rows into the gap
         k = -dy
         fc.append(f"[vc]split[va][vb0];[va]crop={W}:{H - k}:0:{k}[vtop];[vb0]crop={W}:{k}:0:{H - k},vflip[vref];[vtop][vref]vstack[vd]")

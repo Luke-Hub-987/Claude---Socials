@@ -231,7 +231,7 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
-**10 Dec, parkrun v2.1 (Luke): frame-one photo swapped to two runners on a tarmac park path (Pexels 19203050, no bibs, full 880 x 280, no tag); the textured panel now starts at card 2 (`panel_from_beat: 1`, cover without it); in-point 6.56 -> 6.58 s with a 40 ms fade, so it opens on a clean 'You rock up' (Whisper check). Rest unchanged.**
+**10 Dec, parkrun v2.1 (Luke): frame-one photo swapped to two runners on a tarmac park path (Pexels 19203050, no bibs, full 880 x 280, no tag); the textured panel now starts at card 2 (`panel_from_beat: 1`, cover without it); in-point 6.56 -> 6.58 s with a 40 ms fade, so it opens on a clean 'You rock up' (Whisper check). Rest unchanged. Also fixed: odd `dy` (65, 115) gave 1080 x 1918 frames; dy now rounds to even, video and cover 1080 x 1920.**
 
 **10 Dec, carousel slide 1 v3 (Luke): sub-pill and swipe pill solid white with #0F172A 800 text and drop shadows; sub-pill font 38 px (+12%), two balanced lines (break after 'ranked:', non-breaking '3-hr' and '15 mins').**
 
