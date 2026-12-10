@@ -275,7 +275,9 @@ def main():
         panel_mask(pw, ph, f"{tmp}/panel_mask.png")
         inputs += ["-loop", "1", "-i", f"{tmp}/panel_mask.png"]
         fc.append(panel_chain(pw, ph, total + 1, f"[{k}:v]") + "[pn]")
-        fc.append(f"[{last}][pn]overlay={px}:{py}:shortest=1[pbg]")
+        pf = cfg.get("panel_from_beat", 0)   # v5.1: no textured panel behind frame one's photo card
+        pen = f":enable='gte(t,{beats[pf][0]})'" if pf else ""
+        fc.append(f"[{last}][pn]overlay={px}:{py}:shortest=1{pen}[pbg]")
         last, k = "pbg", k + 1
         bx, by, bw, bh = cx0 - 30, cy0 - 30, cw + 60, ch + 70
         ccy = cy0 + ch // 2 + 5
@@ -314,7 +316,7 @@ def main():
             vf += f",split[a][b];[a]crop={W}:{H + dy}:0:{-dy}[t];[b]crop={W}:{-dy}:0:{H + dy},vflip[r];[t][r]vstack"
         ins = ["-ss", str(cfg["cover_src_t"]), "-i", src, "-i", f"{tmp}/cards/{beats[0][2]}.png", "-i", f"{tmp}/pill.png"]
         gr = f"[0:v]{vf}[v];"
-        if cfg.get("motion"):
+        if cfg.get("motion") and not cfg.get("panel_from_beat"):
             ins += ["-i", f"{tmp}/panel_mask.png"]
             gr += panel_chain(pw, ph, 0.2, "[3:v]") + f"[pn];[v][pn]overlay={px}:{py}[v2];[v2][1:v]overlay[x];[x][2:v]overlay"
         else:

@@ -20,3 +20,5 @@ Retailer and article photos pulled with `pg.py` (og:image): Fulfil packshot and 
 Added 9 Dec (batch 3 v2, Pexels, free licence, by photo ID): floodlit astro 5-a-side 13907458; couple running in a winter park 6455662; push-up / burpee on a dark gym floor 4162487; plain white bagel 28056731; banana and honey on bread 7936716; orange sports drink 4720503. Cropped to 880 x 280 bands in `img/` (astro-night, park-runners, plank-floor, bagel-white, banana-honey, drink-orange), brightened.
 
 **v5 template (9 Dec, P285):** `"pill_v5": true` (main pill font 46, padded to 800 wide, sub font 34, box y 545 to 730), card 880 x 280, captions on a rgba(0,0,0,.72) 10 px pill, take moved down 50 px (`dy`), `dropw` removes words a new in-point cuts through, `in_fade` softens the first cut.
+
+Added 10 Dec (parkrun v2.1): two men running on a tarmac park path, Pexels 19203050 (img/park-racers.jpg). `panel_from_beat` hides the motion panel until that beat.
