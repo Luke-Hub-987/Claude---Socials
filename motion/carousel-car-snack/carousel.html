@@ -44,8 +44,8 @@ body{background:#ccc;font-family:Inter,"SF Pro Display",sans-serif;color:var(--i
 .stack{position:absolute;left:80px;width:920px;top:110px;height:480px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 .eyebrow{font-weight:700;font-size:24px;letter-spacing:2px;color:#fff;background:rgba(15,23,42,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:12px 24px;margin-bottom:14px}
 .mainpill{width:920px;box-shadow:0 12px 40px rgba(0,0,0,.45);background:var(--blue);color:#fff;border-radius:20px;padding:26px 34px;font-weight:800;font-size:64px;line-height:1.1;text-align:center;text-wrap:balance}
-.subpill{box-shadow:0 10px 30px rgba(0,0,0,.4);background:var(--char);color:#fff;border-radius:16px;padding:14px 26px;font-weight:700;font-size:34px;text-align:center}
-.glove{position:absolute;right:70px;top:1168px;font-weight:800;font-size:38px;color:#fff;background:rgba(15,23,42,.72);border-radius:999px;padding:12px 26px}
+.subpill{box-shadow:0 10px 28px rgba(0,0,0,.45);background:#FFFFFF;color:#0F172A;border-radius:16px;padding:14px 26px;font-weight:800;font-size:38px;line-height:1.2;text-align:center;text-wrap:balance;max-width:920px}
+.glove{position:absolute;right:70px;top:1168px;font-weight:800;font-size:38px;color:#0F172A;background:#FFFFFF;border-radius:999px;padding:12px 26px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 /* slide 7 */
 .bluepill{align-self:flex-start;background:var(--blue);color:#fff;border-radius:20px;padding:20px 30px;font-weight:800;font-size:50px;line-height:1.1}
 .subhead{font-weight:700;font-size:38px;line-height:1.25}
@@ -92,7 +92,7 @@ let h='';
 h+=`<section class="slide cover" id="s1"><img class="bg" src="photos/car-pitch.jpg"><div class="vig"></div>
 <div class="stack">
 <div class="mainpill">Why your 5:30pm “healthy” snack causes 7pm dead legs</div>
-<div class="subpill">(5 shop snacks ranked: 3-hr gut brick to 15 mins)</div></div>
+<div class="subpill">(5 shop snacks ranked:<br>3&#8209;hr gut brick to 15&nbsp;mins)</div></div>
 <div class="glove">Swipe to check your bag →</div></section>`;
 for(const s of S){
  h+=`<section class="slide" id="s${s.n}"><div class="safe">`;

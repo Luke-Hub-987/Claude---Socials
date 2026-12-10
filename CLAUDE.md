@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**10 Dec, carousel slide 1 v3 (Luke): sub-pill and swipe pill solid white with #0F172A 800 text and drop shadows; sub-pill font 38 px (+12%), two balanced lines (break after 'ranked:', non-breaking '3-hr' and '15 mins').**
+
 **10 Dec, car snack carousel v2 (Luke): slide 1 rebuilt on his windscreen-onto-floodlit-astro photo, eyebrow deleted, pills over the sky (main 920 px: Why your 5:30pm “healthy” snack causes 7pm dead legs; sub: (5 shop snacks ranked: 3-hr gut brick to 15 mins), colon for his em dash), Swipe to check your bag →; Fulfil wrapper trimmed (artefacts sat 10 to 22 px in, so 23/24 px); TREK fat note rapeseed & palm oil; single 28 g Squares bar; takeaway 'palm oil, beef gelatine, low salt'.**
 
 **9 Dec, car snack audit carousel built (Luke's spec): `motion/carousel-car-snack/` (carousel.html, render.js, out/slide-01..07.png at 2160 x 2700, contact sheet + 3:4 grid crop). 5 snacks ranked: Fulfil (15.9 g carbs, 13.2 g polyols) last, TREK flapjack, banana, SiS GO gel, Rice Krispies Square + 6 jelly babies first; slide 7 = the 60-min spec + Batch 5 founder card. Changes from the spec, flagged to Luke: no em dashes, clearing times marked (est.), TREK 'palm oils' -> 'vegetable oil' (unverified) and its takeaway softened, jelly babies 'trace salt', sea salt line without 'speeds glucose absorption' (health claim), 'test the final batch' -> 'test Batch 5'. Luke to confirm '40+ wrappers' and '6 months'.**
