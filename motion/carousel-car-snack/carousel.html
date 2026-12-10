@@ -85,7 +85,7 @@ const S=[
  {n:6,badge:['RANK #1 SHOP FIX · FASTEST, STILL FLAWED','#16A34A'],imgs:['squares.png','jelly.png'],iw:['58%','38%'],title:'Kids\' Puffed-Rice Squares & Jellies',sub:'Kellogg\'s Rice Krispies Square (28g) + 6 Maynards Bassetts Jelly Babies',
   cmp:[['Crispy Square (28g):','21g carbs | 3.4g palm-oil fat | 0.3g fibre'],['6 Jelly Babies (40g):','~31g carbs | 0g fat | 0g fibre | trace salt']],
   speed:[88,'#16A34A','~20 mins'],tint:['#F0FDF4','#16A34A'],
-  take:'Puffed white rice and glucose clear twice as fast as any "health" bar on the shelf. BUT you\'re stuck with palm oil, beef gelatine, low salt and tiny 21g kids\' portions (so you need two wrappers).'}
+  take:'Puffed white rice and glucose clear twice as fast as any "health" bar on the shelf. BUT you\'re stuck with palm oil, low salt and tiny 21g kids\' portions (so you need two wrappers).'}
 ];
 let h='';
 // slide 1
@@ -106,12 +106,12 @@ for(const s of S){
  h+=`</div><div class="swipe">Swipe →</div></section>`;
 }
 // slide 7
-const spec=[['30g+ Pure Fast Carbs<br>(3.5:1 Glucose&#8209;to&#8209;Fructose)','Crispy toasted rice + glucose/honey (142 kcal: 1&nbsp;bar = 1&nbsp;full&nbsp;session)'],['Under 1.5g Fat & Under 1g Fibre','Zero gut brick, reflux or stitch'],['0g Polyol Sweeteners & 0 Palm Oil','100% veggie, zero beef gelatine'],['~325mg Sea Salt (128mg Sodium)','Speeds gut glucose transport & replaces sweat']];
+const spec=[['~31g Pure Fast Carbs<br>(3.58:1 Glucose&nbsp;:&nbsp;Fructose)','Toasted rice cereal + glucose/honey (142&nbsp;kcal per bar)'],['1.28g Fat & Minimal Fibre','Zero palm oil (uses refined coconut oil) and no heavy oats/polyols'],['128mg Sodium Built In','Supports gut glucose uptake & replaces sweat'],['Clean 1-Bar Dose','Built to clear fast without sitting like a 3-hour protein-bar brick']];
 h+=`<section class="slide" id="s7"><div class="safe" style="height:1170px"><div class="top"><div></div><div class="count">7 / 7</div></div>
 <div class="bluepill">The Missing Wrapper On Every Shop Shelf</div>
 <div class="subhead">What 60-minute pre-training fuel actually looks like at 170 bpm:</div>
 <div class="card spec"><div class="h">THE WORKING ATHLETE 60-MIN SPEC</div>${spec.map(r=>`<div class="r">${I.ok}<div><b>${r[0]}</b><span>${r[1]}</span></div></div>`).join('')}</div>
-<div class="founder">Tired of choosing between gut-brick protein bars, lukewarm gels and palm-oil kids' snacks, I've spent the last 6 months formulating this exact bar with 5 food scientists alongside my 9-to-5. Follow along as we test Batch 5.</div>
+<div class="founder">Tired of choosing between gut-brick protein bars, lukewarm gels and small kids' snacks, I've been dialling in this 38.3g toasted-rice bar with 5 food scientists alongside my 9-to-5. Follow along as we test Batch 5.</div>
 </div></section>`;
 document.getElementById('root').innerHTML=h;
 </script></body></html>

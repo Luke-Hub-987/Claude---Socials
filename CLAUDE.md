@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**10 Dec, carousel slides 6 + 7 v3 (Luke, honest-claims pass): slide 6 takeaway drops 'beef gelatine' (our bar has 0.15 g/bar); slide 7 spec = ~31g fast carbs (3.58:1 glucose:fructose), 142 kcal; 1.28g fat, minimal fibre, refined coconut oil (no palm), no oats/polyols; 128mg sodium built in, 'Supports gut glucose uptake & replaces sweat'; clean 1-bar dose; founder card 'dialling in this 38.3g toasted-rice bar' (UK spelling). FACTS for the bar: 38.3 g, 142 kcal, ~31 g carbs, 1.28 g fat, 128 mg sodium, contains gelatine.**
+
 **10 Dec, carousel slide 7 v2 (Luke, posting 12:30): spec matches the locked 38.3 g Master Recipe: 30g+ Pure Fast Carbs (3.5:1 glucose to fructose), 142 kcal; fat/fibre and polyol/palm rows kept, '100% veggie, zero beef gelatine'; ~325 mg sea salt (128 mg sodium), 'Speeds gut glucose transport & replaces sweat' (his wording; flagged as an unauthorised UK/EU health claim for a bar). Slides 1 to 6 unchanged. Price note: €2.50 a bar.**
 
 **10 Dec, parkrun v2.1 (Luke): frame-one photo swapped to two runners on a tarmac park path (Pexels 19203050, no bibs, full 880 x 280, no tag); the textured panel now starts at card 2 (`panel_from_beat: 1`, cover without it); in-point 6.56 -> 6.58 s with a 40 ms fade, so it opens on a clean 'You rock up' (Whisper check). Rest unchanged. Also fixed: odd `dy` (65, 115) gave 1080 x 1918 frames; dy now rounds to even, video and cover 1080 x 1920.**
