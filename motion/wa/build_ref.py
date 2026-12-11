@@ -104,6 +104,13 @@ def main():
     out_dir = os.path.join(work, "out"); os.makedirs(out_dir, exist_ok=True)
     header(cfg, os.path.join(work, "img"), f"{tmp}/header.png")
     caps = captions(cfg, words, keep)
+    split = []                                         # a caption that wraps past 3 lines splits in two, time shared by words
+    for s_, e_, t_ in caps:
+        if caption_png(t_, f"{tmp}/probe.png", cfg)[0] > 3:
+            w_ = t_.split(); h_ = len(w_) // 2; m_ = s_ + (e_ - s_) * h_ / len(w_)
+            split += [(s_, m_, " ".join(w_[:h_])), (m_, e_, " ".join(w_[h_:]))]
+        else: split.append((s_, e_, t_))
+    caps = split
     nlines, pos = [], []
     for i, (s, e, t) in enumerate(caps):
         n_, x_, y_ = caption_png(t, f"{tmp}/c{i:03d}.png", cfg)
