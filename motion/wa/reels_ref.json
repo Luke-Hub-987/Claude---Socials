@@ -65,7 +65,8 @@
    ]
   ],
   "cap_w": 280,
-  "fix": []
+  "fix": [],
+  "captions": false
  },
  "r03": {
   "src": "1EPV-48b5rqjMPyOtA9KuW2wVe1w5cnOR.mov",
@@ -122,7 +123,8 @@
    ]
   ],
   "cap_w": 280,
-  "fix": []
+  "fix": [],
+  "captions": false
  },
  "r04": {
   "src": "1cRwi5Ics7Vx0OOk33dq0HRFQZh5j3rRQ.mov",
@@ -184,6 +186,7 @@
    ]
   ],
   "cap_w": 280,
-  "fix": []
+  "fix": [],
+  "captions": false
  }
 }

@@ -117,6 +117,7 @@ def main():
         nlines.append(n_); pos.append((x_, y_))
     json.dump(caps, open(f"{tmp}/captions.json", "w"), indent=0)
     assert max(nlines) <= 3, nlines
+    if not cfg.get("captions", True): caps = []      # Luke 11 Dec: no burned-in captions (P287)
 
     dy = cfg.get("dy", 0) // 2 * 2
     # video: one select over the kept ranges (no per-segment branches, so no buffered 4K frames);
