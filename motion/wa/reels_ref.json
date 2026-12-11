@@ -1,0 +1,189 @@
+{
+ "r01": {
+  "src": "1DsE5Q6DWYnGMhjY15bnkbm43_baMrQ1L.mov",
+  "tx_id": "1DsE5Q",
+  "out_name": "01_stephens_day_5k.mp4",
+  "title": [
+   "Running a 5K or 10K",
+   "on St. Stephen's Day"
+  ],
+  "photos": [
+   {
+    "path": "xmas-plate.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "path": "xmas-run.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  ],
+  "dy": 144,
+  "noend": [
+   "St.",
+   "Stephen's",
+   "fry-up",
+   "full",
+   "pinch",
+   "Irish",
+   "slow",
+   "first"
+  ],
+  "wordfix": [
+   [
+    "best carload",
+    "best carb load"
+   ],
+   [
+    "on the 26 feeling",
+    "on the 26th feeling"
+   ],
+   [
+    "the rustbuds",
+    "the roast spuds"
+   ],
+   [
+    "slow 50 minute jog",
+    "slow 15-minute jog"
+   ],
+   [
+    "5 -10 seconds",
+    "5 to 10 seconds"
+   ],
+   [
+    "free 9 -5 fuel clock",
+    "free 9-to-5 fuel clock"
+   ],
+   [
+    "our carburet weight list",
+    "our carb bar waitlist"
+   ]
+  ],
+  "cap_w": 280,
+  "fix": []
+ },
+ "r03": {
+  "src": "1EPV-48b5rqjMPyOtA9KuW2wVe1w5cnOR.mov",
+  "tx_id": "1EPV-4",
+  "out_name": "03_sunday_long_run.mp4",
+  "title": [
+   "The worst breakfast",
+   "before a Sunday long run"
+  ],
+  "photos": [
+   {
+    "path": "pb-porridge.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "path": "stitch.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "dy": 36,
+  "noend": [
+   "white",
+   "plain",
+   "small",
+   "fast",
+   "free",
+   "spring",
+   "Sunday",
+   "Tuesday",
+   "normal"
+  ],
+  "wordfix": [
+   [
+    "how to fuel us on the long run",
+    "how to fuel up for the long run"
+   ],
+   [
+    "extra 5th slice serving",
+    "extra fist-sized serving"
+   ],
+   [
+    "the humungous salads",
+    "the humongous salads"
+   ],
+   [
+    "see an effective link in our bio",
+    "see the link in our bio"
+   ]
+  ],
+  "cap_w": 280,
+  "fix": []
+ },
+ "r04": {
+  "src": "1cRwi5Ics7Vx0OOk33dq0HRFQZh5j3rRQ.mov",
+  "tx_id": "1cRwi5",
+  "out_name": "04_hyrox_wall.mp4",
+  "title": [
+   "Why fast 10K runners",
+   "blow up in HYROX"
+  ],
+  "photos": [
+   {
+    "path": "hyrox-run-lane.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "dy": 0,
+  "noend": [
+   "HYROX",
+   "heavy",
+   "sled",
+   "fast",
+   "light",
+   "quick",
+   "salted",
+   "free",
+   "normal"
+  ],
+  "wordfix": [
+   [
+    "a sub -40 minute 10k",
+    "a sub-40-minute 10K"
+   ],
+   [
+    "an 8k with a few GMX sizes",
+    "an 8K with a few gym exercises"
+   ],
+   [
+    "3 -4 times quicker",
+    "3 to 4 times quicker"
+   ],
+   [
+    "10 -15 seconds per k",
+    "10 to 15 seconds per K"
+   ],
+   [
+    "normal 10k pace",
+    "normal 10K pace"
+   ],
+   [
+    "our free Raceview clock",
+    "our free race-day clock"
+   ],
+   [
+    "the CarPlay waitlist",
+    "the carb bar waitlist"
+   ]
+  ],
+  "cap_w": 280,
+  "fix": []
+ }
+}

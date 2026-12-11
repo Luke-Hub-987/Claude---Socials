@@ -12,7 +12,9 @@ and whether the last 40 ms is still loud (a clipped ending).
 import json, sys, wave
 import numpy as np
 
+import os
 TAIL, HEAD, MINGAP = 0.15, 0.08, 0.12
+GAP = float(os.environ.get("CUT_GAP", "0.25"))   # pauses longer than this are cut (Luke 11 Dec: 0.35)
 
 
 def load(wav):
@@ -57,7 +59,7 @@ def keep_segments(db, words, end_cut):
 
     cuts = []
     for (s0, e0, _), (s1, e1, _) in zip(W, W[1:]):
-        if s1 - e0 < 0.25:
+        if s1 - e0 < GAP:
             continue
         a0 = speech_end(e0 - 0.3, min(e0 + 0.3, s1))
         b0 = speech_start(max(a0, s1 - 0.3), s1 + 0.3)

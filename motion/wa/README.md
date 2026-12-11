@@ -22,3 +22,11 @@ Added 9 Dec (batch 3 v2, Pexels, free licence, by photo ID): floodlit astro 5-a-
 **v5 template (9 Dec, P285):** `"pill_v5": true` (main pill font 46, padded to 800 wide, sub font 34, box y 545 to 730), card 880 x 280, captions on a rgba(0,0,0,.72) 10 px pill, take moved down 50 px (`dy`), `dropw` removes words a new in-point cuts through, `in_fade` softens the first cut.
 
 Added 10 Dec (parkrun v2.1): two men running on a tarmac park path, Pexels 19203050 (img/park-racers.jpg). `panel_from_beat` hides the motion panel until that beat.
+
+## Reference layout (154K/189K), `build_ref.py` + `reels_ref.json` (11 Dec)
+`python3 build_ref.py <r01|r03|r04> <work dir>` (work dir holds raw/, txm/, img/, <tx_id>.keep.json; cuts via `CUT_GAP=0.35 python3 cuts.py`). Header photos to license before posting (P286):
+- r01 xmas-plate.jpg: HelloFresh IE, hellofresh.ie/recipes/christmas-roast-turkey-dinner-670558739e048437c2cba090
+- r01 xmas-run.jpg: Echo Live / PA, echolive.ie/nationalnews/arid-41542996.html (Stormont Christmas Day parkrun)
+- r03 pb-porridge.jpg: Occasionally Eggs, occasionallyeggs.com/banana-porridge
+- r03 stitch.jpg: Marathon Handbook, marathonhandbook.com/side-stitch-wont-go-away/
+- r04 hyrox-run-lane.jpg: Concept2 blog, concept2.com/blog/2025-hyrox-world-championships-recap
