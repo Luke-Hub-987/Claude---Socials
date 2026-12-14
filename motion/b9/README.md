@@ -9,7 +9,7 @@ Raw file -> video (matched by the spoken opening): 1teFJz Intro A + 1wHP4r share
 
 Photos (license before posting; graded +18% contrast, -20% saturation, 2.5% grain):
 - 01 rugby-mud.jpg: Irish Times, irishtimes.com/sport/gamely-battling-the-elements-1.1239235
-- 02 gaa-floodlit.jpg: the42.ie (floodlit Newtownshandrum squad, used 8 Dec)
+- 02 gaa-floodlit.jpg: Irish News, irishnews.com/gaa/gaelic-football/neil-loughran-why-friday-night-lights-debate-is-worth-a-serious-look-3IYBVRAZS5B2TEBFJMTFISDGZY/ (Gaelic football under lights)
 - 03 squat.jpg: Tom's Guide, tomsguide.com/wellness/fitness/im-a-personal-trainer-5-things-i-wish-id-known-before-trying-barbell-squats-for-the-first-time
 - 06 bagels.jpg: Pexels 28056731 (free licence)
 - 09 marathon-start.jpg: runabc.co.uk/manchester-marathon-race-report-2024 (Manchester start)
