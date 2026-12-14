@@ -1,0 +1,650 @@
+{
+ "v01": {
+  "out": "01_ERN_Trial_30m_Before_Rugby.mp4",
+  "ost": [
+   "What exactly to eat",
+   "30 mins before rugby"
+  ],
+  "parts": [
+   {
+    "src": "1teFJzGYgijYXZesZ43AaTKQ6MbrSwiNC.mov",
+    "tx": "1teFJz",
+    "from": 0,
+    "to": 8
+   },
+   {
+    "src": "1wHP4rHYB85zuYxOtq6oC42DU81LqXBD-.mov",
+    "tx": "1wHP4r",
+    "from": 0,
+    "to": 75
+   }
+  ],
+  "top": {
+   "kind": "split",
+   "left": "dg:d01",
+   "right": "rugby-mud.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "phrases": [
+   [
+    "As you see",
+    "Because you see"
+   ],
+   [
+    "pre-matched",
+    "pre-match"
+   ],
+   [
+    "180b",
+    "180 bpm"
+   ],
+   [
+    "gush",
+    "gut"
+   ],
+   [
+    "match taste setup",
+    "match-day setup"
+   ],
+   [
+    "0-fibre",
+    "zero-fibre"
+   ],
+   [
+    "comment a clock",
+    "comment CLOCK"
+   ],
+   [
+    "free match and 95 fuel clock",
+    "free match-day and 9-to-5 fuel clock"
+   ],
+   [
+    "2.30pm",
+    "2:30pm"
+   ],
+   [
+    "15-20",
+    "15 to 20"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bclock\\b(?= below)",
+    "CLOCK"
+   ]
+  ]
+ },
+ "v02": {
+  "out": "02_ERN_Trial_30m_Before_GAA.mp4",
+  "ost": [
+   "What top GAA players eat",
+   "30 mins before throw-in"
+  ],
+  "parts": [
+   {
+    "src": "1JWOCgaeKQULrF6ktF6tpWwY7IcrARf2F.mov",
+    "tx": "1JWOCg",
+    "from": 0,
+    "to": 11
+   },
+   {
+    "src": "1wHP4rHYB85zuYxOtq6oC42DU81LqXBD-.mov",
+    "tx": "1wHP4r",
+    "from": 0,
+    "to": 75
+   }
+  ],
+  "top": {
+   "kind": "split",
+   "left": "gaa-floodlit.jpg",
+   "right": "dg:d02",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "phrases": [
+   [
+    "As you see",
+    "Because you see"
+   ],
+   [
+    "pre-matched",
+    "pre-match"
+   ],
+   [
+    "180b",
+    "180 bpm"
+   ],
+   [
+    "gush",
+    "gut"
+   ],
+   [
+    "match taste setup",
+    "match-day setup"
+   ],
+   [
+    "0-fibre",
+    "zero-fibre"
+   ],
+   [
+    "comment a clock",
+    "comment CLOCK"
+   ],
+   [
+    "free match and 95 fuel clock",
+    "free match-day and 9-to-5 fuel clock"
+   ],
+   [
+    "2.30pm",
+    "2:30pm"
+   ],
+   [
+    "15-20",
+    "15 to 20"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bclock\\b(?= below)",
+    "CLOCK"
+   ]
+  ]
+ },
+ "v03": {
+  "out": "03_LUKE_100kg_Squat_Fast_5K.mp4",
+  "ost": [
+   "How to lift a 100kg squat",
+   "without slowing your 5K"
+  ],
+  "parts": [
+   {
+    "src": "1IuGpiXCkYd8DIat5xTZHlB76a9J2r_bZ.mov",
+    "tx": "1IuGpi",
+    "from": 0,
+    "to": 99,
+    "drop_ranges": [
+     [
+      19.1,
+      21.6
+     ],
+     [
+      89.3,
+      93.8
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "split",
+   "left": "dg:d03",
+   "right": "squat.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "Pay your protein",
+    "Pair your protein"
+   ],
+   [
+    "6.30am",
+    "6:30am"
+   ],
+   [
+    "5.30pm, 6.00pm",
+    "5:30 or 6pm"
+   ],
+   [
+    "Third is to don't drink",
+    "Third: don't drink"
+   ],
+   [
+    "11 hour",
+    "11-hour"
+   ],
+   [
+    "sore glycogen empty quads",
+    "sore, glycogen-empty quads"
+   ],
+   [
+    "9-5",
+    "9-to-5"
+   ],
+   [
+    "50 %",
+    "50%"
+   ]
+  ],
+  "fix": []
+ },
+ "v04": {
+  "out": "04_ERN_Trial_2_Weeks_Before_GAA.mp4",
+  "ost": [
+   "What to do 2 weeks",
+   "before GAA pre-season"
+  ],
+  "parts": [
+   {
+    "src": "1k4jzwAoyrwXUppxGv1aWhpHq23bdW8M3.mov",
+    "tx": "1k4jzw",
+    "from": 0,
+    "to": 92,
+    "drop_ranges": [
+     [
+      68.2,
+      71.05
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d04"
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "On Christmas",
+    "Every Christmas"
+   ],
+   [
+    "Germany pitch training",
+    "January pitch training"
+   ],
+   [
+    "5km of road runs",
+    "5km road runs"
+   ],
+   [
+    "90 %",
+    "90%"
+   ],
+   [
+    "carbs and solid",
+    "carbs and salt"
+   ],
+   [
+    "for my 1pm lunch",
+    "from your 1pm lunch"
+   ]
+  ],
+  "fix": []
+ },
+ "v05": {
+  "out": "05_ERN_Trial_When_To_Eat_7pm_Run.mp4",
+  "ost": [
+   "When to eat after lunch",
+   "so 7pm runs feel easy"
+  ],
+  "parts": [
+   {
+    "src": "15cRoqD8alXEoB26POcGkaXgUBOboJDOD.mov",
+    "tx": "15cRoq",
+    "from": 0,
+    "to": 99,
+    "drop_ranges": [
+     [
+      73.1,
+      74.95
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d05"
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "birthday clock",
+    "workday clock"
+   ],
+   [
+    "3.30pm",
+    "3:30pm"
+   ],
+   [
+    "5.45pm",
+    "5:45pm"
+   ],
+   [
+    "at 20 minutes",
+    "20 minutes"
+   ],
+   [
+    "9-5",
+    "9-to-5"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bclock\\b(?= below)",
+    "CLOCK"
+   ]
+  ]
+ },
+ "v06": {
+  "out": "06_LUKE_40c_Bagel_vs_3Euro_Fuel.mp4",
+  "ost": [
+   "When a 40c shop bagel",
+   "beats \u20ac3 sports fuel"
+  ],
+  "parts": [
+   {
+    "src": "1aXmDA2TzT29DMPnRDxI3vGzScB5Hn6TT.mov",
+    "tx": "1aXmDA",
+    "from": 0,
+    "to": 106
+   }
+  ],
+  "top": {
+   "kind": "split",
+   "left": "bagels.jpg",
+   "right": "dg:d06",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "stamp": "40c / 48g STARCH"
+  },
+  "phrases": [
+   [
+    "40 -cent",
+    "40c"
+   ],
+   [
+    "40-cent",
+    "40c"
+   ],
+   [
+    "2-euro",
+    "\u20ac2"
+   ],
+   [
+    "3-euro",
+    "\u20ac3"
+   ],
+   [
+    "makes 0-cents",
+    "makes zero sense"
+   ],
+   [
+    "48-50 grams",
+    "48 to 50g"
+   ],
+   [
+    "full -bred bagel",
+    "full bagel"
+   ],
+   [
+    "70 %",
+    "70%"
+   ],
+   [
+    "5.45",
+    "5:45"
+   ],
+   [
+    "5.30pm",
+    "5:30pm"
+   ],
+   [
+    "kids snacks",
+    "kids' snacks"
+   ]
+  ],
+  "fix": []
+ },
+ "v07": {
+  "out": "07_ERN_Trial_Half_Time_Fuel.mp4",
+  "ost": [
+   "What to eat at half-time",
+   "so legs don't die late"
+  ],
+  "parts": [
+   {
+    "src": "1k93otcjut39WlEAVdPrgEmD5y9J3mof-.mov",
+    "tx": "1k93ot",
+    "from": 0,
+    "to": 118,
+    "drop_ranges": [
+     [
+      104.6,
+      111.1
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d07"
+  },
+  "phrases": [
+   [
+    "free match at 95 fuel clock",
+    "free match-day and 9-to-5 fuel clock"
+   ],
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "25-30 grams",
+    "25 to 30g"
+   ],
+   [
+    "half-stitch",
+    "half stitch"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bclock\\b(?= below)",
+    "CLOCK"
+   ]
+  ]
+ },
+ "v08": {
+  "out": "08_LUKE_70km_Week_Full_Time_Job.mp4",
+  "ost": [
+   "How to run 70km a week",
+   "with a full-time job"
+  ],
+  "parts": [
+   {
+    "src": "15uLcwnKVLOAMGEnLO3iY_b6TJXKqi1Nk.mov",
+    "tx": "15uLcw",
+    "from": 0,
+    "to": 111,
+    "drop_ranges": [
+     [
+      95.4,
+      98.1
+     ],
+     [
+      101.0,
+      104.2
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d08"
+  },
+  "phrases": [
+   [
+    "Bring in the 5 days",
+    "That brings the 5 days"
+   ],
+   [
+    "5.45pm",
+    "5:45pm"
+   ],
+   [
+    "40-hour",
+    "40-hour"
+   ]
+  ],
+  "fix": []
+ },
+ "v09": {
+  "out": "09_COLLAB_14_Days_Before_Marathon_Wk1.mp4",
+  "ost": [
+   "What to do 14 days",
+   "before marathon Week 1"
+  ],
+  "parts": [
+   {
+    "src": "1A7YwzZyAXFt3Zk-6wv5A1GcnUiEuoGJZ.mov",
+    "tx": "1A7Ywz",
+    "from": 0,
+    "to": 103,
+    "drop_ranges": [
+     [
+      92.95,
+      94.65
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "split",
+   "left": "dg:d09",
+   "right": "marathon-start.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "zero hero work as needed",
+    "zero hero workouts needed"
+   ],
+   [
+    "week 1",
+    "Week 1"
+   ],
+   [
+    "week 3",
+    "Week 3"
+   ],
+   [
+    "75 %",
+    "75%"
+   ],
+   [
+    "in your soleus",
+    "and your soleus"
+   ],
+   [
+    "the model spikes",
+    "the mileage spikes"
+   ]
+  ],
+  "fix": []
+ }
+}

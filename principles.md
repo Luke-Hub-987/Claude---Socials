@@ -7038,3 +7038,6 @@ Luke on the 154K/189K-layout reels: "We need better more aesthetic and clear pin
 
 ## P287: No burned-in captions on the reference-layout reels (Luke, 11 Dec)
 Luke: "Asked for no captions get rid of them." His "no captions on it also please" meant the video, and I read it as the photos (my miss: when an instruction can be read two ways, ask before rendering). The 154K/189K layout is header photos + blue title box + Luke, nothing else on screen; `"captions": false` in `motion/wa/reels_ref.json`.
+
+## P288: The 9-video Diagrams-of-Thought format (Luke, 14 Dec)
+Luke's spec for the batch of 9: word-level cuts (every gap >= 0.18 s down to 60 to 80 ms, 30 ms lead-in, 100 ms tail, energy threshold +10 to +12 dB over each clip's cabin-noise floor, cross-checked with Whisper), target 44 to 56 s; the top 1080 x 650 is an archival schematic (paper #F2EFE9, #111 3px lines, black stamps for the numbers) or half schematic, half graded editorial photo; the #248BF2 two-line pill sits static on the y 650 seam; 1.00x / 1.035x punch-ins on the beats; captions 2 to 4 words at y ~1440 (this spec brings captions back, superseding P287 for this format); render the day's post first. Pipeline `motion/b9/`.
