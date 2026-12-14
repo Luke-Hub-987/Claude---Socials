@@ -68,7 +68,13 @@ def clean_words(txid, work):
 def auto_drops(part, work):
     p = os.path.join(work, f"rs_{part['tx']}.json")
     if not os.path.exists(p) or part.get("no_auto"): return []
-    return [[a, b] for a, b, *_ in json.load(open(p))["drops"] if [round(a, 1), round(b, 1)] not in [[round(x, 1), round(y, 1)] for x, y in part.get("keep_auto", [])]]
+    d = json.load(open(p))
+    out = [[a, b] for a, b, *_ in d["drops"] if b - a > 0.1 and [round(a, 1), round(b, 1)] not in [[round(x, 1), round(y, 1)] for x, y in part.get("keep_auto", [])]]
+    if not part.get("no_fillers"):
+        for a, b, w in d["words"]:
+            if re.sub(r"[^a-z]", "", w.lower()) in ("um", "uh", "erm", "er", "ah", "hmm", "mm") and b - a > 0.08:
+                out.append([a - 0.02, b + 0.02])
+    return out
 
 
 def out_words(cfg, segs, work):
@@ -76,7 +82,7 @@ def out_words(cfg, segs, work):
     f = out_time_map(segs); res = []
     for si, part in enumerate(cfg["parts"]):
         drops = part.get("drop_ranges", []) + auto_drops(part, work)
-        for a, b, w in clean_words(part["tx"], work):
+        for a, b, w in words_of(part["tx"], work):
             if not (part["from"] - 0.05 <= a < part["to"]) or any(r[0] <= a < r[1] for r in drops): continue
             oa = f(si, a)
             if oa is None: oa = f(si, min((x[1] for x in segs if x[0] == si and x[1] >= a), default=a))
@@ -120,11 +126,16 @@ def plan(cfg, work):
     for si, part in enumerate(cfg["parts"]):
         src = os.path.join(work, "raw", part["src"])
         x = load_wav(src, work)
-        ws = [w for w in clean_words(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
+        ws = [w for w in words_of(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
         ws = [w for w in ws if not any(abs(w[0] - d) < 0.12 for d in part.get("drop_at", []))]
         runs, floor, thr = speech_runs(x, ws, part["from"], part["to"])
-        for r in part.get("drop_ranges", []) + auto_drops(part, work):      # retakes and false starts
-            runs = [q for q in runs if q[1] <= r[0] or q[0] >= r[1]]
+        for r in part.get("drop_ranges", []) + auto_drops(part, work):      # retakes, false starts, fillers
+            nr = []
+            for q in runs:                               # cut the range out of a run, keep what is either side
+                if q[1] <= r[0] or q[0] >= r[1]: nr.append(q); continue
+                if q[0] < r[0] and r[0] - q[0] >= 0.06: nr.append([q[0], r[0]])
+                if q[1] > r[1] and q[1] - r[1] >= 0.06: nr.append([r[1], q[1]])
+            runs = nr
         info.append(dict(src=part["src"], floor=round(float(floor), 1), thr=round(float(thr), 1), runs=len(runs)))
         for k, (a, b) in enumerate(runs):
             pa = 0.03 if (si == 0 and k == 0) else 0.035
@@ -342,6 +353,14 @@ def lib_entry(key, work):
 
 
 def still(key, work, out, focus=(0.5, 0.5)):
+    if key.startswith("old:") or key.startswith("pxn:"):          # real sport photos (Luke, 14 Dec)
+        if key.startswith("old:"):
+            p = open(os.path.join(work, "allimgs.txt")).read().split("\n")[int(key[4:])]
+            p = p if os.path.isabs(p) else os.path.join(os.path.dirname(work), p)
+        else:
+            p = os.path.join(work, "pxn", key[4:] + ".jpg")
+        grade(cover(p, 2160, 1300, focus)).save(out)
+        return
     ch, e = lib_entry(key, work)
     p = os.path.join(work, "libL", f"{e['id']}.jpg"); os.makedirs(os.path.dirname(p), exist_ok=True)
     if not os.path.exists(p):
@@ -389,7 +408,9 @@ def main():
     for c in caps:
         if BEATS.match(c[2]) and (not bts or c[0] - bts[-1] > 2): bts.append(round(c[0], 3))
     json.dump(dict(segs=segs, caps=caps, beats=bts, info=info), open(f"{tmp}/plan.json", "w"), indent=0)
-    if os.environ.get("PLAN_ONLY"): print(round(dur, 2), info); return
+    if os.environ.get("PLAN_ONLY"):
+        sh = shot_times(cfg, out_words(cfg, segs, work), dur)
+        print(round(dur, 2), len(sh), "shots", [round(x["end"] - x["start"], 1) for x in sh]); return
 
     hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png")
@@ -402,9 +423,11 @@ def main():
     # punch-in: 1.035x from beat 1 to beat 2, 1.00x from beat 2 to 3, ...
     zon = [(bts[i], bts[i + 1] if i + 1 < len(bts) else dur + 1) for i in range(0, len(bts), 2)]
     zexpr = "+".join(f"between(t,{a:.3f},{b - 0.001:.3f})" for a, b in zon) or "0"
-    Z = f"({cfg.get('base_zoom', 1.04)}*(1+0.035*gt({zexpr},0)))"
     hy = cfg["head_y"]                                  # hair top at 1080 x 1920, before any zoom
     gap = cfg.get("head_gap", 20)
+    pb = 739                                            # pill bottom (pill is drawn later; same size for every 2-line OST)
+    z0 = max(cfg.get("base_zoom", 1.04), (H - TOP + pb + gap - TOP) / (1920 - hy) + 0.004)   # enough height to lift the head
+    Z = f"({z0:.4f}*(1+0.035*gt({zexpr},0)))"
     inputs, fc, vl = [], [], []
     for si, part in enumerate(cfg["parts"]):
         inputs += ["-i", os.path.join(work, "raw", part["src"])]

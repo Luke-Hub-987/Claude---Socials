@@ -623,3 +623,4 @@ twice without being checked against the winners (P99).
 - [ ] **P286:** each header photo shows the exact thing the title names (stranger test: topic understood without the title); editorial/recipe photography, source page logged for Luke to license; no text added on the photo; no generic stock mood shot.
 - [ ] **P287:** reference-layout reels carry no burned-in captions (`"captions": false`); an instruction that reads two ways gets asked before the render.
 - [ ] **P288:** (Diagrams-of-Thought format) max gap <= 0.18 s by the cut threshold; 44 to 56 s or say why; static two-line pill on the seam; schematic text >= 32 px and above y 545; captions 2 to 4 words, spellings fixed; render the day's post first.
+- [ ] **P289:** no captions; top images are real sport photos that change on the phrase they show (2 to 5 s each), sources logged; hair top ~20 px under the pill measured on a render; restarts and fillers cut and each cut verified by a second listen.

@@ -79,66 +79,66 @@
   "shots": [
    [
     "",
-    "fa121"
+    "pxn:29461012"
    ],
    [
     "your main",
-    "fa67"
+    "old:199"
    ],
    [
-    "Because you see",
-    "pa88"
+    "you see pre",
+    "old:270"
    ],
    [
     "once your heart",
-    "fa18"
+    "old:154"
    ],
    [
     "blood pulls",
-    "ju102"
+    "old:550"
    ],
    [
-    "oats or heavy",
-    "fa86"
+    "So fat",
+    "old:236"
    ],
    [
     "So here's the exact",
-    "di67"
+    "pxn:33879960"
    ],
    [
     "Eat your last",
-    "fa127"
+    "old:205"
    ],
    [
-    "So your stomach",
-    "fa9"
+    "two bagels",
+    "old:457"
+   ],
+   [
+    "completely empty",
+    "pxn:34085835"
    ],
    [
     "Before you walk out",
-    "pa122"
+    "pxn:5383814"
    ],
    [
     "When you come back",
-    "fa179"
+    "pxn:4162589"
    ],
    [
     "crisp",
-    "fa29"
-   ],
-   [
-    "small sips",
-    "pa3"
+    "pxn:7260278"
    ],
    [
     "Never gulp",
-    "pa174"
+    "old:466"
    ],
    [
     "If you enjoy",
-    "fa188"
+    "pxn:29715707"
    ]
   ],
-  "head_y": 805,
+  "head_y": 867,
   "captions": false
  },
  "v02": {
@@ -221,66 +221,66 @@
   "shots": [
    [
     "",
-    "pa50"
+    "old:70"
    ],
    [
     "nobody is chewing",
-    "pa53"
+    "old:79"
    ],
    [
-    "Because you see",
-    "pa88"
+    "you see pre",
+    "old:95"
    ],
    [
     "once your heart",
-    "fa18"
+    "old:154"
    ],
    [
     "blood pulls",
-    "ju102"
+    "old:548"
    ],
    [
-    "oats or heavy",
-    "fa86"
+    "So fat",
+    "old:236"
    ],
    [
     "So here's the exact",
-    "di67"
+    "old:467"
    ],
    [
     "Eat your last",
-    "fa127"
+    "old:205"
    ],
    [
-    "So your stomach",
-    "fa9"
+    "two bagels",
+    "old:457"
+   ],
+   [
+    "completely empty",
+    "old:476"
    ],
    [
     "Before you walk out",
-    "pa122"
+    "pxn:5383814"
    ],
    [
     "When you come back",
-    "fa179"
+    "pxn:4162589"
    ],
    [
     "crisp",
-    "fa29"
-   ],
-   [
-    "small sips",
-    "pa3"
+    "pxn:7260278"
    ],
    [
     "Never gulp",
-    "pa174"
+    "old:466"
    ],
    [
     "If you enjoy",
-    "fa188"
+    "old:72"
    ]
   ],
-  "head_y": 805,
+  "head_y": 867,
   "captions": false
  },
  "v03": {
@@ -297,12 +297,12 @@
     "to": 99,
     "drop_ranges": [
      [
-      19.1,
-      21.6
-     ],
-     [
       89.3,
       93.8
+     ],
+     [
+      49.45,
+      52.12
      ]
     ]
    }
@@ -374,78 +374,66 @@
   "shots": [
    [
     "",
-    "di14"
-   ],
-   [
-    "Monday is now",
-    "fa156"
+    "old:105"
    ],
    [
     "feel like lead",
-    "fa97"
+    "old:506"
    ],
    [
     "Because you see",
-    "di17"
+    "old:551"
    ],
    [
-    "sore",
-    "fa113"
+    "means you're trying",
+    "old:515"
    ],
    [
     "So here's how",
-    "di37"
+    "old:194"
    ],
    [
     "First is",
-    "di21"
-   ],
-   [
-    "Do your speed run",
-    "fa153"
+    "old:541"
    ],
    [
     "then lift",
-    "fa63"
+    "old:283"
    ],
    [
     "That gives you",
-    "ju110"
+    "old:542"
    ],
    [
     "Second is",
-    "pa123"
-   ],
-   [
-    "Do three sets",
-    "fa86"
+    "old:289"
    ],
    [
     "rack the bar",
-    "fa95"
+    "old:121"
    ],
    [
     "Going to failure",
-    "pa95"
+    "old:519"
    ],
    [
-    "don't drink",
-    "pa172"
+    "Third is",
+    "old:537"
    ],
    [
-    "chocolate milk",
-    "pa179"
+    "Pay your protein",
+    "pxn:8878710"
    ],
    [
-    "I'd love to hear",
-    "di93"
+    "I'd love",
+    "old:464"
    ],
    [
     "Send me",
-    "fa188"
+    "old:545"
    ]
   ],
-  "head_y": 790,
+  "head_y": 852,
   "captions": false
  },
  "v04": {
@@ -522,66 +510,66 @@
   "shots": [
    [
     "",
-    "di70"
+    "old:159"
    ],
    [
     "tweak a hamstring",
-    "pa1"
+    "old:298"
    ],
    [
     "because you see",
-    "pa90"
+    "old:510"
    ],
    [
-    "winter grass",
-    "fa160"
+    "braking on heavy",
+    "old:91"
    ],
    [
     "So instead",
-    "fa19"
+    "old:467"
    ],
    [
     "Twice a week",
-    "fa71"
+    "old:73"
    ],
    [
     "Start on the end",
-    "di154"
+    "old:72"
    ],
    [
-    "Hold",
-    "fa18"
+    "Hold 90",
+    "old:548"
    ],
    [
-    "walk all the way",
-    "di51"
+    "Then walk all",
+    "old:476"
    ],
    [
     "Secondly",
-    "di17"
+    "old:518"
    ],
    [
     "bulletproof",
-    "fa81"
+    "old:523"
    ],
    [
-    "thirdly",
-    "fa67"
+    "stop showing up",
+    "old:477"
    ],
    [
-    "Take",
-    "fa29"
+    "Take 30",
+    "pxn:7260278"
    ],
    [
     "cramp",
-    "pa56"
+    "old:50"
    ],
    [
     "If you enjoyed",
-    "fa188"
+    "old:70"
    ]
   ],
-  "head_y": 765,
+  "head_y": 827,
   "captions": false
  },
  "v05": {
@@ -659,66 +647,66 @@
   "shots": [
    [
     "",
-    "pa98"
+    "old:493"
    ],
    [
-    "the mistake",
-    "di37"
+    "the mistake usually",
+    "old:196"
    ],
    [
     "Because you see",
-    "di38"
+    "old:516"
    ],
    [
     "office coffee",
-    "fa125"
+    "old:465"
    ],
    [
     "ruin your sleep",
-    "fa112"
+    "pxn:6037729"
    ],
    [
     "Here is the exact",
-    "fa53"
+    "old:65"
    ],
    [
-    "At your",
-    "fa105"
+    "At your 1pm lunch",
+    "old:405"
    ],
    [
     "Base your lunch",
-    "fa127"
+    "old:205"
    ],
    [
     "Cut caffeine",
-    "pa3"
+    "old:192"
    ],
    [
-    "pinch of salt",
-    "fa44"
+    "500ml",
+    "old:524"
    ],
    [
     "chug",
-    "pa174"
+    "old:466"
    ],
    [
     "Then at",
-    "fa7"
+    "pxn:17124738"
    ],
    [
     "rice cakes",
-    "fa29"
+    "pxn:7260278"
    ],
    [
     "It leaves your stomach",
-    "fa28"
+    "old:153"
    ],
    [
     "If you enjoy",
-    "fa188"
+    "old:464"
    ]
   ],
-  "head_y": 790,
+  "head_y": 852,
   "captions": false
  },
  "v06": {
@@ -795,74 +783,66 @@
   "shots": [
    [
     "",
-    "di109"
+    "old:511"
    ],
    [
     "ran a poll",
-    "fa94"
+    "old:458"
    ],
    [
     "But honestly",
-    "fa47"
+    "old:553"
    ],
    [
     "Because you see",
-    "fa59"
-   ],
-   [
-    "wheat starch",
-    "fa152"
+    "old:508"
    ],
    [
     "If you're standing",
-    "fa8"
+    "pxn:7936643"
    ],
    [
-    "buying sports",
-    "fa129"
+    "buying sports nutrition",
+    "old:466"
    ],
    [
     "So there are only",
-    "fa82"
+    "old:547"
    ],
    [
     "The first is",
-    "fa153"
+    "old:541"
    ],
    [
     "Dense bread",
-    "fa183"
+    "old:457"
    ],
    [
     "The second is",
-    "pa90"
+    "pxn:17124738"
    ],
    [
-    "plastic bag",
-    "pa122"
-   ],
-   [
-    "petrol station",
-    "pa126"
+    "Chewing a cold",
+    "old:458"
    ],
    [
     "And third",
-    "di70"
+    "old:387"
    ],
    [
-    "Eat",
-    "fa84"
+    "Eat 40",
+    "old:511"
    ],
    [
     "Save sports fuel",
-    "fa44"
+    "old:526"
    ],
    [
     "What is your best",
-    "di93"
+    "old:530"
    ]
   ],
-  "head_y": 785,
+  "head_y": 847,
   "captions": false
  },
  "v07": {
@@ -881,6 +861,16 @@
      [
       104.6,
       111.1
+     ],
+     [
+      69.59,
+      71.2
+     ]
+    ],
+    "keep_auto": [
+     [
+      109.39,
+      112.92
      ]
     ]
    }
@@ -932,74 +922,74 @@
   "shots": [
    [
     "",
-    "fa121"
+    "old:79"
    ],
    [
-    "orange quarters",
-    "fa177"
+    "two orange",
+    "old:478"
    ],
    [
-    "won't fuel",
-    "pa90"
+    "which won't fuel",
+    "old:514"
    ],
    [
     "Because you see",
-    "pa50"
+    "pxn:4162589"
    ],
    [
     "the manager",
-    "di10"
+    "old:95"
    ],
    [
-    "seconds to get",
-    "di51"
+    "90 seconds",
+    "pxn:31744920"
    ],
    [
     "So here's the exact",
-    "di67"
+    "old:70"
    ],
    [
     "Before kick",
-    "pa122"
+    "pxn:5383814"
    ],
    [
     "never leave it",
-    "pa71"
+    "old:93"
    ],
    [
     "Spend the first",
-    "pa73"
+    "old:495"
    ],
    [
-    "heart rate drops",
-    "di156"
+    "So your heart",
+    "old:154"
    ],
    [
     "Skip",
-    "fa111"
+    "old:466"
    ],
    [
     "Because that sugar",
-    "pa56"
+    "old:296"
    ],
    [
-    "Take",
-    "fa76"
+    "Take 25",
+    "old:402"
    ],
    [
     "three small sips",
-    "pa3"
+    "old:524"
    ],
    [
-    "It hits your bloodstream",
-    "ju102"
+    "It hits your",
+    "old:548"
    ],
    [
     "If you enjoy",
-    "fa188"
+    "old:467"
    ]
   ],
-  "head_y": 775,
+  "head_y": 837,
   "captions": false
  },
  "v08": {
@@ -1018,10 +1008,6 @@
      [
       95.4,
       98.1
-     ],
-     [
-      101.0,
-      104.2
      ]
     ]
    }
@@ -1048,70 +1034,70 @@
   "shots": [
    [
     "",
-    "fa94"
+    "old:496"
    ],
    [
     "Which works",
-    "di37"
+    "old:194"
    ],
    [
     "Because you see",
-    "fa112"
+    "pxn:6037729"
    ],
    [
     "So here is the exact",
-    "fa156"
+    "old:159"
    ],
    [
-    "Tuesday",
-    "fa18"
+    "Tuesday is",
+    "old:153"
    ],
    [
     "This comes with",
-    "fa160"
+    "old:523"
    ],
    [
-    "Wednesday",
-    "fa166"
+    "Wednesday is",
+    "old:542"
    ],
    [
     "This will help",
-    "di70"
+    "old:543"
    ],
    [
     "Thursday and Friday",
-    "ju110"
+    "old:521"
    ],
    [
     "never sit on the sofa",
-    "ju15"
+    "pxn:7579316"
    ],
    [
-    "Sunday",
-    "ju97"
+    "Put your gear",
+    "pxn:4162589"
    ],
    [
-    "That brings",
-    "fa53"
+    "Sunday is",
+    "old:387"
+   ],
+   [
+    "Bring in",
+    "old:65"
    ],
    [
     "But fuel every",
-    "fa153"
+    "old:541"
    ],
    [
     "brain stays sharp",
-    "di9"
+    "old:196"
    ],
    [
     "What weekly mileage",
-    "di93"
-   ],
-   [
-    "If you enjoyed",
-    "fa188"
+    "old:464"
    ]
   ],
-  "head_y": 765,
+  "head_y": 827,
   "captions": false
  },
  "v09": {
@@ -1126,12 +1112,7 @@
     "tx": "1A7Ywz",
     "from": 0,
     "to": 103,
-    "drop_ranges": [
-     [
-      92.95,
-      94.65
-     ]
-    ]
+    "drop_ranges": []
    }
   ],
   "top": {
@@ -1193,58 +1174,58 @@
   "shots": [
    [
     "",
-    "fa156"
+    "old:345"
    ],
    [
     "But most",
-    "pa1"
+    "old:298"
    ],
    [
     "This is because",
-    "fa128"
+    "pxn:6037729"
    ],
    [
-    "jumping straight",
-    "fa160"
+    "shocks cold",
+    "old:510"
    ],
    [
     "So here is the exact",
-    "di150"
+    "old:549"
    ],
    [
-    "First is to run",
-    "fa94"
+    "First is",
+    "old:521"
    ],
    [
-    "So if your",
-    "di70"
+    "tick over",
+    "old:542"
    ],
    [
     "Second is",
-    "fa90"
+    "pxn:792615"
    ],
    [
     "calf raises",
-    "di17"
+    "old:461"
    ],
    [
     "Third is",
-    "fa49"
+    "pxn:41314117"
    ],
    [
     "Fourth is",
-    "fa29"
+    "pxn:7260278"
    ],
    [
-    "Or after work",
-    "di156"
+    "cold morning",
+    "old:483"
    ],
    [
     "If you enjoyed",
-    "fa188"
+    "old:341"
    ]
   ],
-  "head_y": 685,
+  "head_y": 790,
   "captions": false
  }
 }
