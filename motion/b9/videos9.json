@@ -75,7 +75,71 @@
     "\\bclock\\b(?= below)",
     "CLOCK"
    ]
-  ]
+  ],
+  "shots": [
+   [
+    "",
+    "fa121"
+   ],
+   [
+    "your main",
+    "fa67"
+   ],
+   [
+    "Because you see",
+    "pa88"
+   ],
+   [
+    "once your heart",
+    "fa18"
+   ],
+   [
+    "blood pulls",
+    "ju102"
+   ],
+   [
+    "oats or heavy",
+    "fa86"
+   ],
+   [
+    "So here's the exact",
+    "di67"
+   ],
+   [
+    "Eat your last",
+    "fa127"
+   ],
+   [
+    "So your stomach",
+    "fa9"
+   ],
+   [
+    "Before you walk out",
+    "pa122"
+   ],
+   [
+    "When you come back",
+    "fa179"
+   ],
+   [
+    "crisp",
+    "fa29"
+   ],
+   [
+    "small sips",
+    "pa3"
+   ],
+   [
+    "Never gulp",
+    "pa174"
+   ],
+   [
+    "If you enjoy",
+    "fa188"
+   ]
+  ],
+  "head_y": 805,
+  "captions": false
  },
  "v02": {
   "out": "02_ERN_Trial_30m_Before_GAA.mp4",
@@ -153,7 +217,71 @@
     "\\bclock\\b(?= below)",
     "CLOCK"
    ]
-  ]
+  ],
+  "shots": [
+   [
+    "",
+    "pa50"
+   ],
+   [
+    "nobody is chewing",
+    "pa53"
+   ],
+   [
+    "Because you see",
+    "pa88"
+   ],
+   [
+    "once your heart",
+    "fa18"
+   ],
+   [
+    "blood pulls",
+    "ju102"
+   ],
+   [
+    "oats or heavy",
+    "fa86"
+   ],
+   [
+    "So here's the exact",
+    "di67"
+   ],
+   [
+    "Eat your last",
+    "fa127"
+   ],
+   [
+    "So your stomach",
+    "fa9"
+   ],
+   [
+    "Before you walk out",
+    "pa122"
+   ],
+   [
+    "When you come back",
+    "fa179"
+   ],
+   [
+    "crisp",
+    "fa29"
+   ],
+   [
+    "small sips",
+    "pa3"
+   ],
+   [
+    "Never gulp",
+    "pa174"
+   ],
+   [
+    "If you enjoy",
+    "fa188"
+   ]
+  ],
+  "head_y": 805,
+  "captions": false
  },
  "v03": {
   "out": "03_LUKE_100kg_Squat_Fast_5K.mp4",
@@ -242,7 +370,83 @@
     "50%"
    ]
   ],
-  "fix": []
+  "fix": [],
+  "shots": [
+   [
+    "",
+    "di14"
+   ],
+   [
+    "Monday is now",
+    "fa156"
+   ],
+   [
+    "feel like lead",
+    "fa97"
+   ],
+   [
+    "Because you see",
+    "di17"
+   ],
+   [
+    "sore",
+    "fa113"
+   ],
+   [
+    "So here's how",
+    "di37"
+   ],
+   [
+    "First is",
+    "di21"
+   ],
+   [
+    "Do your speed run",
+    "fa153"
+   ],
+   [
+    "then lift",
+    "fa63"
+   ],
+   [
+    "That gives you",
+    "ju110"
+   ],
+   [
+    "Second is",
+    "pa123"
+   ],
+   [
+    "Do three sets",
+    "fa86"
+   ],
+   [
+    "rack the bar",
+    "fa95"
+   ],
+   [
+    "Going to failure",
+    "pa95"
+   ],
+   [
+    "don't drink",
+    "pa172"
+   ],
+   [
+    "chocolate milk",
+    "pa179"
+   ],
+   [
+    "I'd love to hear",
+    "di93"
+   ],
+   [
+    "Send me",
+    "fa188"
+   ]
+  ],
+  "head_y": 790,
+  "captions": false
  },
  "v04": {
   "out": "04_ERN_Trial_2_Weeks_Before_GAA.mp4",
@@ -314,7 +518,71 @@
     "from your 1pm lunch"
    ]
   ],
-  "fix": []
+  "fix": [],
+  "shots": [
+   [
+    "",
+    "di70"
+   ],
+   [
+    "tweak a hamstring",
+    "pa1"
+   ],
+   [
+    "because you see",
+    "pa90"
+   ],
+   [
+    "winter grass",
+    "fa160"
+   ],
+   [
+    "So instead",
+    "fa19"
+   ],
+   [
+    "Twice a week",
+    "fa71"
+   ],
+   [
+    "Start on the end",
+    "di154"
+   ],
+   [
+    "Hold",
+    "fa18"
+   ],
+   [
+    "walk all the way",
+    "di51"
+   ],
+   [
+    "Secondly",
+    "di17"
+   ],
+   [
+    "bulletproof",
+    "fa81"
+   ],
+   [
+    "thirdly",
+    "fa67"
+   ],
+   [
+    "Take",
+    "fa29"
+   ],
+   [
+    "cramp",
+    "pa56"
+   ],
+   [
+    "If you enjoyed",
+    "fa188"
+   ]
+  ],
+  "head_y": 765,
+  "captions": false
  },
  "v05": {
   "out": "05_ERN_Trial_When_To_Eat_7pm_Run.mp4",
@@ -387,7 +655,71 @@
     "\\bclock\\b(?= below)",
     "CLOCK"
    ]
-  ]
+  ],
+  "shots": [
+   [
+    "",
+    "pa98"
+   ],
+   [
+    "the mistake",
+    "di37"
+   ],
+   [
+    "Because you see",
+    "di38"
+   ],
+   [
+    "office coffee",
+    "fa125"
+   ],
+   [
+    "ruin your sleep",
+    "fa112"
+   ],
+   [
+    "Here is the exact",
+    "fa53"
+   ],
+   [
+    "At your",
+    "fa105"
+   ],
+   [
+    "Base your lunch",
+    "fa127"
+   ],
+   [
+    "Cut caffeine",
+    "pa3"
+   ],
+   [
+    "pinch of salt",
+    "fa44"
+   ],
+   [
+    "chug",
+    "pa174"
+   ],
+   [
+    "Then at",
+    "fa7"
+   ],
+   [
+    "rice cakes",
+    "fa29"
+   ],
+   [
+    "It leaves your stomach",
+    "fa28"
+   ],
+   [
+    "If you enjoy",
+    "fa188"
+   ]
+  ],
+  "head_y": 790,
+  "captions": false
  },
  "v06": {
   "out": "06_LUKE_40c_Bagel_vs_3Euro_Fuel.mp4",
@@ -459,7 +791,79 @@
     "kids' snacks"
    ]
   ],
-  "fix": []
+  "fix": [],
+  "shots": [
+   [
+    "",
+    "di109"
+   ],
+   [
+    "ran a poll",
+    "fa94"
+   ],
+   [
+    "But honestly",
+    "fa47"
+   ],
+   [
+    "Because you see",
+    "fa59"
+   ],
+   [
+    "wheat starch",
+    "fa152"
+   ],
+   [
+    "If you're standing",
+    "fa8"
+   ],
+   [
+    "buying sports",
+    "fa129"
+   ],
+   [
+    "So there are only",
+    "fa82"
+   ],
+   [
+    "The first is",
+    "fa153"
+   ],
+   [
+    "Dense bread",
+    "fa183"
+   ],
+   [
+    "The second is",
+    "pa90"
+   ],
+   [
+    "plastic bag",
+    "pa122"
+   ],
+   [
+    "petrol station",
+    "pa126"
+   ],
+   [
+    "And third",
+    "di70"
+   ],
+   [
+    "Eat",
+    "fa84"
+   ],
+   [
+    "Save sports fuel",
+    "fa44"
+   ],
+   [
+    "What is your best",
+    "di93"
+   ]
+  ],
+  "head_y": 785,
+  "captions": false
  },
  "v07": {
   "out": "07_ERN_Trial_Half_Time_Fuel.mp4",
@@ -524,7 +928,79 @@
     "\\bclock\\b(?= below)",
     "CLOCK"
    ]
-  ]
+  ],
+  "shots": [
+   [
+    "",
+    "fa121"
+   ],
+   [
+    "orange quarters",
+    "fa177"
+   ],
+   [
+    "won't fuel",
+    "pa90"
+   ],
+   [
+    "Because you see",
+    "pa50"
+   ],
+   [
+    "the manager",
+    "di10"
+   ],
+   [
+    "seconds to get",
+    "di51"
+   ],
+   [
+    "So here's the exact",
+    "di67"
+   ],
+   [
+    "Before kick",
+    "pa122"
+   ],
+   [
+    "never leave it",
+    "pa71"
+   ],
+   [
+    "Spend the first",
+    "pa73"
+   ],
+   [
+    "heart rate drops",
+    "di156"
+   ],
+   [
+    "Skip",
+    "fa111"
+   ],
+   [
+    "Because that sugar",
+    "pa56"
+   ],
+   [
+    "Take",
+    "fa76"
+   ],
+   [
+    "three small sips",
+    "pa3"
+   ],
+   [
+    "It hits your bloodstream",
+    "ju102"
+   ],
+   [
+    "If you enjoy",
+    "fa188"
+   ]
+  ],
+  "head_y": 775,
+  "captions": false
  },
  "v08": {
   "out": "08_LUKE_70km_Week_Full_Time_Job.mp4",
@@ -568,7 +1044,75 @@
     "40-hour"
    ]
   ],
-  "fix": []
+  "fix": [],
+  "shots": [
+   [
+    "",
+    "fa94"
+   ],
+   [
+    "Which works",
+    "di37"
+   ],
+   [
+    "Because you see",
+    "fa112"
+   ],
+   [
+    "So here is the exact",
+    "fa156"
+   ],
+   [
+    "Tuesday",
+    "fa18"
+   ],
+   [
+    "This comes with",
+    "fa160"
+   ],
+   [
+    "Wednesday",
+    "fa166"
+   ],
+   [
+    "This will help",
+    "di70"
+   ],
+   [
+    "Thursday and Friday",
+    "ju110"
+   ],
+   [
+    "never sit on the sofa",
+    "ju15"
+   ],
+   [
+    "Sunday",
+    "ju97"
+   ],
+   [
+    "That brings",
+    "fa53"
+   ],
+   [
+    "But fuel every",
+    "fa153"
+   ],
+   [
+    "brain stays sharp",
+    "di9"
+   ],
+   [
+    "What weekly mileage",
+    "di93"
+   ],
+   [
+    "If you enjoyed",
+    "fa188"
+   ]
+  ],
+  "head_y": 765,
+  "captions": false
  },
  "v09": {
   "out": "09_COLLAB_14_Days_Before_Marathon_Wk1.mp4",
@@ -646,6 +1190,61 @@
    ]
   ],
   "fix": [],
-  "oy": 590
+  "shots": [
+   [
+    "",
+    "fa156"
+   ],
+   [
+    "But most",
+    "pa1"
+   ],
+   [
+    "This is because",
+    "fa128"
+   ],
+   [
+    "jumping straight",
+    "fa160"
+   ],
+   [
+    "So here is the exact",
+    "di150"
+   ],
+   [
+    "First is to run",
+    "fa94"
+   ],
+   [
+    "So if your",
+    "di70"
+   ],
+   [
+    "Second is",
+    "fa90"
+   ],
+   [
+    "calf raises",
+    "di17"
+   ],
+   [
+    "Third is",
+    "fa49"
+   ],
+   [
+    "Fourth is",
+    "fa29"
+   ],
+   [
+    "Or after work",
+    "di156"
+   ],
+   [
+    "If you enjoyed",
+    "fa188"
+   ]
+  ],
+  "head_y": 685,
+  "captions": false
  }
 }

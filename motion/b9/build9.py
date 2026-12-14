@@ -57,6 +57,33 @@ def words_of(txid, work):
     return [(float(a), float(b), w) for s in json.load(open(os.path.join(work, "txm", txid + ".json"))) for a, b, w in s["w"]]
 
 
+def clean_words(txid, work):
+    """Words from the windowed small.en re-listen (it leaves out fluffs and restarts); falls back to medium.en."""
+    p = os.path.join(work, f"rs_{txid}.json")
+    if os.path.exists(p):
+        return [(float(a), float(b), " " + w) for a, b, w in json.load(open(p))["words"]]
+    return words_of(txid, work)
+
+
+def auto_drops(part, work):
+    p = os.path.join(work, f"rs_{part['tx']}.json")
+    if not os.path.exists(p) or part.get("no_auto"): return []
+    return [[a, b] for a, b, *_ in json.load(open(p))["drops"] if [round(a, 1), round(b, 1)] not in [[round(x, 1), round(y, 1)] for x, y in part.get("keep_auto", [])]]
+
+
+def out_words(cfg, segs, work):
+    """Kept words in output time (for the image triggers)."""
+    f = out_time_map(segs); res = []
+    for si, part in enumerate(cfg["parts"]):
+        drops = part.get("drop_ranges", []) + auto_drops(part, work)
+        for a, b, w in clean_words(part["tx"], work):
+            if not (part["from"] - 0.05 <= a < part["to"]) or any(r[0] <= a < r[1] for r in drops): continue
+            oa = f(si, a)
+            if oa is None: oa = f(si, min((x[1] for x in segs if x[0] == si and x[1] >= a), default=a))
+            if oa is not None: res.append((oa, w.strip()))
+    return res
+
+
 def speech_runs(x, words, t0, t1):
     """Runs of speech inside [t0, t1]: energy >= floor + 11 dB, near a Whisper word."""
     hop = SR // 100                                     # 10 ms frames
@@ -64,8 +91,9 @@ def speech_runs(x, words, t0, t1):
     rms = np.sqrt(np.mean(x[: n * hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
     db = 20 * np.log10(rms)
     near = np.zeros(n, bool)
-    for a, b, _ in words:
-        near[max(0, int((a - 0.15) * 100)): min(n, int((b + 0.15) * 100) + 1)] = True
+    for a, b, *_ in words:
+        if b - a > 0.9: a = b - 0.45                    # a stretched word hides a stall or a restart before it; the word itself is at the end
+        near[max(0, int((a - 0.12) * 100)): min(n, int((b + 0.12) * 100) + 1)] = True
     floor = np.percentile(db[~near] if (~near).sum() > 50 else db, 30)
     thr = floor + 11
     m = (db >= thr) & near
@@ -92,10 +120,10 @@ def plan(cfg, work):
     for si, part in enumerate(cfg["parts"]):
         src = os.path.join(work, "raw", part["src"])
         x = load_wav(src, work)
-        ws = [w for w in words_of(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
+        ws = [w for w in clean_words(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
         ws = [w for w in ws if not any(abs(w[0] - d) < 0.12 for d in part.get("drop_at", []))]
         runs, floor, thr = speech_runs(x, ws, part["from"], part["to"])
-        for r in part.get("drop_ranges", []):           # retakes and false starts
+        for r in part.get("drop_ranges", []) + auto_drops(part, work):      # retakes and false starts
             runs = [q for q in runs if q[1] <= r[0] or q[0] >= r[1]]
         info.append(dict(src=part["src"], floor=round(float(floor), 1), thr=round(float(thr), 1), runs=len(runs)))
         for k, (a, b) in enumerate(runs):
@@ -304,6 +332,51 @@ def caption_png(text, out):
     return (W - im.width) // 2, 1440 - im.height // 2
 
 
+LIBS = {"pa": "pained-expressions", "fa": "false-planets", "ju": "justesses", "di": "diagrams-of-thought"}
+
+
+def lib_entry(key, work):
+    ch = LIBS[key[:2]]; d = os.path.join(work, "lib", ch)
+    items = [e for e in json.load(open(os.path.join(d, "index.json"))) if os.path.exists(os.path.join(d, f"{e['id']}.jpg"))]
+    return ch, items[int(key[2:])]
+
+
+def still(key, work, out, focus=(0.5, 0.5)):
+    ch, e = lib_entry(key, work)
+    p = os.path.join(work, "libL", f"{e['id']}.jpg"); os.makedirs(os.path.dirname(p), exist_ok=True)
+    if not os.path.exists(p):
+        import urllib.request
+        for u in (e["large"], e["orig"]):
+            try:
+                open(p, "wb").write(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "EngineRoomVideoBot/1.0"}), timeout=40).read()); break
+            except Exception: continue
+    cover(p, 2160, 1300, focus).save(out)
+
+
+def shot_times(cfg, words, dur):
+    """cfg['shots'] = [[trigger phrase, image key, (focus)], ...]; each image starts when its phrase is said."""
+    toks = [re.sub(r"[^a-z0-9]", "", w.lower()) for _, w in words]
+    res, pos = [], 0
+    for i, sh in enumerate(cfg["shots"]):
+        trig, key = sh[0], sh[1]
+        t = 0.0
+        if i:
+            pat = [re.sub(r"[^a-z0-9]", "", x.lower()) for x in trig.split()]
+            hit = None
+            for j in range(pos, len(toks) - len(pat) + 1):
+                if toks[j:j + len(pat)] == pat: hit = j; break
+            if hit is None:
+                print("WARN trigger not found:", trig, file=sys.stderr); continue
+            t = max(0.0, words[hit][0] - 0.08); pos = hit + 1
+        res.append(dict(start=round(t, 3), key=key, focus=sh[2] if len(sh) > 2 else (0.5, 0.5), trig=trig))
+    for _ in range(2):
+        for i in range(len(res)):
+            res[i]["end"] = res[i + 1]["start"] if i + 1 < len(res) else dur
+        res = [r for r in res if r["end"] - r["start"] > 0.3]
+    res[0]["start"] = 0.0
+    return res
+
+
 def main():
     vid, work = sys.argv[1], sys.argv[2]
     cfg = json.load(open(os.path.join(HERE, "videos9.json")))[vid]
@@ -318,18 +391,20 @@ def main():
     json.dump(dict(segs=segs, caps=caps, beats=bts, info=info), open(f"{tmp}/plan.json", "w"), indent=0)
     if os.environ.get("PLAN_ONLY"): print(round(dur, 2), info); return
 
-    hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0)); hdr.paste(top_zone(cfg, work), (0, 0))
+    hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png")
     hdr.alpha_composite(Image.open(f"{tmp}/pill.png")); hdr.save(f"{tmp}/header.png")
-    pos = []
-    for i, (s, e, t) in enumerate(caps):
-        pos.append(caption_png(t, f"{tmp}/c{i:03d}.png"))
+    shots = shot_times(cfg, out_words(cfg, segs, work), dur)
+    json.dump(shots, open(f"{tmp}/shots.json", "w"), indent=0)
+    for i, sh in enumerate(shots):
+        still(sh["key"], work, f"{tmp}/s{i:02d}.png", sh.get("focus", (0.5, 0.5)))
 
     # punch-in: 1.035x from beat 1 to beat 2, 1.00x from beat 2 to 3, ...
     zon = [(bts[i], bts[i + 1] if i + 1 < len(bts) else dur + 1) for i in range(0, len(bts), 2)]
     zexpr = "+".join(f"between(t,{a:.3f},{b - 0.001:.3f})" for a, b in zon) or "0"
-    Z = f"(1+0.035*gt({zexpr},0))"
-    oy, fy = cfg.get("oy", 640), cfg.get("face_y", 1005)
+    Z = f"({cfg.get('base_zoom', 1.04)}*(1+0.035*gt({zexpr},0)))"
+    hy = cfg["head_y"]                                  # hair top at 1080 x 1920, before any zoom
+    gap = cfg.get("head_gap", 20)
     inputs, fc, vl = [], [], []
     for si, part in enumerate(cfg["parts"]):
         inputs += ["-i", os.path.join(work, "raw", part["src"])]
@@ -339,18 +414,27 @@ def main():
         fc.append(f"[{si}:v]select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos{flip},setsar=1[v{si}]")
         vl.append(f"[v{si}]")
     n = len(cfg["parts"])
-    # concat in segment order (parts are contiguous blocks in output order)
     fc.append(f"{''.join(vl)}concat=n={n}:v=1:a=0[vc]" if n > 1 else "[v0]null[vc]")
+    # head top sits `gap` px under the pill (pill bottom = py1), whatever the zoom
     fc.append(f"[vc]scale=w='trunc(1080*{Z}/2)*2':h='trunc(1920*{Z}/2)*2':eval=frame:flags=lanczos,"
-              f"crop=1080:{H - TOP}:x='(iw-1080)/2':y='{fy}*iw/1080-{fy - oy}',"
+              f"crop=1080:{H - TOP}:x='(iw-1080)/2':y='min({hy}*iw/1080-{py1 + gap - TOP},ih-{H - TOP})',"
               f"unsharp=3:3:0.25:3:3:0.0[lk]")
     k = n
+    tl = []
+    for i, sh in enumerate(shots):                       # the top zone: one image per beat, slow push-in
+        d = sh["end"] - sh["start"]
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", f"{tmp}/s{i:02d}.png"]
+        fc.append(f"[{k}:v]scale=w='trunc(1080*(1+0.07*t/{d:.3f})/2)*2':h='trunc(650*(1+0.07*t/{d:.3f})/2)*2':eval=frame:flags=lanczos,"
+                  f"crop=1080:650,setsar=1,fps={FPS},format=yuv420p[t{i}]")
+        tl.append(f"[t{i}]"); k += 1
+    fc.append(f"{''.join(tl)}concat=n={len(tl)}:v=1:a=0[top]")
     inputs += ["-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}:d={dur:.3f}"]; bg = k; k += 1
     inputs += ["-loop", "1", "-framerate", str(FPS), "-i", f"{tmp}/header.png"]; hk = k; k += 1
     fc.append(f"[{bg}:v][lk]overlay=0:{TOP}:shortest=1[b0]")
-    fc.append(f"[b0][{hk}:v]overlay=0:0:shortest=1[b1]")
+    fc.append(f"[b0][top]overlay=0:0:eof_action=repeat[b0t]")
+    fc.append(f"[b0t][{hk}:v]overlay=0:0:shortest=1[b1]")
     last = "b1"
-    if cfg.get("captions", True):
+    if cfg.get("captions", False):
         for i, (s0, e0, t) in enumerate(caps):
             inputs += ["-loop", "1", "-framerate", str(FPS), "-i", f"{tmp}/c{i:03d}.png"]
             fc.append(f"[{last}][{k}:v]overlay={pos[i][0]}:{pos[i][1]}:shortest=1:enable='gte(t,{s0:.3f})*lt(t,{e0:.3f})'[o{i}]")
