@@ -244,3 +244,4 @@ names. 50/50, plain arm reply-to luke+plain@ for counting. Klaviyo draft. 1 Dec 
 2 real replies (0.3 per 100), 5 unsubs: asks about us get nothing; asks about the reader do.
 Campaign 10 Dec (Batch 5 survey, Luke's own copy, plain, A/B subject + sender): `emails/2026-12-10-batch-5-survey-campaign.md`. Klaviyo draft
 01M9CSB2YX1N7YAVSG3RTSFGZ8, 562 recipients, Thu 20:45 prefilled, not scheduled. Replies by Sun 13 Dec; each reply gets a 1-step fuel fix for its Q2 window.
+Report 9-15 Dec: `ideas/2026-12-15-klaviyo-report-9-15-dec.md`. Batch 5 survey actually sent Wed 9 Dec 20:45: 556 delivered, A 45.3% / B 51.8% open, 2 unsubs, 2 bounces, 17 replies (3.1 per 100, best since 22 Oct). 1 sign-up all week; forms 0 views. 4 of the 22 named people have no Klaviyo profile: no adding without consent. Template lesson: empty <title>, <br><br> between paragraphs.
