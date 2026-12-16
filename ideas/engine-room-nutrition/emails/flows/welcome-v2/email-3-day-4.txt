@@ -1,0 +1,18 @@
+Hi {{ first_name|default:'there' }},
+
+Almost every blow-up at 32K comes down to two mistakes made in the first half hour, when you feel great and the crowd is loud:
+
+1. Running the first 10K 10–15 seconds per K too fast
+Run your first 10K 5 to 10 seconds per K slower than goal pace (5:45–5:50/km for sub-4; 5:25–5:30/km for 3:45; 5:05–5:10/km for 3:30). Being 45 to 60 seconds behind at halfway is your race going to plan. Trust the 10K clock sign over your GPS watch, which reads ~1% long in big city races.
+
+2. Burning out your stomach on warm syrup too early
+When we surveyed runners on this list, the #1 complaint by a mile was gagging at the thought of ripping open another warm gel at 28K.
+
+On your long runs, use real, light-chew carbs early while your heart rate is calm—eat a shop Rice Krispies Square or 5–6 Jelly Babies 20 minutes before starting and again at 30 minutes in. Save your gels for the second half, and wash every single one down with 3–4 sips of plain water (never sports drink).
+
+Hold back for 10K, protect your stomach early, and you'll be flying past people walking at 35K.
+
+Luke
+
+{{ organization.name }}
+{% unsubscribe %}

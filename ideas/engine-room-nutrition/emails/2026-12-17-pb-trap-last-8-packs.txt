@@ -1,0 +1,45 @@
+Hi {{ first_name|default:'there' }},
+
+17 of our 25 free Batch #5 Tasting Packs were claimed after last week's note, leaving 8 spots before we shut the list on Sunday night.
+
+Going through every reply after work this week, two exact fuelling headaches came up again and again.
+
+If you're training over Christmas or starting a spring marathon block in January, steal both of these fixes using normal shop food right now:
+
+1. The 5:15pm "peanut butter handbrake" before a 7pm session
+One runner told us he eats half a bagel with peanut butter and banana at 5pm because a banana on its own leaves him starving, while a full bagel feels too heavy for 7pm training.
+
+It isn't the bagel sitting heavy. It's the peanut butter.
+
+Fat and heavy protein act like a handbrake on your stomach. Keep the full white bagel at 5:15pm, bin the peanut butter, and put jam or honey on it instead. You get ~55g of fast carbs so you aren't starving, and your stomach is clear by the first kilometre at 7pm. (If you're stuck in traffic inside 45 minutes of training, drop the bread bulk and eat a shop Rice Krispies Square with water.)
+
+2. The 28K warm-gel gag (11 out of 17 replies hit this)
+Your stomach turns late in a marathon because blood is out in your working legs and you've been tipping thick syrup onto a dry gut for two hours.
+
+On your next long run, save gels for the second half. Eat a normal shop Rice Krispies Square or 5–6 Jelly Babies 20 minutes before you start and again at 30 minutes in while your heart rate is calm. When you switch to gels after halfway, you aren't already sick of sweet goo by 28K.
+
+That exact gap—needing fast, salty, two-bite carbs that don't freeze into a brick in your car or sit like cement at high heart rate—is why Jamie and I binned 4 batches across four food scientists and are finalising Batch #5 with Food Scientist #5 right now.
+
+It still isn't for sale.
+
+If you missed last week's note and want one of the final 8 free Batch #5 Tasting Packs (plus 48-hour Founding Insider access when Batch #1 drops), hit reply with 4 quick letters:
+
+1. What's up next for you?
+A. Spring marathon | B. Half / 10K / Parkrun | C. Running + GAA/soccer/rugby | D. Running + HYROX/gym | E. Training after work to stay sane
+
+2. Worst fuel window?
+A. 28K–32K gel nausea | B. 30 mins pre-start nerves | C. 5:15pm before 7pm training | D. 6am on black coffee | E. Legs in bits Monday after Sunday run/pints
+
+3. Current go-to when stuck?
+A. Gel | B. Fulfil / protein bar | C. Banana, jellies, or shop Rice Krispie square | D. Nothing—go empty
+
+4. Want one of the last 8 Batch #5 Tasting Packs?
+A. Yes—put me down for brutal honesty | B. No pack needed—just Batch #1 early access
+
+One line like "1A, 2C, 3B, 4A" is plenty (stick your spring race on the end if you've booked one). Jamie or I will reply personally with a tweak for your exact window.
+
+Luke
+
+You're getting this because you grabbed a pace plan at engineroomnutrition.com.
+{{ organization.name }}
+{% unsubscribe %}

@@ -1,0 +1,51 @@
+# 17 Dec + 20 Dec campaigns, Founding Insider tags, welcome flow v2 templates
+
+Built 16 Dec 2026 from Luke's 4-task brief (copy is Luke's, word for word). Everything is a draft or a saved template. Nothing is scheduled or live.
+
+## Task 1: tags and segments
+
+- 18 existing subscribed profiles on Email List updated with Founding_Insider, Tasting_Panel, Calendar_2027, Pain_Window, Current_Fuel and Race_Notes. No profiles were created and no one was subscribed.
+- Segment `UYn29b` "ERN - Founding Insiders" (Founding_Insider = true): **18**.
+- Segment `SDT8vY` "ERN - Batch 5 Tasting Panel" (Tasting_Panel = true): **16** (izzy and sgilgunn are false).
+
+## Task 2: Thursday 17 Dec
+
+- Campaign `01MA044DS5H1B4PGW8WGF4MKM5`, message `01MA044DWS65NENKZFXCQV30XD`, template `RXy5C9`.
+- Audience: Email List (575) minus Founding Insiders (18) and VnJGXX (5). The estimate is **547 recipients**, which is 28 below the list count. That gap is the two exclusions plus unsubscribed or suppressed profiles still on the list.
+- A/B test: 50/50 (winner_percentage 0). Variation A: "why half a bagel sits like a brick at 7pm". Variation B: "8 tasting packs left (and the 5pm peanut butter trap)". Both share one preview text.
+- Send time Thu 17 Dec 20:45 Dublin (20:45 UTC). Smart Sending is off, opens are tracked, clicks are not, no UTM. From and reply-to are Luke's address, with the sender name "Luke and Jamie".
+
+## Task 3: Sunday 20 Dec
+
+- Campaign `01MA044FE1ZG7NA8NZ1N6T6842`, message `01MA044FFXBJX7DNKVVSBC7VGH`, template `YhLy7r`.
+- Audience: Founding Insiders, an estimated **18**. Send time Sun 20 Dec 19:30 Dublin. Smart Sending is off, opens are tracked, clicks are not.
+
+## Task 4: welcome flow v2 (templates only; flow XASr57 untouched)
+
+| Step | Template | Intended subject | Intended preview |
+|---|---|---|---|
+| Email 2 (Day 2) | `XEKvuN` | 10 years of tax returns (and 4 binned batches) | Who's actually behind Engine Room—and why 5pm protein bars wreck 7pm runs. |
+| Email 3 (Day 4) | `X3JsSb` | Where the 32K wall actually gets built | Two mistakes in the first 30 minutes that ruin the last 10K. |
+| Email 4 (Day 7) | `WqHqfy` | quick 10-second check-in (4 letters) | Reply with 4 letters and I'll send back a shop-food tweak for your worst fuel window. |
+
+Klaviyo templates do not store a subject or preview, so set both when you swap each template into its flow step.
+
+## HTML rules (all 5 templates)
+
+- `<title></title>` is empty.
+- Paragraphs are separated by `<br><br>`, with `<br>` inside a block. There are no `<p>` margins.
+- White background, dark left-aligned 16px Arial text, no masthead, no buttons. The footer is grey 13px text in its own table row.
+- Every template has a plain-text part.
+
+Sources: the `.txt` and `.html` files next to this note, plus `flows/welcome-v2/`.
+
+## Problems to fix before sending (mentor notes)
+
+1. **The gel timing contradicts the brand numbers.** Both the 17 Dec email and welcome Email 3 say to "save gels for the second half", with only a square or jelly babies before the start and at 30 minutes. The brand rule, repeated in every video and email since October, is a first gel at 20 minutes, then a gel every 20 to 30 minutes (about 60 g an hour). One square at 30 minutes is about 20 g in the first 90 minutes, which leaves a large carb gap in the first half. That gap is the cause of the 28K wall the email is trying to fix. Email 3 sits in an evergreen flow, so the contradiction would reach every new subscriber. The fix is to keep the real-food idea but put it on the brand clock. For example: "Take something light at 20 minutes (half a Rice Krispies Square or 3 Jelly Babies) and a gel or the same again every 20 to 30 minutes after that."
+2. **The pack count is wrong.** Tasting_Panel is true for 16 profiles, so 16 packs are claimed and 9 remain, not 17 and 8. The 17 only works if graham, who is not in Klaviyo, holds a pack. If so, say "17 claimed", but the 8 left has to match your own sheet.
+3. **"11 out of 17" for the 28K gel window.** The tags show 10 of the 17 survey respondents chose 2A, including graham. Change it to 10 or check your sheet.
+4. **Em dashes and one mocking line.** There are em dashes throughout, plus "jobless 22-year-old influencer" in Email 2. Both break the humaniser and no-mockery rules. The influencer line is the bigger risk, because it sneers at someone to make you look good.
+5. **New claims to confirm.** These are "food scientists in Galway", "four food scientists", "10 years filing tax returns" for both of you, and "GPS reads ~1% long".
+6. **Sunday's audience misses Thursday's replies.** People who reply to Thursday's email won't receive Sunday's "you're locked in" note unless you set Founding_Insider = true on them before 19:30 Sunday. Tell me the emails and I'll tag them.
+7. **Email 4 promises tagging.** It says "We'll tag you as a Founding Insider". Someone has to tag every reply by hand each week, or the promise breaks (P259).
+8. **Tasting packs and shipping.** Food registration, allergen labelling and UK customs are still open (P259). Don't ask for shipping addresses on Sunday until these are settled.
