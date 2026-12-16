@@ -245,3 +245,6 @@ twice without being checked against the winners (P99).
 - [ ] **Email fuel advice on the brand clock** (P260): something at 20 min,
       then every 20 to 30 min, about 60 g/hour, with water. Every count in
       the copy matches the Klaviyo tags. No mockery in about-us lines.
+- [ ] **No overstated claims** (P261): no headcounts, years or precise
+      percentages unless Luke has confirmed them; no delivery promise before
+      food-safety sign-off; "X letters" matches the number of questions.

@@ -2,7 +2,7 @@ Hi {{ first_name|default:'there' }},
 
 Quick check-in from Jamie and me after work.
 
-Hit reply with 4 quick letters (like "1A, 2C, 3B") plus the race you're eyeing, and two things happen:
+Hit reply with 3 quick letters (like "1A, 2C, 3B") plus the race you're eyeing, and two things happen:
 1. One of us will personally reply with the exact 1-step shop-food tweak we'd make for your worst fuelling window right now.
 2. We'll tag you as an Engine Room Founding Insider so you get 48-hour early access before Batch #1 of our rice-crisp carb bar opens to the public.
 

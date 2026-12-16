@@ -4493,6 +4493,14 @@ Luke fixed three things in the 17 Dec drafts. The first was real-food advice tha
 - About-us copy says who we are, never who we aren't by mocking someone else.
 - In Klaviyo, a campaign variation keeps its own copy of the template, so a fix goes to the variation's template ID.
 
+## P261 (email): Never overstate who we are, and never promise delivery before sign-off (Luke, 16 Dec)
+Luke cut the claims "four food scientists", "Food Scientist #5", "10 years filing tax returns" for both founders and "GPS reads ~1% long". In their place he used wording that can't be wrong: "four binned batches", "our food technologist in Galway", "both work full-time in tax" and "often reads a little long". He also replaced "I'll email you for your shipping address" with a promise that waits for the Galway lab trial and food-safety paperwork to be signed off.
+
+**The rule:**
+- Counts of people, years and precise percentages appear only when Luke has confirmed them. Otherwise, use the softer true version.
+- Never collect addresses or promise delivery of food before food-safety sign-off.
+- Every count in a reply ask matches the number of questions asked.
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /

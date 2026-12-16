@@ -24,9 +24,9 @@ Built 16 Dec 2026 from Luke's 4-task brief (copy is Luke's, word for word). Ever
 
 | Step | Template | Intended subject | Intended preview |
 |---|---|---|---|
-| Email 2 (Day 2) | `XEKvuN` | 10 years of tax returns (and 4 binned batches) | Who's actually behind Engine Room, and why 5pm protein bars wreck 7pm runs. |
+| Email 2 (Day 2) | `XEKvuN` | Day jobs in tax (and 4 binned batches) (was "10 years of tax returns", which no longer matches the body) | Who's actually behind Engine Room, and why 5pm protein bars wreck 7pm runs. |
 | Email 3 (Day 4) | `X3JsSb` | Where the 32K wall actually gets built | Two mistakes in the first 30 minutes that ruin the last 10K. |
-| Email 4 (Day 7) | `WqHqfy` | quick 10-second check-in (4 letters) | Reply with 4 letters and I'll send back a shop-food tweak for your worst fuel window. |
+| Email 4 (Day 7) | `WqHqfy` | quick 10-second check-in (3 letters) | Reply with 3 letters and I'll send back a shop-food tweak for your worst fuel window. |
 
 Klaviyo templates do not store a subject or preview, so set both when you swap each template into its flow step.
 
@@ -63,3 +63,22 @@ All applied in Klaviyo and in the files here. Both campaigns are still **draft**
 - Templates updated: `RXy5C9`, `Y2t2X6`, `S2ajP2` (17 Dec); `YhLy7r`, `XiNHZ5` (20 Dec); `XEKvuN`, `X3JsSb`, `WqHqfy` (welcome v2). Every one has an empty title and uses `<br><br>` between paragraphs.
 
 Points 5 to 8 above are still open. A new one: Email 4 says "4 quick letters" but asks 3 questions.
+
+## Final cleanup, 16 Dec evening (Luke)
+
+The pack count stays at 16 claimed and 9 left. Graham has not opted in, so 16 matches segment SDT8vY.
+
+Updated in both the campaign copies (`Y2t2X6`, `S2ajP2`, `XiNHZ5`) and the master templates (`RXy5C9`, `YhLy7r`), plus the welcome templates `XEKvuN`, `X3JsSb` and `WqHqfy`:
+- **Thursday:** now reads "Jamie and I binned four batches and are now finalising Batch #5 with our food technologist in Galway." The "four food scientists" and "Food Scientist #5" lines are gone.
+- **Sunday:**
+  - "the final Batch #5 texture trial in Galway".
+  - The shipping line now reads "Once our Galway lab trial and food-safety paperwork are signed off, I'll email you directly to sort delivery for your pack along with a 3-question brutal-honesty scorecard."
+  - The preview is now "Tasting list locked. Here's where Batch #5 is at in Galway."
+- **Email 2:**
+  - "Jamie and I both work full-time in tax here in Ireland." This drops the 10-year claim.
+  - "a food lab in Galway".
+  - "we binned four batches and are finalising Batch #5 in Galway".
+- **Email 3:** now reads "GPS watch, which often reads a little long in big city races."
+- **Email 4:** now "3 quick letters", and the template is renamed "3-Letter Fuel Fix". The intended subject is "quick 10-second check-in (3 letters)" and the preview is "Reply with 3 letters and I'll send back a shop-food tweak for your worst fuel window."
+
+Points 1 to 5 and 8 above are closed. Still open: tagging Thursday's repliers before Sunday 19:30 (6), and Email 4's manual tagging promise (7).
