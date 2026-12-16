@@ -4484,6 +4484,15 @@ band, their fix), and the best story or answer wins a named prize (a Dead Legs
 mug, read out on the podcast). Say both next to the ask, and in the preview.
 Never offer the bar (P238). Only promise what Luke and Jamie can deliver.
 
+## P260 (email): Fuel advice sits on the brand clock, and counts match the tags (Luke, 16 Dec)
+Luke fixed three things in the 17 Dec drafts. The first was real-food advice that saved gels for the second half, which broke the brand clock. The second was a pack count that did not match the Tasting_Panel tag. The third was a sneering "jobless influencer" line in the about-us copy.
+
+**The rule:**
+- Any fuel advice, including real food, sits on the brand clock: something at 20 minutes, then every 20 to 30 minutes, about 60 g an hour, with water.
+- Every number in an email (packs left, "X out of Y") is checked against the Klaviyo tags or Luke's sheet before the draft goes up.
+- About-us copy says who we are, never who we aren't by mocking someone else.
+- In Klaviyo, a campaign variation keeps its own copy of the template, so a fix goes to the variation's template ID.
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /

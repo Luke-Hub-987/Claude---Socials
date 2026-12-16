@@ -2,9 +2,9 @@ Hi {{ first_name|default:'there' }},
 
 Quick Sunday night note just for the people who replied over the last ten days.
 
-Your name is officially locked onto our Founding Insider sheet—meaning you get 48-hour early access to Batch #1 before the public sees it, and if you asked for a Batch #5 Tasting Pack, your slot is reserved.
+Your name is officially locked onto our Founding Insider sheet. That means you get 48-hour early access to Batch #1 before the public sees it, and if you asked for a Batch #5 Tasting Pack, your slot is reserved.
 
-Here's where things sit right now: we're working through the final texture trial with Food Scientist #5 so the bar stays soft and light to chew in two bites even if it's been sitting in a freezing car door before a January morning run—without leaving sticky syrup on your fingers or heaviness in your stomach.
+Here's where things sit right now: we're working through the final texture trial with Food Scientist #5 so the bar stays soft and light to chew in two bites even if it's been sitting in a freezing car door before a January morning run, without leaving sticky syrup on your fingers or heaviness in your stomach.
 
 No action needed from you right now. Once Food Scientist #5 signs off the run, I'll email you directly for your shipping address along with a 3-question brutal-honesty scorecard.
 

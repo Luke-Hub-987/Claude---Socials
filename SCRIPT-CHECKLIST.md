@@ -242,3 +242,6 @@ twice without being checked against the winners (P99).
       (P96).
 - [ ] **A pinned comment** carrying the guide.
 - [ ] **Read the rates on day one and reach at day three** (P90, P92).
+- [ ] **Email fuel advice on the brand clock** (P260): something at 20 min,
+      then every 20 to 30 min, about 60 g/hour, with water. Every count in
+      the copy matches the Klaviyo tags. No mockery in about-us lines.

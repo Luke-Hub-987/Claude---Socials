@@ -2,7 +2,7 @@ Hi {{ first_name|default:'there' }},
 
 Hope the marathon pace plan from my first email is sitting saved on your phone.
 
-Since you're new here, a quick 30-second intro so you know you aren't getting emails from a jobless 22-year-old influencer with a "100-point morning routine."
+Since you're new here, a quick 30-second intro so you know who's on the other end of these emails: two working athletes with day jobs, fitting training around work like you.
 
 Jamie and I have spent the last 10 years filing tax returns from 9 to 5 here in Ireland. Training at 6am or 7pm is our mind wash. Weekends are for marathons and ultras.
 
@@ -10,11 +10,11 @@ For the last year, we've been working after hours with food scientists in Galway
 
 Most people grab a Fulfil or supermarket protein bar at 5:15pm in the car after work because they're starving after a 1pm lunch. Then they wonder why it sits in their stomach like cement for their whole 7pm run. Fat, fibre, and heavy protein pull the handbrake on your stomach the minute your heart rate climbs.
 
-Until our bar is ready (we binned Batches 1 to 4 and are finalising Batch #5 with Food Scientist #5 right now—nothing is for sale yet), steal this rule for evening runs:
+Until our bar is ready (we binned Batches 1 to 4 and are finalising Batch #5 with Food Scientist #5 right now, so nothing is for sale yet), steal this rule for evening runs:
 - 90+ mins before running: white bagel or toast with jam/honey (skip the peanut butter).
 - Inside 30–45 mins in the car: 1 normal shop Rice Krispies Square + water.
 
-Because you're on this list, you don't need to join any second waitlist—you'll hear here first before Batch #1 ever goes public.
+Because you're on this list, you don't need to join any second waitlist. You'll hear here first before Batch #1 ever goes public.
 
 Luke
 

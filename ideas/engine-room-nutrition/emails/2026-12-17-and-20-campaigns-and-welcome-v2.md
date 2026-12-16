@@ -10,21 +10,21 @@ Built 16 Dec 2026 from Luke's 4-task brief (copy is Luke's, word for word). Ever
 
 ## Task 2: Thursday 17 Dec
 
-- Campaign `01MA044DS5H1B4PGW8WGF4MKM5`, message `01MA044DWS65NENKZFXCQV30XD`, template `RXy5C9`.
+- Campaign `01MA044DS5H1B4PGW8WGF4MKM5`, message `01MA044DWS65NENKZFXCQV30XD`, source template `RXy5C9`. Klaviyo copies the template into each variation: A uses `Y2t2X6`, B uses `S2ajP2`. Edit those, not the source, to change what sends.
 - Audience: Email List (575) minus Founding Insiders (18) and VnJGXX (5). The estimate is **547 recipients**, which is 28 below the list count. That gap is the two exclusions plus unsubscribed or suppressed profiles still on the list.
-- A/B test: 50/50 (winner_percentage 0). Variation A: "why half a bagel sits like a brick at 7pm". Variation B: "8 tasting packs left (and the 5pm peanut butter trap)". Both share one preview text.
+- A/B test: 50/50 (winner_percentage 0). Variation A: "why half a bagel sits like a brick at 7pm". Variation B: "9 tasting packs left (and the 5pm peanut butter trap)". Both share one preview text.
 - Send time Thu 17 Dec 20:45 Dublin (20:45 UTC). Smart Sending is off, opens are tracked, clicks are not, no UTM. From and reply-to are Luke's address, with the sender name "Luke and Jamie".
 
 ## Task 3: Sunday 20 Dec
 
-- Campaign `01MA044FE1ZG7NA8NZ1N6T6842`, message `01MA044FFXBJX7DNKVVSBC7VGH`, template `YhLy7r`.
+- Campaign `01MA044FE1ZG7NA8NZ1N6T6842`, message `01MA044FFXBJX7DNKVVSBC7VGH`, source template `YhLy7r`; the variation's own copy is `XiNHZ5`.
 - Audience: Founding Insiders, an estimated **18**. Send time Sun 20 Dec 19:30 Dublin. Smart Sending is off, opens are tracked, clicks are not.
 
 ## Task 4: welcome flow v2 (templates only; flow XASr57 untouched)
 
 | Step | Template | Intended subject | Intended preview |
 |---|---|---|---|
-| Email 2 (Day 2) | `XEKvuN` | 10 years of tax returns (and 4 binned batches) | Who's actually behind Engine Room—and why 5pm protein bars wreck 7pm runs. |
+| Email 2 (Day 2) | `XEKvuN` | 10 years of tax returns (and 4 binned batches) | Who's actually behind Engine Room, and why 5pm protein bars wreck 7pm runs. |
 | Email 3 (Day 4) | `X3JsSb` | Where the 32K wall actually gets built | Two mistakes in the first 30 minutes that ruin the last 10K. |
 | Email 4 (Day 7) | `WqHqfy` | quick 10-second check-in (4 letters) | Reply with 4 letters and I'll send back a shop-food tweak for your worst fuel window. |
 
@@ -49,3 +49,17 @@ Sources: the `.txt` and `.html` files next to this note, plus `flows/welcome-v2/
 6. **Sunday's audience misses Thursday's replies.** People who reply to Thursday's email won't receive Sunday's "you're locked in" note unless you set Founding_Insider = true on them before 19:30 Sunday. Tell me the emails and I'll tag them.
 7. **Email 4 promises tagging.** It says "We'll tag you as a Founding Insider". Someone has to tag every reply by hand each week, or the promise breaks (P259).
 8. **Tasting packs and shipping.** Food registration, allergen labelling and UK customs are still open (P259). Don't ask for shipping addresses on Sunday until these are settled.
+
+## Fix pass, 16 Dec (Luke approved fixes 1 to 4)
+
+All applied in Klaviyo and in the files here. Both campaigns are still **draft** (checked after the edits). Flow XASr57 is untouched.
+
+- **Gel timing (1):** both the 17 Dec email and Email 3 now say: "take something light at 20 minutes (half a Rice Krispies Square or 3 Jelly Babies), then a gel or the same again every 20 to 30 minutes. That keeps you at about 60g of carbs an hour." The line "save gels for the second half" is gone.
+- **28K count (2):** now "10 out of 17".
+- **Pack count (3):** 16 claimed and 9 left, to match the 16 profiles tagged Tasting_Panel. If graham is confirmed as the 17th, change it to 17 claimed and 8 left in `Y2t2X6`, `S2ajP2` and the B subject.
+- **Em dashes and mockery (4):** no em dashes remain in the copy or previews. Email 2's influencer line is now: "two working athletes with day jobs, fitting training around work like you."
+- **Thursday:** the B subject is now "9 tasting packs left (and the 5pm peanut butter trap)". The preview for A and B is "Two shop-food fixes from this week's replies, plus the last 9 Batch #5 packs." The campaign is renamed "...Last 9 Tasting Packs (Plain Text)".
+- **Sunday:** the preview is now "Tasting list locked. Here's what Food Scientist #5 is running next."
+- Templates updated: `RXy5C9`, `Y2t2X6`, `S2ajP2` (17 Dec); `YhLy7r`, `XiNHZ5` (20 Dec); `XEKvuN`, `X3JsSb`, `WqHqfy` (welcome v2). Every one has an empty title and uses `<br><br>` between paragraphs.
+
+Points 5 to 8 above are still open. A new one: Email 4 says "4 quick letters" but asks 3 questions.
