@@ -90,7 +90,7 @@ def out_words(cfg, segs, work):
     return res
 
 
-def speech_runs(x, words, t0, t1):
+def speech_runs(x, words, t0, t1, gap_min=0.18):
     """Runs of speech inside [t0, t1]: energy >= floor + 11 dB, near a Whisper word."""
     hop = SR // 100                                     # 10 ms frames
     n = len(x) // hop
@@ -114,7 +114,7 @@ def speech_runs(x, words, t0, t1):
         else: i += 1
     merged = []                                        # holes under 0.18 s stay (they are inside speech)
     for a, b in runs:
-        if merged and a - merged[-1][1] < 0.18: merged[-1][1] = b
+        if merged and a - merged[-1][1] < gap_min: merged[-1][1] = b
         else: merged.append([a, b])
     merged = [r for r in merged if r[1] - r[0] >= 0.06]   # drop clicks
     return merged, floor, thr
@@ -128,7 +128,7 @@ def plan(cfg, work):
         x = load_wav(src, work)
         ws = [w for w in words_of(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
         ws = [w for w in ws if not any(abs(w[0] - d) < 0.12 for d in part.get("drop_at", []))]
-        runs, floor, thr = speech_runs(x, ws, part["from"], part["to"])
+        runs, floor, thr = speech_runs(x, ws, part["from"], part["to"], cfg.get("gap_min", 0.18))
         for r in part.get("drop_ranges", []) + auto_drops(part, work):      # retakes, false starts, fillers
             nr = []
             for q in runs:                               # cut the range out of a run, keep what is either side
@@ -138,8 +138,9 @@ def plan(cfg, work):
             runs = nr
         info.append(dict(src=part["src"], floor=round(float(floor), 1), thr=round(float(thr), 1), runs=len(runs)))
         for k, (a, b) in enumerate(runs):
-            pa = 0.03 if (si == 0 and k == 0) else 0.035
-            pb = 0.10 if (si == len(cfg["parts"]) - 1 and k == len(runs) - 1) else 0.035
+            pd = cfg.get("pad", 0.035)
+            pa = 0.03 if (si == 0 and k == 0) else pd
+            pb = 0.10 if (si == len(cfg["parts"]) - 1 and k == len(runs) - 1) else pd
             a = np.floor((a - pa) * FPS) / FPS; b = np.ceil((b + pb) * FPS) / FPS
             if segs and segs[-1][0] == si and a <= segs[-1][2]: segs[-1][2] = max(segs[-1][2], b)
             else: segs.append([si, max(0.0, a), b])
@@ -212,6 +213,9 @@ def phrase_fix(words, rules):
     return words
 
 
+STOP = {"a", "an", "the", "of", "to", "on", "in", "your", "my", "and", "from", "for", "with", "at", "by", "our", "night", "up"}
+
+
 def caption_chunks(cfg, segs, work):
     f = out_time_map(segs)
     words = []
@@ -234,11 +238,41 @@ def caption_chunks(cfg, segs, work):
         nxt_gap = words[i + 1][0] - w[1] if i + 1 < len(words) else 9
         if i + 1 < len(words) and words[i + 1][2][:1] == "-": continue      # keep throw-in, warm-up together
         clen = len("".join(x[2] for x in cur).strip())
-        if len(cur) >= 4 or clen >= 24 or (len(cur) >= 2 and (end_punct or nxt_gap > 0.25)) or (end_punct and w[2].strip().endswith((".", "?", "!"))):
+        if len(cur) >= cfg.get("cap_words", 4) or clen >= cfg.get("cap_chars", 24) or (len(cur) >= 2 and (end_punct or nxt_gap > 0.25)) or (end_punct and w[2].strip().endswith((".", "?", "!"))):
             chunks.append(cur); cur = []
     if cur:
         if chunks and len(cur) == 1: chunks[-1] += cur
         else: chunks.append(cur)
+    if cfg.get("cap_min2"):                          # rebuild: clauses, no 1-word clause, balanced 2-4 word captions
+        nwords = lambda ch: len("".join(w[2] if w[2][:1] in " -" else " " + w[2] for w in ch).split())
+        clauses, cur = [], []
+        for i, w in enumerate(words):
+            cur.append(w)
+            gap = words[i + 1][0] - w[1] if i + 1 < len(words) else 9
+            if i + 1 < len(words) and words[i + 1][2][:1] == "-": continue
+            if re.search(r"[.,?!:;]$", w[2].strip()) or gap > 0.25: clauses.append(cur); cur = []
+        if cur: clauses.append(cur)
+        i = 0
+        while i < len(clauses):
+            if len(clauses) > 1 and nwords(clauses[i]) == 1:
+                ends = re.search(r"[.?!]$", clauses[i][-1][2].strip())
+                j = i - 1 if (i and (ends or i + 1 >= len(clauses))) else i + 1
+                lo, hi = min(i, j), max(i, j); clauses[lo:hi + 1] = [clauses[lo] + clauses[hi]]; i = lo
+            else: i += 1
+        chunks = []
+        mw = cfg.get("cap_words", 4); mc = cfg.get("cap_chars", 22)
+        for cl in clauses:                           # best split of the clause: 2-4 words, short lines, no dangling 'the'
+            L = len(cl); best = [0.0] + [1e9] * L; back = [0] * (L + 1)
+            for j in range(1, L + 1):
+                for i in range(max(0, j - mw), j):
+                    piece = cl[i:j]; n = nwords(piece); ch = len("".join(w[2] for w in piece).strip())
+                    if n > mw or (n < 2 and L > 1): continue
+                    cost = best[i] + 1 + max(0, ch - mc) * 0.5 + (3 if _norm(piece[-1][2]) in STOP and j < L else 0) + (0.3 if n == 2 else 0)
+                    if cost < best[j]: best[j], back[j] = cost, i
+            if best[L] >= 1e9: chunks.append(cl); continue
+            cuts, j = [], L
+            while j: cuts.append((back[j], j)); j = back[j]
+            chunks += [cl[i:j] for i, j in reversed(cuts)]
     caps = []
     for c in chunks:
         txt = "".join(w[2] if w[2][:1] in " -" else " " + w[2] for w in c).strip()
@@ -313,11 +347,11 @@ def top_zone(cfg, work):
     return z
 
 
-def pill(lines, out):
-    f = ImageFont.truetype(F_PILL, 58)
+def pill(lines, out, size=58):
+    f = ImageFont.truetype(F_PILL, size)
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
     ws = [d0.textlength(l, font=f) for l in lines]
-    lh = round(58 * 1.15); tw = max(ws); pw = int(min(tw + 68, 1000)); ph = lh * 2 + 44
+    lh = round(size * 1.15); tw = max(ws); pw = int(min(tw + 68, 1000)); ph = lh * 2 + 44
     assert tw + 68 <= 1000, (lines, tw)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x0 = (W - pw) // 2; y0 = TOP - ph // 2
@@ -329,18 +363,23 @@ def pill(lines, out):
     return y0, y0 + ph
 
 
-def caption_png(text, out):
-    S = 2; f = ImageFont.truetype(F_CAP, 62 * S)
+def caption_png(text, out, size=62, cy=1440, shadow=False):
+    S = 2; f = ImageFont.truetype(F_CAP, size * S)
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
     bb = d0.textbbox((0, 0), text, font=f, stroke_width=6 * S)
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
     if tw > 990 * S:                                 # never wider than the frame: shrink
-        f = ImageFont.truetype(F_CAP, int(62 * S * 990 * S / tw)); bb = d0.textbbox((0, 0), text, font=f, stroke_width=6 * S)
+        f = ImageFont.truetype(F_CAP, int(size * S * 990 * S / tw)); bb = d0.textbbox((0, 0), text, font=f, stroke_width=6 * S)
         tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    im = Image.new("RGBA", (tw + 8 * S, th + 8 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.text((4 * S - bb[0], 4 * S - bb[1]), text, font=f, fill="white", stroke_width=6 * S, stroke_fill="black")
+    m = 20 * S if shadow else 4 * S
+    im = Image.new("RGBA", (tw + 2 * m, th + 2 * m), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if shadow:                                       # soft drop shadow, 4 px down, 10 px blur
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).text((m - bb[0], m + 4 * S - bb[1]), text, font=f, fill=(0, 0, 0, 150), stroke_width=6 * S, stroke_fill=(0, 0, 0, 150))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5 * S))); d = ImageDraw.Draw(im)
+    d.text((m - bb[0], m - bb[1]), text, font=f, fill="white", stroke_width=6 * S, stroke_fill="#111111")
     im = im.resize((im.width // S, im.height // S), Image.LANCZOS); im.save(out)
-    return (W - im.width) // 2, 1440 - im.height // 2
+    return (W - im.width) // 2, cy - im.height // 2
 
 
 LIBS = {"pa": "pained-expressions", "fa": "false-planets", "ju": "justesses", "di": "diagrams-of-thought"}
@@ -409,25 +448,45 @@ def main():
         if BEATS.match(c[2]) and (not bts or c[0] - bts[-1] > 2): bts.append(round(c[0], 3))
     json.dump(dict(segs=segs, caps=caps, beats=bts, info=info), open(f"{tmp}/plan.json", "w"), indent=0)
     if os.environ.get("PLAN_ONLY"):
-        sh = shot_times(cfg, out_words(cfg, segs, work), dur)
+        sh = [] if cfg["top"].get("static") else shot_times(cfg, out_words(cfg, segs, work), dur)
         print(round(dur, 2), len(sh), "shots", [round(x["end"] - x["start"], 1) for x in sh]); return
 
     hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png")
+    py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png", cfg.get("pill_size", 58))
     hdr.alpha_composite(Image.open(f"{tmp}/pill.png")); hdr.save(f"{tmp}/header.png")
-    shots = shot_times(cfg, out_words(cfg, segs, work), dur)
+    static = cfg["top"].get("static")
+    if static:                                          # one drawn panel for the whole video
+        shots = [dict(start=0, end=dur)]
+        top_zone(cfg, work).save(f"{tmp}/s00.png")
+    else:
+        shots = shot_times(cfg, out_words(cfg, segs, work), dur)
+        for i, sh in enumerate(shots):
+            still(sh["key"], work, f"{tmp}/s{i:02d}.png", sh.get("focus", (0.5, 0.5)))
     json.dump(shots, open(f"{tmp}/shots.json", "w"), indent=0)
-    for i, sh in enumerate(shots):
-        still(sh["key"], work, f"{tmp}/s{i:02d}.png", sh.get("focus", (0.5, 0.5)))
+    pos = []
+    if cfg.get("captions", False):
+        for i, c in enumerate(caps):
+            pos.append(caption_png(c[2], f"{tmp}/c{i:03d}.png", cfg.get("cap_size", 62), cfg.get("cap_y", 1440), cfg.get("cap_shadow", False)))
 
     # punch-in: 1.035x from beat 1 to beat 2, 1.00x from beat 2 to 3, ...
     zon = [(bts[i], bts[i + 1] if i + 1 < len(bts) else dur + 1) for i in range(0, len(bts), 2)]
+    if cfg.get("punch_phrases"):                        # punch in on the named phrases, hold to the end of that sentence
+        ow = out_words(cfg, segs, work); nw = [_norm(w) for _, w in ow]; zon = []
+        for ph in cfg["punch_phrases"]:
+            pw = [_norm(x) for x in ph.split()]
+            for i in range(len(ow) - len(pw) + 1):
+                if nw[i:i + len(pw)] == pw:
+                    t0 = ow[i][0]; t1 = dur + 1
+                    for j in range(i + 1, len(ow) - 1):
+                        if ow[j][0] - t0 > 1.5 and re.search(r"[.?!]$", ow[j][1]): t1 = ow[j + 1][0] - 0.05; break
+                    zon.append((max(0, t0 - 0.05), t1)); break
+        zon.sort()
     zexpr = "+".join(f"between(t,{a:.3f},{b - 0.001:.3f})" for a, b in zon) or "0"
     hy = cfg["head_y"]                                  # hair top at 1080 x 1920, before any zoom
     gap = cfg.get("head_gap", 20)
     pb = 739                                            # pill bottom (pill is drawn later; same size for every 2-line OST)
     z0 = max(cfg.get("base_zoom", 1.04), (H - TOP + pb + gap - TOP) / (1920 - hy) + 0.004)   # enough height to lift the head
-    Z = f"({z0:.4f}*(1+0.035*gt({zexpr},0)))"
+    Z = f"({z0:.4f}*(1+{cfg.get('punch', 1.035) - 1:.3f}*gt({zexpr},0)))"
     inputs, fc, vl = [], [], []
     for si, part in enumerate(cfg["parts"]):
         inputs += ["-i", os.path.join(work, "raw", part["src"])]
@@ -447,7 +506,8 @@ def main():
     for i, sh in enumerate(shots):                       # the top zone: one image per beat, slow push-in
         d = sh["end"] - sh["start"]
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{d:.3f}", "-i", f"{tmp}/s{i:02d}.png"]
-        fc.append(f"[{k}:v]scale=w='trunc(1080*(1+0.07*t/{d:.3f})/2)*2':h='trunc(650*(1+0.07*t/{d:.3f})/2)*2':eval=frame:flags=lanczos,"
+        pz = 0 if static else 0.07
+        fc.append(f"[{k}:v]scale=w='trunc(1080*(1+{pz}*t/{d:.3f})/2)*2':h='trunc(650*(1+{pz}*t/{d:.3f})/2)*2':eval=frame:flags=lanczos,"
                   f"crop=1080:650,setsar=1,fps={FPS},format=yuv420p[t{i}]")
         tl.append(f"[t{i}]"); k += 1
     fc.append(f"{''.join(tl)}concat=n={len(tl)}:v=1:a=0[top]")
@@ -482,7 +542,7 @@ def main():
          "-fps_mode", "cfr", "-r", str(FPS), "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "5M", "-bufsize", "10M",
          "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{dur:.3f}", mp4])
-    print(json.dumps(dict(out=mp4, dur=round(dur, 2), max_gap=max_gap(cfg, segs, work), segs=len(segs), caps=len(caps), beats=bts, pill=(py0, py1), info=info)))
+    print(json.dumps(dict(out=mp4, dur=round(dur, 2), punch=[(round(a, 2), round(b, 2)) for a, b in zon], max_gap=max_gap(cfg, segs, work), segs=len(segs), caps=len(caps), beats=bts, pill=(py0, py1), info=info)))
 
 
 if __name__ == "__main__":

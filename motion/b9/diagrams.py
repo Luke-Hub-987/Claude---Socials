@@ -91,19 +91,30 @@ D["d03"] = page(538, f"""
 
 # 4 GAA pitch (full): END LINE --smooth build--> 20m --[90% MAX SPEED]--> 45m, walk back x6
 D["d04"] = page(1080, f"""
-{fig(40, 62, "Fig. 4  Two weeks before pre-season: the 45m build")}
-<line x1="90" y1="110" x2="90" y2="470" class="ln" style="stroke-width:5"/>
-<line x1="430" y1="110" x2="430" y2="470" class="ln"/>
-<line x1="990" y1="110" x2="990" y2="470" class="ln"/>
-{t(60, 510, "END LINE", 32, "m", "start")}
-{t(430, 510, "25m", 34, "m", "middle")}
-{t(990, 510, "45m", 34, "m", "middle")}
-<path d="M100,250 Q265,170 420,250" class="ln" marker-end="url(#ar)"/>
-{t(260, 168, "smooth build", 33, "ml", "middle")}
-<line x1="440" y1="250" x2="978" y2="250" class="ln" style="stroke-width:5" marker-end="url(#ar)"/>
-{stamp(710, 166, "90% MAX SPEED", 38, anchor="middle")[0]}
-<path d="M978,350 L102,350" class="dash" marker-end="url(#ar)"/>
-{t(540, 410, "walk back · ×6 reps", 34, "m", "middle")}
+<style>.stip{{stroke:#111;stroke-width:9;fill:none;stroke-linecap:round;stroke-dasharray:0.1 17}}</style>
+{t(40, 64, "Fig. 4  2-week pitch prep, before pre-season", 34, "fig")}
+<line x1="80" y1="112" x2="1060" y2="112" class="ln"/>
+<line x1="80" y1="468" x2="1060" y2="468" class="ln"/>
+<line x1="80" y1="112" x2="80" y2="468" class="ln" style="stroke-width:6"/>
+<line x1="340" y1="112" x2="340" y2="468" class="ln"/>
+<line x1="480" y1="112" x2="480" y2="468" class="ln"/>
+<line x1="980" y1="112" x2="980" y2="468" class="ln"/>
+<line x1="80" y1="250" x2="100" y2="250" class="ln" style="stroke-width:6"/>
+<line x1="80" y1="330" x2="100" y2="330" class="ln" style="stroke-width:6"/>
+<rect x="80" y="236" width="90" height="108" class="ln"/>
+<path d="M96,206 L462,206" class="stip"/>
+<path d="M452,190 L478,206 L452,222 z" fill="#111"/>
+{t(200, 178, "BUILD", 38, "g", "middle")}
+<line x1="492" y1="206" x2="950" y2="206" class="ln" style="stroke-width:6"/>
+<path d="M946,190 L972,206 L946,222 z" fill="#111"/>
+{stamp(730, 238, "90% MAX SPEED", 38, anchor="middle")[0]}
+<path d="M966,392 L96,392" class="dash" style="stroke-width:4" marker-end="url(#ar)"/>
+<rect x="320" y="408" width="420" height="50" fill="#F2EFE9"/>
+{t(530, 446, "WALK BACK × 6 REPS", 36, "m", "middle")}
+{t(80, 522, "END LINE", 34, "m", "start")}
+{t(340, 522, "13m", 34, "m", "middle")}
+{t(480, 522, "20m", 34, "m", "middle")}
+{t(980, 522, "45m", 34, "m", "middle")}
 """)
 
 # 5 workday clock + glucose curve (full)

@@ -713,7 +713,7 @@
   "out": "06_LUKE_40c_Bagel_vs_3Euro_Fuel.mp4",
   "ost": [
    "When a 40c shop bagel",
-   "beats \u20ac3 sports fuel"
+   "beats €3 sports fuel"
   ],
   "parts": [
    {
@@ -744,11 +744,11 @@
    ],
    [
     "2-euro",
-    "\u20ac2"
+    "€2"
    ],
    [
     "3-euro",
-    "\u20ac3"
+    "€3"
    ],
    [
     "makes 0-cents",
@@ -1223,5 +1223,301 @@
   ],
   "head_y": 790,
   "captions": false
+ },
+ "v04f": {
+  "out": "04_ERN_GAA_PreSeason_FIXED_IG.mp4",
+  "ost": [
+   "What to do 2 weeks",
+   "before GAA pre-season"
+  ],
+  "parts": [
+   {
+    "src": "1k4jzwAoyrwXUppxGv1aWhpHq23bdW8M3.mov",
+    "tx": "1k4jzw",
+    "from": 0,
+    "to": 92,
+    "drop_ranges": [
+     [
+      68.2,
+      71.05
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d04_pitch",
+   "static": true
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "On Christmas",
+    "Every Christmas"
+   ],
+   [
+    "Germany",
+    "January"
+   ],
+   [
+    "90 %",
+    "90%"
+   ],
+   [
+    "and solid",
+    "and salt,"
+   ],
+   [
+    "for my 1pm lunch",
+    "from your 1pm lunch"
+   ],
+   [
+    "5km of road runs",
+    "5K road runs"
+   ],
+   [
+    "five kilometer road runs",
+    "5K road runs"
+   ],
+   [
+    "30 grams",
+    "30g"
+   ],
+   [
+    "one pace",
+    "one-pace"
+   ],
+   [
+    "2 week",
+    "2-week"
+   ],
+   [
+    "10 minute",
+    "10-minute"
+   ],
+   [
+    "30 second",
+    "30-second"
+   ],
+   [
+    "carb bar waitlist",
+    "carb bar waitlist"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bplotting\\b",
+    "plodding"
+   ],
+   [
+    "\\bfive kilomet(er|re)s?\\b",
+    "5K"
+   ],
+   [
+    "\\b5km\\b",
+    "5K"
+   ],
+   [
+    "kilometer",
+    "kilometre"
+   ],
+   [
+    "\\bmeters?\\b",
+    "metres"
+   ],
+   [
+    "7\\.30 ?pm",
+    "7:30pm"
+   ],
+   [
+    "\\bGaa\\b",
+    "GAA"
+   ]
+  ],
+  "head_y": 827,
+  "captions": true,
+  "cap_size": 64,
+  "cap_y": 1410,
+  "cap_shadow": true,
+  "cap_words": 4,
+  "cap_chars": 22,
+  "cap_min2": true,
+  "gap_min": 0.16,
+  "pad": 0.03,
+  "punch": 1.04,
+  "pill_size": 60,
+  "punch_phrases": [
+   "because you see",
+   "twice a week",
+   "secondly",
+   "and thirdly"
+  ]
+ },
+ "v04t": {
+  "out": "04_ERN_GAA_PreSeason_FIXED_TIKTOK.mp4",
+  "ost": [
+   "What to do 2 weeks",
+   "before GAA pre-season"
+  ],
+  "parts": [
+   {
+    "src": "1k4jzwAoyrwXUppxGv1aWhpHq23bdW8M3.mov",
+    "tx": "1k4jzw",
+    "from": 0,
+    "to": 84.2,
+    "drop_ranges": [
+     [
+      68.2,
+      71.05
+     ]
+    ]
+   }
+  ],
+  "top": {
+   "kind": "full",
+   "dg": "d04_pitch",
+   "static": true
+  },
+  "phrases": [
+   [
+    "9 -5",
+    "9-to-5"
+   ],
+   [
+    "95 fuel clock",
+    "9-to-5 fuel clock"
+   ],
+   [
+    "carb hour waitlist",
+    "carb bar waitlist"
+   ],
+   [
+    "carburet weight list",
+    "carb bar waitlist"
+   ],
+   [
+    "carburetors",
+    "carb bar waitlist"
+   ],
+   [
+    "On Christmas",
+    "Every Christmas"
+   ],
+   [
+    "Germany",
+    "January"
+   ],
+   [
+    "90 %",
+    "90%"
+   ],
+   [
+    "and solid",
+    "and salt,"
+   ],
+   [
+    "for my 1pm lunch",
+    "from your 1pm lunch"
+   ],
+   [
+    "5km of road runs",
+    "5K road runs"
+   ],
+   [
+    "five kilometer road runs",
+    "5K road runs"
+   ],
+   [
+    "30 grams",
+    "30g"
+   ],
+   [
+    "one pace",
+    "one-pace"
+   ],
+   [
+    "2 week",
+    "2-week"
+   ],
+   [
+    "10 minute",
+    "10-minute"
+   ],
+   [
+    "30 second",
+    "30-second"
+   ],
+   [
+    "carb bar waitlist",
+    "carb bar waitlist"
+   ]
+  ],
+  "fix": [
+   [
+    "\\bplotting\\b",
+    "plodding"
+   ],
+   [
+    "\\bfive kilomet(er|re)s?\\b",
+    "5K"
+   ],
+   [
+    "\\b5km\\b",
+    "5K"
+   ],
+   [
+    "kilometer",
+    "kilometre"
+   ],
+   [
+    "\\bmeters?\\b",
+    "metres"
+   ],
+   [
+    "7\\.30 ?pm",
+    "7:30pm"
+   ],
+   [
+    "\\bGaa\\b",
+    "GAA"
+   ]
+  ],
+  "head_y": 827,
+  "captions": true,
+  "cap_size": 64,
+  "cap_y": 1410,
+  "cap_shadow": true,
+  "cap_words": 4,
+  "cap_chars": 22,
+  "cap_min2": true,
+  "gap_min": 0.16,
+  "pad": 0.03,
+  "punch": 1.04,
+  "pill_size": 60,
+  "punch_phrases": [
+   "because you see",
+   "twice a week",
+   "secondly",
+   "and thirdly"
+  ]
  }
 }
