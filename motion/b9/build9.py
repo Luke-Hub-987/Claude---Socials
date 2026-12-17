@@ -139,7 +139,7 @@ def plan(cfg, work):
         info.append(dict(src=part["src"], floor=round(float(floor), 1), thr=round(float(thr), 1), runs=len(runs)))
         for k, (a, b) in enumerate(runs):
             pd = cfg.get("pad", 0.035)
-            pa = 0.03 if (si == 0 and k == 0) else pd
+            pa = cfg.get("lead", 0.03) if (si == 0 and k == 0) else pd
             pb = 0.10 if (si == len(cfg["parts"]) - 1 and k == len(runs) - 1) else pd
             a = np.floor((a - pa) * FPS) / FPS; b = np.ceil((b + pb) * FPS) / FPS
             if segs and segs[-1][0] == si and a <= segs[-1][2]: segs[-1][2] = max(segs[-1][2], b)
@@ -332,6 +332,8 @@ def top_zone(cfg, work):
         im = Image.open(os.path.join(work, "dg", name + ".png")).convert("RGB")
         return paper_grain(im.resize((w, TOP), Image.LANCZOS))
     lay = cfg["top"]
+    if lay["kind"] == "png":                               # a finished, already graded 1080 x 650 panel
+        return Image.open(os.path.join(work, "dg", lay["png"])).convert("RGB").resize((W, TOP), Image.LANCZOS)
     if lay["kind"] == "full":
         z.paste(dg(lay["dg"], W), (0, 0))
     else:
@@ -347,20 +349,21 @@ def top_zone(cfg, work):
     return z
 
 
-def pill(lines, out, size=58):
-    f = ImageFont.truetype(F_PILL, size)
+def pill(lines, out, size=58, radius=16, ss=2):
+    """Static 2-line pill, drawn at ss x and scaled down for clean anti-aliased text and corners."""
+    f = ImageFont.truetype(F_PILL, size * ss)
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
     ws = [d0.textlength(l, font=f) for l in lines]
-    lh = round(size * 1.15); tw = max(ws); pw = int(min(tw + 68, 1000)); ph = lh * 2 + 44
-    assert tw + 68 <= 1000, (lines, tw)
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    x0 = (W - pw) // 2; y0 = TOP - ph // 2
-    d.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), 16, fill="#248BF2")
+    lh = round(size * 1.15) * ss; tw = max(ws); pw = int(min(tw + 68 * ss, 1000 * ss)); ph = lh * 2 + 44 * ss
+    assert tw + 68 * ss <= 1000 * ss, (lines, tw)
+    im = Image.new("RGBA", (W * ss, H * ss), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    x0 = (W * ss - pw) // 2; y0 = TOP * ss - ph // 2
+    d.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), radius * ss, fill="#248BF2")
     for i, (l, w) in enumerate(zip(lines, ws)):
         bb = d.textbbox((0, 0), l, font=f)
-        d.text(((W - w) / 2, y0 + 22 + i * lh + (lh - (bb[3] - bb[1])) / 2 - bb[1]), l, font=f, fill="white")
-    im.save(out)
-    return y0, y0 + ph
+        d.text(((W * ss - w) / 2, y0 + 22 * ss + i * lh + (lh - (bb[3] - bb[1])) / 2 - bb[1]), l, font=f, fill="white")
+    im.resize((W, H), Image.LANCZOS).save(out)
+    return y0 // ss, (y0 + ph) // ss
 
 
 def caption_png(text, out, size=62, cy=1440, shadow=False):
@@ -452,7 +455,7 @@ def main():
         print(round(dur, 2), len(sh), "shots", [round(x["end"] - x["start"], 1) for x in sh]); return
 
     hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png", cfg.get("pill_size", 58))
+    py0, py1 = pill(cfg["ost"], f"{tmp}/pill.png", cfg.get("pill_size", 58), cfg.get("pill_radius", 16))
     hdr.alpha_composite(Image.open(f"{tmp}/pill.png")); hdr.save(f"{tmp}/header.png")
     static = cfg["top"].get("static")
     if static:                                          # one drawn panel for the whole video
@@ -500,7 +503,7 @@ def main():
     # head top sits `gap` px under the pill (pill bottom = py1), whatever the zoom
     fc.append(f"[vc]scale=w='trunc(1080*{Z}/2)*2':h='trunc(1920*{Z}/2)*2':eval=frame:flags=lanczos,"
               f"crop=1080:{H - TOP}:x='(iw-1080)/2':y='min({hy}*iw/1080-{py1 + gap - TOP},ih-{H - TOP})',"
-              f"unsharp=3:3:0.25:3:3:0.0[lk]")
+              f"unsharp=3:3:{cfg.get('unsharp', 0.25)}:3:3:0.0[lk]")
     k = n
     tl = []
     for i, sh in enumerate(shots):                       # the top zone: one image per beat, slow push-in
@@ -538,10 +541,17 @@ def main():
     fc.append(f"[{ak}:a]{af}[aout]")
     open(f"{tmp}/fc.txt", "w").write(";\n".join(fc))
     mp4 = os.path.join(out_dir, cfg["out"])
-    run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex_script", f"{tmp}/fc.txt", "-map", "[vout]", "-map", "[aout]",
-         "-fps_mode", "cfr", "-r", str(FPS), "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "5M", "-bufsize", "10M",
+    if cfg.get("final_spec"):                           # Luke's 18 Dec master spec: crf 17, high@4.2, 2 s GOP, stereo 48k
+        venc = ["-c:v", "libx264", "-preset", "slow", "-profile:v", "high", "-level", "4.2", "-crf", "17", "-maxrate", "14M", "-bufsize", "28M",
+                "-g", str(2 * FPS), "-keyint_min", str(FPS), "-sc_threshold", "0"]
+        aenc = ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-use_editlist", "0"]
+    else:
+        venc = ["-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "5M", "-bufsize", "10M"]
+        aenc = ["-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart"]
+    run(["ffmpeg", "-v", "error", "-y", "-sws_flags", "lanczos", *inputs, "-filter_complex_script", f"{tmp}/fc.txt", "-map", "[vout]", "-map", "[aout]",
+         "-fps_mode", "cfr", "-r", str(FPS), *venc,
          "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
-         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{dur:.3f}", mp4])
+         *aenc, "-t", f"{dur:.3f}", mp4])
     print(json.dumps(dict(out=mp4, dur=round(dur, 2), punch=[(round(a, 2), round(b, 2)) for a, b in zon], max_gap=max_gap(cfg, segs, work), segs=len(segs), caps=len(caps), beats=bts, pill=(py0, py1), info=info)))
 
 

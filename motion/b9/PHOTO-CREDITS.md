@@ -162,3 +162,7 @@ Luke licenses these before posting (P289). Pexels photos are free to use.
 - "cold morning": wa/img/park-snow.jpg (see motion/wa/README.md photo notes)
 - "If you enjoyed": https://cdn.timeoutdoors.com/media/lm/tcs-london-marathon/gallery-photo5.jpg
 
+
+## 04 GAA pre-season, FINAL (18 Dec, P291)
+- Top zone: Luke's own example image (IMG_1208.jpeg, hurler in blue going down holding his hamstring under floodlights; looks like a Sportsfile/INPHO agency shot). Source and licence: Luke to confirm. Only 532 x 439, so it's upscaled about 2x and softer than the speaker video.
+- Considered and not used: hurlers warming up in fog (crop of a news-site collage, original not found); Michael Murphy walking off with a hamstring injury (news og:image; risks implying an endorsement).
