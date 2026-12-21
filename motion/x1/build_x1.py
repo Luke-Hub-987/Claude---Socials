@@ -53,7 +53,7 @@ def main():
     inputs = ["-i", os.path.join(work, "raw", raw)]
     eps = 0.25 / FPS
     sel = "+".join(f"between(t,{a - eps:.5f},{b - eps:.5f})" for _, a, b in segs)
-    fc = [f"[0:v]select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos,hflip,setsar=1[v0]"]
+    fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos,hflip,setsar=1[v0]"]
     def still(path):
         i = inputs.count("-i"); inputs.extend(["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", path]); return i
 
@@ -111,6 +111,15 @@ def main():
             "-map", "[vout]", "-map", "[aout]", "-fps_mode", "cfr", "-r", str(FPS), *venc,
             "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-use_editlist", "0", mp4])
+    if not preview:                                   # trim loudness to exactly -14 LUFS (audio only, from the raw wav; video copied)
+        def lufs(p):
+            e = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+            return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", e)[-1])
+        I, pk = lufs(mp4); gain = min(-14.0 - I, -1.2 - pk)
+        af = fc[-1].split("]", 1)[1].replace("[aout]", "") + f",volume={gain:.2f}dB,alimiter=limit=0.89:level=false"
+        b9.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-i", f"{tmp}/a_raw.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af,
+                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-use_editlist", "0", f"{tmp}/fix.mp4"])
+        os.replace(f"{tmp}/fix.mp4", mp4)
     if preview:
         for t in (1.0, 16.0):
             b9.run(["ffmpeg", "-v", "error", "-y", "-ss", str(min(t, dur - 0.1)), "-i", mp4, "-frames:v", "1", f"{tmp}/f{int(t):02d}.png"])
