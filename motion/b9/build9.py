@@ -90,7 +90,7 @@ def out_words(cfg, segs, work):
     return res
 
 
-def speech_runs(x, words, t0, t1, gap_min=0.18):
+def speech_runs(x, words, t0, t1, gap_min=0.18, stretch_rule=True):
     """Runs of speech inside [t0, t1]: energy >= floor + 11 dB, near a Whisper word."""
     hop = SR // 100                                     # 10 ms frames
     n = len(x) // hop
@@ -98,7 +98,7 @@ def speech_runs(x, words, t0, t1, gap_min=0.18):
     db = 20 * np.log10(rms)
     near = np.zeros(n, bool)
     for a, b, *_ in words:
-        if b - a > 0.9: a = b - 0.45                    # a stretched word hides a stall or a restart before it; the word itself is at the end
+        if stretch_rule and b - a > 0.9: a = b - 0.45                    # a stretched word hides a stall or a restart before it; the word itself is at the end
         near[max(0, int((a - 0.12) * 100)): min(n, int((b + 0.12) * 100) + 1)] = True
     floor = np.percentile(db[~near] if (~near).sum() > 50 else db, 30)
     thr = floor + 11
@@ -128,7 +128,7 @@ def plan(cfg, work):
         x = load_wav(src, work)
         ws = [w for w in words_of(part["tx"], work) if part["from"] - 0.05 <= w[0] < part["to"]]
         ws = [w for w in ws if not any(abs(w[0] - d) < 0.12 for d in part.get("drop_at", []))]
-        runs, floor, thr = speech_runs(x, ws, part["from"], part["to"], cfg.get("gap_min", 0.18))
+        runs, floor, thr = speech_runs(x, ws, part["from"], part["to"], cfg.get("gap_min", 0.18), cfg.get("stretch_rule", True))
         for r in part.get("drop_ranges", []) + auto_drops(part, work):      # retakes, false starts, fillers
             nr = []
             for q in runs:                               # cut the range out of a run, keep what is either side
@@ -140,7 +140,7 @@ def plan(cfg, work):
         for k, (a, b) in enumerate(runs):
             pd = cfg.get("pad", 0.035)
             pa = cfg.get("lead", 0.03) if (si == 0 and k == 0) else pd
-            pb = 0.10 if (si == len(cfg["parts"]) - 1 and k == len(runs) - 1) else pd
+            pb = cfg.get("tail", 0.10) if (si == len(cfg["parts"]) - 1 and k == len(runs) - 1) else pd
             a = np.floor((a - pa) * FPS) / FPS; b = np.ceil((b + pb) * FPS) / FPS
             if segs and segs[-1][0] == si and a <= segs[-1][2]: segs[-1][2] = max(segs[-1][2], b)
             else: segs.append([si, max(0.0, a), b])
