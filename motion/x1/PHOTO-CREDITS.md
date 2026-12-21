@@ -14,3 +14,14 @@ Irish and sports news articles. Luke sorts the licences (P289). All graded for t
 | 10 | Wayne Rooney on his back, leg held up by the physio (cramp) | fourfourtwo.com (why footballers get cramp) | cdn.mos.cms.futurecdn.net/ed6iXQuK36vzeofVq8Zem5.jpg |
 
 Flags: 09 and 10 show recognisable pros next to an ERN reel, which could read as an endorsement; 10 is only 800 px wide.
+
+## Update, 21 Dec evening (P293): Luke's swaps
+- 01: Luke's photo, Finn Valley 5K runners (173, 258) close up. Source: Luke (IMG_1301), likely the Donegal Daily gallery.
+- 02: Luke's photo, Santas charging into the sea (IMG_1302).
+- 04: Luke's photo, a row of Guinness pints on the bar (IMG_1303).
+- 05: Luke's photo, runner in falling snow (IMG_1304).
+- 06: Luke's photo, the Sutton United goalkeeper eating a pie on the bench (IMG_1306).
+- 07: Luke's photo, Roger Federer eating a banana at a changeover (IMG_1305).
+- 08: GAA hurling under floodlights, Irish Times 'Out of the shadows: floodlights a priority for clubs' (irishtimes.com/resizer/v2/VXNFTTHEKOYLBZAQCOC3DKQ4MU.jpg).
+- 06 to 08 switched from the full-frame layout to the split-screen (cover, then card).
+Luke's photos are 447 to 588 px wide, so they are upscaled about 2x. 06, 07, 09 and 10 show recognisable people (Wayne Shaw, Federer, Aaron McNally, Wayne Rooney).
