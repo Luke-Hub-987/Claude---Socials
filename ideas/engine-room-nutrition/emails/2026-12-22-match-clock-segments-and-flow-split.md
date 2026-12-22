@@ -33,3 +33,13 @@ Source: Klaviyo help articles 52369094030235 and 115003883992.
 - Differences from the live flow: reply-to is now filled in with Luke's own from address; reporting starts from zero.
 - Go live only when the match email has its HTML. Then set v2 live and XASr57 to draft together. Never both live
   (every new sign-up would get two sets). Anyone part way through XASr57 stops getting the rest.
+
+## Swap done and tested (22 Dec, 15:22 UTC)
+- LIVE: Ubt4rf (v2 with the split). DRAFT: XASr57 (old flow, kept for its history). Never both live.
+- Match email: Luke's HTML (`2026-12-22-welcome-email-match.html`), template WCzJyq, flow copy Y4u6rL. Content identical except
+  the hidden inbox line, left out because it repeated the Klaviyo preview text.
+- Block Start preview in v2: "Manchester 28 Dec" removed. Email body not changed.
+- Tests on the live site: match clock sign-up got only the match email (18 s); marathon plan sign-up got "Your marathon, sorted".
+- Two real people were part way through the old flow (joined 15 and 22 Dec) and get no more of it.
+- Site gap: the email button opens the match clock locked, asking for the email again. The site stores no unlocked state.
+- Three test profiles to delete: 01MAF24QYWBNKAEPRNG0FHFP5E, 01MAF5J7XEJ73S3S5SPY7MNHYD, 01MAF5K721YYZH2HQFPRRRNSBN.
