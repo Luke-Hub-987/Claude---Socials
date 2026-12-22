@@ -1,12 +1,12 @@
 # Match clock: segments and welcome flow split (22 Dec 2026)
 
-## Segments
-- Done: **Marathon plan sign-ups** (XHA7Cf), 144 members. In Email List AND (goal_time is set OR race is set).
-- Waiting: Team sport players, GAA players, Soccer players, Rugby players. Klaviyo refused them:
-  "Profile property properties['calculator_mode'] does not exist for this company". No match clock
-  sign-up has reached Klaviyo yet. The live site code sends the right names, so one real test
-  sign-up should create the properties.
-- Each sport segment = in Email List AND calculator_mode equals match_clock AND sport equals gaa / soccer / rugby.
+## Segments (all created 22 Dec, counts same day)
+- Marathon plan sign-ups XHA7Cf: 144 (in Email List AND (goal_time is set OR race is set))
+- Team sport players TrqKtS: 1 (in Email List AND calculator_mode equals match_clock)
+- GAA players Rhbkn6: 1. Soccer players SEsW9B: 0. Rugby players VKxb6d: 0 (Team sport rule AND sport equals gaa / soccer / rugby)
+- The 1 is a test profile (the "matchclock" alias, approved by Luke), sent through the live form on 22 Dec.
+  All five match clock fields saved. Delete it once flow testing is done. Klaviyo did not know
+  `calculator_mode` until this sign-up.
 
 ## What the data really looks like
 - `$source` shows as -5 on profiles, not as text. Use `signup_source` ("Match clock", "Bar page") for source filters.
