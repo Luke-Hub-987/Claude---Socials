@@ -22,3 +22,14 @@ The connector can only edit existing steps, so the split has to be added by hand
    Subject: Your match-day fuel times (and the orange problem)
    Preview: The 5 rules behind your times, and a full match day from lunch to the car home.
 Source: Klaviyo help articles 52369094030235 and 115003883992.
+
+## Flow v2 with the split (Ubt4rf, created 22 Dec, everything in DRAFT)
+"Email Welcome Series v2 (match clock split)". Same trigger (joins Email List). XASr57 is untouched and still live.
+- Split 129791801: calculator_mode equals match_clock
+  - YES: Match Clock 1 (action 129791802, message XLiPsd), no body yet, from Luke
+  - NO: Email 1 > 2 days > Your Block Start > 2 days > The K that decides it > 3 days > Marathon Splits
+- Templates are Klaviyo's own copies: SVqXbZ, U6PN5R, RFnRWK, R4mPk8. Bodies not compared line by line; preview before live.
+- Left out: the unused draft "Copy of Marathon Splits", so switching the whole flow live cannot send it twice.
+- Differences from the live flow: reply-to is now filled in with Luke's own from address; reporting starts from zero.
+- Go live only when the match email has its HTML. Then set v2 live and XASr57 to draft together. Never both live
+  (every new sign-up would get two sets). Anyone part way through XASr57 stops getting the rest.
