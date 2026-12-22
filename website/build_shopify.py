@@ -32,6 +32,7 @@ KLAVIYO_SETTINGS = [
 
 CONFIG_JS = ('<script>window.ERN_CONFIG = { planList: {{ section.settings.plan_list | default: "" | json }}, relay: {{ section.settings.relay_url | default: "" | json }} };</script>\n'
              '<script src="{{ \'plan.js\' | asset_url }}" defer></script>\n'
+             '<script src="{{ \'match.js\' | asset_url }}" defer></script>\n'
              '<script src="{{ \'ern.js\' | asset_url }}" defer></script>\n')
 
 
@@ -66,7 +67,7 @@ def convert(html, section_name, extra_settings, page_fix=None, blocks=None):
     style = re.search(r'<style>(.*?)</style>', html, re.S).group(1)
     body = re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
     # scripts: drop the file includes (loaded below), keep the page script
-    body = re.sub(r'<script src="(plan|ern)\.js"></script>\n?', '', body)
+    body = re.sub(r'<script src="(plan|ern|match)\.js"></script>\n?', '', body)
     if page_fix:
         body = page_fix(body)
     # links between the two pages
@@ -165,7 +166,7 @@ def main():
         main_section = {"type": section, "settings": {}}
         tpl = {"layout": "ern", "sections": {"main": main_section}, "order": ["main"]}
         (OUT / 'templates' / name).write_text(json.dumps(tpl, indent=2) + '\n')
-    for f in ('ern.js', 'plan.js'):
+    for f in ('ern.js', 'plan.js', 'match.js'):
         shutil.copy(SRC / f, OUT / 'assets' / f)
     # theme assets sit in one flat folder, so the fonts are next to ern.css there
     (OUT / 'assets' / 'ern.css').write_text((SRC / 'ern.css').read_text().replace('url(assets/', 'url('))

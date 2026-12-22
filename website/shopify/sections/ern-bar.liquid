@@ -305,7 +305,7 @@
 <section style="background:var(--cream)">
   <div class="wrap fnd">
     <figure class="polaroid rv"><span class="tape"></span>
-      <div class="slot">{%- if section.settings.founders_photo -%}{{ section.settings.founders_photo | image_url: width: 900 | image_tag: alt: "Luke and Jamie", loading: "lazy" }}{%- else -%}<img src="{{ 'founders.webp' | asset_url }}" alt="Luke and Jamie" width="800" height="800" loading="lazy">{%- endif -%}<span class="brief">Photo: Luke and Jamie, ideally in the kitchen with a tray of bars</span></div>
+      <div class="slot">{%- if section.settings.founders_photo -%}{{ section.settings.founders_photo | image_url: width: 900 | image_tag: alt: "Luke and Jamie", loading: "lazy" }}{%- else -%}<img src="{{ 'founders.webp' | asset_url }}" alt="Luke and Jamie" width="800" height="800" loading="lazy">{%- endif -%}</div>
       <figcaption>Luke &amp; Jamie</figcaption>
     </figure>
     <div class="rv">
@@ -362,6 +362,7 @@
 
 <script>window.ERN_CONFIG = { planList: {{ section.settings.plan_list | default: "" | json }}, relay: {{ section.settings.relay_url | default: "" | json }} };</script>
 <script src="{{ 'plan.js' | asset_url }}" defer></script>
+<script src="{{ 'match.js' | asset_url }}" defer></script>
 <script src="{{ 'ern.js' | asset_url }}" defer></script>
 <script>document.addEventListener('DOMContentLoaded', function(){
 (function(){
