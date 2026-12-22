@@ -43,5 +43,7 @@ Source: Klaviyo help articles 52369094030235 and 115003883992.
 - Two real people were part way through the old flow (joined 15 and 22 Dec) and get no more of it.
 - Site gap: the email button opens the match clock locked, asking for the email again. The site stores no unlocked state.
 - Three test profiles to delete: 01MAF24QYWBNKAEPRNG0FHFP5E, 01MAF5J7XEJ73S3S5SPY7MNHYD, 01MAF5K721YYZH2HQFPRRRNSBN.
-- Open: the copied marathon Email 1 (template SVqXbZ) shows a stray first line, "Welcome to Engine Room Nutrition", above the
-  design. The old flow's sent email did not. Fix: delete the first line of its HTML block. Emails 2 to 4 not test-received yet.
+- OPEN: all four copied marathon emails in the live flow (templates SVqXbZ, U6PN5R, RFnRWK, R4mPk8) show a stray line of text above
+  the design: the old page title, left behind when Klaviyo copied the template and stripped the page wrapper. The match email is fine.
+  Fix: delete the first line of each HTML block. Originals in XASr57 are correct. Emails 2 to 4 have not been test-received.
+- Segment counts after the tests: marathon 144, team sport 1, GAA 1, soccer 0, rugby 0 (the latest test sign-ups not counted yet).
