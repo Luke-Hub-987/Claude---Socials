@@ -104,11 +104,11 @@
     var kcal = r(W * sp.kcalPerKg);
     var callout;
     if (!training) {
-      callout = 'At ' + W + 'kg, a hard ' + sp.prose + ' match burns about ' + (Math.round(kcal / 100) * 100).toLocaleString('en-IE') + ' kcal. Two orange wedges at half-time put back about 4g of carbs, and your legs need about 30g. Unlock your other 4 fuel times below.';
+      callout = 'Two orange wedges at half-time is about 4g of carbs. Your legs need about 30g. Your other 4 fuel times, and what to eat at each, unlock with your email.';
     } else if (evening) {
-      callout = 'Training at ' + ampm(S) + ' off a 1pm desk lunch is a ' + hoursText(S - LUNCH) + ' fuel gap, and a dinner squeezed in at ' + ampm(S - 105) + ' sits heavy in the shuttles. Enter your email to unlock your 9-to-5 pitch clock.';
+      callout = 'Training at ' + ampm(S) + ' off a 1pm desk lunch is a ' + hoursText(S - LUNCH) + ' fuel gap, and a dinner squeezed in at ' + ampm(S - 105) + ' sits heavy in the shuttles. Your other 4 fuel times unlock with your email.';
     } else {
-      callout = 'Training at ' + ampm(S) + ': your meal, top-up and recovery times are worked out below. Enter your email to unlock all 5 pitch zones.';
+      callout = 'Training at ' + ampm(S) + ': your meal, top-up and recovery times are worked out. Your other 4 fuel times unlock with your email.';
     }
 
     return {

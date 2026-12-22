@@ -547,6 +547,36 @@
   .ern .mafter .wl img{height:96px;min-height:0;object-position:center}
 }
 @media (max-width:480px){.ern .ph-long{display:none}}
+/* clarity round (22 Dec): helper line, tappable tabs, one labelled row per slider */
+.ern .modes-hint{font:600 15px/1.3 var(--fb);color:var(--ink);margin:0 0 6px}
+.ern .modes button[aria-selected="false"]{background:var(--blue-lt);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(10,23,41,.12)}
+.ern .modes button{white-space:nowrap}
+.ern .mrow{padding:4px 0 0}
+.ern .mrow-kg{border-top:1px solid rgba(255,255,255,.12);margin-top:6px;padding-top:8px}
+.ern .mclock .mread{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0}
+.ern .mclock .mread label{font:600 15px/1.2 var(--fb);color:#C9D3E6;padding-bottom:6px}
+.ern .mclock output{display:block;text-align:right}
+.ern .mclock .clock-time{margin:0;line-height:1}
+.ern .mkg{font:700 16px var(--fd);color:#C9D3E6;padding-bottom:2px}
+.ern .mkg b{font:800 36px/1 var(--fd);color:#fff;font-variant-numeric:tabular-nums;margin-right:2px}
+.ern .mkg small{font:600 13px var(--fb);color:#8EA0BF;margin-left:4px}
+.ern .mclock input[type=range]{height:40px;margin:0}
+.ern .mclock input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,#FFB020 var(--p,30%),#50607F var(--p,30%))}
+.ern .mclock input[type=range]::-moz-range-track{background:#50607F}
+.ern .mclock #mKg::-webkit-slider-runnable-track{background:linear-gradient(90deg,#DCE4F2 var(--p,30%),#50607F var(--p,30%))}
+.ern .mclock #mKg::-webkit-slider-thumb{border-color:#DCE4F2}
+.ern .mclock #mKg::-moz-range-progress{background:#DCE4F2}
+.ern .mclock #mKg::-moz-range-thumb{border-color:#DCE4F2}
+.ern .seg.days{margin:0 0 10px}
+.ern .fhint{font-weight:500;color:var(--muted)}
+.ern .pitch-head{font-size:13px;letter-spacing:.12em}
+.ern #mH1em{white-space:nowrap}
+@media (max-width:380px){.ern #modeMatch h1{font-size:32px}}
+@media (max-width:560px){
+  .ern .modes button{font-size:15px;letter-spacing:.02em;padding:6px 4px}
+  .ern .mclock .clock-time{font-size:52px}
+  .ern .seg.days{margin:0 0 10px}
+}
 </style>
 </head>
 <body style="margin:0">
@@ -571,9 +601,10 @@
   <div class="wrap grid">
     <div>
       <!-- one bio link, two tools: switch without a reload (?m=match opens the match clock) -->
-      <div class="modes" role="tablist" aria-label="Pick your tool">
-        <button type="button" role="tab" id="tabMarathon" data-mode="marathon" aria-selected="true">Marathon Pace Plan</button>
-        <button type="button" role="tab" id="tabMatch" data-mode="match" aria-selected="false">GAA · Soccer · Rugby Clock</button>
+      <p class="modes-hint" id="modesHint">Two free tools. Tap the one for your sport.</p>
+      <div class="modes" role="tablist" aria-label="Pick your tool" aria-describedby="modesHint">
+        <button type="button" role="tab" id="tabMarathon" data-mode="marathon" aria-selected="true" aria-controls="modeMarathon">Marathon plan</button>
+        <button type="button" role="tab" id="tabMatch" data-mode="match" aria-selected="false" aria-controls="modeMatch" tabindex="-1">GAA · Soccer · Rugby</button>
       </div>
       <div id="modeMarathon" role="tabpanel" aria-labelledby="tabMarathon">
       <div class="kicker">Free marathon pace plan</div>
@@ -665,7 +696,7 @@
 
       <div id="modeMatch" role="tabpanel" aria-labelledby="tabMatch" hidden>
       <h1>What time's <em id="mH1em">throw-in?</em></h1>
-      <p class="lede short mlede">Free: your exact carb times, so your legs don't die in the last 15.</p>
+      <p class="lede short mlede" id="mLede">Set your throw-in time and weight below. Get your exact times to eat, free.</p>
 
       <div class="label clockcard matchcard" id="match-card">
         <div class="body">
@@ -674,16 +705,23 @@
             <button type="button" data-sport="soccer" aria-pressed="false" aria-label="Soccer, 90 minutes">Soccer</button>
             <button type="button" data-sport="rugby" aria-pressed="false" aria-label="Rugby, 80 minutes">Rugby</button>
           </div>
+          <div class="seg days" role="group" aria-label="Match day or training"><button type="button" data-day="match" aria-pressed="true">Match day</button><button type="button" data-day="training" aria-pressed="false">Training</button></div>
+          <!-- one row per slider: its own label and value right above it -->
           <div class="clock mclock">
             <span id="mStartWord" hidden>Throw-in</span><span id="mSportTag" hidden>GAA</span>
-            <div class="mread"><span class="mcap"><small id="mStartLabel">Throw-in</small><span class="clock-time" id="mTime">14:30</span></span><span class="mcap mw"><small>Your weight</small><span><b id="mWeight">80</b><small>kg</small></span></span></div>
-            <input type="range" id="mStart" min="600" max="1230" step="15" value="870" aria-label="Throw-in time">
-            <input type="range" id="mKg" min="55" max="120" step="1" value="80" aria-label="Your body weight in kg">
+            <div class="mrow">
+              <div class="mread"><label for="mStart" id="mStartLabel">Throw-in time</label><output class="clock-time" id="mTime" for="mStart">14:30</output></div>
+              <input type="range" id="mStart" min="600" max="1230" step="15" value="870">
+            </div>
+            <div class="mrow mrow-kg">
+              <div class="mread"><label for="mKg">Your weight</label><output class="mkg" for="mKg"><b id="mWeight">80</b>kg <small id="mSt">12st 8lb</small></output></div>
+              <input type="range" id="mKg" min="55" max="120" step="1" value="80">
+            </div>
           </div>
 
           <div class="pitch" id="pitch">
             <svg class="pitch-lines" id="pitchSvg" viewBox="0 0 100 160" preserveAspectRatio="none" aria-hidden="true"></svg>
-            <div class="pitch-head"><span><span class="ph-long">ENGINE ROOM // </span>PITCH CLOCK<span id="pitchSport" hidden></span></span><span class="seg days" role="group" aria-label="Match day or evening training"><button type="button" data-day="match" aria-pressed="true">Match</button><button type="button" data-day="training" aria-pressed="false">Training</button></span></div>
+            <div class="pitch-head"><span id="pitchHead">YOUR MATCH-DAY FUEL TIMES</span><span id="pitchSport" hidden></span></div>
             <ol class="nodes" id="mNodes" aria-label="Your fuel stops, tunnel to the car home"></ol>
           </div>
 
@@ -706,16 +744,16 @@
           <div id="mGate">
             <p class="mcallout" id="mCallout"></p>
             <form id="mForm" novalidate>
-              <div class="field"><label class="f" for="m-email">Your email</label><input id="m-email" type="email" autocomplete="email" inputmode="email" enterkeyhint="go" placeholder="you@email.com" required></div>
+              <div class="field"><label class="f" for="m-email">Your email <span class="fhint">(your times show right here)</span></label><input id="m-email" type="email" autocomplete="email" inputmode="email" enterkeyhint="go" placeholder="you@email.com" required></div>
               <button class="btn" type="submit">Unlock my 4 fuel times <span class="arr">→</span></button>
               <div class="err" id="m-err"></div>
-              <p class="fine">Free, no card. Unlocks right here on screen, so no spam folder can hide it. We'll also email you match-day fuel tips and ERN news; unsubscribe in one click. 16+ only. <a href="/policies/privacy-policy">Privacy</a></p>
+              <p class="fine">Free, no card. Your times show here straight away. We'll also email you match-day tips and ERN news; unsubscribe in one click. 16+. <a href="/policies/privacy-policy">Privacy</a></p>
             </form>
           </div>
 
           <!-- the pitch clock, unlocked the moment they sign up -->
           <div class="plan mplan" id="mPlan" aria-live="polite" hidden>
-            <div class="kicker">Your pitch clock</div>
+            <div class="kicker">Your fuel times</div>
             <h3 class="title" id="mTitle"></h3>
             <div class="md1" id="mMd1"></div>
             <ol class="mstops" id="mStops"></ol>
@@ -740,7 +778,7 @@
               <li><b>Bradley WJ, Cavanagh B, Douglas W, et al. (2015).</b> Energy intake and expenditure assessed 'in-season' in an elite European rugby union squad. <i>European Journal of Sport Science</i> 15(6):469–479. Daily energy use across an in-season week, not a single match.</li>
               <li><b>Thomas DT, Erdman KA, Burke LM (2016).</b> American College of Sports Medicine joint position statement: nutrition and athletic performance. <i>Medicine &amp; Science in Sports &amp; Exercise</i> 48(3):543–568. 5–7 mL/kg of fluid about 4 hours before, and 1.0–1.2 g/kg of carbs an hour for fast recovery.</li>
             </ol>
-            <p>The match burn is our estimate from body weight and match length (a 60-minute GAA club match about 13 kcal per kg, rugby about 17, soccer about 18). Targets are practical ranges for healthy adult players and vary with positional workload and gut tolerance, so test your match routine in training first.</p>
+            <p>Targets are practical ranges for healthy adult players and vary with positional workload and gut tolerance, so test your match routine in training first.</p>
           </details>
         </div>
       </div>
@@ -1211,6 +1249,8 @@
     return L.join('');
   }
 
+  // 80 -> "12st 8lb": lots of Irish players only know their weight in stone
+  function stone(kg){ var lb = Math.round(kg * 2.20462), st = Math.floor(lb / 14); return st + 'st ' + (lb - st * 14) + 'lb'; }
   function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function mRender(){
     mdata = ERNMatch.build({ sport: M.sport, day: M.day, start: M.start, weight: M.kg });
@@ -1218,10 +1258,15 @@
     $('mTime').textContent = d.startClock;
     $('mWeight').textContent = d.weight;
     $('mStartWord').textContent = d.startWord;
-    $('mStartLabel').textContent = d.startWord;
+    var timeWord = d.day === 'training' ? 'training' : d.startWord.toLowerCase();
+    $('mStartLabel').textContent = d.day === 'training' ? 'Training starts' : d.startWord + ' time';
+    $('mLede').textContent = 'Set your ' + timeWord + ' time and weight below. Get your exact times to eat, free.';
+    $('mSt').textContent = stone(d.weight);
+    $('mStart').setAttribute('aria-valuetext', ERNMatch.ampm(d.start));
+    $('mKg').setAttribute('aria-valuetext', d.weight + ' kilograms');
+    $('pitchHead').textContent = d.day === 'training' ? 'YOUR TRAINING-DAY FUEL TIMES' : 'YOUR MATCH-DAY FUEL TIMES';
     $('mH1em').textContent = (d.day === 'training' ? 'training' : d.startWord.toLowerCase()) + '?';
     $('mWhy').textContent = 'Your whole squad eats orange wedges at half-time. Send them this before ' + (d.day === 'training' ? 'the next match' : d.startWord.toLowerCase()) + '.';
-    $('mStart').setAttribute('aria-label', d.startWord + ' time');
     $('mSportTag').textContent = d.day === 'training' ? 'Training' : d.sportName;
     $('pitchSport').textContent = d.sportName + (d.day === 'training' ? ' · TRAINING' : ' · MATCH DAY');
     $('mStart').style.setProperty('--p', ((M.start - 600) / 630 * 100) + '%');
@@ -1229,7 +1274,8 @@
     $('mNodes').innerHTML = n.map(function(x, i){
       var free = i === 0, open = free || M.unlocked;
       var val = free ? (x.carbsText + ' · ' + x.fluidText) : x.carbsText;
-      return '<li class="node ' + (open ? 'free' : 'lock') + (free ? ' first' : '') + '"><span class="nt">' + x.clock + '</span><div class="nb"><b>' + esc(x.label) + '</b><span class="nv">' + esc(val) + '</span>' +
+      // locked stops show the time, the name and the teaser only: no numbers until they unlock
+      return '<li class="node ' + (open ? 'free' : 'lock') + (free ? ' first' : '') + '"><span class="nt">' + x.clock + '</span><div class="nb"><b>' + esc(x.label) + '</b>' + (open ? '<span class="nv">' + esc(val) + '</span>' : '') +
         (free && x.exampleShort ? '<span class="ne">' + esc(x.exampleShort) + '</span>' : '') + (!open && x.tease ? '<span class="ne tease">' + esc(x.tease) + '</span>' : '') + '</div><i>' + (free ? 'Free' : (M.unlocked ? '✓' : '🔒')) + '</i></li>';
     }).join('');
     $('mCallout').textContent = d.callout;
@@ -1336,8 +1382,9 @@
   }
 
   // ---- the two-tool switch ----
+  var TITLE = document.title;
   var BAR_TEXT = { marathon: $('raceBar').innerHTML,
-    match: '<b>1M+ views</b> on our fuel videos<a href="#match-card">Get yours</a>' };
+    match: '<b>1M+ views</b> on our fuel videos<a href="#mGate">Get yours</a>' };
   var VS = { marathon: { h2: $('barH2').innerHTML, intro: $('barIntro').textContent, table: $('vsbag').innerHTML },
     match: { h2: '30g of carbs you\'ll <em>actually eat at half-time.</em>',
       intro: 'After the warm-up and at half-time you need 30g fast, and the gear bag gets squashed. Here\'s what\'s usually in it.',
@@ -1352,11 +1399,13 @@
     mode = m === 'match' ? 'match' : 'marathon';
     $('modeMarathon').hidden = mode !== 'marathon'; $('modeMatch').hidden = mode !== 'match';
     $('tabMarathon').setAttribute('aria-selected', String(mode === 'marathon')); $('tabMatch').setAttribute('aria-selected', String(mode === 'match'));
+    $('tabMarathon').tabIndex = mode === 'marathon' ? 0 : -1; $('tabMatch').tabIndex = mode === 'match' ? 0 : -1;
+    document.title = mode === 'match' ? 'Free Match-Day Fuel Times: GAA, Soccer, Rugby | Engine Room Nutrition' : TITLE;
     $('raceBar').innerHTML = BAR_TEXT[mode];
     document.querySelector('.ern').classList.toggle('m-match', mode === 'match');
     var mb = document.querySelector('.ern .madeby span'); if (mb) mb.innerHTML = mode === 'match' ? '<b>Made by Luke &amp; Jamie</b>The lads behind the marathon fuel videos, doing the same maths for match day →' : '<b>Made by Luke &amp; Jamie</b>Two runners who hit the wall and did the maths →';
     $('barH2').innerHTML = VS[mode].h2; $('barIntro').textContent = VS[mode].intro; $('vsbag').innerHTML = VS[mode].table;
-    if (stickA) { stickA.setAttribute('href', mode === 'match' ? '#mGate' : '#get-plan'); stickA.innerHTML = (mode === 'match' ? 'Unlock my pitch clock' : 'Unlock my free plan') + ' <span class="arr">→</span>'; }
+    if (stickA) { stickA.setAttribute('href', mode === 'match' ? '#mGate' : '#get-plan'); stickA.innerHTML = (mode === 'match' ? 'Unlock my 4 fuel times' : 'Unlock my free plan') + ' <span class="arr">→</span>'; }
     if (fromUser) { ERN.track('mode_switch', { mode: mode }); syncUrl(); }
     stickyUpdate();
   }
@@ -1375,6 +1424,14 @@
   });
   $('tabMarathon').addEventListener('click', function(){ setMode('marathon', true); });
   $('tabMatch').addEventListener('click', function(){ setMode('match', true); });
+  // proper tabs: left/right/home/end move between them
+  document.querySelector('.ern .modes').addEventListener('keydown', function(e){
+    var k = e.key, to = null;
+    if (k === 'ArrowLeft' || k === 'Home') to = 'marathon';
+    if (k === 'ArrowRight' || k === 'End') to = 'match';
+    if (!to) return;
+    e.preventDefault(); setMode(to, true); $(to === 'match' ? 'tabMatch' : 'tabMarathon').focus();
+  });
 
   // sticky phone button for whichever tool is showing
   var seen = {};
