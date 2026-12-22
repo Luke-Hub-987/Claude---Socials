@@ -42,8 +42,18 @@ Source: Klaviyo help articles 52369094030235 and 115003883992.
 - Tests on the live site: match clock sign-up got only the match email (18 s); marathon plan sign-up got "Your marathon, sorted".
 - Two real people were part way through the old flow (joined 15 and 22 Dec) and get no more of it.
 - Site gap: the email button opens the match clock locked, asking for the email again. The site stores no unlocked state.
-- Three test profiles to delete: 01MAF24QYWBNKAEPRNG0FHFP5E, 01MAF5J7XEJ73S3S5SPY7MNHYD, 01MAF5K721YYZH2HQFPRRRNSBN.
-- OPEN: all four copied marathon emails in the live flow (templates SVqXbZ, U6PN5R, RFnRWK, R4mPk8) show a stray line of text above
+- Three test profiles deleted 22 Dec, confirmed gone.
+- FIXED 22 Dec (see the last section): all four copied marathon emails in the live flow (templates SVqXbZ, U6PN5R, RFnRWK, R4mPk8) show a stray line of text above
   the design: the old page title, left behind when Klaviyo copied the template and stripped the page wrapper. The match email is fine.
   Fix: delete the first line of each HTML block. Originals in XASr57 are correct. Emails 2 to 4 have not been test-received.
 - Segment counts after the tests: marathon 144, team sport 1, GAA 1, soccer 0, rugby 0 (the latest test sign-ups not counted yet).
+
+## Opens and spam check (22 Dec)
+
+- Stray first line removed from SVqXbZ, U6PN5R, RFnRWK, R4mPk8. Compared with the originals: that line is the only copy change. Email 1 rendered clean.
+- Match email subject is now "Your match day, sorted" (untested); preview "Two orange wedges at half-time give you about 4g of carbs. The 5 rules are inside."
+- Marathon Email 1 subject kept: "Your marathon, sorted". 1 Nov to 21 Dec: 63 delivered, 74.6% opened, 27.0% clicked, 0 spam complaints. Preview is now "The 4 rules our pace plans are built on, plus a full sub-4 example for race day."
+- Correction: "Your marathon, sorted" never won an A/B test. The October test was "what pace should your first 10K be?" (44.6%) against "Your free marathon plan is one reply away" (57.4%).
+- SPF, DKIM and DMARC pass; one-click unsubscribe present; 47 KB, under Gmail's clipping size.
+- People who opened at least one email: Gmail 88% Nov, 75% Dec; Outlook/Hotmail 80%, 75%. No sign of widespread Gmail spam placement. Gmail does not report complaints to Klaviyo: use Google Postmaster Tools.
+- Open: locked match clock on the site; two real people part-way through the old flow; Jamie in cc on emails 2 to 4; no postal address in the Email 1 footer; Manchester 28 Dec date in Block Start.
