@@ -56,4 +56,5 @@ Source: Klaviyo help articles 52369094030235 and 115003883992.
 - Correction: "Your marathon, sorted" never won an A/B test. The October test was "what pace should your first 10K be?" (44.6%) against "Your free marathon plan is one reply away" (57.4%).
 - SPF, DKIM and DMARC pass; one-click unsubscribe present; 47 KB, under Gmail's clipping size.
 - People who opened at least one email: Gmail 88% Nov, 75% Dec; Outlook/Hotmail 80%, 75%. No sign of widespread Gmail spam placement. Gmail does not report complaints to Klaviyo: use Google Postmaster Tools.
-- Open: locked match clock on the site; two real people part-way through the old flow; Jamie in cc on emails 2 to 4; no postal address in the Email 1 footer; Manchester 28 Dec date in Block Start.
+- Open: locked match clock on the site; two real people part-way through the old flow; Jamie in cc on emails 2 to 4; Manchester 28 Dec date in Block Start.
+- Decided by Luke: no postal address in emails (P262).

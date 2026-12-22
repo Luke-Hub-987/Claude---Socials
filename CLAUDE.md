@@ -20,7 +20,7 @@ every posted video.
 3. The three newest `ideas/*-review.md` files: the latest data.
 4. The newest scripts in `ideas/engine-room-nutrition/` (the house
    style, the hook stacks, the audit tables).
-5. `principles.md` (P1 to P117, about 4,400 lines): search it for the
+5. `principles.md` (P1 to P262, about 4,400 lines): search it for the
    rule you need; do not read it end to end. The newest rules (P97 to
    P117) are at the end, before "Open questions for Luke".
 

@@ -248,3 +248,5 @@ twice without being checked against the winners (P99).
 - [ ] **No overstated claims** (P261): no headcounts, years or precise
       percentages unless Luke has confirmed them; no delivery promise before
       food-safety sign-off; "X letters" matches the number of questions.
+- [ ] **No postal address in email footers** (P262, Luke's decision): do not
+  add one or raise it again.

@@ -4501,6 +4501,13 @@ Luke cut the claims "four food scientists", "Food Scientist #5", "10 years filin
 - Never collect addresses or promise delivery of food before food-safety sign-off.
 - Every count in a reply ask matches the number of questions asked.
 
+## P262 (email): No postal address in our emails (Luke, 22 Dec)
+Luke has decided that ERN emails carry no postal address in the footer.
+
+**The rule:**
+- Do not add a postal address to any campaign or flow email, and do not ask Luke for one again.
+- The risk was explained once: US marketing-email law asks for one. The decision is Luke's.
+
 ## Open questions for Luke
 
 - Is "Brian" in the notes (P5, and the "Brian at the desk ranting" /
