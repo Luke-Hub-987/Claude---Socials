@@ -11,7 +11,7 @@
    Pure functions: no page code here, so it can be tested on its own. */
 (function (root) {
   var SPORTS = {
-    gaa:    { name: 'GAA', prose: 'GAA',    full: 'GAA (Football / Hurling)', minutes: 70, kcalPerKg: 15.2, half: 35, fullTime: 75, start: 'Throw-in', weight: 80 },
+    gaa:    { name: 'GAA', prose: 'GAA',    full: 'GAA club (60 min)', minutes: 60, kcalPerKg: 13.0, half: 30, fullTime: 75, start: 'Throw-in', weight: 80 },
     soccer: { name: 'Soccer', prose: 'soccer', full: 'Soccer (90 min)',          minutes: 90, kcalPerKg: 18.0, half: 45, fullTime: 105, start: 'Kick-off', weight: 80 },
     rugby:  { name: 'Rugby', prose: 'rugby',  full: 'Rugby (80 min)',           minutes: 80, kcalPerKg: 16.8, half: 40, fullTime: 95, start: 'Kick-off', weight: 92 }
   };
@@ -48,19 +48,19 @@
         carbs: [r(W * 1.5), r(W * 2.0)], carbsText: r(W * 1.5) + '–' + r(W * 2.0) + 'g carbs',
         fluid: [5 * W, 7 * W],
         detail: 'Eat your big meal at lunch and save dinner for after training. ' + r(W * 1.5) + '–' + r(W * 2.0) + 'g of carbs: rice, pasta or a big wrap, with chicken or fish, low fat and low fibre.',
-        example: riceExample(r(W * 1.75)) };
+        example: riceExample(r(W * 1.75)), exampleShort: riceShort(r(W * 1.75)) };
     } else if (S >= AFTERNOON) {
       n1 = { key: 'meal', label: 'Pre-' + (training ? 'session' : 'match') + ' meal cut-off', time: S - 210,
         carbs: [r(W * 1), r(W * 3)], target: r(W * 2), carbsText: r(W * 2) + 'g carbs',
         fluid: [5 * W, 7 * W],
-        detail: 'Finish a ' + r(W * 2) + 'g carb meal 3½ hours before ' + startWord.toLowerCase() + ' (the range that works is ' + r(W) + '–' + r(W * 3) + 'g). Low fat, low fibre.',
-        example: riceExample(r(W * 2)) };
+        detail: 'Finish a ' + r(W * 2) + 'g carb meal 3½ hours before ' + startWord.toLowerCase() + ' (the guideline range is ' + r(W) + '–' + r(W * 3) + 'g). Low fat, low fibre.',
+        example: riceExample(r(W * 2)), exampleShort: riceShort(r(W * 2)) };
     } else {
       n1 = { key: 'meal', label: 'Breakfast cut-off', time: S - 135,
         carbs: [r(W * 1.3), r(W * 1.3)], target: r(W * 1.3), carbsText: r(W * 1.3) + 'g carbs',
         fluid: [5 * W, 7 * W],
         detail: 'Morning ' + (training ? 'session' : 'match') + ': a ' + r(W * 1.3) + 'g low-fibre breakfast 2¼ hours before. The real loading happens the day before: ' + 6 * W + '–' + 8 * W + 'g of carbs across the day, so there\'s no panic-eating heavy porridge or eggs 90 minutes out.',
-        example: bagelExample(r(W * 1.3)) };
+        example: bagelExample(r(W * 1.3)), exampleShort: bagelExample(r(W * 1.3)).replace('e.g. ', '') };
     }
     n1.fluidText = n1.fluid[0] + '–' + n1.fluid[1] + ' mL fluid';
     n1.fluidNote = 'Sip ' + n1.fluid[0] + '–' + n1.fluid[1] + ' mL over the next few hours. Pale yellow pee 2 hours out means you\'re there.';
@@ -72,13 +72,13 @@
       n2 = { key: 'desk', label: '90-min ' + (evening ? 'desk' : 'kitchen') + ' cut-off', time: n2t, carbsText: '40–50g carbs',
         detail: 'Your last meal was over 4 hours ago, so top up with 40–50g of low-fat, low-fibre carbs: a toasted white bagel with honey or jam does it.' };
     } else {
-      n2 = { key: 'desk', label: '90-min kitchen cut-off', time: n2t, carbsText: 'Optional top-up',
+      n2 = { key: 'desk', label: '90-min kitchen cut-off', time: n2t, carbsText: 'No heavy solids after this (light 30–40g only if hungry)',
         detail: 'You ate properly ' + durText(gap) + ' ago, so this is optional: top up only if you\'re hungry, and no heavy solids from here.' + (sport === 'rugby' && !training ? ' Matters most before rugby: a full stomach and the first collision don\'t mix.' : '') };
     }
     nodes.push(n2);
 
     // 3. post-warm-up / tunnel
-    nodes.push({ key: 'tunnel', label: training ? 'After the warm-up' : 'Tunnel / post-warm-up', time: S - 20, carbsText: '30g fast carbs',
+    nodes.push({ key: 'tunnel', label: training ? 'After the warm-up' : 'Tunnel / post-warm-up', time: S - 20, carbsText: '30g fast carbs · 3–4 sips water',
       detail: '30g of fast, dry carbs with almost no fat or fibre, and 3 or 4 sips of water. Don\'t chug 500 mL just before the warm-up or it sloshes. It tops up blood and liver glucose right before ' + startWord.toLowerCase() + ' without sitting in your gut at the first contact.' });
 
     // 4. half-time / mid-session
@@ -87,23 +87,24 @@
         detail: 'Honestly, you don\'t need anything for a 60–75 minute club session if lunch and the 30g after the warm-up were done right. Water only. Gels or drinks only earn their place when a session runs past 75–90 minutes of match-intensity work.' });
     } else {
       nodes.push({ key: 'half', label: 'Half-time dressing room', time: S + sp.half, carbsText: '30g carbs + 200–350 mL',
-        detail: '30g of fast carbs and 200–350 mL of fluid. For comparison, an orange quarter is about 4g, so the usual two quarters are about 8g. ' +
-          (sport === 'soccer' ? 'This is what holds your first touch, passing and decisions together from the 75th minute on.'
-                              : 'This is what keeps your legs and touch alive through the last 15, when the heavy-turf cramps start. Electrolyte tabs alone have no carbs at all.') });
+        detail: '30g of fast carbs and 200–350 mL of fluid. For comparison, an orange cut in eight is about 2g a wedge, so the usual two wedges are about 4g. ' +
+          (sport === 'soccer' ? 'Carbs at half-time help you keep your work rate, and your touch, up in the last 15 minutes.'
+                              : 'Carbs at half-time help you keep running hard in the last 15. Electrolyte tabs alone have no carbs at all.') });
     }
 
     // 5. full time and the car home
     var ft = S + (training ? 75 : sp.fullTime), car = ft + 15, hour1 = [r(W * 1.0), r(W * 1.2)], home = Math.max(40, r(W * 1.0) - 30);
     nodes.push({ key: 'car', label: training ? 'End of session & car home' : 'Final whistle & car home', time: car, fullTime: ft, carbsText: hour1[0] + '–' + hour1[1] + 'g carbs + 20–25g protein',
-      detail: 'In the first hour: ' + hour1[0] + '–' + hour1[1] + 'g of carbs and 20–25g of protein. Have 30g of fast carbs in the car straight away so refuelling starts before the shower, then a normal dinner at home with about ' + home + 'g of carbs and 25–30g of protein, so your legs aren\'t flat at the next session.',
+      detail: 'In the first hour: ' + hour1[0] + '–' + hour1[1] + 'g of carbs and 20–25g of protein. Have 30g of fast carbs in the car straight away so refuelling starts before the shower, then a normal dinner at home with about ' + home + 'g of carbs and 25–30g of protein, which matters most if you play or train again within a day.',
       hour1: hour1, home: home });
 
-    nodes.forEach(function (n) { n.clock = clock(n.time); n.ampm = ampm(n.time); });
+    var TEASE = { desk: 'When to stop eating', tunnel: 'The one most players skip', half: training ? 'Do you need anything?' : 'What the orange can\'t do', car: 'Before the shower' };
+    nodes.forEach(function (n) { n.clock = clock(n.time); n.ampm = ampm(n.time); if (TEASE[n.key]) n.tease = TEASE[n.key]; });
 
     var kcal = r(W * sp.kcalPerKg);
     var callout;
     if (!training) {
-      callout = 'At ' + W + 'kg, ' + (sp.minutes === 80 ? 'an ' : 'a ') + sp.minutes + '-minute ' + sp.prose + ' match burns about ' + kcal.toLocaleString('en-IE') + ' kcal. The two orange quarters at half-time put back about 8g of carbs. Enter your email to unlock all 5 pitch zones.';
+      callout = 'At ' + W + 'kg, a hard ' + sp.prose + ' match burns about ' + (Math.round(kcal / 100) * 100).toLocaleString('en-IE') + ' kcal. Two orange wedges at half-time put back about 4g of carbs, and your legs need about 30g. Unlock your other 4 fuel times below.';
     } else if (evening) {
       callout = 'Training at ' + ampm(S) + ' off a 1pm desk lunch is a ' + hoursText(S - LUNCH) + ' fuel gap, and a dinner squeezed in at ' + ampm(S - 105) + ' sits heavy in the shuttles. Enter your email to unlock your 9-to-5 pitch clock.';
     } else {
@@ -131,15 +132,18 @@
     if (part < 0.875) return whole + '¾-hour';
     return (whole + 1) + '-hour';
   }
-  // cooked white rice or pasta is about 28-30g of carbs per 100g; a 250 mL glass of orange juice about 25g
+  // dry pasta or white rice is about 75g of carbs per 100g before cooking; a glass of OJ about 25g;
+  // a white bagel with jam or honey about 55g
   function riceExample(target) {
-    var rice = nearest((target - 25) / 0.28 * 1, 25);
-    return 'e.g. ' + rice + 'g of cooked white rice or pasta (weighed cooked), chicken, and a 250 mL glass of orange juice';
+    var dry = nearest((target - 25) / 0.75, 25);
+    var t = 'e.g. a big bowl of pasta or rice (about ' + dry + 'g before cooking) with chicken, and a glass of OJ';
+    if (target > 200) t += '. That\'s a lot in one sitting, so have most of it then and a bagel with jam an hour later';
+    return t;
   }
-  // a white bagel with jam is about 60g of carbs
+  function riceShort(target) { return 'Big bowl of pasta or rice (' + nearest((target - 25) / 0.75, 25) + 'g dry), chicken, OJ'; }
   function bagelExample(target) {
-    var n = Math.max(1, Math.round(target / 60 * 2) / 2);
-    return 'e.g. ' + (n === 1 ? 'a white bagel' : (String(n).replace('.5', '½') + ' white bagels')) + ' with jam or honey, and a coffee if you usually have one';
+    var n = Math.max(1, Math.round(target / 55 * 2) / 2);
+    return 'e.g. ' + (n === 1 ? 'a white bagel' : (String(n).replace('.5', '½') + ' white bagels')) + ' with jam or honey';
   }
 
   // "?m=match&sport=rugby&type=training" -> { mode, sport, day }
@@ -148,7 +152,8 @@
       var p = kv.split('='); if (p[0]) q[decodeURIComponent(p[0]).toLowerCase()] = decodeURIComponent((p[1] || '').replace(/\+/g, ' ')).toLowerCase();
     });
     var mode = (q.m === 'match' || q.mode === 'match') ? 'match' : 'marathon';
-    return { mode: mode, sport: SPORTS[q.sport] ? q.sport : null, day: q.type === 'training' ? 'training' : (q.type === 'match' ? 'match' : null) };
+    var t = parseInt(q.t, 10); t = (t >= 600 && t <= 1230 && t % 15 === 0) ? t : null;
+    return { mode: mode, sport: SPORTS[q.sport] ? q.sport : null, day: q.type === 'training' ? 'training' : (q.type === 'match' ? 'match' : null), start: t };
   }
 
   root.ERNMatch = { build: build, clock: clock, ampm: ampm, parseClock: parseClock, fromQuery: fromQuery, SPORTS: SPORTS, DEFAULT_START: DEFAULT_START };
