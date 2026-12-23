@@ -43,6 +43,8 @@ open(os.path.join(W, 'chapters.txt'), 'w').write('\n'.join(chap) + '\n')
 print('\n'.join(chap)); print('final', mmss(head + total), '| fine cuts', len(fine), '| pauses removed', round(sum((n[0] - p[1]) for p, n in zip(fine, fine[1:])) / FPS - sum(y - x for x, y, _ in E['cuts'])), 's')
 for n, s, L in sorted(layers, key=lambda l: l[1]): print('  ', mmss(head + s), n)
 if PLAN: sys.exit()
+# Jamie's camera (right half) is too blue: warm it, leave Luke's half alone
+GRADE = 'split[g0][g1];[g1]crop=960:1080:960:0,colorbalance=rm=.05:bm=-.07:rh=.03:bh=-.06,eq=gamma=1.03[g2];[g0][g2]overlay=960:0,'
 def run(cmd): subprocess.run(cmd, check=True)
 V = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-video_track_timescale', '12288']
 # chunks: whole fine segments, never splitting a card
@@ -61,7 +63,7 @@ def chunk(i):
         for j in range(0, L, step):
             if (k + j // step) % 2: z.append((p + j, p + min(L, j + step) - 1))
         p += L
-    fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/{FPS}/TB,split[b][s];[s]crop=iw/1.1:ih/1.1:(iw-ow)/2:(ih-oh)*0.35,scale=1920:1080,setsar=1[z];[b][z]overlay=enable='" + ('+'.join(f'between(n,{x},{y})' for x, y in z) or '0') + "'[v0]"]
+    fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{GRADE}split[b][s];[s]crop=iw/1.1:ih/1.1:(iw-ow)/2:(ih-oh)*0.35,scale=1920:1080,setsar=1[z];[b][z]overlay=enable='" + ('+'.join(f'between(n,{x},{y})' for x, y in z) or '0') + "'[v0]"]
     last = 'v0'; k = 0
     for name, s, L in sorted(layers, key=lambda l: (not l[0].startswith('chap'), l[1])):
         if st <= s < st + n:
@@ -72,7 +74,7 @@ def chunk(i):
     print('chunk', i, 'done', flush=True); return o
 c0, c1 = E['cold']
 def cold():
-    o = os.path.join(W, 'cold.mp4'); run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{q(c0) / FPS:.4f}', '-i', M, '-frames:v', str(q(c1) - q(c0)), '-an', '-vf', 'fps=24,crop=iw/1.1:ih/1.1:(iw-ow)/2:(ih-oh)*0.35,scale=1920:1080,setsar=1'] + V + [o]); return o
+    o = os.path.join(W, 'cold.mp4'); run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{q(c0) / FPS:.4f}', '-i', M, '-frames:v', str(q(c1) - q(c0)), '-an', '-vf', f'fps=24,{GRADE}crop=iw/1.1:ih/1.1:(iw-ow)/2:(ih-oh)*0.35,scale=1920:1080,setsar=1'] + V + [o]); return o
 def bump():
     o = os.path.join(W, 'bumper.mp4'); run(['ffmpeg', '-v', 'error', '-y', '-framerate', '24', '-i', os.path.join(F, 'bumper', 'f%05d.png'), '-frames:v', '62', '-vf', 'format=yuv420p,setsar=1'] + V + [o]); return o
 def audio():
