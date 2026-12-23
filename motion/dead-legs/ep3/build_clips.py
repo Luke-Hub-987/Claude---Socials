@@ -1,9 +1,10 @@
 """Dead Legs EP3 clips, 9:16. python3 build_clips.py <workdir> [clip ids]   (c8-the-reveal = build_reveal.py)
 Jamie (right half of the EP3 grid, colour-warmed) on top, white title band in the middle, Luke below.
 NO burned-in captions (P291). Each clip is a list of (start, end) recording ranges; gaps over 0.4 s inside a range are cut."""
-import json, os, subprocess, sys
+import json, os, subprocess, sys, wave
+import numpy as np
 from concurrent.futures import ThreadPoolExecutor
-HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]; ONLY = sys.argv[2:]
+HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]; ONLY = sys.argv[2:]; AUDIO = os.environ.get('RAW_AUDIO')  # a wav of master.mp4: write clips/<id>-raw.wav and stop
 CLIPS = [  # id, ranges, title, red word, media over Jamie's half: (photo or card scene, label, credit, recording second, seconds)
  ('c1-secret-entry', [(208.1, 214.35), (229.0, 231.75), (236.0, 241.5), (278.4, 286.75), (304.0, 306.75), (307.8, 318.15)], 'MY MATE SECRETLY / RAN THE DUBLIN / MARATHON BESIDE ME', 'SECRETLY', [('v:reveal@0.3', 'JAMIE HAS NO IDEA', '', 208.1, 3.6), ('v:reveal@2.0', 'THEN THE JACKET CAME OFF', '', 308.9, 9.0)]),
  ('c2-both-hamstrings', [(1341.25, 1351.0), (1912.95, 1919.95), (1923.8, 1935.0), (1977.05, 1984.45)], 'BOTH HAMSTRINGS GONE / 37K INTO A MARATHON / (5K STILL TO GO)', 'GONE', [('v:race@4.0', 'US, DUBLIN MARATHON', '', 1924.5, 4.0)]),
@@ -31,6 +32,12 @@ def make(c):
             r = k
         keep.append((a, e))
     keep = [(round(x * 24) / 24, round(y * 24) / 24) for x, y in keep]
+    if AUDIO:   # only the untouched sound of this cut, for master_audio.py
+        w = wave.open(AUDIO, 'rb'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype('f4'); o = []
+        for p, q in keep:
+            g = x[round(p * sr):round(q * sr)].copy(); f = int(.015 * sr); g[:f] *= np.linspace(0, 1, f); g[-f:] *= np.linspace(1, 0, f); o.append(g)
+        with wave.open(os.path.join(W, 'clips', cid + '-raw.wav'), 'wb') as v: v.setnchannels(1); v.setsampwidth(2); v.setframerate(sr); v.writeframes(np.concatenate(o).astype('<i2').tobytes())
+        return
     def remap(t):
         acc = 0
         for x, y in keep:
