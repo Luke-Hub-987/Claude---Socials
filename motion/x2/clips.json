@@ -1,0 +1,653 @@
+{
+ "11": {
+  "out": "11_PreSeason_Shuttles_MASTER.mp4",
+  "raw": "1s7cLine2w3_5bm_aOYFFVhoJ2FXru4Ms.mov",
+  "head": 560,
+  "ost": [
+   "GAA & rugby pre-season:",
+   "why 5:45pm dinner ruins shuttles"
+  ],
+  "timeline": [
+   "1:00 PM",
+   "4:30 PM",
+   "6:45 PM",
+   "7:30 PM"
+  ],
+  "title": "THE FUEL CLOCK",
+  "rows": [
+   [
+    "1:00pm",
+    "Big lunch"
+   ],
+   [
+    "4:30pm",
+    "Toast / bagel"
+   ],
+   [
+    "6:45pm",
+    "30g rice bar"
+   ]
+  ],
+  "steps": [
+   [
+    "1:00 PM",
+    "BIG MEAL AT LUNCH",
+    "1:00 PM",
+    "flip your training days around"
+   ],
+   [
+    "5:45 PM TRAP",
+    "SKIP HEAVY DINNER",
+    "NO PASTA",
+    "sits heavy when HR spikes"
+   ],
+   [
+    "6:45 PM CAR",
+    "LIGHT DRY CARBS",
+    "30g CARBS",
+    "eat proper dinner after"
+   ]
+  ],
+  "pills": [
+   [
+    "PRE-PITCH",
+    "30g dry rice carbs"
+   ],
+   [
+    "DINNER",
+    "after 7:30pm session"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    1,
+    0,
+    0
+   ],
+   [
+    "flip your training days",
+    0,
+    1,
+    1
+   ],
+   [
+    "Grab toast at half four",
+    0,
+    2,
+    2
+   ],
+   [
+    "in the car at quarter to seven",
+    2,
+    3,
+    3
+   ],
+   [
+    "eat dinner properly",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "12": {
+  "out": "12_Sunday_11am_Game_MASTER.mp4",
+  "raw": "1Hs2QWuRkXTCIX9YBD49S8zUhXNoRtJaL.mov",
+  "head": 562,
+  "ost": [
+   "Fuelling an 11am Sunday game",
+   "without waking up at 7am"
+  ],
+  "timeline": [
+   "8:00 AM",
+   "9:30 AM",
+   "10:15 AM",
+   "11:00 AM"
+  ],
+  "title": "THE FUEL CLOCK",
+  "rows": [
+   [
+    "8:00am",
+    "Oats / eggs"
+   ],
+   [
+    "9:30am",
+    "White toast"
+   ],
+   [
+    "10:15am",
+    "30g rice bar"
+   ]
+  ],
+  "steps": [
+   [
+    "3 HRS OUT",
+    "OATS NEED TIME",
+    "8:00 AM",
+    "fibre + fat sit heavy late"
+   ],
+   [
+    "INSIDE 90 MINS",
+    "DROP THE FIBRE",
+    "WHITE TOAST",
+    "jam + coffee settles fast"
+   ],
+   [
+    "IN THE CAR",
+    "DRY RICE CARBS",
+    "30g CARBS",
+    "light stomach for warm-up"
+   ]
+  ],
+  "pills": [
+   [
+    "SKIP <90M",
+    "porridge & eggs"
+   ],
+   [
+    "CAR FIX",
+    "coffee + 30g rice bar"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    0
+   ],
+   [
+    "Oats or eggs on brown",
+    0,
+    1,
+    1
+   ],
+   [
+    "Inside the 90 minutes",
+    1,
+    1,
+    1
+   ],
+   [
+    "plain toast and jam",
+    1,
+    2,
+    2
+   ],
+   [
+    "Rice Crisp Bar in the car",
+    2,
+    3,
+    3
+   ],
+   [
+    "@end-1.5",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "13": {
+  "out": "13_Tuesday_Kills_Thursday_MASTER.mp4",
+  "raw": "18TyNtfKVQ7oCYTi7s_5L_VzHfKn5PMXT.mov",
+  "head": 572,
+  "ost": [
+   "Why Tuesday night training",
+   "kills your Thursday legs"
+  ],
+  "timeline": [
+   "8:45 PM",
+   "9:00 PM",
+   "9:45 PM",
+   "THU 7PM"
+  ],
+  "title": "THE FUEL CLOCK",
+  "rows": [
+   [
+    "8:45pm",
+    "Off pitch"
+   ],
+   [
+    "9:00pm",
+    "30g in car"
+   ],
+   [
+    "9:45pm",
+    "Quick protein"
+   ]
+  ],
+  "steps": [
+   [
+    "THE TUESDAY TRAP",
+    "BED HALF-EMPTY",
+    "0g CARBS",
+    "protein alone leaves legs flat"
+   ],
+   [
+    "DRIVE HOME",
+    "GLOVEBOX RELOAD",
+    "30g CARBS",
+    "starts recovery straight away"
+   ],
+   [
+    "AT HOME",
+    "SIMPLE SUPPER",
+    "25g PROTEIN",
+    "fresh legs for Thursday"
+   ]
+  ],
+  "pills": [
+   [
+    "IN KITBAG",
+    "30g rice bar"
+   ],
+   [
+    "AT HOME",
+    "eggs / yogurt / milk"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    0
+   ],
+   [
+    "finish at quarter to nine",
+    0,
+    1,
+    1
+   ],
+   [
+    "Instead, leave one",
+    1,
+    2,
+    2
+   ],
+   [
+    "keep some supper simple",
+    2,
+    3,
+    3
+   ],
+   [
+    "@end-1.2",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "14": {
+  "out": "14_Race_Nerves_Fuel_MASTER.mp4",
+  "raw": "1ksdDcPKpaQu4Y9xgEuwS3h_sJejZR6Dr.mov",
+  "head": 518,
+  "ost": [
+   "Morning race fuel for runners",
+   "who can't stomach breakfast"
+  ],
+  "timeline": [
+   "-2 HRS",
+   "-45 MIN",
+   "-25 MIN",
+   "GUN"
+  ],
+  "title": "THE FUEL CLOCK",
+  "rows": [
+   [
+    "Skip",
+    "Heavy oats"
+   ],
+   [
+    "-45m",
+    "Coffee + bar"
+   ],
+   [
+    "Gun",
+    "Zero slosh"
+   ]
+  ],
+  "steps": [
+   [
+    "64% ERN POLL",
+    "COLD START-PEN GELS",
+    "64%",
+    "sticky syrup on dry mouth"
+   ],
+   [
+    "45 MINS OUT",
+    "COFFEE + RICE BAR",
+    "30g CARBS",
+    "eats like normal food"
+   ],
+   [
+    "FIRST STRIDE",
+    "ZERO GUT SLOSH",
+    "1.3g FAT",
+    "clears before warm-up"
+   ]
+  ],
+  "pills": [
+   [
+    "TIMING",
+    "45 mins pre-warmup"
+   ],
+   [
+    "PAIR WITH",
+    "morning coffee"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    0
+   ],
+   [
+    "Skip the heavy oats",
+    0,
+    1,
+    1
+   ],
+   [
+    "pair your morning coffee",
+    1,
+    2,
+    2
+   ],
+   [
+    "It eats like normal food",
+    2,
+    3,
+    3
+   ],
+   [
+    "@end-1.0",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "15": {
+  "out": "15_10K_Blow_Up_At_7K_MASTER.mp4",
+  "raw": "1oNUt9P1UrzUO2FfyhikE3csfterldlSx.mov",
+  "head": 492,
+  "ost": [
+   "How to stop blowing up",
+   "at 7K in a 10K race"
+  ],
+  "timeline": [
+   "-45 MIN",
+   "KM 1-2",
+   "KM 7",
+   "10K"
+  ],
+  "title": "THE HAND PLAN",
+  "rows": [
+   [
+    "-45m",
+    "30g dry carbs"
+   ],
+   [
+    "Km 1-2",
+    "Exact pace"
+   ],
+   [
+    "Km 7-10",
+    "Race hard"
+   ]
+  ],
+  "steps": [
+   [
+    "KM 1 TRAP",
+    "DON'T BANK TIME",
+    "-10s/K",
+    "too fast early = 7K blow-up"
+   ],
+   [
+    "45 MINS OUT",
+    "TOP UP EARLY",
+    "30g CARBS",
+    "stops late blood-sugar dip"
+   ],
+   [
+    "KM 7 TO 10",
+    "RACE THE FINISH",
+    "HOLD PACE",
+    "strong legs past 7K"
+   ]
+  ],
+  "pills": [
+   [
+    "KM 1–2",
+    "cap at goal pace"
+   ],
+   [
+    "PRE-RACE",
+    "30g dry carbs (-45m)"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    0
+   ],
+   [
+    "Second, turning up",
+    1,
+    0,
+    0
+   ],
+   [
+    "Take 30 grams",
+    1,
+    1,
+    1
+   ],
+   [
+    "And cap",
+    1,
+    2,
+    2
+   ],
+   [
+    "actually race the last",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "16": {
+  "out": "16_Marathon_Block_9to5_MASTER.mp4",
+  "raw": "1qgLC3RVhWW0ahRe8jfEu19SPfqC9at2x.mov",
+  "head": 498,
+  "ost": [
+   "Starting a marathon block",
+   "around a 9-to-5 job?"
+  ],
+  "timeline": [
+   "WEEK 1",
+   "EASY DAYS",
+   "5:00 PM",
+   "RACE DAY"
+  ],
+  "title": "THE HAND PLAN",
+  "rows": [
+   [
+    "Wk 1",
+    "Match Dec km"
+   ],
+   [
+    "Easy",
+    "Slow right down"
+   ],
+   [
+    "5pm",
+    "Desk carb habit"
+   ]
+  ],
+  "steps": [
+   [
+    "RULE 1 · VOLUME",
+    "NO WEEK 1 JUMP",
+    "MATCH DEC",
+    "prevents Feb shin splints"
+   ],
+   [
+    "RULE 2 · PACING",
+    "SLOW EASY RUNS",
+    "EASY PACE",
+    "keeps Tuesday work sharp"
+   ],
+   [
+    "RULE 3 · 9-TO-5",
+    "5PM CARB HABIT",
+    "30g CARBS",
+    "never run empty off lunch"
+   ]
+  ],
+  "pills": [
+   [
+    "FREE PLAN",
+    "Marathon Pace Plan"
+   ],
+   [
+    "LINK",
+    "engineroomnutrition.com"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    0
+   ],
+   [
+    "First, make sure",
+    0,
+    1,
+    1
+   ],
+   [
+    "Second, is slow",
+    1,
+    2,
+    2
+   ],
+   [
+    "Third, sort out",
+    2,
+    3,
+    3
+   ],
+   [
+    "Our free marathon pace plan",
+    2,
+    3,
+    4
+   ]
+  ]
+ },
+ "17": {
+  "out": "17_Batch5_Rice_Bar_MASTER.mp4",
+  "raw": "19iin1A0XDn5vVSGo8JqTWyFbqPUllbZ7.mov",
+  "head": 598,
+  "t_card": 7.5,
+  "ost": [
+   "A 30g pre-session rice bar",
+   "for 9-to-5 runners & players"
+  ],
+  "timeline": [
+   "SHOP BAR",
+   "STRIPPED BACK",
+   "BATCH 5",
+   "JAN DROP"
+  ],
+  "title": "BATCH 5 SPEC",
+  "rows": [
+   [
+    "",
+    "8 clean ingredients"
+   ],
+   [
+    "",
+    "30g fast rice carbs"
+   ],
+   [
+    "",
+    "1.3g fat · Made in IE"
+   ]
+  ],
+  "steps": [
+   [
+    "SHOP CEREAL BAR",
+    "30 INGREDIENTS",
+    "21g CARBS",
+    "palm oil + shelf-life fillers"
+   ],
+   [
+    "ERN BATCH 5",
+    "CLEAN RICE BAR",
+    "30g CARBS",
+    "8 ingredients · eats like food"
+   ],
+   [
+    "IRELAND TESTERS",
+    "JANUARY DROP",
+    "LINK IN BIO",
+    "desk, car & kitbag ready"
+   ]
+  ],
+  "pills": [
+   [
+    "BUILT FOR",
+    "4pm desk & pre-pitch"
+   ],
+   [
+    "WAITLIST",
+    "link in bio (Ireland)"
+   ]
+  ],
+  "states": [
+   [
+    "@card",
+    0,
+    0,
+    1
+   ],
+   [
+    "the 8 ingredient",
+    0,
+    1,
+    1
+   ],
+   [
+    "We stripped all",
+    1,
+    2,
+    2
+   ],
+   [
+    "crisp bar that eats",
+    1,
+    3,
+    3
+   ],
+   [
+    "join our January",
+    2,
+    3,
+    4
+   ]
+  ]
+ }
+}

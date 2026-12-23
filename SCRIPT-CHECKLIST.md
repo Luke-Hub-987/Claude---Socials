@@ -628,3 +628,4 @@ twice without being checked against the winners (P99).
 - [ ] **P291:** zero burned-in captions on any video; top zone = one visceral real match photo with the documentary film grade (no diagram); static pill from 0:00; 0:01 frame shown to Luke before the final render.
 - [ ] **P292:** no food stock in the 0:00 cover slot; cut from the raw file in one pass; two-stage top zone (cover, then ENGINE ROOM card at the spoken fix); prop clips full frame with the card above the head; 0:01 and 0:16 QA sheet checked before encoding.
 - [ ] **P293:** every clip has a cover photo in the top zone (no empty wall above the head); the cover is an instantly readable moment of the exact topic (the banana, the pint), not a mood shot.
+- [ ] **P294:** save format: inset photo + pill until ~7 s, then the fuel-clock card whose timeline and checklist rows fill in on the spoken words; all rows filled by the end; checked at 0:01 and 0:25.

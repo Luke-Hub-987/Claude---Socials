@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Batch 2 progressive ERN fuel-clock card (Luke, 23 Dec): 1032 x 590, shot at 2x by shoot_cards.js.
+     The proven hand-plan card (motion/plan-frames/just-to-finish.html) shrunk into the top third:
+     header timeline + ERN badge, navy body (left hero step, right white checklist), two bottom pills.
+     window.render(state) draws one state: {timeline:[4], prog:0..4, step:{kicker,title,gold,sub}, title, rows:[[key,val]...], filled:n, pills:[[l,v],[l,v]]} -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Barlow;font-weight:700;src:url(../fonts/BarlowCondensed-700-normal.woff2) format('woff2')}
+@font-face{font-family:Barlow;font-weight:800;src:url(../fonts/BarlowCondensed-800-normal.woff2) format('woff2')}
+@font-face{font-family:Caveat;font-weight:700;src:url(../fonts/Caveat-700-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Serif Display';src:url(../fonts/DMSerifDisplay-400-normal.woff2) format('woff2')}
+:root{--navy:#0B162C;--blue:#248BF2;--kick:#60A5FA;--gold:#F5B731;--muted:#94A3B8;--ink:#1D4ED8;--pill:#152544}
+html,body{margin:0;background:transparent}
+#c{position:relative;width:1032px;height:590px;border-radius:14px;overflow:hidden;background:var(--navy);font-family:Barlow,sans-serif;color:#fff}
+#hdr{position:absolute;left:0;top:0;width:1032px;height:84px;background:#F8FAFC}
+#tl{position:absolute;left:30px;top:0;width:810px;height:84px}
+#tl .base,#tl .bar{position:absolute;top:24px;height:8px;border-radius:4px}
+#tl .base{background:#CBD5E1}
+#tl .bar{background:var(--blue)}
+#tl .dot{position:absolute;top:18px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;box-sizing:border-box;border:4px solid #CBD5E1}
+#tl .dot.on{background:var(--blue);border-color:var(--blue)}
+#tl .dot.now{box-shadow:0 0 0 6px rgba(36,139,242,.25)}
+#tl .lab{position:absolute;top:44px;font-weight:800;font-size:24px;letter-spacing:1px;color:#0B162C;white-space:nowrap;transform:translateX(-50%)}
+#tl .lab.off{color:#64748B}
+#ern{position:absolute;left:885px;top:8px;width:120px;height:68px;background:#000;border-radius:8px;display:flex;align-items:center;justify-content:center}
+#ern img{width:112px;height:auto}
+#left{position:absolute;left:36px;top:84px;width:534px;height:410px;display:flex;flex-direction:column;justify-content:center}
+.kick{font-weight:800;font-size:28px;letter-spacing:3px;color:var(--kick);text-transform:uppercase}
+.ttl{font-weight:800;font-size:48px;line-height:1.0;text-transform:uppercase;margin-top:6px}
+.gold{font-weight:800;font-size:74px;line-height:1.0;color:var(--gold);margin-top:10px;white-space:nowrap}
+.sub{font-family:'DM Serif Display',serif;font-size:29px;line-height:1.15;color:var(--muted);margin-top:10px}
+#card{position:absolute;left:600px;top:108px;width:400px;height:351px;background:#fff;border-radius:16px;box-sizing:border-box;padding:16px 22px 10px}
+#card .t{font-weight:800;font-size:27px;letter-spacing:4px;color:var(--blue);text-align:center;text-transform:uppercase;padding-bottom:8px}
+#card .r{display:flex;align-items:center;height:94px;border-top:3px solid #E2E8F0}
+#card .i{font-family:Caveat;font-weight:700;font-size:44px;width:34px;color:#94A3B8}
+#card .k{font-weight:800;font-size:27px;color:var(--blue);margin-right:12px;white-space:nowrap}
+#card .v{font-family:Caveat;font-weight:700;font-size:42px;line-height:.95;color:var(--ink);white-space:nowrap}
+#card .blank{flex:1;height:0;border-bottom:4px solid #E2E8F0;margin-top:30px}
+#pills{position:absolute;left:24px;top:510px;width:984px;height:64px;display:flex;gap:24px}
+.pl{flex:1;background:var(--pill);border-radius:12px;display:flex;align-items:center;padding:0 20px;gap:14px;overflow:hidden}
+.pl .a{font-weight:800;font-size:24px;letter-spacing:2px;color:var(--kick);text-transform:uppercase;white-space:nowrap}
+.pl .b{font-weight:700;font-size:29px;color:var(--gold);white-space:nowrap}
+</style></head><body>
+<div id="c">
+  <div id="hdr"><div id="tl"></div><div id="ern"><img src="../brand/ern-logo.png"></div></div>
+  <div id="left"></div>
+  <div id="card"></div>
+  <div id="pills"></div>
+</div>
+<script>
+const X = [12, 262, 512, 762];                         // milestone centres inside the 810 px timeline
+window.render = s => {
+  const tl = document.getElementById('tl');
+  const end = s.prog >= 1 ? X[Math.min(s.prog, 4) - 1] : X[0];
+  tl.innerHTML = `<div class="base" style="left:${X[0]}px;width:${X[3] - X[0]}px"></div>` +
+    (s.prog >= 1 ? `<div class="bar" style="left:${X[0]}px;width:${Math.max(end - X[0], 0)}px"></div>` : '') +
+    s.timeline.map((l, i) => `<div class="dot ${i < s.prog ? 'on' : ''} ${i === s.prog - 1 ? 'now' : ''}" style="left:${X[i]}px"></div>` +
+      `<div class="lab ${i < s.prog ? '' : 'off'}" style="left:${Math.min(Math.max(X[i], 46), 770)}px">${l}</div>`).join('');
+  const st = s.step;
+  document.getElementById('left').innerHTML =
+    `<div class="kick">${st.kicker}</div><div class="ttl">${st.title}</div><div class="gold">${st.gold}</div><div class="sub">${st.sub}</div>`;
+  document.getElementById('card').innerHTML = `<div class="t">${s.title}</div>` + s.rows.map((r, i) =>
+    `<div class="r"><div class="i">${i + 1}</div>` + (i < s.filled
+      ? (r[0] ? `<div class="k">${r[0]}</div>` : '') + `<div class="v">${r[1]}</div>`
+      : `<div class="blank"></div>`) + `</div>`).join('');
+  document.getElementById('pills').innerHTML = s.pills.map(p => `<div class="pl"><div class="a">${p[0]}</div><div class="b">${p[1]}</div></div>`).join('');
+  // shrink anything that overflows its box
+  document.querySelectorAll('#card .v, .pl .b, .gold, .ttl').forEach(el => {
+    let fs = parseFloat(getComputedStyle(el).fontSize), box = el.parentElement;
+    const max = el.classList.contains('v') ? box.clientWidth - 34 - (el.previousElementSibling && el.previousElementSibling.classList.contains('k') ? el.previousElementSibling.offsetWidth + 12 : 0) - 4
+              : el.classList.contains('b') ? box.clientWidth - 40 - el.previousElementSibling.offsetWidth - 14 : 534;
+    while (el.scrollWidth > max && fs > 14) { fs -= 1; el.style.fontSize = fs + 'px'; }
+  });
+};
+</script></body></html>
