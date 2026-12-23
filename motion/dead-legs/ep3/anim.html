@@ -54,7 +54,7 @@ if(C==='bumper'){ DUR=2.6; document.body.style.background='#0b0b0b';
 
 const CARDS={
   ticket:{dur:6.5,lines:['"Does anyone need','*a Dublin ticket?*"'],sub:'A comment on our post, 4 weeks out. About 80 quid to transfer'},
-  bib:{dur:5.5,lines:['How Jamie found out:','an *orange bib*'],sub:'On the walk to the start line'},
+  bib:{dur:5.5,lines:['How Jamie found out:','a *green bib*'],sub:'On the walk to the start line'},
   carbs:{dur:7.5,lines:['*6 to 8g* of carbs','per kg, the day before'],sub:'For Luke, about 480 to 500g'},
   coke:{dur:6,lines:['500ml bottle of Coke:','*53g of carbs*'],sub:'10.6g per 100ml, on the label'},
   burst:{dur:5.5,lines:['5-day carb load:','*fit to burst*'],sub:'"I never want to see a bagel again"'},
@@ -106,7 +106,7 @@ if(MAPS[C]){ const M=MAPS[C]; DUR=7.5; document.body.className='card';
 }
 // checklists: ticks land on the listed seconds
 const LISTS={
-  clues:{dur:9,title:"The clues Jamie missed",items:[['Sprint sessions, in "ultra" training',.8],['Up at 6am to walk to a race',2.4],['Splits written up his arm',4],['An orange bib under his top',5.6]]},
+  clues:{dur:9,title:"The clues Jamie missed",items:[['Sprint sessions, in "ultra" training',.8],['Up at 6am to walk to a race',2.4],['Splits written up his arm',4],['A green bib under his jacket',5.6]]},
   cramp:{dur:9,title:'Cramp mid-race? Jamie&#39;s fix',items:[['Water and electrolytes in',.8],['Walk for a full minute',2.4],['Stretch, and let it relax',4],['10 seconds a K slower after',5.6]]},
   batches:{dur:8.5,title:'The bar so far',items:[['Early batches: fell apart, soggy',.8],['Then: a cinder block',2.8],['Now: chewable, still testing',4.8]]}
 };
@@ -143,7 +143,7 @@ if(C==='vote'){ DUR=8; document.body.style.background='#0b0b0b';
   h(`<div class="abs" style="inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff"><div style="font-size:160px;line-height:1.02">${masked('Your worst marathon','w')}<br>${masked('blow-up?','w')}</div><div id="q" style="font-size:80px;color:#ff6a60;margin-top:50px">Comment it. The best one is Dead Leg of the Week</div></div>`); logo(true);
   wordsIn('.w',.1); tl.from('#q',{opacity:0,y:30,duration:.4},1.2);
 }
-const CHAPS=['','How Luke hid his entry','&quot;Virtual race?&quot;','The carb load','Phoenix Park and the wind','&quot;Where are the big bodies?&quot;','Gels, loos and catching up','Carb powder or gels?','Heartbreak Hill','The last 10K','Both hamstrings, 37K','The last 2.2K','Building the bar'];
+const CHAPS=['','How Luke hid his entry','&quot;Virtual race?&quot;','The carb load','Phoenix Park and the wind','&quot;Where are the big bodies?&quot;','Gels, loos and catching up','Heartbreak Hill','The last 10K','Both hamstrings, 37K','The last 2.2K','Building the bar'];
 if(/^chap\d+$/.test(C)){ const n=+C.slice(4); DUR=4.2;
   h(`<div id="pill" class="abs" style="left:50%;top:34px;transform:translateX(-50%);display:flex;align-items:center;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);overflow:hidden;white-space:nowrap">
      <div style="background:#d9473f;color:#fff;font-size:44px;padding:10px 22px">${n+1}</div><div style="font-size:48px;padding:10px 26px">${masked(CHAPS[n],'w')}</div></div>`);
@@ -152,6 +152,8 @@ if(/^chap\d+$/.test(C)){ const n=+C.slice(4); DUR=4.2;
 }
 
 const PHOTOS={
+  p_bibs:{src:'photos/bibs.jpg',label:"Luke's green wave, Jamie's orange",credit:''},
+  p_pub:{src:'photos/pub.jpg',label:"Straight to the pub",credit:''},
   p_start:{src:'photos/start.jpg',label:"The Dublin start line",credit:'Photo: RTÉ, 2025'},
   p_park:{src:'photos/park.jpg',label:"Phoenix Park, straight into the wind",credit:'Photo: The Irish Times, 2023'},
   p_jornet:{src:'photos/jornet.jpg',label:"Kilian Jornet and a Maurten gel",credit:'Photo: Maurten'},
@@ -173,8 +175,13 @@ if(PHOTOS[C]){ const P=PHOTOS[C]; DUR=5; document.body.style.background='#000';
   tl.to('#ph,#lab',{opacity:0,duration:.2},4.8);
 }
 
+// label only, transparent, over our own footage
+const LABS={lab_noidea:{t:'Jamie has no idea',d:2.9},lab_found:{t:'The moment Jamie found out',d:5},lab_race:{t:'Us, on race day',d:4}};
+if(LABS[C]){ const K=LABS[C]; DUR=K.d; h(`<div id="lab" class="abs" style="left:70px;top:60px;background:#fff;border-radius:10px;padding:12px 26px;font-size:64px;box-shadow:0 8px 30px rgba(0,0,0,.35)"><span style="display:inline-block;width:18px;height:44px;background:#d9473f;margin-right:16px;vertical-align:-4px;border-radius:3px"></span>${K.t}</div>`);
+  tl.fromTo('#lab',{clipPath:'inset(0 100% 0 0 round 10px)'},{clipPath:'inset(0 0% 0 0 round 10px)',duration:.35,ease:'power3.inOut'},0); tl.to('#lab',{opacity:0,duration:.2},DUR-.2); }
+
 tl.to({}, {duration:DUR}, 0);
 const seek=t=>{tl.pause();tl.time(t,false);frameFns.forEach(f=>f(t));};
-window.MG={seek,DUR,ready:false,alpha:['intro','jamie8'].includes(C)||/^chap/.test(C)};
+window.MG={seek,DUR,ready:false,alpha:['intro','jamie8'].includes(C)||/^lab_/.test(C)||/^chap/.test(C)};
 document.fonts.ready.then(()=>Promise.all([document.fonts.load("800 100px BC"),document.fonts.load("600 30px BC"),document.fonts.load("100px Anton")])).then(()=>{seek(Number(Q.get('t')||DUR*0.8));window.MG.ready=true;});
 </script></body></html>

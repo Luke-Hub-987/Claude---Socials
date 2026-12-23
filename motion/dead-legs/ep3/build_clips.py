@@ -1,12 +1,12 @@
-"""Dead Legs EP3 clips, 9:16. python3 build_clips.py <workdir> [clip ids]
+"""Dead Legs EP3 clips, 9:16. python3 build_clips.py <workdir> [clip ids]   (c8-the-reveal = build_reveal.py)
 Jamie (right half of the EP3 grid, colour-warmed) on top, white title band in the middle, Luke below.
-NO burned-in captions (P291). Each clip is a list of (start, end) recording ranges; gaps over 0.45 s inside a range are cut."""
+NO burned-in captions (P291). Each clip is a list of (start, end) recording ranges; gaps over 0.4 s inside a range are cut."""
 import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]; ONLY = sys.argv[2:]
 CLIPS = [  # id, ranges, title, red word, media over Jamie's half: (photo or card scene, label, credit, recording second, seconds)
- ('c1-secret-entry', [(208.1, 214.35), (229.0, 231.75), (236.0, 241.5), (278.4, 286.75), (304.0, 306.75), (307.8, 318.15)], 'MY MATE SECRETLY / RAN THE DUBLIN / MARATHON BESIDE ME', 'SECRETLY', [('p:wave', 'DUBLIN MARATHON START', '', 236.05, 4.5)]),
- ('c2-both-hamstrings', [(1341.25, 1351.0), (1912.95, 1919.95), (1923.8, 1935.0), (1977.05, 1984.45)], 'BOTH HAMSTRINGS GONE / 37K INTO A MARATHON / (5K STILL TO GO)', 'GONE', [('p:road', 'DUBLIN MARATHON', '', 1924.5, 4.0)]),
+ ('c1-secret-entry', [(208.1, 214.35), (229.0, 231.75), (236.0, 241.5), (278.4, 286.75), (304.0, 306.75), (307.8, 318.15)], 'MY MATE SECRETLY / RAN THE DUBLIN / MARATHON BESIDE ME', 'SECRETLY', [('v:reveal@0.3', 'JAMIE HAS NO IDEA', '', 208.1, 3.6), ('v:reveal@2.0', 'THEN THE JACKET CAME OFF', '', 308.9, 9.0)]),
+ ('c2-both-hamstrings', [(1341.25, 1351.0), (1912.95, 1919.95), (1923.8, 1935.0), (1977.05, 1984.45)], 'BOTH HAMSTRINGS GONE / 37K INTO A MARATHON / (5K STILL TO GO)', 'GONE', [('v:race@4.0', 'US, DUBLIN MARATHON', '', 1924.5, 4.0)]),
  ('c3-big-bodies', [(1059.55, 1077.9), (1086.1, 1103.9)], '40 RUNNERS HID / BEHIND US IN A / WINDY MARATHON', 'HID', [('p:park', 'PHOENIX PARK', '', 1061.6, 4.0)]),
  ('c4-carb-load-wrong', [(649.65, 667.55), (835.2, 865.0), (867.85, 880.1)], 'MY WEEK OF CARB / LOADING WENT WRONG / ON RACE DAY', 'WRONG', [('c:burst', '', '', 657, 5.0)]),
  ('c5-tangents', [(1157.55, 1203.6), (1212.25, 1214.3)], 'YOU RUN TOO FAR / IN YOUR MARATHON / (THIS ISN\'T CHEATING)', 'FAR', [('c:tangent', '', '', 1171, 7.6)]),
@@ -14,6 +14,7 @@ CLIPS = [  # id, ranges, title, red word, media over Jamie's half: (photo or car
  ('c7-bar-birds', [(2406.6, 2429.7), (2445.4, 2451.1)], 'WE FED OUR FAILED / MARATHON BAR / TO THE BIRDS', 'FAILED', [('c:batches', '', '', 2411, 8.0)]),
 ]
 words = [w for s in json.load(open(os.path.join(W, 'words.json'))) for w in s['words']]
+rms = json.load(open(os.path.join(W, 'rms.json')))
 CRED = json.load(open(os.path.join(HERE, 'photos', 'credits.json')))
 # loudnorm alone landed at -16 to -17 on this speech: compress first, then limit
 LOUD = 'acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=1,loudnorm=I=-14:TP=-1.5:LRA=7,volume=3dB,alimiter=limit=0.84:level=false,aresample=48000'
@@ -21,9 +22,13 @@ def run(cmd): subprocess.run(cmd, check=True)
 def make(c):
     cid, ranges, title, red, media = c; keep = []
     for s, e in ranges:
-        ws = [w for w in words if w['s'] >= s - .02 and w['e'] <= e + .02]; a = s
-        for p, q in zip(ws, ws[1:]):
-            if q['s'] - p['e'] > .45: keep.append((a, p['e'] + .12)); a = q['s'] - .12
+        a = s; r = int(s * 20) + 1; end = int(e * 20)
+        while r < end:   # pauses over 0.4 s go, found on the audio level
+            if rms[r] >= -38: r += 1; continue
+            k = r
+            while k < end and rms[k] < -38: k += 1
+            if (k - r) / 20 > .4: keep.append((a, r / 20 + .14)); a = k / 20 - .1
+            r = k
         keep.append((a, e))
     keep = [(round(x * 24) / 24, round(y * 24) / 24) for x, y in keep]
     def remap(t):
@@ -47,7 +52,10 @@ await p.goto({json.dumps(url)});await p.waitForFunction('document.title==="ready
     inp += ['-loop', '1', '-framerate', '24', '-i', band]; last = 'top0'
     for k, (src, label, cr, at, dur) in enumerate(media):
         j = n + 1 + k; ts = remap(at)
-        if src.startswith('p:'):
+        if src.startswith('v:'):   # our own footage (new/reveal.mp4, new/race.mp4)
+            v, ss = src[2:].split('@'); inp += ['-ss', ss, '-t', f'{dur}', '-i', os.path.join(W, 'new', v + '.mp4')]
+            f = f"fps=24,crop=1080:790:0:490,drawtext=fontfile={HERE}/../../fonts-ttf/Anton-Regular.ttf:text='{label}':fontsize=54:fontcolor=black:box=1:boxcolor=white:boxborderw=16:x=50:y=690"
+        elif src.startswith('p:'):
             inp += ['-loop', '1', '-framerate', '24', '-t', f'{dur}', '-i', os.path.join(HERE, 'photos', src[2:] + '.jpg')]
             f = (f"scale=1188:869:force_original_aspect_ratio=increase,crop=1188:869,zoompan=z='1.02+0.0008*on':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x790:fps=24,"
                  f"drawtext=fontfile={HERE}/../../fonts-ttf/Anton-Regular.ttf:text='{label}':fontsize=60:fontcolor=black:box=1:boxcolor=white:boxborderw=18:x=50:y=640,"
