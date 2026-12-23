@@ -41,3 +41,9 @@ title: WE FED OUR FAILED / MARATHON BAR / TO THE BIRDS
 red: FAILED
 stranger: failed how? the video
 luke_said: EP3 2445 s, 'throwing it to the birds'
+
+## C8
+title: I SECRETLY ENTERED / MY MATE'S MARATHON / (WATCH HIS FACE)
+red: SECRETLY
+stranger: secretly how? the video | whose face? MY MATE'S
+luke_said: EP3 intro, 'I hid a Dublin Marathon entry from Jamie for 4 weeks'
