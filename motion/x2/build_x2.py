@@ -69,6 +69,7 @@ def main():
         if st0 < segs[0][2] - 0.1 or len(segs) == 1: segs[0][1] = st0; break
         segs.pop(0)
     dur = b9.build_audio(cfg, segs, work, f"{tmp}/a_raw.wav")
+    json.dump(segs, open(f"{tmp}/segs.json", "w"))
     f = b9.out_time_map(segs)
     words = b9.words_of(tx, work)
     def out_t(t):
@@ -108,12 +109,17 @@ def main():
     head = clip["head"] * 1.5
     z = max(1.0, (H - 745) / (H - head)) if head > 745 and clip.get("lift", True) else 1.0
     crop_y = max(0.0, min(head * z - 745, H * (z - 1)))
+    # the audio stream can start after the video in the .MOV (0.07 to 0.89 s in batch 2): the cut list is in audio time,
+    # so pick the picture at audio time + that offset, or the lips run behind the sound
+    st = {l.split(",")[0]: float(l.split(",")[1]) for l in subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,start_time",
+          "-of", "csv=p=0", os.path.join(work, "raw", raw)], capture_output=True, text=True).stdout.split() if "," in l}
+    av_off = st.get("audio", 0.0) - st.get("video", 0.0)
     eps = 0.25 / FPS
-    sel = "+".join(f"between(t,{a - eps:.5f},{b - eps:.5f})" for _, a, b in segs)
+    sel = "+".join(f"between(t,{a + av_off - eps:.5f},{b + av_off - eps:.5f})" for _, a, b in segs)
     inputs = ["-i", os.path.join(work, "raw", raw)]
     fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos,hflip,"
           f"scale=w='trunc(1080*{z:.4f}/2)*2':h='trunc(1920*{z:.4f}/2)*2':flags=lanczos,crop=1080:1920:x='(iw-1080)/2':y={crop_y:.1f},"
-          f"unsharp=3:3:0.25:3:3:0.0,setsar=1[v0]"]
+          f"unsharp=3:3:0.25:3:3:0.0,setsar=1,tpad=stop_mode=clone:stop_duration=0.5[v0]"]
     def still(p):
         k = inputs.count("-i"); inputs.extend(["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", p]); return k
     k1 = still(f"{tmp}/stage1.png")
@@ -155,7 +161,7 @@ def main():
     else:
         for t in (1.0, 25.0):
             b9.run(["ffmpeg", "-v", "error", "-y", "-ss", str(min(t, dur - 0.1)), "-i", mp4, "-frames:v", "1", f"{tmp}/f{int(t):02d}.png"])
-    print(json.dumps(dict(clip=nn, dur=round(dur, 2), onset=onset, start=round(segs[0][1], 3), t_card=tc, states=times,
+    print(json.dumps(dict(clip=nn, av_off=round(av_off, 3), dur=round(dur, 2), onset=onset, start=round(segs[0][1], 3), t_card=tc, states=times,
                           zoom=round(z, 3), crop_y=round(crop_y), eyes_y=round(json.load(open(os.path.join(work, "heads.json")))[nn]["eye_med"] * 1.5 * z - crop_y),
                           pill=py, max_gap=b9.max_gap(cfg, segs, work))))
 

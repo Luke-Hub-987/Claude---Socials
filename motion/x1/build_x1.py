@@ -52,8 +52,11 @@ def main():
 
     inputs = ["-i", os.path.join(work, "raw", raw)]
     eps = 0.25 / FPS
-    sel = "+".join(f"between(t,{a - eps:.5f},{b - eps:.5f})" for _, a, b in segs)
-    fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos,hflip,setsar=1[v0]"]
+    st = {l.split(",")[0]: float(l.split(",")[1]) for l in subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,start_time",
+          "-of", "csv=p=0", os.path.join(work, "raw", raw)], capture_output=True, text=True).stdout.split() if "," in l}
+    av_off = st.get("audio", 0.0) - st.get("video", 0.0)      # audio can start after the video in the .MOV: keep the lips on the words (P295)
+    sel = "+".join(f"between(t,{a + av_off - eps:.5f},{b + av_off - eps:.5f})" for _, a, b in segs)
+    fc = [f"[0:v]fps={FPS},select='{sel}',setpts=N/({FPS}*TB),fps={FPS},scale=1080:1920:flags=lanczos,hflip,setsar=1,tpad=stop_mode=clone:stop_duration=0.5[v0]"]
     def still(path):
         i = inputs.count("-i"); inputs.extend(["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", path]); return i
 
