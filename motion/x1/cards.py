@@ -141,18 +141,18 @@ def card_b(spec, out, bottom_max, row_px=None):
     return int(y1 / S), lp, ap
 
 
-def pill(lines, out, cy=650, size=58, radius=16):
+def pill(lines, out, cy=650, size=58, radius=16, lhm=1.15, pad=22):
     """Static 2-line #248BF2 pill, centred on (540, cy); drawn at 2x."""
     fnt = f(BOLD, size)
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
     ws = [d0.textlength(l, font=fnt) for l in lines]
-    lh = round(size * 1.15) * S; pw = int(max(ws) + 68 * S); ph = lh * len(lines) + 44 * S
+    lh = round(size * lhm) * S; pw = int(max(ws) + 68 * S); ph = lh * len(lines) + 2 * pad * S
     assert pw <= 1040 * S, (lines, pw / S)
     im = Image.new("RGBA", (1080 * S, 1920 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x0 = (1080 * S - pw) // 2; y0 = cy * S - ph // 2
     d.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), radius * S, fill=BLUE)
     for i, (l, w) in enumerate(zip(lines, ws)):
         bb = d.textbbox((0, 0), l, font=fnt)
-        d.text(((1080 * S - w) / 2, y0 + 22 * S + i * lh + (lh - (bb[3] - bb[1])) / 2 - bb[1]), l, font=fnt, fill="white")
+        d.text(((1080 * S - w) / 2, y0 + pad * S + i * lh + (lh - (bb[3] - bb[1])) / 2 - bb[1]), l, font=fnt, fill="white")
     im.resize((1080, 1920), Image.LANCZOS).save(out)
     return y0 // S, (y0 + ph) // S
