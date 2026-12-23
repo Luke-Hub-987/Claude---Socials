@@ -8,10 +8,11 @@ Replaces the title, description and chapters in `2026-12-08-youtube-ep3-package.
 It needs the live Klaviyo attribution URL. If it isn't ready, delete that whole line rather than publish it. EP1 and EP2 descriptions need the same fix.
 
 ## Title
-**A (use this):** He Secretly Ran the Dublin Marathon With Me (3:44)
+**A (use this):** I Secretly Entered the Dublin Marathon With My Mate
 Why: it's the first 5 minutes of the episode, it's true, and nobody else has it.
 **B (Test & Compare):** Why You Slow Down After 30K of a Marathon
 "Why You Can't Hold Marathon Pace" is dropped: the episode doesn't answer it, because the pace rule wasn't recorded.
+**Thumbnail:** thumbnail A from the 8 Dec package still fits (Luke's Dublin photo left; PLAN: 3:30 / REALITY: 3:44 right). It says something the title doesn't.
 
 ## Description (paste)
 Jamie thought he was running the Dublin Marathon on his own. I'd bought a spare entry 4 weeks earlier and hidden it until the start line.
@@ -28,7 +29,19 @@ Want your next race planned? Email us your race and goal time: [SIGN-UP LINK]
 
 New Dead Legs episodes every Sunday.
 
-CHAPTERS_HERE
+0:00 "If it goes bang, it's game over"
+0:10 How Luke hid his entry
+3:04 "Is it a virtual race?"
+5:23 The carb load
+10:47 Phoenix Park and the wind
+13:42 "Where are all the big bodies?"
+16:32 Gels, loos and catching up at 4:30/K
+19:57 Carb powder or gels?
+21:27 Heartbreak Hill
+22:34 The last 10K
+24:39 Both hamstrings at 37K
+27:53 The last 2.2K
+31:46 Building the bar: cinder blocks and birds
 
 ## Pinned comment
 Your worst marathon blow-up: what K was it, and what went? Best one is Dead Leg of the Week.
@@ -55,6 +68,7 @@ One a day, in that order. The first three are the shape that has worked for us (
 
 ## Said on air, corrected or flagged
 - "The last 2K took 15 minutes, close to 3:30 at 40K": the card shows the real numbers (last 2.2K in 12:14, 12:55 behind at 40K).
+- "6 to 8 g/kg of carbs the day before": on the card because Luke says it. That is the UEFA match-day range; our marathon reels say 8 to 10 g/kg a day for 36 to 48 hours. Not wrong, but a sharp viewer could ask.
 - "Batch 12": our reels say Batch 5. Left in the audio; no batch number on the card or in the description.
 
 ## Photo sources (NOT LICENSED, Luke to clear)

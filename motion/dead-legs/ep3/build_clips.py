@@ -6,15 +6,17 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]; ONLY = sys.argv[2:]
 CLIPS = [  # id, ranges, title, red word, media over Jamie's half: (photo or card scene, label, credit, recording second, seconds)
  ('c1-secret-entry', [(208.1, 214.35), (229.0, 231.75), (236.0, 241.5), (278.4, 286.75), (304.0, 306.75), (307.8, 318.15)], 'MY MATE SECRETLY / RAN THE DUBLIN / MARATHON BESIDE ME', 'SECRETLY', [('p:wave', 'DUBLIN MARATHON START', '', 236.05, 4.5)]),
- ('c2-both-hamstrings', [(1335.0, 1351.0), (1912.95, 1919.95), (1923.8, 1935.0), (1977.05, 1984.45)], 'BOTH HAMSTRINGS GONE / 37K INTO A MARATHON / (5K STILL TO GO)', 'GONE', [('p:road', 'DUBLIN MARATHON', '', 1924.5, 4.0)]),
+ ('c2-both-hamstrings', [(1341.25, 1351.0), (1912.95, 1919.95), (1923.8, 1935.0), (1977.05, 1984.45)], 'BOTH HAMSTRINGS GONE / 37K INTO A MARATHON / (5K STILL TO GO)', 'GONE', [('p:road', 'DUBLIN MARATHON', '', 1924.5, 4.0)]),
  ('c3-big-bodies', [(1059.55, 1077.9), (1086.1, 1103.9)], '40 RUNNERS HID / BEHIND US IN A / WINDY MARATHON', 'HID', [('p:park', 'PHOENIX PARK', '', 1061.6, 4.0)]),
  ('c4-carb-load-wrong', [(649.65, 667.55), (835.2, 865.0), (867.85, 880.1)], 'MY WEEK OF CARB / LOADING WENT WRONG / ON RACE DAY', 'WRONG', [('c:burst', '', '', 657, 5.0)]),
  ('c5-tangents', [(1157.55, 1203.6), (1212.25, 1214.3)], 'YOU RUN TOO FAR / IN YOUR MARATHON / (THIS ISN\'T CHEATING)', 'FAR', [('c:tangent', '', '', 1171, 7.6)]),
- ('c6-loo-stop', [(1236.2, 1241.85), (1252.4, 1264.6), (1270.3, 1287.15)], '1 LOO STOP: / 20 MINUTES OF PAIN / IN A MARATHON', 'PAIN', [('p:loos', 'MARATHON LOO QUEUE', '', 1236.8, 4.5)]),
- ('c7-bar-birds', [(2406.6, 2429.7), (2445.4, 2451.1)], 'WE FED OUR FAILED / MARATHON BAR / TO THE BIRDS', 'FAILED', [('c:batches', '', '', 2408, 8.0)]),
+ ('c6-loo-stop', [(1236.2, 1241.85), (1252.4, 1264.6), (1270.3, 1287.15)], '1 LOO STOP: / 20 MINUTES OF PAIN / IN A MARATHON', 'PAIN', [('p:loos', 'MARATHON LOOS', '', 1236.8, 4.5)]),
+ ('c7-bar-birds', [(2406.6, 2429.7), (2445.4, 2451.1)], 'WE FED OUR FAILED / MARATHON BAR / TO THE BIRDS', 'FAILED', [('c:batches', '', '', 2411, 8.0)]),
 ]
 words = [w for s in json.load(open(os.path.join(W, 'words.json'))) for w in s['words']]
 CRED = json.load(open(os.path.join(HERE, 'photos', 'credits.json')))
+# loudnorm alone landed at -16 to -17 on this speech: compress first, then limit
+LOUD = 'acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=1,loudnorm=I=-14:TP=-1.5:LRA=7,volume=3dB,alimiter=limit=0.84:level=false,aresample=48000'
 def run(cmd): subprocess.run(cmd, check=True)
 def make(c):
     cid, ranges, title, red, media = c; keep = []
@@ -52,10 +54,10 @@ await p.goto({json.dumps(url)});await p.waitForFunction('document.title==="ready
                  f"drawtext=fontfile={HERE}/../../fonts-ttf/Anton-Regular.ttf:text='Photo {CRED[src[2:]]['source'].replace(',', '')}':fontsize=24:fontcolor=white:shadowx=2:shadowy=2:x=w-tw-30:y=24")
         else:
             inp += ['-framerate', '24', '-i', os.path.join(W, 'frames1080', src[2:], 'f%05d.png')]
-            f = 'format=rgb24,crop=1640:1080:140:0,scale=1080:-2,pad=1080:790:0:(oh-ih)/2:white'
+            f = 'format=rgb24,scale=1080:-2,pad=1080:790:0:(oh-ih)/2:white'
         fc.append(f"[{j}:v]{f},setsar=1,format=yuv420p,setpts=PTS-STARTPTS+{ts:.4f}/TB[p{k}];[{last}][p{k}]overlay=0:0:enable='between(t,{ts:.3f},{ts + dur:.3f})':eof_action=pass[tv{k}]"); last = f'tv{k}'
     fc.append(f'color=c=white:s=1080x1920:r=24:d={total:.3f}[bg];[bg][{last}]overlay=0:0[b1x];[b1x][{n}:v]overlay=0:790:shortest=1[b2x];[b2x][bot]overlay=0:1130[vout]')
-    fc.append('[ca]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]')
+    fc.append('[ca]' + LOUD + '[aout]')
     open(os.path.join(d, 'fc.txt'), 'w').write(';\n'.join(fc)); out = os.path.join(W, 'clips', cid + '.mp4')
     run(['ffmpeg', '-v', 'error', '-y'] + inp + ['-filter_complex_script', os.path.join(d, 'fc.txt'), '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '19',
          '-pix_fmt', 'yuv420p', '-r', '24', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])

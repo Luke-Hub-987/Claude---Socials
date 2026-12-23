@@ -55,6 +55,7 @@ for s in fine:
 if cur: chunks.append((start, cur))
 def chunk(i):
     st, segs = chunks[i]; o = os.path.join(W, f'chunk{i:02d}.mp4'); base = segs[0][0]; n = sum(y - x for x, y in segs)
+    if os.environ.get('RESUME') and os.path.exists(o): return o   # RESUME=1 keeps finished chunks
     ins = ['-ss', f'{base / FPS:.4f}', '-t', f'{(segs[-1][1] - base) / FPS + .5:.3f}', '-i', M]
     sel = '+'.join(f'between(n,{x - base},{y - 1 - base})' for x, y in segs); z = []; p = 0
     for k, (x, y) in enumerate(segs):
@@ -92,5 +93,5 @@ def audio():
 with ThreadPoolExecutor(3) as ex:
     fa, fc_, fb = ex.submit(audio), ex.submit(cold), ex.submit(bump); vs = list(ex.map(chunk, range(len(chunks)))); wav = fa.result(); vids = [fc_.result(), fb.result()] + vs
 open(os.path.join(W, 'list.txt'), 'w').write(''.join(f"file '{v}'\n" for v in vids))
-run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(W, 'list.txt'), '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000',
+run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(W, 'list.txt'), '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=1,loudnorm=I=-14:TP=-1.5:LRA=7,volume=3dB,alimiter=limit=0.84:level=false,aresample=48000',
      '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', os.path.join(W, 'yt.mp4')])
