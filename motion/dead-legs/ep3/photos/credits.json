@@ -1,0 +1,62 @@
+{
+ "start": {
+  "source": "RTÉ, 2025",
+  "page": "https://www.rte.ie/news/dublin/2025/1026/1540629-dublin-marathon",
+  "url": "https://www.rte.ie/images/002360f6-1440.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "park": {
+  "source": "The Irish Times, 2023",
+  "page": "https://irishtimes.com/ireland/dublin/2023/10/29/heartbreak-and-camaraderie-at-dublin-marathon-how-they-keep-it-up-for-26-miles-i-just-dont-know",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/OE6RXIXLOQ6PETOLK2TXCWA2YI.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "jornet": {
+  "source": "Maurten",
+  "page": "https://www.maurten.com/magazine/kilian-jornet-story",
+  "url": "https://maurten.imgix.net/photos/Kilian-Session-435.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&fp-z=1&h=1400&q=85&w=1400&s=b09bca2c318e1511e71af405d2741bc9",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "loos": {
+  "source": "GBH News",
+  "page": "https://www.wgbh.org/news/local/2024-04-09/30-000-runners-1-400-toilets-heres-how-the-boston-marathon-does-porta-potty-math",
+  "url": "https://cdn.grove.wgbh.org/dims4/default/ef3011d/2147483647/strip/true/crop/4080x3072+0+0/resize/1440x1084!/format/webp/quality/70/?url=https%3A%2F%2Fk1-prod-gbh.s3.us-east-2.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F2152b00044aea0166e85604cc2d1%2Fpxl-20240401-161537464-portrait-original.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "finish": {
+  "source": "RTÉ, 2025",
+  "page": "https://www.rte.ie/news/dublin/2025/1026/1540629-dublin-marathon",
+  "url": "https://www.rte.ie/images/00236120-1440.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "flat": {
+  "source": "The Irish Times, 2023",
+  "page": "https://www.irishtimes.com/photography/2023/10/29/dublin-marathon-in-pictures",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/PKHGNIFRRE2K5VLDYYRGYCEM7E.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "crowd": {
+  "source": "The Irish Times, 2023",
+  "page": "https://irishtimes.com/ireland/dublin/2023/10/29/heartbreak-and-camaraderie-at-dublin-marathon-how-they-keep-it-up-for-26-miles-i-just-dont-know",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/DQQWRF7ANAB5LOM4MPCTGZ4VYE.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "push": {
+  "source": "The Irish Times, 2023",
+  "page": "https://www.irishtimes.com/health/your-fitness/2023/10/30/the-dublin-marathon-is-not-about-the-running-its-about-the-people",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/FALCYOXONP2QAA754EHLBJNEJE.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "road": {
+  "source": "The Irish Times, 2023",
+  "page": "https://irishtimes.com/ireland/dublin/2023/10/29/heartbreak-and-camaraderie-at-dublin-marathon-how-they-keep-it-up-for-26-miles-i-just-dont-know",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/72FV3UAHX2C5AGVFQ5B4TAAUP4.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "wave": {
+  "source": "The Irish Times, 2023",
+  "page": "https://www.irishtimes.com/photography/2023/10/29/dublin-marathon-in-pictures",
+  "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/irishtimes/UCHGUL2XUO5CEDPKD5S3ANSN6M.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ }
+}

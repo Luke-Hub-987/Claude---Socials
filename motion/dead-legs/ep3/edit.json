@@ -1,0 +1,17 @@
+{"body": [119.6, 2642.15],
+ "cold": [1977.05, 1984.45],
+ "cold_name": "\"If it goes bang, it's game over\"",
+ "cuts": [
+  [124.5, 138.85, "aside about the cold open"],
+  [451.6, 553.25, "the walk after the finish, New York, would you puke for sub-3"],
+  [1472.65, 1499.45, "guessing at how other people carry powder"],
+  [1552.0, 1716.25, "powder maths, a named runner's toilet story we can't verify"],
+  [2367.1, 2378.35, "'we won't get into it, it's boring'"],
+  [2396.98, 2400.55, "'eliminating fat': not checked against the recipe"]],
+ "chapters": [[119.7, "How Luke hid his entry"], [312.8, "\"Is it a virtual race?\""], [553.4, "The carb load"], [879.5, "Phoenix Park and the wind"],
+  [1054.4, "\"Where are all the big bodies?\""], [1227, "Gels, loos and catching up at 4:30/K"], [1434.7, "Carb powder or gels?"], [1716.3, "Heartbreak Hill"],
+  [1787, "The last 10K"], [1912.4, "Both hamstrings at 37K"], [2106.5, "The last 2.2K"], [2344.5, "Building the bar: cinder blocks and birds"]],
+ "cards": [["ticket", 162], ["clues", 230], ["p_wave", 335], ["p_start", 376], ["burst", 658], ["carbs", 695], ["coke", 705.5], ["p_crowd", 896], ["p_push", 906],
+  ["m_half", 953.5], ["m_park", 1008], ["p_park", 1026], ["bodies", 1069], ["bike", 1125], ["tangent", 1172], ["p_loos", 1237], ["jacks", 1258], ["gels", 1305],
+  ["m_ucd", 1337.5], ["p_jornet", 1418], ["m_hill", 1727], ["p_road", 1800], ["splits", 1830], ["cramp", 2045], ["last2", 2112.5], ["p_finish", 2160], ["result", 2203],
+  ["p_flat", 2310], ["batches", 2407], ["gap", 2526], ["vote", 2634]]}

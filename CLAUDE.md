@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**23 Dec, Dead Legs EP3 edited from Riverside (the Dublin Marathon recap): YouTube cut 36:26 1080p (44:30 raw), 31 animated cards, course maps and race photos, 12 chapter tags, no captions; Spotify MP3; 7 clips with a middle title band. Package `podcast/2026-12-23-youtube-ep3-package.md` (replaces the 8 Dec title and description: the pace rule, 9pm kitchen and listener questions were never recorded); build `motion/dead-legs/ep3/` (edit.json, build_yt.py, build_clips.py). In EP3 Luke is on the LEFT of the grid. Waiting on Luke: the Klaviyo URL for `[SIGN-UP LINK]` (EP1 to EP3), photo licences, and which batch number is right (12 on air, 5 in the reels).**
+
 **10 Dec, carousel slides 6 + 7 v3 (Luke, honest-claims pass): slide 6 takeaway drops 'beef gelatine' (our bar has 0.15 g/bar); slide 7 spec = ~31g fast carbs (3.58:1 glucose:fructose), 142 kcal; 1.28g fat, minimal fibre, refined coconut oil (no palm), no oats/polyols; 128mg sodium built in, 'Supports gut glucose uptake & replaces sweat'; clean 1-bar dose; founder card 'dialling in this 38.3g toasted-rice bar' (UK spelling). FACTS for the bar: 38.3 g, 142 kcal, ~31 g carbs, 1.28 g fat, 128 mg sodium, contains gelatine.**
 
 **10 Dec, carousel slide 7 v2 (Luke, posting 12:30): spec matches the locked 38.3 g Master Recipe: 30g+ Pure Fast Carbs (3.5:1 glucose to fructose), 142 kcal; fat/fibre and polyol/palm rows kept, '100% veggie, zero beef gelatine'; ~325 mg sea salt (128 mg sodium), 'Speeds gut glucose transport & replaces sweat' (his wording; flagged as an unauthorised UK/EU health claim for a bar). Slides 1 to 6 unchanged. Price note: €2.50 a bar.**
