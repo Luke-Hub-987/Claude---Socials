@@ -36,6 +36,7 @@ def make(c):
         w = wave.open(AUDIO, 'rb'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype('f4'); o = []
         for p, q in keep:
             g = x[round(p * sr):round(q * sr)].copy(); f = int(.015 * sr); g[:f] *= np.linspace(0, 1, f); g[-f:] *= np.linspace(1, 0, f); o.append(g)
+        json.dump([q - p for p, q in keep], open(os.path.join(W, 'clips', cid + '-raw.json'), 'w'))
         with wave.open(os.path.join(W, 'clips', cid + '-raw.wav'), 'wb') as v: v.setnchannels(1); v.setsampwidth(2); v.setframerate(sr); v.writeframes(np.concatenate(o).astype('<i2').tobytes())
         return
     def remap(t):
