@@ -1,33 +1,23 @@
-# Gemini Deep Research prompt, version 3 (28 Dec)
-Use it for two things we can't do ourselves: who's done this before, and why they stopped. It doesn't pick the show and it doesn't write our lines. Paste everything below the line with Deep Research on.
-
+# Gemini, round 2 (28 Dec). Paste into the same Gemini chat.
 ---
+You were right about the submissions, the same three answers, the dull visuals and the food being buried. Our own numbers don't back your snack audit: we've posted close versions and they got 531, 1,633 and 1,883 views, and a protein bar wrapper in the first second lost 65.9% of viewers within 3 seconds. Our best food reel that month was "The worst breakfast before a Sunday long run", 3,833. Food plus what it does to you beat food plus numbers.
 
-You develop shows for a living and you've seen most of them fail. Find me evidence that my idea has been done, has failed, or could be better. Be blunt. Don't encourage me.
-
-WHO WE ARE
-Two friends in Ireland with full-time jobs, a tax director and a financial controller. Between us we run, cycle, lift and do ultras. We're developing a rice-crisp carbohydrate bar for endurance and team sport, not on sale yet. We have about 600 emails, a small podcast, and reels that usually get about 3,000 views (best recent one: 63,600). We can film one evening a fortnight on two phones.
-
-THE SHOW (working name: "What Happened You?", which is how you'd ask it in Ireland)
-Someone's race or match went wrong and they send us a voice note about it. One of us has the full story. The other knows nothing and gets three clues to work it out: how it went, what they ate, and the thing they left out. People at home guess along. Then one simple thing to do differently. We swap each week and keep score. Any sport: running, HYROX, cycling, triathlon, ultras, GAA, soccer, rugby. It's a podcast segment, cut into short clips. Sending in your story puts you on our email list.
-
-AN INVENTED EXAMPLE
-Conor, an average runner, did his first HYROX. He wanted 1:25 and got 1:41. In his voice note he says they got there early and "went off for a bit of lunch". Clue 1: his first run was too fast, and he fell apart after the burpees. Clue 2: porridge at 8, then "a light lunch". Clue 3: the light lunch was a full chicken fillet roll with butter, mayo, cheese and wedges, 45 minutes before he started.
+NEW VERSION
+People tell us in one line the worst thing they ever ate before a match or a race. It goes in a bucket. One of us pulls it out, eats it, waits as long as they did, then does the same timed session every time: 1K run, 30 burpees, 1K run. The other one, and our email list, guess how it goes. We record the podcast while we wait. Every dinner goes on a board, best to worst. Two people, two phones, one evening a fortnight, two dinners a time.
 
 FIND OUT
-1. Who has done this? Shows, series or accounts that work out what went wrong for ordinary people in any sport. Then the closest ones in other fields where a real person's story is a puzzle: money, medicine, relationships, cars, cooking, law. Names, links, start dates, audience sizes with dates.
-2. Who stopped? At least 5 similar shows that ended or stalled, and why.
-3. Who started unknown? At least 5 shows with unknown hosts, no famous guests and no network. How long until they grew, and what changed just before.
-4. How do Fallow, Kill Tony and Financial Audit turn long videos into short clips? Look at 10 recent clips from each: length, first line, what's on screen in the first 3 seconds, and whether the ending is given away. If you can't view a clip, say so and don't guess.
-5. What did each of those shows sell first, when, and how big was the audience then?
+1. Has anyone made this a regular series? Search for people eating a meal and then running, training or playing on it, on YouTube, TikTok and Instagram. Tell a one-off video from a series. For each: name, full web address, number of episodes, views on the first, the best and the latest.
+2. For any series you find: did views hold up, fall away or stop? After how many episodes?
+3. Which food-and-suffering or ranking shows started with unknown hosts, and what kept people coming back after the first ten?
+4. What goes wrong with this kind of show: injury, complaints, platform rules on eating challenges, sponsors walking away? Quote the platform rules and give the address.
 
 THEN
-6. The 5 likeliest reasons ours fails, worst first, with evidence.
-7. Would someone who does no sport watch Conor's case to the end? Say where they'd leave and why.
-8. Ten more cases, one line each, at least 6 different sports, no more than 2 marathons. Give only the thing they left out. Funny, human, believable. No injuries, illness, weight or medicine.
-9. One rival idea that beats this for these two people with the same filming limits. If you can't find one, say so.
+5. The 3 likeliest reasons this dies by episode 6, with evidence.
+6. Is the session right? It has to be filmed on a phone, look hard to someone who does no sport, and take under 15 minutes.
+7. Tell me the one change that would make you send it to a friend.
+8. Bucket version, your snack audit, or neither? Pick one.
 
 RULES
-- Link every factual claim. If you can't find something, write "not found". Never invent a show, a number, a quote or a clip.
-- Mark opinions as opinions.
-- Plain English. Don't write dialogue, slogans or titles for us.
+- Write out full web addresses. Your links disappeared when I copied your last answer.
+- If you can't find something, write "not found". Never invent a show, number or clip.
+- Mark opinions as opinions. Keep it under 900 words. No titles, slogans or dialogue.

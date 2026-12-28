@@ -234,6 +234,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**28 Dec, show version 3, the bucket (`ideas/2026-12-28-gemini-reply-and-the-bucket.md`): people send in one line the worst thing they ate before a match or race; one of Luke or Jamie pulls it from a bucket, eats it, waits as long as they did (the podcast is recorded in the wait), then does 1K, 30 burpees, 1K, timed; everyone guesses; a board ranks the dinners. It replaces the stories idea, because the email asking "what did you eat?" got no replies and the one asking Luke's Art O'Neill place got several: people guess about us, they don't do homework about themselves. Test: one chicken fillet roll. No hard sessions for Luke close to 15 Jan. Unnamed; Luke and Jamie name it. Gemini round 2: `ideas/gemini-show-research-prompt.md`.**
+
 **28 Dec, the show's working name is WHAT HAPPENED YOU? (The Audit, the receipt and "you owe" are dropped, P296). Worked example, a HYROX one, and the posting week: `ideas/2026-12-28-the-audit-example-case.md` (invented; never post it as real; card `motion/audit/card-example.png`). Film one evening a fortnight, post most days from it. Test: 3 cases from 3 sports.**
 
 **28 Dec, The Audit version 2 after a pre-mortem (`ideas/2026-12-28-the-audit-v2-premortem.md`): a mystery, not a roast. A podcast segment: a runner's voice note, 3 clues (splits, food, what they left out), one of Luke or Jamie has the file and the other guesses, the receipt prints, one exact fix; they swap and keep score. Test: 3 cases in one evening, 3 trial reels, before anything else is designed. Luke said yes to pausing daily posting. Gemini prompt to attack it: `ideas/gemini-show-research-prompt.md`; when the answer comes back, check its links before using it.**
