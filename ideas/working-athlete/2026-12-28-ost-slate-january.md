@@ -12,6 +12,7 @@ None of the 8 ERN titles clears 8 as written. The topics are mostly right. The t
 | Mon 4 Jan | ERN | Why fit GAA lads blow up 20 mins into January shuttles (6) | **Where your first GAA night back falls apart** | 8 |
 | Wed 6 Jan | ERN | Where dead legs at 7:30pm GAA and runs actually start (5) | **What to eat between work and 7:30pm training** | 7 |
 | Sun 10 Jan | ERN | Why half-time oranges fail at 70 minutes in GAA and rugby (4) | **Post the half-time TikTok on Instagram as a trial reel** (same title), no static card | |
+| Fri 8 Jan | ERN | (none pasted; episode 4's second story is now the 18K long run, P301) | **Where your Sunday long run actually goes wrong** | not scored: written after the cold review, in the shape of the 6am run (33.5% skip) |
 | Mon 11 Jan | ERN | How a 1:25 HYROX runner blew up to 1:41 by station 3 (5) | **Where your first HYROX actually falls apart** | 8 |
 | Fri 15 Jan | ERN | Why fit GAA and soccer players hit empty at 55 minutes (3) | **Nothing.** Race day, and a third dead-legs reel in 11 days | |
 | Wed 20 Jan | ERN | Why 4-hour marathoners blow up at 32K (even after 16 weeks) (7) | **Why fit 4-hour marathoners blow up at 32K** | 8 |
