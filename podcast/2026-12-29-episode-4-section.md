@@ -99,3 +99,57 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 - Right: the October inbox is nearly all marathon, so episode 4 has none.
 - Its 8,589 is the half-time video on ERN TikTok (Gemini, second reply); the 3,418 was the Instagram grid. We compared the wrong app. No screenshot of it here yet. Luke said on 23 Dec that a sport video had got about 8,000.
 - Asking a club player Luke knows for a true story is the right next step. Luke asks them himself; no names or emails in this repo.
+
+# Running order and the job after recording (28 Dec, Luke's brief)
+- One page each: `motion/dead-legs/ep4/running-order-luke.pdf` (his two stories on it, Jamie's left blank) and `running-order-jamie.pdf` (none of Luke's stories). Source `running-order.html`, `node render-order.js <png dir>`.
+- After the 15 minutes: Dead Leg of the Week from the episode 3 comments (15 to 17), Jamie's race pick owed since episode 2 (17 to 22), Luke's Art O'Neill with Jamie's finish time on record (22 to 27), out (27 to 28).
+- **Never tell Luke what's in Jamie's story before it's recorded**, sport included: not in chat, file names, captions or commit messages.
+- **After recording:** pull from Riverside; full episode for Mon 4 Jan; each story its own 9:16 clip with the ending in it; no burned-in captions; every caption says the story is made up (unless a true GAA one with a club mate's OK replaced story 1: then the caption doesn't say made up). ERN dates: GAA Mon 4 Jan, Jamie's story Fri 8 Jan, HYROX Mon 11 Jan. Sound: dereverb.py then master_sound.py, no loudnorm.
+
+# The stories written out (28 Dec, Luke asked for them in his voice; these win over the bullets above)
+Built from how he talks in episodes 2 and 3 (`brands/personal/voice.md`). To practise from, not to read out. Source files: `motion/dead-legs/ep4/stories-luke.md` and `stories-second-card.md` (Jamie's; don't show Luke). Cards: `luke-card.pdf` (running order + his two in full) and `jamie-card.pdf` (running order + Jamie's), built by `build-cards.py`. Stories go to a DM to ERN on Instagram.
+
+## GAA
+There's always one, the first night back training in January. And he's flying it for the first 20 minutes, he's out in front of everyone, and you're kind of looking at him going, Christ, he must have done a rake of work over Christmas.
+
+Then the actual running starts and he's gone. He's last in the first one, and then he's last in every single one after it. He's bent over with his hands on his knees, and one of the older lads, a fella about ten years older than him, jogs by and goes, are you alright?
+
+What happened him?
+
+So he'd started a diet on the Monday. He'd a salad at half 12, no bread with it, and he was delighted with himself. And that was it, he'd nothing else for seven hours, and then he went out to do runs. He went home after and ate half a loaf of bread standing up at the counter. He didn't even sit down.
+
+And I get it, everyone's at it in January. But don't do it on the day you're training. Have a normal lunch around 1, with actual carbs in it, so rice or bread or spuds, whatever you like. Then around half 5 have a banana and two slices of toast with jam. It's fairly light, so you can run on it. Then go home at 9 and have your proper dinner.
+
+## Jamie's story
+On Jamie's card only.
+
+## HYROX
+There's always one at a HYROX. It's his first one, he's a decent runner, and he's on at twenty past 1. So he goes out on the first run and he's passing everyone, and he's thinking, sure this is grand.
+
+Then he gets to the burpees. And he's on the floor. Like, he's lying there, and this woman who must be about 60 goes by him and says, you're doing great, love.
+
+What happened him?
+
+(If he asks about food: He said he'd a light lunch.)
+
+The light lunch was a chicken fillet roll. The full one, with butter, mayo and cheese, and wedges on the side. And he'd it at 25 to 1, so that's 45 minutes before he started. And then he's trying to do burpees on top of that.
+
+And look, there's nothing wrong with the roll, I'd have it myself. Just have it three or four hours before. If you're hungry close to it, have a banana and leave it at that.
+
+## Send us yours
+So send us yours. Tell us what sport it was, what happened you, and what you'd eaten. DM us on Instagram, at Engine Room Nutrition, and we'll reply to every one of them. Just not injuries or medical stuff, we're not the lads for that.
+
+# FINAL (28 Dec, Luke: one card, exact order, word for word, nothing hidden). This wins over everything above
+`motion/dead-legs/ep4/ep4-cue-card.png` and `.pdf`, built by `build-full-card.py`. Both of them read from the same card, Jamie's story included; the secrecy rule above is withdrawn. The after-recording job and clip dates still stand.
+
+# FINAL v2 (28 Dec, Luke: the stories as messages he reads out). This wins over everything above
+- Luke reads all three as first-person messages, Jamie guesses all three; the ending is the rest of the message; then what to eat. Text: `motion/dead-legs/ep4/stories-luke.md`; card `ep4-cue-card.png` and `.pdf` (about 24 minutes).
+- Each one is said on air to be ours ("I made this one up"), so the line is inside every clip too, and the caption says it as well. No mocked-up DM on screen. From episode 5, real messages only, read with permission.
+- **Each clip (45 to 60 s, 9:16, no burned-in captions):** "I made this one up" line, the message, "what happened him?", Jamie's best guess (one, cut to 5 to 10 s), the rest of the message, what to eat. End there. ERN: GAA Mon 4 Jan, club cycle Fri 8 Jan, HYROX Mon 11 Jan.
+
+# FINAL v3 (28 Dec, Luke: 100K out, outside feedback applied). This wins over everything above
+- The 100K cycle is gone (Luke: "not realistic at all"); message 2 is an 18K Sunday long run on a black coffee. Order: GAA, long run, HYROX. About 18 minutes.
+- Taken from the feedback: opens on the HYROX floor scene; "I wrote these three myself" said once; the website's free tool after GAA and at the end (checked live 28 Dec: throw-in time and weight, plus the marathon plan); YouTube comments first, Instagram DM for Spotify or private; Jamie's race and the 62K cut from 10 minutes to about 5, with a food question; no date said for the next episode.
+- Not taken: calling them "3 real disasters" (they're written by us); "Batch 5 tester packs are already gone" (not true, and fake scarcity); "dry-heaving" (not in the story).
+- **Clips:** the "I wrote these" line is no longer inside each message, so every clip's caption must say it's made up. ERN: GAA Mon 4 Jan, long run Fri 8 Jan, HYROX Mon 11 Jan. The GAA clip ends before the website line, or keeps it if under 60 s.
+- **YouTube title:** Why Everyone Blows Up in January Training. **Thumbnail:** Luke holding a chicken fillet roll, 45 MINS BEFORE (the story's number; the feedback's "30 mins out" is wrong). Photo needed after recording.
