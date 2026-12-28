@@ -1,6 +1,6 @@
 ---
 type: show format, Luke's idea (28 Dec: "have people write in like the two Johnnies do and we work on their issues from there and work on topics between"), with council
-status: waiting on Luke's yes and his 3 answers. Nothing asked of the audience yet
+status: one ingredient, not the show. Luke wants Fallow and Kill Tony as the base: see 2026-12-28-why-fallow-and-kill-tony.md
 passes P298: it teaches, it builds trust, no stunts
 ---
 # What the 2 Johnnies do (looked up, not listened to)
