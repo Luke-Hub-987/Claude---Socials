@@ -125,3 +125,5 @@ as soon as each is ready.
 
 ## Deep review, 28 Dec (`ideas/2026-12-28-deep-review-what-they-want.md`)
 The offer, not the views, built the list: the wall (147K) brought about 25 sign-ups; the goal-time reels with 'email us your race and goal time, we'll build your plan, free' (just before Dublin) brought 353 in 12 days (13 to 24 Oct). Core spring marathoners first from January; the plan offer comes back, automated.
+
+**Grid, 28 Dec (lifetime):** the fourth hour 63.6K (posted three weeks after Dublin), the 30K walk 11.1K, 3:59 9K, parkrun 8.7K, 10% rule 8.7K, sub-4:30 7.8K, Valencia 6.9K; December's best is worst breakfast before a long run, 3.8K. All 26: `ideas/2026-12-28-grid-review.md`.

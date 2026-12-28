@@ -7,6 +7,8 @@ reusable prompt: ideas/deep-review-prompt.md
 ---
 
 > **Corrected later on 28 Dec:** the first version said the October offer sat a third of the way in throughout. It only moved there with the 3:45 reel (18 Oct); sign-ups had already reached 47 on 16 Oct with the ask at the end. So the evidence backs the offer and the race timing, not the position. Race timing and the offer can't be separated in this data.
+>
+> **Also updated 28 Dec:** the fourth hour is now at 63.6K lifetime (`2026-12-28-grid-review.md`), so it belongs in tier 1, and a big reel doesn't need a close race.
 
 # What our audience actually wants, from every post we've made
 
