@@ -1,6 +1,6 @@
 ---
 type: content strategy, long form and short form (Luke, 28 Dec: "have the council review all of this and let's design content strategy for long form and short form")
-status: proposal, waiting on Luke. Replaces the kitchen idea and pulls the write-in idea into one plan
+status: Luke is recording the first one on Tue 29 Dec; dates, first stories and the three accounts are now in podcast/2026-12-29-episode-4-section.md, which wins where they differ (one episode a fortnight, first out Mon 4 Jan). Replaces the kitchen idea and pulls the write-in idea into one plan
 rules: sit-down podcast, no cooking on camera (P299); no stunts (P298); every sport (P297); Luke's own words (P296); no captions (P291); the bar isn't for sale (P238)
 ---
 # What each show gives us

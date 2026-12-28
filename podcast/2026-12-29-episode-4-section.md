@@ -1,0 +1,92 @@
+---
+type: podcast section for Tue 29 Dec (episode 4), plus the short form from it across three accounts
+status: ready to record. Cards: motion/dead-legs/ep4/luke-card.pdf (GAA, HYROX) and jamie-card.pdf (cycling; Luke doesn't read it)
+stories: all three INVENTED, and said to be on air and in every clip (P300)
+numbers: FACTS (snacks before a match or run; fuel numbers; match day food amounts)
+---
+# The section, about 15 minutes, first thing in the episode
+| Minutes | What | Reads | Guesses |
+|---|---|---|---|
+| 0 to 1 | What this is: people's bad days, we stop before the end. These three are made up, the next ones are yours | Luke | |
+| 1 to 5 | GAA: dead on the first night back training | Luke | Jamie |
+| 5 to 9 | Cycling: first 100K | Jamie | Luke |
+| 9 to 13 | HYROX: Conor and the light lunch | Luke | Jamie |
+| 13 to 15 | One true one each if there's time, then how to send yours in | Both | Both |
+
+**Made up, and said so.** Start each one with "let's say there's a fella", so it's in the clip as well as the episode. Never "a listener sent this in" until one has.
+
+**Don't reuse for the true ones:** Dublin, Jamie's hamstrings, his week-long carb load, his three gels in Westport, Luke's loo stop. All told in episode 3.
+
+# Story 1, GAA (Luke reads)
+- Let's say there's a fella, 31, club footballer. First night back training in January, half 7.
+- Grand for the first 20 minutes. Then the runs start and he's gone. Last in every one of them, hands on knees.
+- A lad ten years older goes by him and asks is he alright.
+- **STOP. What happened him?** (Jamie will most likely say Christmas and pints.)
+- **The ending:** some of it was Christmas. But he'd started a diet on the Monday. Salad at half 12, no bread, and nothing since, because he was being good. 7 hours. Then he went home and ate half a loaf of toast standing at the counter.
+- **What to do:** proper lunch with carbs in it. Then about half 5 or 6, a banana and two slices of toast with jam. About 65 g of carbs, and it's light enough to run on. If he's cutting back, don't do it on the day he trains.
+- **Same for:** soccer, rugby, a 7pm run club, spin after work.
+
+# Story 2, cycling: Jamie's card only
+See `motion/dead-legs/ep4/jamie-card.html`.
+
+# Story 3, HYROX (Luke reads)
+- Let's say there's a fella called Conor, 48 minute 10K, first HYROX. Wants an hour 25.
+- Up early with three lads from work, great form, a bit of lunch, on at twenty past 1.
+- First run he's passing everyone. Then the burpees. He's on the floor, and a woman of about 60 goes by and says "you're doing great, love".
+- Hour 41. The other three all beat him.
+- **STOP. What happened him?** (Jamie will most likely say he went out too hard. Half right.)
+- If he asks about food: "he says he'd a light lunch." Let him ask what's light.
+- **The ending:** chicken fillet roll, the full one, butter, mayo, cheese, and wedges. At 25 to 1. That's 45 minutes before.
+- **What to do:** have the roll, but 3 or 4 hours before. Closer to it, something small: a banana, or about 6 jelly babies, which is 30 g.
+- **Same for:** a match, a 10K, anything at a funny time of the day.
+
+# How to send yours in (Luke, his own words)
+What sport, what happened, and what you'd eaten. Anyone can. We reply to everyone. Use whichever way in is live: a DM to ERN, or the email. Not for injuries or medical things.
+
+# While recording
+- Tell each story in one go, sport in the first sentence. That's the start of the clip.
+- Leave a second of silence before the ending.
+- Don't tell each other anything beforehand.
+
+# Straight after: Luke on his phone, 1 to 2 minutes, no script
+**The question:** you finish work at 5 and you're training at half 7. What do you eat?
+**Safe to say:** carbs at lunch; a banana and two slices of toast with jam an hour or two before is about 65 g; keep it light on fat, protein and fibre close to it; a full dinner half an hour before is too much.
+
+# SHORT FORM: what goes on which account
+| Account | Its one job | What goes on it |
+|---|---|---|
+| **ERN** (Instagram, TikTok) | Food and fuel you can trust, any sport. The one we ask people to follow and write to | The three stories, each with its ending. Luke to camera on Wednesdays |
+| **Dead Legs** (Instagram, TikTok) | A home for the podcast | The same three clips, plus the bits where the two of you are just having a laugh. Nothing made specially for it |
+| **Luke's own** (Instagram, TikTok) | Luke out doing it | The run-up to the Art O'Neill, then the race. No podcast clips, no work talk |
+
+**Why Luke's page is the race:** the posts that went biggest on his own pages were him doing something. Benbulben 148K, the heel lock 1.1M on TikTok, running 100K 16.7K.
+
+## The next three weeks
+| Day | ERN | Luke's own | Dead Legs |
+|---|---|---|---|
+| Tue 29 Dec | Record | A bit of a night run with the head torch, phone only, if he's out anyway | |
+| Mon 4 Jan | **GAA story** (first week back training) | | Full episode out, GAA clip |
+| Wed 6 Jan | **Luke: finish at 5, train at half 7** | | |
+| Fri 8 Jan | **Cycling story** | Why he's doing 62K through the night | Cycling clip |
+| Mon 11 Jan | **HYROX story** | | HYROX clip |
+| Wed 13 Jan | **Everything he's eating in the race, laid out with amounts** | Same video, posted with ERN | |
+| Fri 15 Jan | | The race: start, middle of the night, the finish, or where it ended | |
+| Sat 16 or Sun 17 | Record episode 5, Jamie guesses where Luke's race went wrong | | |
+| Mon 18 Jan | The race story | Same video, posted with ERN | Episode 5 |
+
+- One episode a fortnight for now, not one a week. One recording gives two weeks of posts.
+- ERN story clips go out as trial reels first; good ones go to the profile (P276).
+- No captions on the videos (P291).
+
+# Council on this section (five views, all written by Claude)
+- **Contrarian:** made-up stories are weaker, and passing them off as listeners would undo the trust the whole thing is for. *Changed: said on air and in the clip.*
+- **Assumption-ripper:** Luke has read them all, so only Jamie would be guessing. *Changed: Jamie has one Luke hasn't seen.*
+- **Outsider:** "The diet one is me. I'd send that to a lad on my team." *Changed: GAA goes first and goes out in the first week back.*
+- **Expansionist:** Luke's race is the only true story we've a date for. *Changed: it gets his own page and episode 5.*
+- **Executor:** three accounts can't mean three lots of work. *Changed: Dead Legs gets copies only.*
+- **Verdict:** record these three, then the next ones have to be real.
+
+# Gemini's note, 28 Dec
+- Right: the October inbox is nearly all marathon, so episode 4 has none.
+- Its team-sport numbers (8,589 and 7.7K) couldn't be matched to our files. The 28 Dec grid had oranges at 3,418. Windsor reads are still paused.
+- Asking a club player Luke knows for a true story is the right next step. Luke asks them himself; no names or emails in this repo.

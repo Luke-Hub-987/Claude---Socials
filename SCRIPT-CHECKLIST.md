@@ -634,3 +634,4 @@ twice without being checked against the winners (P99).
 - [ ] **P297:** the batch covers at least 3 sports; the example isn't a marathon unless a marathon is close.
 - [ ] **P298:** no stunts or dares; say what the viewer learns, and why it makes them trust Luke and Jamie more.
 - [ ] **P299:** the show works with two people sitting down in different houses, no cooking on camera; Fallow, Kill Tony and the 2 Johnnies are all still in it; the last correction changed only what Luke named.
+- [ ] **P300:** an invented story says it's invented, in the episode and in the clip; nothing is called a listener's story unless it is one; each account keeps its one job.

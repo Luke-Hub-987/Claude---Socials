@@ -1,4 +1,5 @@
 # Gemini: watch the three shows, then ours (28 Dec, v3)
+Gemini's reply, 28 Dec: that chat can't open YouTube links. So paste the timestamped transcript under each one (YouTube, More, Show transcript, copy), or upload the audio, and change "Watch these four YouTube videos" to "Read these four transcripts". Not needed before the 29 Dec recording.
 Gemini can watch YouTube links and Claude can't, so that's its job. Paste one link in each gap: the episodes Luke enjoyed most.
 ---
 Watch these four YouTube videos all the way through:

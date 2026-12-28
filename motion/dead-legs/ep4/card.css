@@ -1,0 +1,5 @@
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font:15.5px/1.42 Inter,"Helvetica Neue",Arial,sans-serif;color:#14181f;background:#fff}
+main{width:210mm;height:297mm;padding:12mm 13mm;overflow:hidden}h1{font-size:25px;margin:0 0 3px}.sub{margin:0 0 12px;color:#4a5361}
+section{border-top:3px solid #1d4ed8;padding-top:9px;margin-top:14px}h2{font-size:20px;margin:0 0 6px}ul{margin:0;padding-left:19px}li{margin:3px 0}
+.stop{background:#14181f;color:#fff;font-weight:700;padding:7px 12px;margin:9px 0;font-size:17px}.stop span{font-weight:400;font-size:14.5px}
+b.l{color:#1d4ed8}p{margin:6px 0}
