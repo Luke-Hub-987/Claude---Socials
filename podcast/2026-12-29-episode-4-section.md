@@ -13,7 +13,7 @@ numbers: FACTS (snacks before a match or run; fuel numbers; match day food amoun
 | 9 to 13 | HYROX: Conor and the light lunch | Luke | Jamie |
 | 13 to 15 | One true one each if there's time, then how to send yours in | Both | Both |
 
-**Made up, and said so.** Start each one with "let's say there's a fella", so it's in the clip as well as the episode. Never "a listener sent this in" until one has.
+**Made up, and said so (changed 28 Dec evening, after Gemini's notes).** Luke says it once before story 1: these are made up, but we've all seen them. The stories themselves start with "there's always one", with no name and no finish times, so the clip opens on something people recognise and nobody's told it's a listener. "Let's say there's a fella" is dropped as the opening. The caption says it's made up. Never "a listener sent this in" until one has. A true story from a club player, with their OK, replaces story 1 if Luke gets one in time. The bullets below are the full version; the cards are the short one, and the cards win.
 
 **Don't reuse for the true ones:** Dublin, Jamie's hamstrings, his week-long carb load, his three gels in Westport, Luke's loo stop. All told in episode 3.
 
@@ -45,12 +45,15 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 
 # While recording
 - Tell each story in one go, sport in the first sentence. That's the start of the clip.
-- Leave a second of silence before the ending.
+- After STOP, a second of silence before the guess, and another before the ending. Neither talks over it.
+- The question at the stop is only "what happened him?" Don't mention food or times, because that gives it away.
 - Don't tell each other anything beforehand.
 
 # Straight after: Luke on his phone, 1 to 2 minutes, no script
 **The question:** you finish work at 5 and you're training at half 7. What do you eat?
 **Safe to say:** carbs at lunch; a banana and two slices of toast with jam an hour or two before is about 65 g; keep it light on fat, protein and fibre close to it; a full dinner half an hour before is too much.
+
+**Film it in the car,** where the biggest reels were filmed. No packets in shot for the first 3 seconds. In the edit, three lines fill in over the second half as he says them: 1:00 lunch with carbs, 5:30 banana + 2 toast and jam, 9:00 proper dinner.
 
 # SHORT FORM: what goes on which account
 | Account | Its one job | What goes on it |
@@ -61,7 +64,7 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 
 **Why Luke's page is the race:** the posts that went biggest on his own pages were him doing something. Benbulben 148K, the heel lock 1.1M on TikTok, running 100K 16.7K.
 
-## The next three weeks
+## The next four weeks
 | Day | ERN | Luke's own | Dead Legs |
 |---|---|---|---|
 | Tue 29 Dec | Record | A bit of a night run with the head torch, phone only, if he's out anyway | |
@@ -70,9 +73,15 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 | Fri 8 Jan | **Cycling story** | Why he's doing 62K through the night | Cycling clip |
 | Mon 11 Jan | **HYROX story** | | HYROX clip |
 | Wed 13 Jan | **Everything he's eating in the race, laid out with amounts** | Same video, posted with ERN | |
-| Fri 15 Jan | | The race: start, middle of the night, the finish, or where it ended | |
-| Sat 16 or Sun 17 | Record episode 5, Jamie guesses where Luke's race went wrong | | |
-| Mon 18 Jan | The race story | Same video, posted with ERN | Episode 5 |
+| Fri 15 Jan | | Kit and food laid out before the start | |
+| Sat 16 Jan | Sleep. Nothing | | |
+| Sun 17 or Mon 18 | Record episode 5, 20 minutes, Jamie on Luke's splits and food bag | | |
+| Mon 18 Jan | | The night in three phone clips: kit, a checkpoint, the finish or where it ended | |
+| Thu 21 Jan | The race story | Same video, posted with ERN | Episode 5 |
+
+**Race night:** three phone clips of about 10 seconds, upright: kit laid out, a checkpoint if his hands work, the finish. The race comes first.
+**Why Thursday 21st:** a Monday episode meant recording on no sleep and cutting overnight.
+
 
 - One episode a fortnight for now, not one a week. One recording gives two weeks of posts.
 - ERN story clips go out as trial reels first; good ones go to the profile (P276).
@@ -88,5 +97,5 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 
 # Gemini's note, 28 Dec
 - Right: the October inbox is nearly all marathon, so episode 4 has none.
-- Its team-sport numbers (8,589 and 7.7K) couldn't be matched to our files. The 28 Dec grid had oranges at 3,418. Windsor reads are still paused.
+- Its 8,589 is the half-time video on ERN TikTok (Gemini, second reply); the 3,418 was the Instagram grid. We compared the wrong app. No screenshot of it here yet. Luke said on 23 Dec that a sport video had got about 8,000.
 - Asking a club player Luke knows for a true story is the right next step. Luke asks them himself; no names or emails in this repo.
