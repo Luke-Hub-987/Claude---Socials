@@ -6,11 +6,13 @@ not in it: Windsor (reads paused today: 3 accounts connected on the Free plan, w
 reusable prompt: ideas/deep-review-prompt.md
 ---
 
+> **Corrected later on 28 Dec:** the first version said the October offer sat a third of the way in throughout. It only moved there with the 3:45 reel (18 Oct); sign-ups had already reached 47 on 16 Oct with the ask at the end. So the evidence backs the offer and the race timing, not the position. Race timing and the offer can't be separated in this data.
+
 # What our audience actually wants, from every post we've made
 
 ## The answer in five lines
 1. **People want themselves in it: their race, their goal time, their clock.** Every reel over 40K was a marathon moment the viewer was about to live (the wall, 7 days out, carb loading, the first 10 minutes, pacing 3:45). Nothing aimed at a new audience has passed 2.5K.
-2. **Views didn't build the list; the offer did.** The wall (147K in its first days, late Sep) brought about 25 emails. Then from 13 Oct, the reels offered "email us your race and goal time and we'll build your plan, free", said a third of the way in. Those reels brought **353 sign-ups in 12 days** (13 to 24 Oct), **68% of all 521 since 20 Sep**, from reels a tenth the size.
+2. **Views didn't build the list; the offer did.** The wall (147K in its first days, late Sep) brought about 25 emails. Then from 13 Oct, the reels offered "email us your race and goal time and we'll build your plan, free". Those reels brought **353 sign-ups in 12 days** (13 to 24 Oct), **68% of all 521 since 20 Sep**, from reels a tenth the size.
 3. **Since the offer moved to the pinned comment (12 Nov) and the races ended, sign-ups are 0 to 1 a day.** December: 13 in 28 days.
 4. **The list reads but doesn't act:** 439 people opened an email in December, and 6 clicked one. There's nothing in the emails to do yet.
 5. **So the plan is to stop hunting new audiences and serve the core.** That means the spring marathoner, who starts a block in January. Give them their number every week, bring back the personal plan as the offer, and make every email something to use. The bar slots in later as the fuel line on their plan.
@@ -31,7 +33,7 @@ reusable prompt: ideas/deep-review-prompt.md
 | Period | What the reels asked | Sign-ups | Per day |
 |---|---|---|---|
 | 20 Sep to 12 Oct | "Save this", "race week guide in the bio" (at the end) | 45 | 2.0 |
-| **13 to 24 Oct** | **"Email us your race and goal time through the link in the bio, and we'll build your plan, free"**, a third of the way in (sub-4 14 Oct, the hidden wall 15 Oct, carb load 16 Oct, 3:45 18 Oct, 3:30 and 4:30 20 Oct, goal gone 22 Oct) | **353** | **29** |
+| **13 to 24 Oct** | **"Email us your race and goal time through the link in the bio, and we'll build your plan, free"** (at the end at first, about a third of the way in from the 3:45 reel on 18 Oct; sub-4 14 Oct, the hidden wall 15 Oct, carb load 16 Oct, 3:45 18 Oct, 3:30 and 4:30 20 Oct, goal gone 22 Oct) | **353** | **29** |
 | 25 Oct to 11 Nov | Same offer, races over (Dublin 25 Oct) | 90 | 5.0 |
 | 12 Nov to 28 Dec | Email ask in the pinned comment only (P204), then "comment your goal time, I'll reply" | 33 | 0.7 |
 
@@ -39,9 +41,9 @@ Best days: 50 on 18 Oct (the 3:45 day) and 47 on 16 Oct (carb load).
 
 **Why it worked (the MrBeast read):** what was offered was the thing they'd come for, made personal. A 3:45 runner watching a sub-4 plan wants *their* plan. "Email us your race and goal time" promised exactly that, free, from a person, before a race they were scared of. The October reels were the free sample, and the email was the full meal.
 
-**What it cost:** every plan was written by hand. That's why it stopped. It doesn't scale past a few hundred people, so the fix is to automate the plan, not to drop it (section 6).
+**What it cost:** every plan was written by hand. It doesn't scale past a few hundred people, so the fix is to automate the plan, not to drop it (section 6).
 
-**The race was half of it:** the same offer after Dublin pulled a sixth as many. Spring blocks start in January: London (26 Apr), Manchester, Paris, Rome, Barcelona and Seville (Feb), and Dublin entries. **Next month is the next October.**
+**The race was half of it:** the same offer after Dublin pulled a sixth as many. Spring blocks start in January: London (24 and 25 Apr), Manchester, Paris, Rome, Barcelona and Seville (Feb), and Dublin entries. **Next month is the next October.**
 
 ## 3. Why the winners won (what they click, what they watch, what brings them back)
 
@@ -76,7 +78,7 @@ Best days: 50 on 18 Oct (the 3:45 day) and 47 on 16 Oct (carb load).
 | **Casual** | Runners between races: parkrun, 10K, the long run, the easy run, the first run back | Tier 3 (2K to 10K), low saves | Core topics in broad packaging: the long run is the race-day stand-in (fuel per hour, pace per goal) |
 | **New** | Team sport, HYROX, restarters, people who don't run yet | Tier 4 (150 to 2.5K) | Trial reels only, and only in the core shape (time, myth, number). They come in through the core, not beside it |
 
-**What follows:** the MrBeast rule is to make the video the core audience can't miss, packaged so a casual viewer clicks. That flips our December: there, 60% of the effort went into new audiences (team sport, HYROX), and they returned under 1K each. **For January to April, 70% core spring marathon, 20% casual runner, 10% new as trials.**
+**What follows:** the MrBeast rule is to make the video the core audience can't miss, packaged so a casual viewer clicks. That flips our December: there, much of the effort went into new audiences (team sport, HYROX), and most returned under 2K each. **For January to April, 70% core spring marathon, 20% casual runner, 10% new as trials.**
 
 **Not a conflict with the Working Athlete OS:** the spring marathoner with a 9-to-5 *is* the working athlete. The format can stay; the audience moves back to the core.
 

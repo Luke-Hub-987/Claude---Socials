@@ -124,4 +124,4 @@ as soon as each is ready.
 | Why a 5pm protein bar ruins 7pm training | 144 | 65.9% | 4 s | 0 | Read as a Fulfil ad in frame one |
 
 ## Deep review, 28 Dec (`ideas/2026-12-28-deep-review-what-they-want.md`)
-The offer, not the views, built the list: the wall (147K) brought about 25 sign-ups; the goal-time reels with 'email us your race and goal time, we'll build your plan, free' a third of the way in brought 353 in 12 days (13 to 24 Oct). Core spring marathoners first from January; the plan offer comes back, automated.
+The offer, not the views, built the list: the wall (147K) brought about 25 sign-ups; the goal-time reels with 'email us your race and goal time, we'll build your plan, free' (just before Dublin) brought 353 in 12 days (13 to 24 Oct). Core spring marathoners first from January; the plan offer comes back, automated.
