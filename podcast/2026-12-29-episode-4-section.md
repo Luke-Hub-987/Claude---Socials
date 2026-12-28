@@ -138,3 +138,6 @@ And look, there's nothing wrong with the roll, I'd have it myself. Just have it 
 
 ## Send us yours
 So send us yours. Tell us what sport it was, what happened you, and what you'd eaten. DM us on Instagram, at Engine Room Nutrition, and we'll reply to every one of them. Just not injuries or medical stuff, we're not the lads for that.
+
+# FINAL (28 Dec, Luke: one card, exact order, word for word, nothing hidden). This wins over everything above
+`motion/dead-legs/ep4/ep4-cue-card.png` and `.pdf`, built by `build-full-card.py`. Both of them read from the same card, Jamie's story included; the secrecy rule above is withdrawn. The after-recording job and clip dates still stand.
