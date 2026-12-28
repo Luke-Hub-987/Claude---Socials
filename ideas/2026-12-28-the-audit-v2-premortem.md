@@ -49,7 +49,7 @@ Strength: **strong** = a study plus the shows; **fair** = seen across the shows,
 # 3. Version 2: from a roast to a mystery
 **One line:** a runner's race went wrong. One of us has the file. The other has to work out why, and so do you.
 
-A segment inside Dead Legs, 8 to 10 minutes, one case an episode.
+A segment inside Dead Legs, 8 to 10 minutes a case. A full worked example and the posting week: `2026-12-28-the-audit-example-case.md`.
 
 1. **The voice note (up to 60 s).** The runner's own version, in their own voice. "I'd trained for 16 weeks, I was flying, and at 28K..."
 2. **Exhibit 1: the splits.** The one without the file makes a guess and locks it in.

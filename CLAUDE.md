@@ -231,6 +231,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**28 Dec, The Audit, a worked example case and the posting week (`ideas/2026-12-28-the-audit-example-case.md`, invented, never post it as real; receipt `motion/audit/receipt-example.png`): film one evening a fortnight, post most days from it (4 cases = 2 episodes, about 12 clips, plus 2 race-clock reels), like Fallow's one filming day. During the test: 3 cases, 3 clips. Clips go on the main ERN account.**
+
 **28 Dec, The Audit version 2 after a pre-mortem (`ideas/2026-12-28-the-audit-v2-premortem.md`): a mystery, not a roast. A podcast segment: a runner's voice note, 3 clues (splits, food, what they left out), one of Luke or Jamie has the file and the other guesses, the receipt prints, one exact fix; they swap and keep score. Test: 3 cases in one evening, 3 trial reels, before anything else is designed. Luke said yes to pausing daily posting. Gemini prompt to attack it: `ideas/gemini-show-research-prompt.md`; when the answer comes back, check its links before using it.**
 
 **28 Dec, new show proposed, waiting on Luke's 3 answers (`ideas/2026-12-28-new-show-the-audit.md`): THE AUDIT, two tax men audit your worst race and a receipt prints the minutes you owe (mock-up `motion/audit/receipt-luke-dublin.png`). The bucket of names is the email list; everyone who enters gets their own receipt. Pilot: Luke and Jamie audit each other's Dublin. Luke is tired of daily posting and wants something fun with real unpredictability (his favourites: Kill Tony, Fallow), so don't propose more tip reels as the answer. Grid the same day (`ideas/2026-12-28-grid-review.md`): the fourth hour is at 63.6K, 38% of the last 26 posts.**
