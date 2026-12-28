@@ -141,3 +141,8 @@ So send us yours. Tell us what sport it was, what happened you, and what you'd e
 
 # FINAL (28 Dec, Luke: one card, exact order, word for word, nothing hidden). This wins over everything above
 `motion/dead-legs/ep4/ep4-cue-card.png` and `.pdf`, built by `build-full-card.py`. Both of them read from the same card, Jamie's story included; the secrecy rule above is withdrawn. The after-recording job and clip dates still stand.
+
+# FINAL v2 (28 Dec, Luke: the stories as messages he reads out). This wins over everything above
+- Luke reads all three as first-person messages, Jamie guesses all three; the ending is the rest of the message; then what to eat. Text: `motion/dead-legs/ep4/stories-luke.md`; card `ep4-cue-card.png` and `.pdf` (about 24 minutes).
+- Each one is said on air to be ours ("I made this one up"), so the line is inside every clip too, and the caption says it as well. No mocked-up DM on screen. From episode 5, real messages only, read with permission.
+- **Each clip (45 to 60 s, 9:16, no burned-in captions):** "I made this one up" line, the message, "what happened him?", Jamie's best guess (one, cut to 5 to 10 s), the rest of the message, what to eat. End there. ERN: GAA Mon 4 Jan, club cycle Fri 8 Jan, HYROX Mon 11 Jan.

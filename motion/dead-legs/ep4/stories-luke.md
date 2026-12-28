@@ -1,29 +1,43 @@
 GAA
 
-There's always one, the first night back training in January. And he's flying it for the first 20 minutes, he's out in front of everyone, and you're kind of looking at him going, Christ, he must have done a rake of work over Christmas.
+Here's the first one. I made this one up, but we've all seen him.
 
-Then the actual running starts and he's gone. He's last in the first one, and then he's last in every single one after it. He's bent over with his hands on his knees, and one of the older lads, a fella about ten years older than him, jogs by and goes, are you alright?
+> Lads. First night back training. I was flying it for the first 20 minutes, out in front of everyone. Then we started the runs and I was last. In every single one. I was bent over with my hands on my knees, and a fella ten years older than me jogged by and asked was I alright.
 
 What happened him?
 
-So he'd started a diet on the Monday. He'd a salad at half 12, no bread with it, and he was delighted with himself. And that was it, he'd nothing else for seven hours, and then he went out to do runs. He went home after and ate half a loaf of bread standing up at the counter. He didn't even sit down.
+> I'd started a diet on the Monday. I'd a salad at half 12, no bread, and then nothing until training at half 7. I went home after and ate half a loaf standing at the counter.
 
-And I get it, everyone's at it in January. But don't do it on the day you're training. Have a normal lunch around 1, with actual carbs in it, so rice or bread or spuds, whatever you like. Then around half 5 have a banana and two slices of toast with jam. It's fairly light, so you can run on it. Then go home at 9 and have your proper dinner.
+Don't start the diet on a training day. Have a normal lunch around 1, with bread or rice or spuds in it. Then around half 5 have a banana and two slices of toast with jam, and have your proper dinner when you get home at 9.
+
+CLUB CYCLE
+
+Next one. I made this one up as well.
+
+> Did my first 100K with the club. It was freezing. I was flying it up to 60K, up near the front, chatting away to everyone. Then at 70K there was this tiny little hill and I got dropped. By 82K I was outside a petrol station in tears.
+
+What happened her?
+
+(If he asks about food: She'd loads with her.)
+
+> I'd loads of food with me. It was all still in my pocket. I'd the big gloves on and I couldn't open anything, and I was too embarrassed to ask them to stop. I'd gone nearly three hours on nothing.
+
+Open all your wrappers at home before you leave. Then eat something at 20 minutes, and every half an hour after that. Six jelly babies or a banana, it doesn't have to be anything fancy.
 
 HYROX
 
-There's always one at a HYROX. It's his first one, he's a decent runner, and he's on at twenty past 1. So he goes out on the first run and he's passing everyone, and he's thinking, sure this is grand.
+Last one, and I made this one up for you, because you've HYROX on your list.
 
-Then he gets to the burpees. And he's on the floor. Like, he's lying there, and this woman who must be about 60 goes by him and says, you're doing great, love.
+> First HYROX. I'm a decent runner, so I passed everyone on the first run and I was thinking, this is grand. Then I got to the burpees and ended up lying on the floor. A woman of about 60 went by me and said, you're doing great, love.
 
 What happened him?
 
 (If he asks about food: He said he'd a light lunch.)
 
-The light lunch was a chicken fillet roll. The full one, with butter, mayo and cheese, and wedges on the side. And he'd it at 25 to 1, so that's 45 minutes before he started. And then he's trying to do burpees on top of that.
+> I was on at 20 past 1, so I'd just a light lunch at 25 to 1. A chicken fillet roll with butter, mayo and cheese. And wedges.
 
-And look, there's nothing wrong with the roll, I'd have it myself. Just have it three or four hours before. If you're hungry close to it, have a banana and leave it at that.
+There's nothing wrong with the roll, I'd have it myself. Just have it three or four hours before. If you're hungry close to it, have a banana and leave it at that.
 
 SEND US YOURS
 
-So send us yours. Tell us what sport it was, what happened you, and what you'd eaten. DM us on Instagram, at Engine Room Nutrition, and we'll reply to every one of them. Just not injuries or medical stuff, we're not the lads for that.
+So send us a real one. Tell us what sport it was, what happened you, and what you'd eaten. DM us on Instagram, at Engine Room Nutrition, and we'll reply to every one of them. Just not injuries or medical stuff, we're not the lads for that.
