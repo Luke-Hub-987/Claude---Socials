@@ -1,6 +1,6 @@
 ---
 type: the bucket after Gemini round 2: what's changing and the one test (28 Dec)
-status: READY TO FILM. Research is finished; no more prompts until there's a clip to look at
+status: REJECTED by Luke, 28 Dec (P298). Don't film, don't bring back
 builds on: 2026-12-28-gemini-reply-and-the-bucket.md
 ---
 # What I checked

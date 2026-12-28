@@ -1,7 +1,7 @@
 ---
 type: Gemini's answer checked, and version 3 of the show (28 Dec)
 replaces: WHAT HAPPENED YOU? as the lead idea (kept as a segment if stories ever come in)
-status: PROPOSAL, nothing filmed. No name yet: Luke and Jamie name it
+status: REJECTED by Luke, 28 Dec (P298). Don't film, don't bring back
 ---
 # 1. Gemini's points against our own evidence
 Its links didn't survive the paste, so anything not marked "checked" is only Gemini's word. It said itself it couldn't watch any clips.

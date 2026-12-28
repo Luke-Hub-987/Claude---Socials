@@ -234,9 +234,7 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
-**28 Dec, THE CURRENT PLAN, one test to film (`ideas/2026-12-28-the-bucket-final-test.md`): the bucket dinner against a sensible one, head to head, one still shot, 5 rounds of 10 burpees and 4 x 20 metres, after one shared wait. Jamie races a mate and Luke is on the whistle (no racing for Luke before 15 Jan). No more research or Gemini prompts until there's a clip.**
-
-**28 Dec, show version 3, the bucket (`ideas/2026-12-28-gemini-reply-and-the-bucket.md`): people send in one line the worst thing they ate before a match or race; one of Luke or Jamie pulls it from a bucket, eats it, waits as long as they did (the podcast is recorded in the wait), then does 1K, 30 burpees, 1K, timed; everyone guesses; a board ranks the dinners. It replaces the stories idea, because the email asking "what did you eat?" got no replies and the one asking Luke's Art O'Neill place got several: people guess about us, they don't do homework about themselves. Test: one chicken fillet roll. No hard sessions for Luke close to 15 Jan. Unnamed; Luke and Jamie name it. Gemini round 2: `ideas/gemini-show-research-prompt.md`.**
+**28 Dec, the bucket and eating-then-racing idea is REJECTED (P298: no stunts; the show has to teach and build trust, like Fallow, and still be fun). Proposed instead, waiting on Luke: build someone's fuelling plan live. A real person with a real race, match or event comes on, Luke and Jamie work out what they eat and when, disagree out loud, hand over the exact plan, and the person comes back afterwards to say if it worked. The basis: the free-plan offer brought 353 sign-ups in 12 days in October, and about 200 plan forms are in the inbox. Don't write a run of show until he says yes.**
 
 **28 Dec, the show's working name is WHAT HAPPENED YOU? (The Audit, the receipt and "you owe" are dropped, P296). Worked example, a HYROX one, and the posting week: `ideas/2026-12-28-the-audit-example-case.md` (invented; never post it as real; card `motion/audit/card-example.png`). Film one evening a fortnight, post most days from it. Test: 3 cases from 3 sports.**
 

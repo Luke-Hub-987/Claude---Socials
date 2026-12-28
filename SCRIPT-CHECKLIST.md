@@ -632,3 +632,4 @@ twice without being checked against the winners (P99).
 - [ ] **P295:** before cutting, ffprobe the audio and video start times of every raw file and cut the picture at audio time + the offset; spot-check lip sync on the master.
 - [ ] **P296:** the words are Luke's, cut from him talking (or built from his real phrases in `brands/personal/voice.md`); no money, tax or debt metaphors; no slogans; read aloud and nothing he'd be embarrassed to say to Jamie.
 - [ ] **P297:** the batch covers at least 3 sports; the example isn't a marathon unless a marathon is close.
+- [ ] **P298:** no stunts or dares; say what the viewer learns, and why it makes them trust Luke and Jamie more.
