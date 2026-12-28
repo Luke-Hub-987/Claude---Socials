@@ -1,23 +1,22 @@
-# Gemini, round 2 (28 Dec). Paste into the same Gemini chat.
+# Gemini: one job (28 Dec). How a write-in show is built, minute by minute
+Luke pastes 2 or 3 YouTube links to 2 Johnnies podcast episodes he likes.
 ---
-You were right about the submissions, the same three answers, the dull visuals and the food being buried. Our own numbers don't back your snack audit: we've posted close versions and they got 531, 1,633 and 1,883 views, and a protein bar wrapper in the first second lost 65.9% of viewers within 3 seconds. Our best food reel that month was "The worst breakfast before a Sunday long run", 3,833. Food plus what it does to you beat food plus numbers.
+Watch or read the transcripts of these podcast episodes by the 2 Johnnies:
+[PASTE 2 OR 3 YOUTUBE LINKS]
 
-NEW VERSION
-People tell us in one line the worst thing they ever ate before a match or a race. It goes in a bucket. One of us pulls it out, eats it, waits as long as they did, then does the same timed session every time: 1K run, 30 burpees, 1K run. The other one, and our email list, guess how it goes. We record the podcast while we wait. Every dinner goes on a board, best to worst. Two people, two phones, one evening a fortnight, two dinners a time.
+If you can't get at the video or transcript of any of them, stop and tell me. Don't work from memory or reviews.
 
-FIND OUT
-1. Has anyone made this a regular series? Search for people eating a meal and then running, training or playing on it, on YouTube, TikTok and Instagram. Tell a one-off video from a series. For each: name, full web address, number of episodes, views on the first, the best and the latest.
-2. For any series you find: did views hold up, fall away or stop? After how many episodes?
-3. Which food-and-suffering or ranking shows started with unknown hosts, and what kept people coming back after the first ten?
-4. What goes wrong with this kind of show: injury, complaints, platform rules on eating challenges, sponsors walking away? Quote the platform rules and give the address.
+For each episode:
+1. List every part in order with start and end times: chat, letters, topics, ads, anything regular.
+2. How long before the first letter? What's said before it?
+3. For every letter: what it's about in one line, how long they spend on it, and whether they give advice, tell their own story or just laugh.
+4. Has the one who isn't reading heard it before? How can you tell?
+5. Which letter got the best reaction, and what was in it?
+6. How do they ask people to write in, word for word, and when?
 
-THEN
-5. The 3 likeliest reasons this dies by episode 6, with evidence.
-6. Is the session right? It has to be filmed on a phone, look hard to someone who does no sport, and take under 15 minutes.
-7. Tell me the one change that would make you send it to a friend.
-8. Bucket version, your snack audit, or neither? Pick one.
+Then across all of them:
+7. What's the same every week?
+8. What do they never do?
+9. Two friends in Ireland want a show like this about sport, food and training around a full-time job. Which three things should they copy, and which one would look like a rip-off?
 
-RULES
-- Write out full web addresses. Your links disappeared when I copied your last answer.
-- If you can't find something, write "not found". Never invent a show, number or clip.
-- Mark opinions as opinions. Keep it under 900 words. No titles, slogans or dialogue.
+Times for everything. If you're not sure, say so. Under 700 words. No titles or slogans.

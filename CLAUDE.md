@@ -234,7 +234,7 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
-**28 Dec, the bucket and eating-then-racing idea is REJECTED (P298: no stunts; the show has to teach and build trust, like Fallow, and still be fun). Proposed instead, waiting on Luke: build someone's fuelling plan live. A real person with a real race, match or event comes on, Luke and Jamie work out what they eat and when, disagree out loud, hand over the exact plan, and the person comes back afterwards to say if it worked. The basis: the free-plan offer brought 353 sign-ups in 12 days in October, and about 200 plan forms are in the inbox. Don't write a run of show until he says yes.**
+**28 Dec, THE CURRENT DIRECTION, Luke's own idea (`ideas/2026-12-28-write-in-show.md`): Dead Legs becomes a write-in show like the 2 Johnnies. People write in with what's going on around sport and a normal life, any sport; one of Luke or Jamie has read the letter and the other hasn't; they work it out and finish on something exact; a surprise topic in between; past writers come back; best letter gets a mug. Everyone who writes gets an answer, the rest in one weekly email. Test: 4 episodes, 10 letters a week by the fourth. Waiting on Luke's yes and 3 answers. Stunts are out (P298: it has to teach and build trust).**
 
 **28 Dec, the show's working name is WHAT HAPPENED YOU? (The Audit, the receipt and "you owe" are dropped, P296). Worked example, a HYROX one, and the posting week: `ideas/2026-12-28-the-audit-example-case.md` (invented; never post it as real; card `motion/audit/card-example.png`). Film one evening a fortnight, post most days from it. Test: 3 cases from 3 sports.**
 
