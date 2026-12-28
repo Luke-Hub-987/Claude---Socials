@@ -1,7 +1,7 @@
 ---
 type: the psychology behind the two shows Luke loves, and what follows from it (28 Dec)
 Luke: "I like the two johnnies but like fallow and kill Tony format and wanted you to look at underlying psychology as to why"; the 2 Johnnies "make money via shows, comedy and selling music"
-status: the reasons come first. The format at the end is a suggestion, waiting on Luke
+status: the reasons stand. The kitchen format at the end is REJECTED by Luke (sit-down podcast, no cooking on camera, P299). The plan is now 2026-12-28-content-strategy-long-and-short.md
 ---
 # Why a tired tax director sits down to these two
 **They fix the two halves of being tired.** Rieger, Reinecke, Frischlich and Bente (2014, 120 people): enjoyable entertainment helped people relax and switch off; meaningful entertainment gave a feeling of getting better at something. Both left people with more energy.
