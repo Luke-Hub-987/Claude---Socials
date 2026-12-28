@@ -7082,3 +7082,6 @@ Luke wants invented stories to get the segment going before real ones come in. T
 
 ## P301: Every made-up story is an ordinary week, not an event (Luke, 28 Dec)
 Luke cut the first 100K club cycle from episode 4: "not realistic at all". The test: would most listeners have done this, or know someone who did, in the last year? A Sunday long run, club training and a first HYROX pass; a first 100K with the club doesn't. Outside feedback on a script is checked for facts before it's used: on 28 Dec it asked for "3 real disasters" and "tester packs are already gone", and neither was true.
+
+## P302: A title review starts from what they're feeling and ends in an edit, never just a score (Luke, 28 Dec)
+Luke: "it's not helpful? Does this research look at our icp research and their real pain points? Instead of just scoring them? You should make suggested edits." My miss: the reviewer read our title rules and past views, never the research, and handed back numbers. Now `research/icp-pain-lines.md` (their own words, with what's traced and what isn't) is read before any title is written or reviewed. Every title gets: the pain it hits, what to keep, the edit, the finished line. Scores stay in the file, not in chat, unless he asks.

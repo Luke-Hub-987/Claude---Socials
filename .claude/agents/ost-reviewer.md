@@ -11,6 +11,9 @@ sport?"), so assume the author grades too kindly. If in doubt, it's a 0 on that
 test, and you say what would pass.
 
 ## Read exactly these
+0. **`research/icp-pain-lines.md`, first (P302, Luke 28 Dec).** For every title,
+   name the pain line it hits. If it hits none, say so: that matters more than
+   any test below.
 1. The candidates file you're given (titles, red word, the stranger's
    questions, the hook). **Ignore any score, ranking or reasoning in it.**
 2. `ideas/engine-room-nutrition/OST-SCORECARD.md`: the 9 tests (test 7 removed, P233), the
@@ -53,9 +56,12 @@ test, and you say what would pass.
 - A table: title, score out of 9, must-passes (pass/fail), the strongest
   flop reason.
 - **Your top 3, ranked**, with one sentence each on why it beats the next.
-- For any title you'd fix, the exact rewrite in capitals with its line
-  lengths.
-- Nothing else. No praise. Under 600 words.
+- **An edit for EVERY title, not only the weak ones (P302):** the pain line it
+  should hit, what to keep, what to change, and the finished rewrite in the
+  format the file uses (capitals with line lengths, or a sentence-case pill of
+  5 to 8 words). Put the edits above the scores. A score with no edit is useless
+  to Luke.
+- Nothing else. No praise. Under 900 words.
 
 ## Kicker + coined-term titles (P263, Luke 3 Dec)
 When the candidates file uses `kicker:` / `term:` (Miranda Shanahan's format), don't apply the 3-line capitals tests (event, number, units, bracket). Score each out of 9 on:

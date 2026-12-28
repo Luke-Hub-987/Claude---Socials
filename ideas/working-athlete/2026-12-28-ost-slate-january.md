@@ -1,8 +1,28 @@
 ---
 type: verdict on the January titles Luke pasted (28 Dec), with the slate to use
 basis: cold review (2026-12-28-ost-review-candidates-review.md; 25 titles, authors hidden, score out of 9, bar 8), WA batch 1 trials, the 28 Dec grid, FACTS
-status: recommended, waiting on Luke. Scores are judgement, not forecasts
+status: version 2 recommended, waiting on Luke
 ---
+# VERSION 2, the one to use (28 Dec, after Luke: "does this research look at our ICP research and their real pain points?")
+It hadn't: version 1 below was scored on title rules and past numbers only. These start from `research/icp-pain-lines.md`. No scores: a score is our opinion, and the first 24 hours are the test.
+
+| Date | What | What hurts | Pasted | **Use** | The edit |
+|---|---|---|---|---|---|
+| Mon 4 Jan | GAA story | Coming last in the runs in front of the whole panel. They blame Christmas and think they're unfit | Why fit GAA lads blow up 20 mins into January shuttles | **Why fit GAA players finish last in January** | Kept their "fit", because it lets him keep his pride. "Blow up" became "finish last", which is the bit that hurts: everyone sees it. Cut the 20 minutes and the shuttles |
+| Wed 6 Jan | Luke to camera | They eat light all day so they'll feel light at training, then the legs go | Where dead legs at 7:30pm GAA and runs actually start | **Stop eating light all day before 7:30pm training** | It names the thing they do on purpose and think is right |
+| Fri 8 Jan | Long run story | "I always hit a wall" on long runs, and the whole run feels wasted | (none) | **Why your Sunday long run dies at 14K** | Blames the run, not the runner. 14K is where he starts walking in the story |
+| Mon 11 Jan | HYROX story | Flying it, then finished in front of everyone. Our thinnest research, one line | How a 1:25 HYROX runner blew up to 1:41 by station 3 | **First HYROX: passing everyone, then on the floor** | The two halves of the story, no invented times, nothing given away |
+| Wed 20 Jan | Luke to camera | "I don't want all my training time to go to waste", "despite being way better trained" | Why 4-hour marathoners blow up at 32K (even after 16 weeks) | **16 weeks of marathon training, walking at 32K** | The brackets were the best part of theirs, so they go first. The fear is the wasted months, not the 32K |
+| Sun 24 Jan | Luke to camera | "Got hooked at half time" | Why 2pm matches and 3pm road races wreck your stomach | **The 2pm match lunch that gets you subbed** | One sport and a cost everyone sees. Which lunch stays open. Close to December's best title (worst breakfast before a long run, 3,833) |
+| Wed 27 Jan | Repost | "Had to hack the third one down", from our own emails | Why marathon gels make you feel sick at 25K (and the swap) | **Can't face another gel in a marathon?** | Already their words, and it did 11.9K. No edit |
+
+- **Sun 10 Jan:** the half-time TikTok goes on Instagram as a trial, title unchanged. **Fri 15 Jan:** nothing, race day.
+- **Luke's page:** What to eat at 2am on a mountain; Everything I'm eating to run 62K overnight; after the race, What it's actually like to run 62K overnight.
+- **Two "Why" titles kept** (GAA, long run). December's two worst also began with "Why", but both of those pointed at the viewer or a product. If either skips over 45%, swap: "Where your first GAA night back falls apart", "Walking at 14K of your Sunday long run".
+- **Weakest evidence:** GAA, soccer and HYROX. Those lines came through Gemini and aren't checked. Real messages from episode 4's comments replace them.
+
+---
+# VERSION 1 (superseded)
 # Verdict
 None of the 8 ERN titles clears 8 as written. The topics are mostly right. The two things wrong with nearly all of them: 10 to 12 words (our limit is 8), and 6 of 8 open on "Why" when our "Where... actually" shape had the better trials (calf cramp 1,879 views, 15 s; 6am run 33.5% skip) and the two "Why" ones were the worst (45.4% and 65.9% skip).
 

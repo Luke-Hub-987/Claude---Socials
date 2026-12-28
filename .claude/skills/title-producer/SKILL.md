@@ -15,6 +15,11 @@ written first, checked in code, reviewed cold, and only then scripted.
 
 ## The run (do every step; don't show Luke a title that skipped one)
 
+### 0a. Start from the pain (P302, Luke 28 Dec)
+Read `research/icp-pain-lines.md` before writing a title. Each title names the pain
+line it comes from. To Luke, show the pain, what was kept, the edit and the finished
+title. Scores stay in the file unless he asks.
+
 ### 0. Read the library
 `ideas/engine-room-nutrition/TITLE-EXAMPLES.md`: the other creators' titles and covers Luke has sent, what works across them, what we take and can't. If Luke sends a new example, save it to `research/title-examples/` and add a row there in the same turn, so he never sends it twice.
 

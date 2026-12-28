@@ -637,3 +637,4 @@ twice without being checked against the winners (P99).
 - [ ] **P300:** an invented story says it's invented, in the episode and in the clip; nothing is called a listener's story unless it is one; each account keeps its one job.
 
 - [ ] P301: a made-up story is something most listeners have done or seen in the last year; never called real; no claim from outside feedback used unchecked.
+- [ ] **P302:** each title names the pain line it comes from (`research/icp-pain-lines.md`); every review hands back an edited title, not only a score.
