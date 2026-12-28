@@ -99,3 +99,9 @@ What sport, what happened, and what you'd eaten. Anyone can. We reply to everyon
 - Right: the October inbox is nearly all marathon, so episode 4 has none.
 - Its 8,589 is the half-time video on ERN TikTok (Gemini, second reply); the 3,418 was the Instagram grid. We compared the wrong app. No screenshot of it here yet. Luke said on 23 Dec that a sport video had got about 8,000.
 - Asking a club player Luke knows for a true story is the right next step. Luke asks them himself; no names or emails in this repo.
+
+# Running order and the job after recording (28 Dec, Luke's brief)
+- One page each: `motion/dead-legs/ep4/running-order-luke.pdf` (his two stories on it, Jamie's left blank) and `running-order-jamie.pdf` (none of Luke's stories). Source `running-order.html`, `node render-order.js <png dir>`.
+- After the 15 minutes: Dead Leg of the Week from the episode 3 comments (15 to 17), Jamie's race pick owed since episode 2 (17 to 22), Luke's Art O'Neill with Jamie's finish time on record (22 to 27), out (27 to 28).
+- **Never tell Luke what's in Jamie's story before it's recorded**, sport included: not in chat, file names, captions or commit messages.
+- **After recording:** pull from Riverside; full episode for Mon 4 Jan; each story its own 9:16 clip with the ending in it; no burned-in captions; every caption says the story is made up (unless a true GAA one with a club mate's OK replaced story 1: then the caption doesn't say made up). ERN dates: GAA Mon 4 Jan, Jamie's story Fri 8 Jan, HYROX Mon 11 Jan. Sound: dereverb.py then master_sound.py, no loudnorm.
