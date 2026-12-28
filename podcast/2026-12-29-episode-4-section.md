@@ -146,3 +146,10 @@ So send us yours. Tell us what sport it was, what happened you, and what you'd e
 - Luke reads all three as first-person messages, Jamie guesses all three; the ending is the rest of the message; then what to eat. Text: `motion/dead-legs/ep4/stories-luke.md`; card `ep4-cue-card.png` and `.pdf` (about 24 minutes).
 - Each one is said on air to be ours ("I made this one up"), so the line is inside every clip too, and the caption says it as well. No mocked-up DM on screen. From episode 5, real messages only, read with permission.
 - **Each clip (45 to 60 s, 9:16, no burned-in captions):** "I made this one up" line, the message, "what happened him?", Jamie's best guess (one, cut to 5 to 10 s), the rest of the message, what to eat. End there. ERN: GAA Mon 4 Jan, club cycle Fri 8 Jan, HYROX Mon 11 Jan.
+
+# FINAL v3 (28 Dec, Luke: 100K out, outside feedback applied). This wins over everything above
+- The 100K cycle is gone (Luke: "not realistic at all"); message 2 is an 18K Sunday long run on a black coffee. Order: GAA, long run, HYROX. About 18 minutes.
+- Taken from the feedback: opens on the HYROX floor scene; "I wrote these three myself" said once; the website's free tool after GAA and at the end (checked live 28 Dec: throw-in time and weight, plus the marathon plan); YouTube comments first, Instagram DM for Spotify or private; Jamie's race and the 62K cut from 10 minutes to about 5, with a food question; no date said for the next episode.
+- Not taken: calling them "3 real disasters" (they're written by us); "Batch 5 tester packs are already gone" (not true, and fake scarcity); "dry-heaving" (not in the story).
+- **Clips:** the "I wrote these" line is no longer inside each message, so every clip's caption must say it's made up. ERN: GAA Mon 4 Jan, long run Fri 8 Jan, HYROX Mon 11 Jan. The GAA clip ends before the website line, or keeps it if under 60 s.
+- **YouTube title:** Why Everyone Blows Up in January Training. **Thumbnail:** Luke holding a chicken fillet roll, 45 MINS BEFORE (the story's number; the feedback's "30 mins out" is wrong). Photo needed after recording.
