@@ -630,3 +630,5 @@ twice without being checked against the winners (P99).
 - [ ] **P293:** every clip has a cover photo in the top zone (no empty wall above the head); the cover is an instantly readable moment of the exact topic (the banana, the pint), not a mood shot.
 - [ ] **P294:** save format: inset photo + pill until ~7 s, then the fuel-clock card whose timeline and checklist rows fill in on the spoken words; all rows filled by the end; checked at 0:01 and 0:25.
 - [ ] **P295:** before cutting, ffprobe the audio and video start times of every raw file and cut the picture at audio time + the offset; spot-check lip sync on the master.
+- [ ] **P296:** the words are Luke's, cut from him talking (or built from his real phrases in `brands/personal/voice.md`); no money, tax or debt metaphors; no slogans; read aloud and nothing he'd be embarrassed to say to Jamie.
+- [ ] **P297:** the batch covers at least 3 sports; the example isn't a marathon unless a marathon is close.

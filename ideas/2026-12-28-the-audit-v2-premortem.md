@@ -5,6 +5,8 @@ Luke's answers (28 Dec): happy with the jobs on camera (Luke a tax director, Jam
 Gemini prompt: ideas/gemini-show-research-prompt.md
 ---
 
+> **Later on 28 Dec:** the name "The Audit", the receipt and "you owe" are dropped (P296). Working name: WHAT HAPPENED YOU? The format stands, for every sport (P297). Worked example: `2026-12-28-the-audit-example-case.md`.
+
 # 1. Pre-mortem: it's 1 April 2027 and we've stopped making The Audit. Why?
 Ordered by how likely each is to kill it.
 

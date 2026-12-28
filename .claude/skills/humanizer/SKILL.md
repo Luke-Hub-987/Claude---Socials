@@ -7,6 +7,8 @@ allowed-tools: Bash(python3 *) Bash(cat *) Bash(ls *) Bash(grep *) Read Edit Wri
 
 # Humanizer
 
+**First (P296, Luke 28 Dec): spoken words must sound like Luke, not like clean copy. Read "How Luke really talks" in `brands/personal/voice.md`. Leave his "kind of", "absolutely", "and then", swearing and short flat sentences alone. Cut money metaphors and clever lines. Where a rule below clashes with how he talks, he wins.**
+
 Luke, 30 Oct: "I don't want to remind you every time." This runs on every
 script, caption, pinned comment, OST and story line we write, as the last
 step before delivery. It changes the wording, never the framework.

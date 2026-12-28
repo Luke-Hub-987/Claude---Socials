@@ -1,70 +1,74 @@
 ---
-type: worked example of one Audit case, plus the posting week (Luke, 28 Dec)
-status: INVENTED example. Conor and Aoife aren't real; never film or post this as a real case
-receipt: motion/audit/receipt-example.png
-numbers: 4:00 pace is 5:41/K; splits 54:30, 55:30, 59:30, 1:17:10, 15:00 = 4:21:40; fuel clock from FACTS (7 gels for 4:00, carry 8)
+type: worked example of one case + the posting week (Luke, 28 Dec). Version 2: Luke's own voice, not a marathon, no money talk
+status: INVENTED. Conor isn't real; never film or post this as a real case
+working name: WHAT HAPPENED YOU? (replaces "The Audit", because the audit, the bill and "you owe" are the money talk Luke would never say, P296)
+card: motion/audit/card-example.png
+sources for the voice: Riverside transcripts of Dead Legs episodes 2 and 3 (their unscripted talk)
 ---
 # The voice note (about 50 seconds)
-"Hiya lads, Conor here. So, sub-4. That was the plan. 16 weeks of training, never missed a long run, and I told everyone in work, which was my first mistake. And lads, I was flying. I was two minutes up at 10K. I was high-fiving children at halfway. Aoife, my wife, was brilliant, she had the two kids and all my stuff and she was getting around the course the whole day. Then about 30K the legs just went. They weren't sore, they were just gone. A fella dressed as a banana went past me, and he was having a chat. I walked, I ran, I walked. 4:21:40. I've been over it a hundred times. I did the training. I ate the pasta. So what happened to me?"
+"Hiya lads, Conor here. So I'm a runner, like, I'd do about a 48 minute 10K, nothing mad. And a few of the lads in work were doing the HYROX, and I said sure look, I'll do that, it's only running with a bit of gym in the middle. And I trained for it, in fairness to me. I wanted an hour 25. So we got up there early, the four of us, great form, went off for a bit of lunch, had the crack. And the first run, lads, I was flying. I was passing everyone. And then the burpees. Jesus Christ. I've never felt anything like it. I was lying on the floor and this woman went by me, she had to be 60, and she goes, 'You're doing great, love.' I got an hour 41. The other three all beat me. So I dunno lads. What happened me?"
 
-# The segment (Luke has the file, Jamie knows nothing)
-**The note ends.**
-Luke: "Right. Conor. Sub-4, ran 4:21. What have you got?"
-Jamie: "Overtaken by a banana."
-Luke: "A chatty banana."
-Jamie: "High-fiving children at halfway. He went off too fast. I've been that man."
+# How the segment would go
+Luke has Conor's form. Jamie knows nothing. This shows the shape only: on the day nobody has lines.
 
-**Clue 1: the splits.** Luke slides them over.
-Jamie: "54:30, 55:30. He's nearly four minutes up at 20K. Then 59. Then... an hour and 17 for the next 10K? Too fast. Lock it in."
-Luke: "Locked. Do you want the food?"
+Jamie: "You're doing great, love."
+Luke: "That'd finish me off now."
+Jamie: "I was an absolute shell of myself after the burpees when I did it. But go on. 48 minute 10K, passing everyone on the first run. He went out way too hard."
+
+**Clue 1: his runs.** 4:40, 5:10, 5:40, 6:20, then burpees, then 8:05.
+Jamie: "4:40? That's quicker than his 10K pace. With the sleds still to come. Yeah. Too hard. That's my answer."
+Luke: "Are you sticking with that?"
+Jamie: "What did he eat?"
 
 **Clue 2: what he ate.**
-Luke: "Porridge and a banana at half 6. Gel at 45 minutes. Gel at an hour 45."
-Jamie: "And?"
-Luke: "That's it."
-Jamie: "He ran for two and a half hours on nothing? Did he only bring two?"
-Luke: "He bought 8."
-Jamie: "So where are the other 6?" (Pause. This is where the viewer guesses.) "Play me the note again."
-The note replays: "...she had the two kids and **all my stuff**..."
-Jamie: "Ah no. Ah, Conor."
+Luke: "Porridge at 8. And then it just says, 'light lunch'."
+Jamie: "What's light?"
+Luke: "He doesn't say what's light."
+Jamie: "What time was he on at?"
+Luke: "Twenty past one."
+Jamie: "And what time was the lunch?" (Stop here. This is where people at home guess.)
 
-**Clue 3: what he left out.** Luke reads the last line of the form.
-Luke: "'The other 6 gels were in Aoife's handbag. She was at 26K, on the left. I was on the right. I saw her.'"
-Jamie: "And he didn't cross over?"
-Luke: "'I waved.'"
+**Clue 3: the thing he left out.** The last question on the form is "what haven't you told anyone?"
+Luke: "'Chicken fillet roll. The full one. Butter, mayo, cheese. And wedges.'"
+Jamie: "Ah here."
+Luke: "'About 25 to 1.'"
+Jamie: "So he's doing burpees on top of a chicken fillet roll."
+Luke: "45 minutes. He'd still be tasting it. Christ, I'd be sick thinking about it."
 
-**The receipt prints.** 21:40 owed, 20:17 of it between 30 and 40K.
-Jamie: "So was I right?"
-Luke: "Half a point. The fast start didn't help him. But he'd two gels in four hours 21."
+**Was Jamie right?** Half a point. The first run was too quick, and that won't have helped. But there was no roll going to be gone in 45 minutes.
 
-**The fix.**
-Luke: "Carry your own. First one at 20 minutes, then one every half hour. For four hours that's 7, so bring 8. And they go in your own shorts, not in anyone's handbag."
+**The bit you take away.**
+Luke: "Have the roll. I'd have the roll. Just have it three or four hours before. And then if you're hungry closer to it, something small, a banana or a few jellies. And that's the same if it's HYROX, a match, a 10K, whatever it is."
 
-**The button:** a second voice note, from Aoife. "Just for the record, I was on the left. I told him I'd be on the left."
+**The last word:** a voice note from one of the lads. "For the record, I told him get the half one."
 
-# Why it holds
-- The answer is in the first voice note, so the viewer had a fair chance.
-- Jamie's first guess is reasonable and only half right.
-- The laughs belong to Conor and Aoife. Nobody is mocked for being slow.
-- You leave with 20 minutes, every 30, bring 8. The carbs are the plot, so the bar never needs forcing in.
-- None of it is scripted on the day. Luke picks the order of the clues; everything Jamie says is real.
+# Why it works
+- The answer is in the voice note ("went off for a bit of lunch"), so people at home had a fair go.
+- You don't need to have run a step to get it.
+- Jamie's done HYROX and Luke hasn't let on, so the reactions are real.
+- Food is the story, so the bar fits this later without forcing it.
+
+# Other sports, same thing (invented, to show the range)
+- **Marathon:** bought 8 gels, ate 2. The other 6 were in his wife's handbag, on the wrong side of the road.
+- **Cycling:** 160K sportive, an hour slower than his mates. 50 minutes of it was in the food stop.
+- **GAA:** gone after 50 minutes of a championship match. On site since 6, last ate at 11.
+- **Triathlon:** great swim, great bike. 9 minutes looking for the bike.
+- **Ultra:** carried 4 kilos of food up a mountain. Ate one bar.
+- **Sunday league:** scored after 5 minutes, subbed after 30. He was at a wedding.
 
 # The clips from this one case
-1. **The case, 55 s.** Opens on Luke: "He bought 8 gels. He ate 2. Where are the other 6?" Ends on "I waved."
-2. **The voice note, 25 s,** over the splits. Ends on "So what happened to me?" People answer in the comments.
-3. **The fix, 25 s.** The receipt, then 0:20, 0:50, 1:20... on screen to save.
+1. **The whole thing, about 55 s.** Opens on Luke: "He says he had a light lunch." Ends on the roll.
+2. **The voice note, about 30 s.** Ends on "What happened me?" People guess in the comments.
+3. **The takeaway, about 20 s.**
 
-# The week: film once, post often
-Fallow's co-founder James Robson: "They film religiously every Monday. They're putting up between five and ten pieces of content a week" (andrewlynes.substack.com/p/smashed-special-an-interview-with). They have a whole department.
-- **During the test (first 2 weeks):** 3 cases, 3 case clips. Fill the gaps with finished reels already made and not posted.
-- **If it passes:** one evening a fortnight, 4 cases. That's 2 podcast episodes (2 cases each) and about 12 clips, plus 2 race-clock reels filmed the same evening: 14 pieces, about one a day, from one evening of filming.
-- The editing is the part that grows. Same layout every time or it won't hold.
-- Clips go on the main ERN account, where the audience is.
+# The week: film once, post most days
+Fallow's co-founder James Robson: "They film religiously every Monday. They're putting up between five and ten pieces of content a week" (andrewlynes.substack.com/p/smashed-special-an-interview-with). They have a department.
+- **Test fortnight:** 3 cases, 3 clips, different sports. Finished reels fill the other days.
+- **If it works:** one evening a fortnight, 4 cases: 2 podcast episodes and about 12 clips.
+- **Plus 2 fuel reels** a fortnight in Luke's own words (below), from any sport.
+- Clips go on the main ERN account.
 
-# What each show sells, and ours
-| | The free thing | What people buy |
-|---|---|---|
-| Kill Tony | The weekly show | Tickets |
-| Fallow | The kitchen | Tables, then crisps |
-| Us, now | The case and your own receipt | Nothing yet: they give an email |
-| Us, later | The same | The bar. Then maybe a live audit night before a big race |
+# How Luke's voice gets back in
+1. I send one question and the facts that are safe to say. No lines.
+2. Luke answers it out loud, 1 to 2 minutes, the way he'd tell Jamie. Voice note or straight to camera, no teleprompter.
+3. I cut it, change the order if it needs it, and check the numbers. I don't write him new sentences.

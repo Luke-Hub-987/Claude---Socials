@@ -12,6 +12,8 @@ confirmed by Luke. Per P15 in `principles.md`, on-screen text is the
 actual headline for these formats, so these are pulled from the
 on-screen overlays, not captions.
 
+**Spoken words, for Luke or Jamie: `brands/personal/voice.md`, "How Luke really talks" (P296). It wins over everything here.**
+
 ## Voice signature
 
 Founder-led, first-person "us/we" brand voice — Luke and his

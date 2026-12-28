@@ -13,6 +13,38 @@ the actual headline for these formats — the caption underneath barely
 matters for reach — so these are pulled from the on-screen overlays,
 not captions.
 
+## HOW LUKE REALLY TALKS (28 Dec, P296): read this before writing a word he'll say
+Luke: "I'm kind of losing that... it needs me more of my own kind of voice." Source: the Riverside transcripts of Dead Legs episodes 2 and 3, over an hour of him and Jamie talking with no script. Everything below this section is titles, not speech. **When any other rule clashes with this one, this one wins.**
+
+**He tells you what he did and what he saw, then what he thinks.** Real lines (filler trimmed):
+- "It's actually frightening when you look at the back of a bottle of Coke and how many carbs are in it."
+- "You could eat a rake of bagels. You'd be fucking better burst."
+- "Don't eat a fucking full dinner half an hour beforehand. Keep it light on protein, light on fibre, heavy on carbs, where you can, three or four hours out."
+- "I kinda just do the day before and that's it."
+- "It was absolutely Baltic. It was windy as shit."
+- "That really shook me to the core, doing that in the middle of nowhere."
+- "I remember going by that fella... and I never regretted it so much when I actually caught up to you."
+- "The sweetness of them is fine. It's the texture of them... the texture is rotten."
+- "It was an absolute bloodbath the last 10K."
+- "Three minutes doesn't sound like a lot. But my god, in a marathon that is a lot."
+- "Nothing instils more confidence in me than someone saying it's a strong field this year."
+
+**Words he uses:** kind of, kinda, let's say, actually, definitely, obviously, fairly, pretty, I often find, in my opinion, like yourself, fella, lads, a rake of, grand, rotten, sick (as in disgusting), cooked, fit to burst, belted by, Christ, my god, sure.
+**Jamie's:** "an absolute shell of myself", "where are the big bodies?", "fire two back the hatch", "good crack", "class", "yoke", "sure this is grand".
+
+**What he never says:**
+- **Money or tax as a picture:** "costs you nothing", "pay it back with interest", "the Christmas tax", "a debt", "you owe", "receipts". Luke, 28 Dec: "I'd never fucking say that."
+- Lines built to sound clever: a neat pair, a twist on the last word, a coined name for a problem.
+- "Wrecks your", "kills your", "quietly", "silently".
+
+**How it's shaped:** long, loose sentences joined with "and" and "but", then a short flat one. He asks Jamie things. He admits what he got wrong. The joke is usually him playing something down. He swears. Exact numbers come out naturally because he remembers them.
+
+**How to use it: Luke talks first.**
+1. Send one question and the facts that are safe to say. No lines, no teleprompter.
+2. He answers out loud, 1 to 2 minutes, the way he'd tell Jamie.
+3. Cut it, reorder it, check the numbers. Don't write him new sentences. If a line has to be written, it's built from his real phrases and marked so he can say it his own way.
+Don't stuff the words above into copy either. A script with "Baltic" and "a rake of" in every line is an impression of him.
+
 ## Voice signature
 
 Relatable, matter-of-fact runner. Blunt and practical rather than
