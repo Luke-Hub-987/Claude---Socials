@@ -196,8 +196,8 @@ with the date.
   and Belfast (2 May).
 
 ## The founders and the bar (Luke, 7 and 8 Dec, P278, P282)
-- **Luke and Jamie are both full-time tax professionals in Ireland**, about 10 years
-  filing tax returns; Luke is an Associate Tax Director. They train around 9-to-5 jobs
+- **Luke is a tax director and Jamie is a financial controller (Luke, 28 Dec; corrects
+  "both tax professionals"), both full-time in Ireland.** Employers are never named. They train around 9-to-5 jobs
   and build Engine Room Nutrition after hours (the 9pm kitchen).
 - **The bar:** a nostalgic rice-crisp carb bar. Multi-source carbs, sea salt, and
   glycerol so it stays soft and chewy (two bites) and doesn't freeze into a brick in a

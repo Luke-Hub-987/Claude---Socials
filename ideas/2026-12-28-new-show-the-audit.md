@@ -1,7 +1,7 @@
 ---
 type: research + new format proposal, with council (Luke, 28 Dec: "something completely brand new that will stop people in their tracks... incredibly fun for us")
 sources: Luke's 11 screenshots (his grid, his saves, Klaviyo, Fallow, Kill Tony); web research 28 Dec, links at the end
-status: PROPOSAL. Nothing filmed. Needs Luke's 3 answers (end of file) before a run of show is written
+status: PROPOSAL, superseded in part by 2026-12-28-the-audit-v2-premortem.md (the format, the clips and the test)
 mock-up: motion/audit/receipt-luke-dublin.png (real Dublin splits from FACTS; the excuses are illustrative)
 ---
 
