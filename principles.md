@@ -6299,6 +6299,8 @@ by choosing a duller name. A generic name fails test 1 and goes no further.
 
 Luke, on the first Dead Legs thumbnail (his Seven Sisters photo cut out and pasted on a drawn night scene): "absolutely terrible... atrocious... give me the prompt that I should input to Gemini." **The rule:** a YouTube thumbnail is a Gemini prompt Luke runs with his real photo attached, built from his reference examples (the "YouTube thumbnail and titles" doc in Drive) and the packaging rules (an open question, three elements, a repeatable look, subject left, the question right, the bottom-right corner empty). Never a code-built composite or a background-removal cut-out: rough edges and a drawn background read as cheap at once. Cards and graphics stay code-built; photos of people don't.
 
+**Broken again on EP4 (Luke, 29 Dec: "looks a bit cheap... very unenthusiastic and unprofessional"):** a webcam cut-out on a flat colour. Even when Luke says "try it here first", say why it won't work and give him the Gemini prompt. **Also:** the picture has to show something going wrong or about to, before anyone reads a word; no headset; one place and one light; 1 to 4 words.
+
 *Source: Luke, 30 Nov, podcast chat.*
 
 ## Open questions for Luke

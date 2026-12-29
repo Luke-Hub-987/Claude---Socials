@@ -644,3 +644,4 @@ twice without being checked against the winners (P99).
 - [ ] **P306:** at least one line comes from Luke's newest podcast transcript; the full hook stack is there; an audience member's scroll-through was run; no connecting phrase repeats across the batch.
 - [ ] **P307:** the title has the event, a real thing and a belief it goes against; its nearest past result is named; the script says the title's noun out loud; the advice matches the live tool.
 - [ ] **P308:** the idea has a one-shot version; each format test changes only the format; pace labels say "on your watch"; no photo shows a different goal time (3:50 balloon in a 3:45 video).
+- [ ] YouTube thumbnail (P250): a Gemini prompt with Luke's real photos, never a cut-out; the picture shows something going wrong before the words are read; no headset.
