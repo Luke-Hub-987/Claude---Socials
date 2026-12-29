@@ -7120,3 +7120,12 @@ I opened the Torc video on a clip pointing at a different hill, because I went b
 
 ## P313: Raw outdoor videos: his voice clear, the wind low, no music, TikTok's own text, and never a wrong turn (Luke, 29 Dec)
 He didn't like the music, couldn't hear himself over the wind, and the red arrows I'd left in lead people onto a different route. So for his mountain and running videos: no music unless he asks; clean the sound with DeepFilterNet (`df -D -a 22`; -D keeps the lips in sync) and bring every clip to the same speaking level, about -14 LUFS; text in TikTok Sans, black on white boxes that hug each line, in place of our blue pills; the place itself on screen in the first second. Keep every bit where he shows the way (the sign, the bridge, the path). If a clip gives directions, ask him whether they're right before it goes in.
+
+## P314: The Oren and Miranda look, with a simple first frame (Luke, 29 Dec: "I don't think anyone in our space is kind of doing anything similar to that")
+Two looks from his references: him full screen with a full-screen photo on nearly every line, or him small in the corner over full-screen photos. A small plain line and a big serif title for the first 3 seconds, one hand-drawn plan at the main point, no captions. We leave out the props around the head: across our 44 reels, one thing in the first frame is skipped 38.4% of the time and a busy one 49.9%. The title goes dark on a pale photo and white on a dark one. Carousels take Miranda's shape: tiny pictures between the words on the cover, then one claim a slide with the real study under it.
+
+## P315: A short scorecard sends weak scripts back, and our own results decide what's on it (Luke, 29 Dec: "apply consistent thinking, apply consistent psychology")
+`eval/score.py`, 7 lines at most. A line stays only while it separates our good reels from our bad ones (`eval/test_checks.py`), or stops a mistake we've made before. It keeps us consistent; it doesn't predict views, and I never say it does. An answer we've posted already is tested as a one-shot, never filmed again on a hunch.
+
+## P316: Ask what they'll need next (Luke, 29 Dec: "second order thinking as well")
+Before a topic goes on the list: everyone's saying this, so what will people need next? Everyone says more carbs; people still don't know what to eat at 6pm from their own press. That's where we post.

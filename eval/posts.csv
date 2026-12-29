@@ -1,0 +1,45 @@
+date,title,views,skip,saves_pct,kind,moment,food,belief,one_thing,known_payoff,story_or_us,sport
+2026-10-15,How to run a marathon without hitting the wall,41500,39.3,3.2,profile,0,0,0,1,0,0,run
+2026-10-12,How to actually carb load for a marathon,52800,46.7,4.4,profile,0,1,1,0,0,0,run
+2026-10-17,How to pace a 3:45 marathon at every 10K,29100,44.1,1.1,profile,1,0,0,1,0,0,run
+2026-10-18,How to pace a 3:30 marathon at every 10K,8900,48.9,2.1,profile,1,0,0,0,0,0,run
+2026-10-20,How to pace a 4:30 marathon at every 10K,14600,37.0,,profile,1,0,1,1,0,0,run
+2026-10-21,Can't face another gel in a marathon?,5800,35.8,1.0,profile,0,1,0,1,0,0,run
+2026-10-21,What to do if your marathon goal is gone,6500,31.9,2.4,profile,0,0,0,1,0,0,run
+2026-10-23,What to do if you can't sleep before a marathon,6400,41.4,1.0,profile,0,0,0,0,1,0,run
+2026-10-24,How to properly enjoy your marathon,10400,38.2,1.2,profile,0,0,0,1,1,0,run
+2026-10-25,My co-founder has no idea I'm running this marathon,4200,44.1,0.0,profile,0,0,0,1,0,1,run
+2026-10-28,What your last marathon says about your next one,2600,52.4,1.8,profile,0,0,0,0,0,0,run
+2026-10-30,How to pace the NYC Marathon section by section,2600,43.2,2.3,profile,0,0,0,0,0,0,run
+2026-10-30,The pacer that ended his marathon at 30K,3400,33.3,0.4,profile,1,0,1,1,0,1,run
+2026-11-01,Where your marathon ACTUALLY goes wrong,1900,52.1,0.9,profile,0,0,0,0,1,0,run
+2026-11-02,Where the marathon wall actually starts (trial),3537,33.3,0.9,trial,0,0,1,1,0,0,run
+2026-11-03,Where your legs ACTUALLY go in a match,242,26.2,0.4,trial,0,1,0,1,1,0,team
+2026-11-03,How hard your long run should feel,290,55.5,0.7,trial,0,0,0,1,1,0,run
+2026-11-04,16 results,459,44.4,,trial,0,0,0,0,1,1,run
+2026-10-16,What to wear for a cold marathon,15400,35.1,0.9,profile,0,0,0,1,1,0,run
+2026-10-10,How to pace a sub-4 marathon at every 10K,14500,40.8,2.5,profile,1,0,0,0,0,0,run
+2026-11-06,How to run a sub-4 marathon (secretly),7199,44.5,2.3,profile,1,0,0,1,0,0,run
+2026-11-07,Parkrun 25,8267,44.9,0.2,profile,1,0,0,1,1,0,run
+2026-11-09,How to run a sub-4:30 marathon (secretly),3616,51.3,1.0,profile,1,0,0,1,1,0,run
+2026-11-10,8 spring marathons: 1 change for your PB,1406,48.0,0.5,profile,1,0,0,0,1,0,run
+2026-11-11,The 10% mileage rule failed its only trial,7238,41.1,0.4,profile,1,0,1,0,0,0,run
+2026-11-13,The marathon wall hits you in 5 stages,2002,60.5,1.1,profile,1,0,0,0,1,0,run
+2026-11-15,4-hour marathons die in hour 4 (even the fit ones),18023,26.9,1.5,profile,1,1,1,1,0,0,run
+2026-11-17,Oranges won't save your legs at 75 mins,2468,33.4,0.4,trial,1,1,1,1,0,0,team
+2026-11-18,Never decide to walk at 30K of a marathon,7239,29.5,0.6,profile,1,0,1,1,0,0,run
+2026-11-20,Why so many marathoners finish at 3:59,6186,37.9,0.5,profile,1,0,1,1,0,0,run
+2026-11-22,I let myself go: 10/10 habits to get fit again,807,58.9,,profile,0,0,0,0,1,1,run
+2026-11-24,Steal the NYC marathon winner's long run (for sub-4),3777,36.9,1.7,trial,1,0,0,1,0,0,run
+2026-11-30,Stop judging your run by the first 10 mins,676,50.0,0.0,profile,1,0,1,1,1,0,run
+2026-12-04,Protein bar before training? (Protein-washing),373,58.3,,trial,0,1,1,0,0,0,team
+2026-12-05,How to run a sub-3:30 Valencia marathon (gels an hour late),4658,37.9,,profile,1,1,1,1,0,0,run
+2026-12-05,What to eat for a 3pm kick-off (the noon plate),1623,39.3,,trial,1,1,0,1,0,0,team
+2026-12-06,Never stretch after your runs,2145,45.4,1.3,profile,0,0,1,1,1,0,run
+2026-12-06,The noon plate v2,820,41.4,,trial,1,1,0,1,0,0,team
+2026-12-06,HYROX isn't leg day,597,31.9,,trial,0,0,1,1,0,0,hyrox
+2026-12-08,Where 70-minute calf cramp actually starts,1879,38.0,0.5,trial,1,0,1,1,0,0,team
+2026-12-08,Where your 6am run actually goes wrong,1296,33.5,0.2,trial,1,1,0,1,0,0,run
+2026-12-08,Why you feel unfit at 7pm training,662,45.4,0.2,trial,1,1,0,0,0,0,team
+2026-12-08,Post-match pints without dead legs on Monday,580,36.6,0.0,trial,0,1,0,1,0,0,team
+2026-12-08,Why a 5pm protein bar ruins 7pm training,144,65.9,0.0,trial,1,1,1,0,0,0,team

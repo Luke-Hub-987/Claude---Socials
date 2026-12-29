@@ -15,8 +15,8 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 ## The four looks (`motion/formats/takes.py`)
 | Take | Look | Length |
 |---|---|---|
-| Cereal before GAA | Food popping up around him in the car | 43 s |
-| Don't cut bread | Him in front of changing photos, and his own run | 49 s |
+| Cereal before GAA | Him full screen, then a full-screen photo on nearly every line | 43 s |
+| Don't cut bread | Him small in the corner over full-screen photos and drawings | 49 s |
 | 18K on a black coffee | Split screen: his Torc run on top, him talking below | 49 s |
 | Pasta at 12 | Full-screen food and match photos, him in a small window | 51 s |
 
@@ -30,14 +30,15 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | Sun 3 | One-shot: where the wall starts (trial) | Film it? |
 | Mon 4 | Dead Legs EP4 + GAA clip | |
 | Tue 5 | One-shot: quit at 30K, wait 10 minutes (trial) | Film it? |
-| Wed 6 | Cereal, food around him (trial) | Look 1 |
+| Tue 5, evening | Carousel: 4 studies worth saving if you train after work (profile) | First of the studies series |
+| Wed 6 | Cereal, sitting down with full-screen photos (trial) | Look 1 |
 | Thu 7 | One-shot: 70-minute calf cramp (trial) | Film it? |
 | Fri 8 | 3:45 pacer, green screen (trial) | Pacer, format 2 |
 | Sat 9 | Cereal, plain (trial) | Did the edit help? |
-| Sun 10 | Bread, green screen (trial) | Look 2 |
+| Sun 10 | Bread, green screen with him small (trial) | Look 2 |
 | Mon 11 | HYROX clip | |
 | Tue 12 | 3:45 pacer, quick cuts (trial) | Pacer, format 3 |
-| Wed 13 | Luke's race food | |
+| Wed 13 | Luke's race food, as a video carousel (4 clips, 3 seconds each) | First video carousel |
 | Thu 14 | Bread, plain (trial) | Did the edit help? |
 | Fri 15 | Art O'Neill: stories only | |
 | Sat 16 | One-shot: cereal (trial) | One-shot against talking |
@@ -60,6 +61,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 - **The profile gets the winners.** A trial is shared to everyone at 72 hours if skip is under 40% and saves are 1% or more. Fewer than about 500 views counts as no result; run it once more another week.
 
 ## How we call it
+- **Skip over 50%: new first 3 seconds, same body. A winner gets a second format within 7 days.** Every script passes `python3 eval/score.py` first (`ideas/2026-12-29-oren-miranda-look-and-scorecard.md`).
 - **One number: saves per 1,000 views, at 72 hours.** Skip rate is the tie-break. Never raw views.
 - **It has to win clearly.** At 1,000 views, 10 saves against 13 is luck. Double the saves, or 10 points off the skip, is a result.
 - **Look across all four takes, not one.** One pair can't separate the look from the day. If the edited version beats the plain one 3 times out of 4, keep editing.

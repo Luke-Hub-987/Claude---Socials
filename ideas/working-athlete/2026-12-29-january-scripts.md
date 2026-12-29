@@ -273,7 +273,7 @@ Title: Changed. It has the food and the time in it now.
 Title: Changed from "16 weeks of marathon training, walking at 32K". That one had the pain but no surprise. This is the shape of your 184K one. Keep the old one as the second title to test.
 
 **[Hook]**
-"If you're running a marathon this spring, the time to worry about 32K is 20 minutes in, when you feel brilliant."
+"If you're running a marathon this spring, the time to worry about the wall is 20 minutes in, when you feel brilliant."
 
 **[Pain]**
 "Because you can do all 16 weeks and still be walking at 32K, looking at your pacer's flag going off up the road."

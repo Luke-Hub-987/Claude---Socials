@@ -650,3 +650,6 @@ twice without being checked against the winners (P99).
 - [ ] **P311:** every photo is real, sharp, 1,900 px or wider, shows the exact food or sport he names, and looks good at phone size; no ragged cut-outs; its source page has been read (no minors, licence noted).
 - [ ] **P312:** the place in the opening shot is the place in the title, confirmed by Luke if two clips claim it; music and photo credits are in the caption.
 - [ ] **P313:** outdoor video: voice clear over the wind, no music unless asked, TikTok-style text boxes, every direction on screen confirmed by Luke.
+- [ ] **P314:** first frame is one thing plus the title; title readable at phone size and gone by 3.5 seconds; photos change with the words; one hand-drawn plan.
+- [ ] **P315:** `python3 eval/score.py` passes. If it's sent back for a repeated answer, it's a one-shot only.
+- [ ] **P316:** the topic answers what they need next, not what every account is already saying.
