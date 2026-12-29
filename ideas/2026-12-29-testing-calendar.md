@@ -6,7 +6,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 |---|---|
 | Test the idea small first: a one-shot, minutes to make | A one-shot for all 10 January ideas. The 5 that aren't filmed yet go first, so Luke only films the ones people save |
 | One idea, several formats | The 3:45 pacer has 5: green screen, split screen, quick cuts, one-shot, carousel |
-| Several edits of the same take, compared on trial reels | Each of the other four takes has 3: its own look, a plain one with only a title, and a one-shot |
+| Several edits of the same take, compared on trial reels | Each of the other four takes has 3: its own look, a plain one with only a title, and a one-shot. Cereal and pasta also have a photo carousel |
 | A look people recognise | Four looks on trial. The winner becomes the house look on Mon 1 Feb |
 | Own a term | The hand plan |
 
@@ -18,7 +18,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | Cereal before GAA | Food popping up around him in the car | 43 s |
 | Don't cut bread | Him in front of changing photos, and his own run | 49 s |
 | 18K on a black coffee | Split screen: his Torc run on top, him talking below | 49 s |
-| Pasta at 12 | Match-day board filling in above him | 51 s |
+| Pasta at 12 | Full-screen food and match photos, him in a small window | 51 s |
 
 ## Dates (everything marked trial is an Instagram trial reel on ERN; TikTok only gets the winners)
 | Date | Post | What it tells us |
@@ -46,12 +46,14 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | Wed 20 | One-shot: bread (trial) | One-shot against talking |
 | Thu 21 | Dead Legs: the Art O'Neill | |
 | Fri 22 | Black coffee, split screen (trial) | Look 3 |
-| Sun 24 | Pasta, match-day board (trial) | Look 4 |
+| Sat 23 | Cereal, photo carousel (profile; carousels can't be trials) | Carousel against reel |
+| Sun 24 | Pasta, full-screen photos (trial) | Look 4 |
 | Mon 25 | Black coffee, plain (trial) | Did the edit help? |
 | Tue 26 | 3:45 pacer, carousel (profile; carousels can't be trials) | Pacer, format 5 |
 | Wed 27 | Pasta, plain (trial) | Did the edit help? |
 | Thu 28 | One-shot: black coffee (trial) | One-shot against talking |
 | Sat 30 | One-shot: pasta (trial) | One-shot against talking |
+| Sun 31 | Pasta, photo carousel (profile) | Carousel against reel |
 | Mon 1, Fri 5, Wed 10 Feb | The 3 unfilmed ideas that got the most saves, filmed in the winning look | |
 
 - **Filming before 1 Feb: one evening, Sat 23 or Sun 24 Jan, 3 takes.** The other two unfilmed ideas are dropped unless they win.
@@ -68,12 +70,21 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 - **Contrarian:** four looks plus four takes can't be compared with each other. Fixed with the plain version of each.
 - **Assumption-ripper:** we assume editing helps. Nothing in our numbers says so. The plain version is the first test of it.
 - **Expansionist:** 9 one-shots cost no filming, and each one could come back as a talking video.
-- **Outsider:** about 30 posts in 6 weeks sounds like the daily grind Luke wanted out of. It's two sittings a week to upload, and one evening of filming.
+- **Outsider:** about 32 posts in 6 weeks sounds like the daily grind Luke wanted out of. It's two sittings a week to upload, and one evening of filming.
 - **Executor:** upload Thu to Sun's four one-shots in one go; that's the only job this week besides Torc.
-- **The viewer:** plays GAA, home at 6, sees the cereal over his head and gets it with the sound off. The pasta board tells you what to eat without a word. The black coffee one takes longest to get.
+- **The viewer:** plays GAA, home at 6, sees the cereal over his head and gets it with the sound off. The pasta one tells you what to eat with the sound off. The black coffee one takes longest to get.
 - **Verdict:** run it. The one-shots go first because they decide what gets filmed.
 
 ## Before posting
-- Photos: licences to clear are in `motion/formats/README.md`. **The five running one-shots (4:30, gels, wall, 30K, coffee) and all the plain versions only use Luke's own footage, so they can go now.**
+- Photos: all swapped on 29 Dec for free Pexels and Wikimedia Commons ones (P311; list in `motion/formats/README.md`). Commons photos may need a credit in the caption: the cereal, the West Kerry match, the hurling catch. **The pacer's photos are still press photos and need clearing.**
 - One-shots have no sound. Add a song or a sound in the app when posting.
 - Captions and pinned comments: `ideas/working-athlete/2026-12-29-january-scripts.md`. The same caption on every version of an idea, so only the format changes.
+
+## Humanizer (P169), on-screen words
+| Check | Result |
+|---|---|
+| Checker script | 1 flag, fixed: "Your first gel: 20 minutes in" is now "First gel at 20 minutes" |
+| Self-asked question | "Half-time oranges? You'd need 12 wedges" is now "Half-time: you'd need 12 orange wedges to match 1 banana, so bring another" |
+| X, not Y | "rice or pasta, not a few leaves" is now "The cereal won't make up for a few leaves at lunch", which is how he said it. The title "Cereal, not dinner" stays: it's the approved title |
+| Written, not said | "2 days of loads of carbs", "Your dinner's still there", "Just the next lamppost": all his own words |
+| Dashes, rule of three, AI words | None |

@@ -647,3 +647,4 @@ twice without being checked against the winners (P99).
 - [ ] YouTube thumbnail (P250): a Gemini prompt with Luke's real photos, never a cut-out; the picture shows something going wrong before the words are read; no headset.
 - [ ] **P309:** `motion/formats/check_sync.py` passes on the cut (0 frames out of place, sound within 20 ms); the ask comes after the numbers; no recognisable stranger shown failing; bare times are labelled (10K sign: 54:00).
 - [ ] **P310:** the idea had a one-shot trial before filming; the take goes out in at least two versions, one plain; no format dropped without a trial; `check_final.py` passes on every finished talking video; no minors recognisable in a photo.
+- [ ] **P311:** every photo is real, sharp, 1,900 px or wider, shows the exact food or sport he names, and looks good at phone size; no ragged cut-outs; its source page has been read (no minors, licence noted).

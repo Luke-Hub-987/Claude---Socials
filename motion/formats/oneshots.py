@@ -6,16 +6,15 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 work, out = sys.argv[1:3]; still = "--still" in sys.argv; pick = [int(a) for a in sys.argv[3:] if a.isdigit()]
 os.chdir(work); cv2.setNumThreads(1); W, H = 1080, 1920; FD = "/usr/share/fonts/opentype/inter/Inter-"; F = lambda s, w="Bold": ImageFont.truetype(f"{FD}{w}.otf", s)
-OLD, IMG = "../d5/web/", "../wa/img/"
 # n: name, title, card rows (left blue, right ink; one string = a plain line), background, title y, card y
 O = {
- 1: ("cereal", ["Cereal, not dinner,", "before GAA at 7:30"], [("1:00", "Rice or pasta"), ("6:00", "Big bowl of cereal"), ("9:00", "Dinner")], ("bg_train.png", .5, .5, 1.0), 300, 1230),
- 2: ("bread", ["Don't cut bread in January", "if you play GAA"], [("Day before", "Bread, spuds, rice"), ("Training day", "Same again"), "About a third more hard running", "(6 soccer players tested)"], ("pf/j/wc0_8.jpg", .42, .5, 1.0), 300, 1120),
- 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], [("Now", "Stretch it, toes back"), ("After warm-up", "30g of carbs"), ("Half-time", "30g of carbs")], (OLD + "tired2/06.jpg", .62, .5, 1.0), 300, 1240),
- 5: ("coffee", ["Stop running 18K", "on a black coffee"], [("1 hour before", "Coffee, bagel, honey"), ("No time?", "Big orange juice"), ("On the run", "Gels, start early")], ("mz_1474.mp4", 6.4), 250, 1250),
- 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], [("10:30", "Pasta, or 2 bagels, jam"), ("Warm-up", "Banana after it"), ("Half-time", "Banana")], ("pf/j/wa2_0.jpg", .5, .4, 1.0), 300, 1240),
- 7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["Your first gel: 20 minutes in", "Then every 30 minutes", "0:20 · 0:50 · 1:20 · 1:50", "2:20 · 2:50 · 3:20"], ("mz_1476.mp4", 8.7), 250, 1130),
- 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05  ·  20K 2:08", "30K 3:11  ·  40K 4:14", "And that's with the walks"], ("mz_1470.mp4", 1.2), 250, 1250),
+ 1: ("cereal", ["Cereal, not dinner,", "before GAA at 7:30"], [("1:00", "Rice or pasta"), ("6:00", "Big bowl of cereal"), ("9:00", "Dinner")], ("px/h/cereal.jpg", .43, .5, 1.0), 270, 1210),
+ 2: ("bread", ["Don't cut bread in January", "if you play GAA"], [("Day before", "Bread, spuds, rice"), ("Training day", "Same again")], ("px/h/loaf.jpg", .5, .6, 1.0), 320, 1290),
+ 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], [("Now", "Stretch it, toes back"), ("After warm-up", "30g of carbs"), ("Half-time", "30g of carbs")], ("px/h/down.jpg", .455, .52, 1.12), 270, 1250),
+ 5: ("coffee", ["Stop running 18K", "on a black coffee"], [("1 hour before", "Coffee, bagel, honey"), ("No time?", "Big orange juice"), ("On the run", "Gels, start early")], ("px/h/coffee.jpg", .5, .5, 1.0), 270, 1250),
+ 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], [("10:30", "Pasta, or 2 bagels, jam"), ("Warm-up", "Banana after it"), ("Half-time", "Banana")], ("px/h/pasta_side.jpg", .5, .62, 1.0), 270, 1250),
+ 7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["First gel at 20 minutes", "Then every 30 minutes", "0:20 · 0:50 · 1:20 · 1:50", "2:20 · 2:50 · 3:20"], ("mz_1476.mp4", 8.7), 250, 1130),
+ 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05  ·  20K 2:08", "30K 3:11  ·  40K 4:14", "And that's with the walks"], ("px/h/cup.jpg", .49, .6, 1.12), 250, 1250),
  9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], [("Now", "A gel and a bit of water"), ("Then", "Just the next lamppost"), ("10 minutes", "Now you can decide")], ("mz_1473.mp4", 8.6), 250, 1250),
  10: ("gels", ["One gel an hour is too few", "for a marathon"], [("Average runner", "Under 1 an hour"), ("Aim for", "2 an hour"), ("Start", "On your long runs")], ("mz_1472.mp4", 9.6), 250, 1250),
 }
