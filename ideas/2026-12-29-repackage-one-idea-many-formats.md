@@ -1,5 +1,7 @@
 # One idea, several formats (Luke, 29 Dec, from Sweat Equity's "The New Rules of Social Media (2027)")
 
+**29 Dec, later: the test plan below is replaced by `ideas/2026-12-29-testing-calendar.md` (P310). Quick cuts and split screen are back in.**
+
 Source: the transcript and 15 screenshots Luke sent. Example built: script 3, the 3:45 pacer (`motion/formats/`).
 
 ## What we take from the episode
