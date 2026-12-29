@@ -1,0 +1,97 @@
+{
+ "gaa": {
+  "source": "RTÉ",
+  "url": "https://www.rte.ie/images/00238395-1440.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "kit": {
+  "source": "Irish Examiner / Sportsfile",
+  "url": "https://www.irishexaminer.com/cms_media/module_img/8702/4351073_3_org_training_20kit_1_.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "hyrox": {
+  "source": "HYROX / Roxlyfe",
+  "url": "https://roxlyfe.com/wp-content/uploads/2025/11/18642_DP1_00367.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "hyroxrun": {
+  "source": "HYROX / Roxlyfe",
+  "url": "https://i0.wp.com/roxlyfe.com/wp-content/uploads/2026/12/Vancouver-2026-cover-pic.jpg?resize=150%2C150&ssl=1",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "mam": {
+  "source": "Mountaintrails.ie",
+  "url": "https://mountaintrails.ie/wp-content/uploads/sites/6114/2022/12/Maumturks-Connemara-image-1.jpg?w=700&h=700&zoom=2",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "yards": {
+  "source": "Galway Trail Running / Run Republic",
+  "url": "https://cms.runrepublic.com/assets/uploads/images/_1600xAUTO_crop_center-center_none_ns/29713/Untitled-design-2025-05-02T173058.016.webp",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "roll": {
+  "source": "Centra / ShelfLife",
+  "url": "https://www.shelflife.ie/wp-content/uploads/2026/05/Garlic-Butter-Herb-Chicken-Fillet-Roll-A2-scaled.jpg",
+  "licence": "NOT LICENSED: Luke to clear"
+ },
+ "fog": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/14912325/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "night": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/19216116/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "tread": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4065509/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "salad": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/8547604/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "coffee": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/31710615/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "toast": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/3858045/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "swim": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/38413166/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "tired": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/4429151/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "pint": {
+  "source": "Pexels",
+  "url": "https://www.pexels.com/photo/2848681/",
+  "licence": "Pexels licence: free, no credit needed"
+ },
+ "bibs": {
+  "source": "Our own",
+  "url": "",
+  "licence": "ours"
+ },
+ "pub": {
+  "source": "Our own",
+  "url": "",
+  "licence": "ours"
+ },
+ "glenmalure": {
+  "source": "see ep2/photos/credits.json",
+  "url": "",
+  "licence": "Creative Commons"
+ }
+}
