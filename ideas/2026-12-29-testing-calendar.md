@@ -76,7 +76,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 - **Verdict:** run it. The one-shots go first because they decide what gets filmed.
 
 ## Before posting
-- Photos: all swapped on 29 Dec for free Pexels and Wikimedia Commons ones (P311; list in `motion/formats/README.md`). Commons photos may need a credit in the caption: the cereal, the West Kerry match, the hurling catch. **The pacer's photos are still press photos and need clearing.**
+- Photos: all swapped on 29 Dec for free Pexels and Wikimedia Commons ones (P311; list in `motion/formats/README.md`). Three need a name at the end of the caption. Cereal posts (not the plain one): "Cereal photo: Th78blue, CC BY-SA 4.0". Pasta reel: "Match photos: Kerryforsam and DavidSpy, CC BY-SA 4.0". Pasta carousel: "Hurling photo: DavidSpy, CC BY-SA 4.0". **The pacer's photos are still press photos and need clearing.**
 - One-shots have no sound. Add a song or a sound in the app when posting.
 - Captions and pinned comments: `ideas/working-athlete/2026-12-29-january-scripts.md`. The same caption on every version of an idea, so only the format changes.
 

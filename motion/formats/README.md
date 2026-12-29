@@ -39,3 +39,9 @@ How to find more: web search with `pexels.com` as the only domain, take the numb
 | fridge, tired, down, cup | Pexels 10379533, 7298629, 9517935, 34089573 |
 | cereal (real Rice Krispies) | Commons: Kellogg's Rice Krispies, Toasted Rice Cereal, with milk.jpg |
 | club2 (West Kerry semi-final 2021), catch (Luxembourg v Belgium hurling) | Commons: Castlegregory v An Ghaeltacht West Kerry Semi Final 2021.jpg; Hurling Szene zwischen Luxemburg GAA und Belgium GAA.jpg |
+
+**Credit line for the caption (the 3 Commons photos are CC BY-SA 4.0, so a name is required):**
+- Any cereal post: "Cereal photo: Th78blue, CC BY-SA 4.0"
+- Pasta reel: "Match photos: Kerryforsam and DavidSpy, CC BY-SA 4.0"
+- Pasta carousel: "Hurling photo: DavidSpy, CC BY-SA 4.0"
+

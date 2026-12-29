@@ -30,7 +30,7 @@ C = {
            (("banana.jpg", .585, .5), ["After the warm-up", "A banana"], 110), (("oranges.jpg", .5, .5), ["Half-time", "You'd need 12 orange wedges to", "match 1 banana, so bring another"], 110, False, 56),
            (("catch.jpg", .5, .3), "Match at 2", [("10:30", "Pasta, or 2 bagels"), ("Warm-up", "Banana after it"), ("Half-time", "Banana")], 640)],
  "cereal": [(("cereal.jpg", .47, .55), ["Cereal, not dinner,", "before GAA at 7:30"], 110, True), (("pasta_bowl.jpg", .5, .62), ["Eat your dinner at 6 and", "you'll feel it in every sprint"], 110, False, 60), (("cereal.jpg", .47, .6, 1.25), ["6:00", "Big bowl of Rice Krispies,", "low-fat milk. Over 40g of carbs"], 960, False, 58),
-            (("rice.jpg", .5, .5), ["1:00", "Have rice or pasta. The cereal won't", "make up for a few leaves at lunch"], 100, False, 58), (("pasta_side.jpg", .5, .56), ["9:00", "Your dinner's still there"], 110),
+            (("rice.jpg", .5, .5), ["1:00", "Have rice or pasta. The cereal won't", "make up for a few leaves at lunch"], 100, False, 52), (("pasta_side.jpg", .5, .56), ["9:00", "Your dinner's still there"], 110),
             (("night.jpg", .3, .5), "Training at 7:30", [("1:00", "Rice or pasta"), ("6:00", "Cereal, low-fat milk"), ("9:00", "Dinner")], 420)]}
 for n, S in C.items():
     for i, s in enumerate(S, 1):
