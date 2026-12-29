@@ -37,6 +37,6 @@ for i, (c, a, b, l, g) in enumerate(C):
     fc.append(base + (f"[b{i}];[b{i}][p{i}]overlay=0:0,format=yuv420p[v{i}]" if (l or i == 0) else f",format=yuv420p[v{i}]"))
     fc.append(f"[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,volume={g}dB,highpass=f=140,afade=t=in:d=0.03,afade=t=out:st={b - a - .05:.2f}:d=0.05,aformat=channel_layouts=stereo[a{i}]")
 fc.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][ac];[ac]afftdn=nr=8:nf=-28,dynaudnorm=f=400:g=9:p=0.8:m=6,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000[a]")
-subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "16M", "-bufsize", "32M",
+subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "9M", "-bufsize", "18M",
     "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
 print(sum(c[2] - c[1] for c in C))
