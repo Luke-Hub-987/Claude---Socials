@@ -20,7 +20,7 @@ Then it's three January blow-ups. A GAA player who's last in every run on the fi
 
 Also in this one: running after a night out, 15 gels before a marathon, why you can't win a triathlon in the swim, and the race with no finish line that Jamie got voted into.
 
-Not sure what to eat before yours? Put in your weight, your sport and your start time, and it's free: engineroomnutrition.com
+If you play GAA, soccer or rugby, put in your weight and start time and you'll get the times to eat. If you're running a marathon, put in your race and goal time and you'll get your pace and gel times. Both are free: engineroomnutrition.com
 
 What went wrong on you? Comment it, and the best one is the next Dead Leg of the Week.
 
@@ -43,8 +43,8 @@ What did you eat before the worst session of your life? Best one is the next Dea
 ## The three story clips (ERN, copied to Dead Legs the same day)
 | Date | File | Title on screen | Caption |
 |---|---|---|---|
-| Mon 4 Jan | c9-gaa-salad | WHY FIT GAA PLAYERS FINISH LAST IN JANUARY | Flying for 20 minutes, then last in every run. It was the salad at 12. Two hours before training have a banana and a few slices of toast. What do you eat before training? |
-| Fri 8 Jan | c10-18k-black-coffee | WHY YOUR SUNDAY LONG RUN DIES AT 14K | Dinner at 6, a black coffee in the morning, then 18K. Have a bagel with honey and a bit of salt an hour before, and bring a few gels or jellies. Where does your long run go wrong? |
+| Mon 4 Jan | c9-gaa-salad | WHY FIT GAA PLAYERS FINISH LAST IN JANUARY | Flying for 20 minutes, then last in every run. It was the salad at 12. Two hours before training have a banana and a few slices of toast. Put your start time and weight in at the link in our bio and you'll get your own times to eat, free. What do you eat before training? |
+| Fri 8 Jan | c10-18k-black-coffee | WHY YOUR SUNDAY LONG RUN DIES AT 14K | Dinner at 6, a black coffee in the morning, then 18K. Have a bagel with honey and a bit of salt an hour before, and bring a few gels or jellies. If it's for a marathon, put your race and goal time in at the link in our bio and you'll get your pace and gel times, free. Where does your long run go wrong? |
 | Mon 11 Jan | c11-hyrox-roll | FIRST HYROX: PASSING EVERYONE, THEN ON THE FLOOR | A chicken fillet roll and wedges, 45 minutes before the start. It's perfect for after. What's the worst thing you've eaten before a race? |
 
 ## The other 11 (Dead Legs Instagram and TikTok, one a day)
