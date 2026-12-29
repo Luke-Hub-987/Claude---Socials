@@ -1,6 +1,6 @@
 # Dead Legs EP4: ready to post (29 Dec, for Mon 4 Jan)
 
-**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-v2.jpg, 14 clips.
+**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), 14 clips.
 
 ## Add this yourself before it goes out: the stories
 You said you'd caveat them. **It isn't in the video, the description or the captions yet.** On air you say "these are actual people now, these are emails in". Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
@@ -11,7 +11,7 @@ You said you'd caveat them. **It isn't in the video, the description or the capt
 **Why Everyone Blows Up in January Training**
 
 ## Thumbnail
-`motion/dead-legs/ep4/ep4-thumb-v2.jpg`: Luke laughing beside the roll, 45 MINS BEFORE HYROX. The roll is a Centra press photo. Your own photo of a chicken fillet roll would replace it and save you clearing it.
+Being remade in Gemini (Luke, 29 Dec: v2 looks cheap). Prompts: `podcast/2026-12-29-ep4-thumbnail-gemini-prompt.md`: A, LUNCH / HYROX split; B, eating the roll at the start line, 45 MINS TO GO. Neither uses the Centra photo, but the episode still does.
 
 ## Description (YouTube and Spotify, paste)
 Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks and had to go off the compass on a running watch.
@@ -72,4 +72,4 @@ Best bets first. The ones about Luke's race go out before Fri 15 Jan.
 
 ## Check before Monday
 - **The organiser.** You say on air there'll be bars at the start, the finish and the checkpoints for 400 people. Make sure they're happy for that to be public. If not, tell me and I'll cut 13:32 to 16:46. Handing them out also needs an ingredients and allergens list.
-- **Photos to license:** RTÉ (GAA), HYROX / Roxlyfe (2), Mountaintrails.ie (Mam Turks), Galway Trail Running / Run Republic (backyard), Centra / ShelfLife (the roll, also in the thumbnail). Links in `motion/dead-legs/ep4/photos/credits.json`. The Glenmalure photo is Creative Commons, so add this to the description: Glenmalure photo: Shever, CC BY 2.0.
+- **Photos to license:** RTÉ (GAA), HYROX / Roxlyfe (2), Mountaintrails.ie (Mam Turks), Galway Trail Running / Run Republic (backyard), Centra / ShelfLife (the roll). Links in `motion/dead-legs/ep4/photos/credits.json`. The Glenmalure photo is Creative Commons, so add this to the description: Glenmalure photo: Shever, CC BY 2.0.
