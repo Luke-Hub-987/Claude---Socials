@@ -638,3 +638,4 @@ twice without being checked against the winners (P99).
 
 - [ ] P301: a made-up story is something most listeners have done or seen in the last year; never called real; no claim from outside feedback used unchecked.
 - [ ] **P302:** each title names the pain line it comes from (`research/icp-pain-lines.md`); every review hands back an edited title, not only a score.
+- [ ] **P303:** the ask is spoken once at the end, says what they put in and what they get, and the tool is live on the site for that sport; food times match the tool's.
