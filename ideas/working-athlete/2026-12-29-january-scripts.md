@@ -95,13 +95,13 @@ Episode 4's clips already use the GAA, long run and HYROX titles on 4, 8 and 11 
 **Pinned comment:** Worst thing you've ever eaten before a race?
 
 ## 3. Wed 20 Jan: 16 weeks of marathon training, walking at 32K
-- From their #5. 113 words, about 38 seconds. Link: Marathon plan (THE TEST: the ask goes in early here).
+- From their #5. 114 words, about 38 seconds. Link: Marathon plan (THE TEST: the ask goes in early here).
 - Photo at the start: One runner walking on a wet road, others going past.
 - What changed: Took out solid food in the race, because our runners don't do it and you've said the bar isn't for race pace. All 7 gel times are on the card, because times are what people save.
 
 "You did all 16 weeks, and at 32K you're walking, and the 4-hour pacer goes by you."
 
-"It's not your training. You start with about 3 hours of carbs in you, and at 4-hour pace, 3 hours is around 32K."
+"It's probably not your training. You start with about 3 hours of carbs in you, and at 4-hour pace, 3 hours is around 32K."
 
 "If you've a different goal, put your race and your time in at the link in our bio and you'll get your own plan, free. Right, here's 4 hours."
 
