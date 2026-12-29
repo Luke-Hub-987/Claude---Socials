@@ -1,6 +1,6 @@
 # Dead Legs EP4: ready to post (29 Dec, for Mon 4 Jan)
 
-**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), 14 clips.
+**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-final.jpg, 14 clips.
 
 ## Add this yourself before it goes out: the stories
 You said you'd caveat them. **It isn't in the video, the description or the captions yet.** On air you say "these are actual people now, these are emails in". Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
@@ -10,8 +10,8 @@ You said you'd caveat them. **It isn't in the video, the description or the capt
 ## YouTube title
 **Why Everyone Blows Up in January Training**
 
-## Thumbnail
-Being remade in Gemini (Luke, 29 Dec: v2 looks cheap). Prompts: `podcast/2026-12-29-ep4-thumbnail-gemini-prompt.md`: C first, Luke eating the roll at the start line with Jamie horrified beside him, 45 MINS TO GO; A, the LUNCH / HYROX split, is second. They don't use the Centra photo, but the episode still does.
+## Thumbnail (final)
+`motion/dead-legs/thumbs/ep4/ep4-thumb-final.jpg`: made by Luke in Gemini, Luke mid-bite and Jamie horrified at the start line, 45 MINS TO GO. Edge letters removed by Claude. Nothing in it to license.
 
 ## Description (YouTube and Spotify, paste)
 Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks and had to go off the compass on a running watch.
