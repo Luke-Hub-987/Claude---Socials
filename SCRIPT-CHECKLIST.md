@@ -648,3 +648,4 @@ twice without being checked against the winners (P99).
 - [ ] **P309:** `motion/formats/check_sync.py` passes on the cut (0 frames out of place, sound within 20 ms); the ask comes after the numbers; no recognisable stranger shown failing; bare times are labelled (10K sign: 54:00).
 - [ ] **P310:** the idea had a one-shot trial before filming; the take goes out in at least two versions, one plain; no format dropped without a trial; `check_final.py` passes on every finished talking video; no minors recognisable in a photo.
 - [ ] **P311:** every photo is real, sharp, 1,900 px or wider, shows the exact food or sport he names, and looks good at phone size; no ragged cut-outs; its source page has been read (no minors, licence noted).
+- [ ] **P312:** the place in the opening shot is the place in the title, confirmed by Luke if two clips claim it; music and photo credits are in the caption.
