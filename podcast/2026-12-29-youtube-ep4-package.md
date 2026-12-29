@@ -11,7 +11,7 @@ You said you'd caveat them. **It isn't in the video, the description or the capt
 **Why Everyone Blows Up in January Training**
 
 ## Thumbnail
-Being remade in Gemini (Luke, 29 Dec: v2 looks cheap). Prompts: `podcast/2026-12-29-ep4-thumbnail-gemini-prompt.md`: A, LUNCH / HYROX split; B, eating the roll at the start line, 45 MINS TO GO. Neither uses the Centra photo, but the episode still does.
+Being remade in Gemini (Luke, 29 Dec: v2 looks cheap). Prompts: `podcast/2026-12-29-ep4-thumbnail-gemini-prompt.md`: C first, Luke eating the roll at the start line with Jamie horrified beside him, 45 MINS TO GO; A, the LUNCH / HYROX split, is second. They don't use the Centra photo, but the episode still does.
 
 ## Description (YouTube and Spotify, paste)
 Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks and had to go off the compass on a running watch.

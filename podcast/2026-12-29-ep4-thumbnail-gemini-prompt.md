@@ -1,7 +1,7 @@
 ---
 type: Gemini prompts, YouTube thumbnail, Dead Legs EP4 (P250)
 title: Why Everyone Blows Up in January Training
-input: Luke's Seven Sisters photo (the one used for EP1) plus motion/dead-legs/thumbs/ep4/luke-face-smile.jpg and luke-face-straight.jpg
+input: Luke's Seven Sisters photo (the one used for EP1) plus motion/dead-legs/thumbs/ep4/1-luke.jpg and 2-luke.jpg
 replaces: motion/dead-legs/ep4/ep4-thumb-v2.jpg (Luke, 29 Dec: "looks a bit cheap... unenthusiastic and unprofessional")
 ---
 
@@ -16,7 +16,28 @@ A webcam frame cut out and pasted on a flat colour (P250 broken, a repeat), a he
 - One place and one light, so it looks like a single photo.
 - Views on big channels don't prove the thumbnail; the 1of10 multiple does (engineer ranks car brands 12.2x, "Everyone Learns Languages Wrong" 7.5x, the same shape as our title).
 
-## A (use first): LUNCH / HYROX
+## C (USE THIS ONE, Luke 29 Dec: "include stills from Jamie also"): one picture, both of them
+Attach, in this order: `motion/dead-legs/thumbs/ep4/` 1-luke.jpg, 2-luke.jpg, 3-jamie.jpg, 4-jamie.jpg. One picture and not a split, because the split needs the same person on both sides. Shape: Will Tennyson's empty plate beside the man eating the burger.
+
+Create a photorealistic YouTube thumbnail, landscape 16:9 (1280 x 720): one single photograph of two real men at the start line of an indoor fitness race.
+
+WHO THEY ARE: photos 1 and 2 are LUKE. Photos 3 and 4 are JAMIE. Keep both faces exactly as they are in the photos, clearly recognisable, and never blend the two. Luke has short, thick, wavy brown hair, strong dark eyebrows and light stubble. Jamie has a longer, slimmer face, a high hairline, short dark-brown hair and pale skin. Neither of them wears a headset, a microphone, a cap or glasses.
+
+LUKE, on the left, close to the camera, chest up, his face about 45% of the frame's height. Plain black sleeveless training top. He is caught in the middle of a huge bite, cheeks bulging, holding up an enormous Irish chicken fillet roll in both hands: a long crusty white baguette stuffed with breaded chicken, melted cheese, lettuce and mayonnaise, with some mayonnaise on his chin. He is delighted with himself and looks straight into the lens. The roll is big, sharp and close to the camera, below his eyes.
+
+JAMIE, on the right, right beside him, chest up, his face about 40% of the frame's height. Plain grey sleeveless training top. He is turned towards Luke and staring at the roll in horror, eyes wide, eyebrows up, mouth open, one hand on his head.
+
+BACKGROUND: a dark indoor race hall, softly out of focus, with a row of lean, serious competitors leaning forward, ready to run. Nobody else's face is in focus.
+
+TEXT, exactly one line, nothing else: "45 MINS TO GO" across the top of the frame in huge white capitals on a solid red (#D9473F) rectangle, heavy condensed bold sans-serif, about a fifth of the frame's height, above both heads and never covering a face or the roll. Spell it exactly 45 MINS TO GO.
+
+LOOK: a real sports photograph, full-frame camera, 35mm lens at f/2.8, both faces sharp, the same hard overhead hall light on both men, natural skin texture, fine film grain. Readable at phone size. Leave the bottom-right corner free of text and hands.
+
+AVOID: any other text, letters, numbers or watermarks; logos or brand names anywhere; race bibs; flags; a split screen or white line; cut-out edges or outlines around the men; cartoon, 3D or painted looks; HDR, oversaturation or teal-and-orange grading; plastic or airbrushed skin; warped hands or extra fingers.
+
+Fix-ups, one at a time in the same chat: Luke's face / Jamie's face ("Keep everything exactly the same. Only fix Jamie, on the right: make his face match photos 3 and 4 exactly."); "Keep everything the same, but make the roll twice as big and closer to the camera."; "Keep the image the same. Remove all the text." (Claude adds the words).
+
+## A (second choice): LUNCH / HYROX
 Create a photorealistic YouTube thumbnail, landscape 16:9 (1280 x 720). Use the man in the attached photos as the identity reference: the same face, hair, build and skin tone in both halves, recognisably him, the same age in both. No headset, no microphone, no glasses. He wears the same plain black sleeveless training top in both halves.
 
 Layout: the frame is split exactly down the middle by a thin, clean, vertical white line. Only three things in the whole image: the left picture, the right picture, and two single words of text. Nothing else.
