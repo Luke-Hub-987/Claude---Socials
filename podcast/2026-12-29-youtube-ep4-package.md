@@ -1,6 +1,6 @@
 # Dead Legs EP4: ready to post (29 Dec, for Mon 4 Jan)
 
-**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb.png, 14 clips.
+**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-v2.jpg, 14 clips.
 
 ## Add this yourself before it goes out: the stories
 You said you'd caveat them. **It isn't in the video, the description or the captions yet.** On air you say "these are actual people now, these are emails in". Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
@@ -11,7 +11,7 @@ You said you'd caveat them. **It isn't in the video, the description or the capt
 **Why Everyone Blows Up in January Training**
 
 ## Thumbnail
-`motion/dead-legs/ep4/ep4-thumb.png`: Luke laughing beside the roll, 45 MINS BEFORE HYROX. The roll is a Centra press photo. Your own photo of a chicken fillet roll would replace it and save you clearing it.
+`motion/dead-legs/ep4/ep4-thumb-v2.jpg`: Luke laughing beside the roll, 45 MINS BEFORE HYROX. The roll is a Centra press photo. Your own photo of a chicken fillet roll would replace it and save you clearing it.
 
 ## Description (YouTube and Spotify, paste)
 Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks and had to go off the compass on a running watch.
