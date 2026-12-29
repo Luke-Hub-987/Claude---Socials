@@ -642,3 +642,4 @@ twice without being checked against the winners (P99).
 - [ ] **P304:** line one says something that sounds wrong; no bare "if you're..."; title and line one don't say the same thing; a second opener is filmed.
 - [ ] **P305:** nothing in it would make a club player or a runner say "obviously"; what they did right is said first.
 - [ ] **P306:** at least one line comes from Luke's newest podcast transcript; the full hook stack is there; an audience member's scroll-through was run; no connecting phrase repeats across the batch.
+- [ ] **P307:** the title has the event, a real thing and a belief it goes against; its nearest past result is named; the script says the title's noun out loud; the advice matches the live tool.
