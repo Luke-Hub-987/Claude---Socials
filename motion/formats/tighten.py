@@ -22,7 +22,7 @@ for k in keep:
 S = []
 for p, r in runs:
     x = a[p * FR:r * FR].copy(); n = 240; x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n); S.append(x)
-np.concatenate(S).tofile(f"{out}/s.f32"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", f"{out}/s.f32", f"{out}/cut.wav"], check=True); os.remove(f"{out}/s.f32")
+np.concatenate(S).tofile(f"{out}/s.f32"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", f"{out}/s.f32", "-af", "alimiter=limit=0.8:attack=4:release=60:level=0:latency=1", f"{out}/cut.wav"], check=True); os.remove(f"{out}/s.f32")
 sel = "+".join(f"between(n,{p},{r - 1})" for p, r in runs); P = []
 for v, c in (("cut_v.mp4", ["-c:v", "libx264", "-crf", "10", "-preset", "veryfast"]), ("pha.mkv", ["-c:v", "ffv1"]), ("fgr.mkv", ["-c:v", "libx264", "-crf", "8", "-preset", "veryfast"])):
     if os.path.exists(f"{src}/{v}"): P.append(subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-i", f"{src}/{v}", "-vf", f"select='{sel}',setpts=N/30/TB", "-r", "30", "-an", *c, f"{out}/{v}"]))
