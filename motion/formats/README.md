@@ -6,7 +6,7 @@ Plan and council: `ideas/2026-12-29-repackage-one-idea-many-formats.md`. Finishe
 2. `compose.py green|split <work> <out.mp4> [--stills 1,5]`: the two talking versions from one scene list timed to the words.
 3. `shots.py <work> <out dir>`: the one-shot and the quick cuts, no talking, natural sound.
 4. `torc.py <work> <out.mp4>`: Torc, clips in order.
-5. `takes.py <cereal|bread|coffee|pasta|...> <work> <out.mp4>`: the other four takes, four looks (food around him, green screen, split, full-screen photos with him in a window). **The Oren and Miranda look (P314): `cereal-cut` (him full screen, then full-screen photos) and `bread-small` (him small in the corner).** `cut_take.py` makes the cut. `plain.py` makes the title-only version.
+5. `takes.py <cereal|bread|coffee|pasta|...> <work> <out.mp4>`: the other four takes, four looks (food around him, green screen, split, full-screen photos with him in a window). **First `tighten.py t_x t2_x` (P317) takes out the pauses.** **The Oren and Miranda look (P314): `cereal-cut` and `coffee-cut` (him full screen, then full-screen photos), `bread-small` and `pasta-small` (him in the corner). These use the press photos in `px/r/`; what to license is in `PHOTO-LICENCES.md`.** `cut_take.py` makes the cut. `plain.py` makes the title-only version.
 6. `oneshots.py <work> <out dir> [n ...]`: a 7.5 s one-shot for each January script. No sound; add one in the app.
 7. `check_final.py <cut_v.mp4> <cut.wav> <finished.mp4>`: lips and sound on the finished file, after the graphics.
 8. `carousel_photo.py <work> <out dir>`: the pasta and cereal photo carousels, 6 slides each.

@@ -15,10 +15,10 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 ## The four looks (`motion/formats/takes.py`)
 | Take | Look | Length |
 |---|---|---|
-| Cereal before GAA | Him full screen, then a full-screen photo on nearly every line | 43 s |
-| Don't cut bread | Him small in the corner over full-screen photos and drawings | 49 s |
-| 18K on a black coffee | Split screen: his Torc run on top, him talking below | 49 s |
-| Pasta at 12 | Full-screen food and match photos, him in a small window | 51 s |
+| Cereal before GAA | Him full screen, then a full-screen photo on nearly every line | 39 s |
+| Don't cut bread | Him small in the corner over full-screen photos and drawings | 45 s |
+| 18K on a black coffee | Him full screen, then full-screen photos and his own runs | 45 s |
+| Pasta at 12 | Him in the corner over match and food photos | 46 s |
 
 ## Dates (everything marked trial is an Instagram trial reel on ERN; TikTok only gets the winners)
 | Date | Post | What it tells us |
@@ -46,9 +46,9 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | Tue 19 | 3:45 pacer, split screen (trial) | Pacer, format 4 |
 | Wed 20 | One-shot: bread (trial) | One-shot against talking |
 | Thu 21 | Dead Legs: the Art O'Neill | |
-| Fri 22 | Black coffee, split screen (trial) | Look 3 |
+| Fri 22 | Black coffee, sitting down with full-screen photos (trial) | Look 3 |
 | Sat 23 | Cereal, photo carousel (profile; carousels can't be trials) | Carousel against reel |
-| Sun 24 | Pasta, full-screen photos (trial) | Look 4 |
+| Sun 24 | Pasta, him in the corner (trial) | Look 4 |
 | Mon 25 | Black coffee, plain (trial) | Did the edit help? |
 | Tue 26 | 3:45 pacer, carousel (profile; carousels can't be trials) | Pacer, format 5 |
 | Wed 27 | Pasta, plain (trial) | Did the edit help? |
@@ -78,6 +78,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 - **Verdict:** run it. The one-shots go first because they decide what gets filmed.
 
 ## Before posting
+- **The four talking videos now use press photos that aren't cleared yet (P317). License them first: `motion/formats/PHOTO-LICENCES.md`. Nothing from that list gets posted before then.**
 - Photos: all swapped on 29 Dec for free Pexels and Wikimedia Commons ones (P311; list in `motion/formats/README.md`). Three need a name at the end of the caption. Cereal posts (not the plain one): "Cereal photo: Th78blue, CC BY-SA 4.0". Pasta reel: "Match photos: Kerryforsam and DavidSpy, CC BY-SA 4.0". Pasta carousel: "Hurling photo: DavidSpy, CC BY-SA 4.0". **The pacer's photos are still press photos and need clearing.**
 - One-shots have no sound. Add a song or a sound in the app when posting.
 - Captions and pinned comments: `ideas/working-athlete/2026-12-29-january-scripts.md`. The same caption on every version of an idea, so only the format changes.

@@ -13,9 +13,9 @@ No captions (P291). Every scene is timed to the words in t_<name>/words.json. Ru
 import sys, os, subprocess, json
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-name, work, out = sys.argv[1:4]; LOOK = {"cereal-cut": "cereal", "bread-small": "bread"}; stills = [float(x) for x in sys.argv[5].split(",")] if len(sys.argv) > 5 else None
+name, work, out = sys.argv[1:4]; LOOK = {f"{n}-{m}": n for n in ("cereal", "bread", "coffee", "pasta") for m in ("cut", "small")}; stills = [float(x) for x in sys.argv[5].split(",")] if len(sys.argv) > 5 else None
 os.chdir(work); cv2.setNumThreads(2)
-W, H, FPS = 1080, 1920, 30; T = f"t_{LOOK.get(name, name)}/"
+W, H, FPS = 1080, 1920, 30; T = f"t2_{LOOK[name]}/" if name in LOOK else f"t_{name}/"          # t2_ = the pauses taken out with tighten.py (P317)
 FD = "/usr/share/fonts/opentype/inter/Inter-"; BLUE, INK, WHITE = (36, 139, 242), (17, 24, 39), (255, 255, 255)
 ease = lambda x: 1 - (1 - min(max(x, 0), 1)) ** 3
 def back(x):
@@ -112,7 +112,7 @@ class E:
         put(fr, s.im, x, y, k, a)
 
 
-TAG = box(["Link in our bio"], 50, pad=(30, 16)); EL = []; BG = []; MODE = {"cereal-cut": "cut", "bread-small": "small", "cereal": "around", "bread": "green", "coffee": "split", "pasta": "photo"}[name]
+TAG = box(["Link in our bio"], 50, pad=(30, 16)); EL = []; BG = []; MODE = name.split("-")[1] if name in LOOK else {"cereal": "around", "bread": "green", "coffee": "split", "pasta": "photo"}[name]
 G = MODE == "green"
 
 
@@ -139,12 +139,12 @@ def heading(small, big, fs=104, ink=(255, 255, 255)):
     return np.dstack([a[..., :3] * (al / np.maximum(A, 1))[..., None], A]).clip(0, 255).astype(np.uint8)
 
 
-def paper(draw):
-    """a hand-drawn page, full screen"""
-    im = Image.new("RGB", (W, H), (250, 249, 246)); draw(ImageDraw.Draw(im)); return np.array(im)
+def chalk(photo, draw):
+    """a hand-drawn plan over a dark, blurred match photo, never a white page (P317)"""
+    im = Image.fromarray((cv2.GaussianBlur(photo, (0, 0), 16).astype(np.float32) * .34).astype(np.uint8)); draw(ImageDraw.Draw(im)); return np.array(im)
 
 
-HF = lambda s: ImageFont.truetype("fonts/PatrickHand.ttf", s); PEN = (28, 30, 36)
+HF = lambda s: ImageFont.truetype("fonts/PatrickHand.ttf", s); PEN, DIM, POP = (255, 255, 255), (196, 202, 212), (255, 226, 92)
 def wob(d, pts, w=6, fill=PEN):
     rnd = np.random.default_rng(int(sum(map(sum, pts)))); P2 = []
     for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
@@ -152,12 +152,18 @@ def wob(d, pts, w=6, fill=PEN):
     d.line(P2 + [pts[-1]], fill=fill, width=w, joint="curve")
 
 
-def day(n):
+def shade(im, k=.5):
+    """darken the top of a photo so the title reads"""
+    m = np.clip((900 - np.arange(H)) / 420, 0, 1)[:, None, None]; return (im * (1 - k * m)).astype(np.uint8)
+
+
+def day(photo, title, items, n, y0=640, x=330):
+    """times down the left, what to eat on the right; bit n says which rows are filled in, the last one filled is yellow"""
     def f(d):
-        d.text((W / 2, 380), "Training at 7:30", font=HF(104), fill=PEN, anchor="mm"); wob(d, [(230, 450), (850, 446)]); wob(d, [(290, 640), (290, 1330)], 7)
-        for i, (a, b) in enumerate([("1:00", "Rice or pasta"), ("6:00", "Big bowl of cereal"), ("9:00", "Dinner")]):
-            y = 660 + i * 320; on = (n >> i) & 1; d.ellipse([266, y - 24, 314, y + 24], fill=PEN if on else (250, 249, 246), outline=PEN, width=6); d.text((90, y), a, font=HF(80), fill=PEN, anchor="lm"); d.text((360, y), b if on else "?", font=HF(84), fill=(214, 58, 44) if i == 1 and on else PEN, anchor="lm")
-    return paper(f)
+        d.text((W / 2, y0 - 250), title, font=HF(116), fill=PEN, anchor="mm"); tw = d.textlength(title, font=HF(116)) / 2; wob(d, [(W / 2 - tw, y0 - 175), (W / 2 + tw, y0 - 179)]); st = 250; wob(d, [(x, y0), (x, y0 + st * (len(items) - 1))], 7)
+        for i, (a, b, c) in enumerate(items):
+            y = y0 + i * st; on = (n >> i) & 1; d.ellipse([x - 24, y - 24, x + 24, y + 24], fill=PEN if on else (40, 44, 52), outline=PEN, width=6); d.text((x - 50, y), a, font=HF(84), fill=PEN, anchor="rm"); d.text((x + 70, y), b if on else "?", font=HF(88), fill=POP if on and c else PEN, anchor="lm")
+    return chalk(photo, f)
 
 
 if MODE == "around":
@@ -207,36 +213,51 @@ elif MODE == "split":
            E(box(["Out the door at 7:00"], 56), 28.2, 31.1, 540, 250, front=True), E(box(["First gel at 20 minutes"], 56), 35.5, 36.5, 540, 290, front=True)]
     for i in range(9): EL.append(E(phone(f"tool/t{i}.png", 545, 455, 1600), 39.4 if i == 0 else 41.3 + .22 * i, 41.52 + .22 * i if i < 8 else 99, 330, 330, "up" if i == 0 else "cut", True))
     EL.append(E(TAG, 42.9, 99, 835, 330, "pop", True)); SEAM = box(["Stop running 18K", "on a black coffee"], 62, BLUE)
-elif MODE == "cut":
-    P = lambda p, *a: cover(X + p, W, H, *a)
-    BG = [(0, None), (3.35, P("clock.jpg", .82, .5)), (4.35, None), (5.6, P("pasta_side.jpg", .5, .62)), (7.3, P("runs.jpg", .69, .6, 1.15)), (9.25, None), (10.3, P("tired.jpg", .5, .3)), (11.75, None), (14.75, P("cereal.jpg", .45, .5)), (16.0, P("milk.jpg", .45, .5)), (17.15, None),
-          (19.35, P("night.jpg", .25, .5)), (21.0, day(2)), (23.05, P("club2.jpg", .55, .5)), (25.65, P("pasta_table.jpg", .47, .3)), (27.4, None), (29.3, P("leaf.jpg", .5, .5)), (30.75, P("rice.jpg", .5, .5)), (31.7, day(7)), (33.4, None)]
-    EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.35, 540, 520, front=True), E(box(["Over 40g of carbs"], 62), 17.4, 19.35, 540, 420, front=True)]
-    for i in range(9): EL.append(E(phone(f"mt/tr{i}.png", 610, 640, 1660), 35.8 if i == 0 else 38.3 + .22 * i, 38.52 + .22 * i if i < 8 else 99, 540, 440, "up" if i == 0 else "cut", True))
-    EL.append(E(TAG, 37.0, 99, 540, 770, "pop", True))
-elif MODE == "small":
-    P = lambda p, *a: cover(X + p, W, H, *a)
-    def third(d):
-        d.text((W / 2, 270), "Hard running in a game", font=HF(100), fill=PEN, anchor="mm"); d.text((W / 2, 360), "6 soccer players", font=HF(66), fill=(110, 112, 118), anchor="mm")
-        for x, h, t, c in ((170, 390, "carbs cut", (150, 154, 162)), (510, 520, "2 days of carbs", (214, 58, 44))):
-            y = 1000; wob(d, [(x, y), (x, y - h), (x + 250, y - h), (x + 250, y)], 8, c); [wob(d, [(x + 14, y - 10 - k), (x + 236, y - 46 - k)], 4, c) for k in range(0, h - 50, 34)]
-            d.text((x + 125, y - h - 46), t, font=HF(60), fill=c if c[0] > 200 else (110, 112, 118), anchor="mm")
-        wob(d, [(110, 1002), (830, 1002)], 7); d.text((800, 640), "a third", font=HF(72), fill=(214, 58, 44), anchor="lm"); d.text((800, 712), "more", font=HF(72), fill=(214, 58, 44), anchor="lm")
-    def wk(n):
-        def f(d):
-            d.text((W / 2, 250), "Eat the bread", font=HF(110), fill=PEN, anchor="mm"); wob(d, [(260, 318), (830, 314)])
-            for i, (a, b) in enumerate([("Mon", ""), ("Tue", "Train"), ("Wed", ""), ("Thu", "Train"), ("Fri", ""), ("Sat", ""), ("Sun", "Match")]):
-                y = 392 + i * 84; d.text((200, y), a, font=HF(76), fill=PEN if i != 4 else (160, 162, 168), anchor="lm"); d.text((620, y), b, font=HF(76), fill=(214, 58, 44), anchor="lm") if n > i else None
-                if i < n and i != 4: wob(d, [(440, y + 4), (466, y + 30), (520, y - 32)], 9)
-        return paper(f)
-    PLN = P("night.jpg", .3, .5)
-    _x = np.arange(W)[None, :].astype(np.float32); _y = np.arange(H)[:, None].astype(np.float32); _r = 130; _q = np.clip(_x - (608 - _r), 0, _r); SHL = np.clip((_y - (1478 + _r - np.sqrt(np.maximum(_r * _r - _q * _q, 0)))) / 3 + .5, 0, 1); SHL[:, :608 - _r] = 1; SHL[:, 608:] = 0   # round off the shoulder where the camera cut it
-    BG = [(0, P("loaf.jpg", .5, .84, 1.0)), (3.45, P("scale.jpg", .5, .5)), (4.6, P("plate.jpg", .55, .6)), (5.7, P("spud.jpg", .5, .5)), (6.5, P("leaf.jpg", .5, .5)), (8.3, P("night.jpg", .25, .5)), (9.55, P("tired.jpg", .5, .3)), (10.9, P("runs.jpg", .69, .6, 1.15)),
-          (13.4, Clip("1469", 1.5)), (14.9, P("road.jpg", .55, .7)), (16.25, P("plate.jpg", .55, .6, 1.15)), (17.35, P("scale.jpg", .5, .5, 1.2)), (18.4, P("stadium.jpg", .4, .5)), (20.0, P("dusk.jpg", .5, .6)), (21.2, P("pasta_bowl.jpg", .5, .62)), (22.8, paper(third)), (26.15, P("loaf.jpg", .5, .84, 1.1)), (27.25, P("spuds.jpg", .5, .5)), (28.9, P("toast2.jpg", .45, .55, 1.15)),
-          (30.35, wk(0)), (30.7, wk(2)), (31.4, wk(4)), (32.55, wk(7)), (35.4, P("runs.jpg", .69, .6, 1.15)), (37.1, P("fridge.jpg", .5, .3)), (39.75, (cv2.GaussianBlur(PLN, (0, 0), 24) * .75).astype(np.uint8))]
-    EL.append(E(heading("IF YOU PLAY GAA IN JANUARY", ["Don't cut", "the bread"], 156, (24, 27, 34)), 0, 3.45, 540, 470))
-    for i in range(9): EL.append(E(phone(f"mt/tr{i}.png", 690, 640, 1660), 39.9 if i == 0 else 43.0 + .22 * i, 43.22 + .22 * i if i < 8 else 99, 540, 500, "up" if i == 0 else "cut"))
-    EL.append(E(TAG, 40.9, 99, 700, 860, "pop"))
+elif MODE == "cut":                                             # him full screen, cutting to full-screen photos
+    P = lambda p, *a: cover("px/r/" + p + ".jpg", W, H, *a); Q = lambda p, *a: cover(X + p + ".jpg", W, H, *a); w_ = LOOK[name]
+    if w_ == "cereal":
+        PL = [("1:00", "Rice or pasta", 0), ("6:00", "Big bowl of cereal", 1), ("9:00", "Dinner", 0)]; NT = P("0023d1df", .52, .5)
+        BG = [(0, None), (1.83, shade(P("rt1_0", .45, .5), .4)), (3.03, None), (5.07, P("spag_0", .42, .6)), (5.93, P("hu1_2", .25, .5)), (7.3, None), (8.17, P("0008c0f1", .84, .5)), (9.77, P("00239ea0", .5, .5)), (11.6, None), (12.43, Q("cereal", .45, .5)), (13.8, Q("cereal", .5, .55, 1.6)), (14.8, None),
+              (16.67, P("0024c214", .66, .5)), (18.3, day(NT, "Training at 7:30", PL, 2)), (20.27, P("0023d1ab", .37, .5)), (22.27, P("ja3_0", .6, .6)), (23.97, None), (26, P("sa1_0", .5, .5)), (27.2, P("sn2_0", .55, .5)), (28.17, day(NT, "Training at 7:30", PL, 7)), (29.57, None), (30.4, P("0009325e", .64, .5)), (31.6, None)]
+        EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.03, 540, 520, front=True), E(box(["Over 40g of carbs"], 62), 14.97, 16.67, 540, 420, front=True)]
+        ask, sh, top, x0, x1, yy = 32.43, "mt/tr", 34.6, 640, 1660, 440
+    else:
+        BG = [(0, None), (0.97, shade(Q("coffee", .5, .2, 1.18), .3)), (2.17, shade(P("co3_0", .6, .5), .55)), (3.37, P("dm2_7", .5, .5)), (5.3, P("dm4_0", .66, .5)), (7.17, Clip("1469", 1.5)), (9.17, None), (10.37, P("dm5_0", .55, .5)), (11.8, Clip("1476", 1.0)), (13.53, None), (17, P("co3_3", .5, .5)), (19.03, None), (19.8, Q("bagel", .55, 1.0, 1.25)), (21.73, None),
+              (24.03, Clip("1470", 1.4)), (25.37, None), (28.5, Q("oj_top", .55, .45, 1.15)), (30.43, None), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, None)]
+        EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.37, 540, 520, front=True), E(box(["An hour before"], 62), 21.83, 23.43, 540, 420, front=True), E(box(["First gel at 20 minutes"], 62), 31.83, 33.17, 540, 420, front=True)]
+        ask, sh, top, x0, x1, yy = 35.8, "tool/t", 37.8, 455, 1600, 440
+    for i in range(9): EL.append(E(phone(f"{sh}{i}.png", 610, x0, x1), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else 99, 540, yy, "up" if i == 0 else "cut", True))
+    EL.append(E(TAG, ask + 1, 99, 540, yy + 340, "pop", True))
+elif MODE == "small":                                           # him in the bottom left, photos and drawings above him
+    def P(p, cx=.5, cy=.5, z=1.0, d="px/r/", ph=1640):
+        im = cover(d + p + ".jpg", W, ph, cx, cy, z); return ground(im, ph)
+    Q = lambda p, *a: P(p, *a, d=X); w_ = LOOK[name]; HIDE = []
+    if w_ == "bread":
+        MUD = P("000aab2d", .45, .5)
+        def third(d):
+            d.text((W / 2, 230), "Hard running in a game", font=HF(104), fill=PEN, anchor="mm"); d.text((W / 2, 320), "6 soccer players", font=HF(70), fill=DIM, anchor="mm")
+            for x, h, t, c in ((190, 360, "carbs cut", DIM), (520, 480, "2 days of carbs", POP)):
+                y = 930; wob(d, [(x, y), (x, y - h), (x + 250, y - h), (x + 250, y)], 8, c); [wob(d, [(x + 14, y - 10 - k), (x + 236, y - 46 - k)], 4, c) for k in range(0, h - 50, 34)]; d.text((x + 125, y - h - 46), t, font=HF(62), fill=c, anchor="mm")
+            wob(d, [(130, 932), (840, 932)], 7); [d.text((800, 600 + 74 * i), t, font=HF(78), fill=POP, anchor="lm") for i, t in enumerate(("a third", "more"))]
+        def wk(n):
+            def f(d):
+                d.text((W / 2, 215), "Eat the bread", font=HF(116), fill=PEN, anchor="mm"); wob(d, [(260, 288), (830, 284)])
+                for i, (a, b) in enumerate([("Mon", ""), ("Tue", "Train"), ("Wed", ""), ("Thu", "Train"), ("Fri", ""), ("Sat", ""), ("Sun", "Match")]):
+                    y = 366 + i * 88; d.text((200, y), a, font=HF(80), fill=PEN if i != 4 else DIM, anchor="lm"); d.text((620, y), b, font=HF(80), fill=POP, anchor="lm") if n > i else None
+                    if i < n and i != 4: wob(d, [(440, y + 4), (466, y + 30), (520, y - 32)], 9)
+            return chalk(MUD, f)
+        BG = [(0, shade(P("br4_0", .5, .5))), (3.37, P("ja1_0", .62, .5)), (4.2, P("br3_2", .3, .5)), (5.07, P("sp5_0", .5, .5)), (5.83, P("000aab2b", .45, .5)), (7.5, P("rt1_0", .4, .5)), (8.7, P("00092977", .54, .6)), (10.03, P("ja1_0", .68, .5, 1.25)), (11.8, P("0023d1df", .5, .5)), (13.37, P("xc3_0", .4, .5)), (14.7, P("sa1_0", .5, .5)), (15.67, P("0009325e", .62, .5)),
+              (16.83, P("be3_0", .3, .7, 1.15)), (19.47, P("spag_0", .42, .6)), (21.1, chalk(MUD, third)), (23.7, P("br3_2", .3, .5, 1.15)), (24.43, P("sp5_0", .5, .5, 1.1)), (25.43, P("0008c0f1", .8, .5)), (27.07, wk(0)), (27.6, wk(2)), (28.1, wk(4)), (29.13, wk(7)), (31.4, MUD), (33.07, Q("fridge", .5, .3)), (35.73, (cv2.GaussianBlur(P("0023d1df"), (0, 0), 20) * .6).astype(np.uint8))]
+        EL.append(E(heading("IF YOU PLAY GAA IN JANUARY", ["Don't cut", "the bread"], 156), 0, 3.37, 540, 450)); ask, sh, top = 35.87, "mt/tr", 38.5; SC = [(f"{sh}{i}.png", ask if i == 0 else top + .22 * i) for i in range(9)]
+    else:
+        MT = P("0023d1df"); PL = [("10:30", "Pasta or bagels", 1), ("Warm-up", "Banana", 0), ("Half-time", "Banana", 0)]; SPAG = P("spag_0", .42, .6)
+        BG = [(0, shade(P("spag_0", .42, .3, 1.0), .62)), (3.27, P("spag_0", .46, .75, 1.35)), (4.97, P("fl2_0", .68, .5)), (6.5, P("be7_0", .8, .5)), (8.1, MT), (9.97, P("000aab2b", .45, .5)), (11.37, SPAG), (12.67, P("0009325e", .62, .5)), (14.17, P("bu3_0", .42, .5)), (15.73, P("spag_0", .46, .75, 1.35)), (17.47, Q("bagel", .5, 1.0, 1.15)), (18.83, Q("oj_top", .55, .4, 1.1)), (20.1, Q("banana", .585, .5)),
+              (22.93, day(MT, "Match at 2:00", PL, 3, 500, 420)), (24.9, Q("oranges", .45, .5)), (26.5, Q("orange_plate", .5, .5)), (29.17, Q("banana", .585, .5, 1.15)), (32, P("be7_0", .3, .5)), (33.83, (cv2.GaussianBlur(MT, (0, 0), 20) * .6).astype(np.uint8))]
+        EL += [E(heading("IF YOUR MATCH IS AT 2PM", ["Pasta at 12", "is too late"], 156), 0, 3.27, 540, 450), E(box(["10:30", "Big bowl of pasta"], 62), 3.57, 4.97, 540, 330), E(box(["10:30", "Big bowl of pasta"], 62), 15.87, 17.47, 540, 330), E(box(["Or 2 bagels with jam"], 62), 17.47, 18.83, 540, 330, "cut"), E(box(["And a glass of juice"], 62), 18.83, 20.1, 540, 330, "cut"),
+               E(box(["Near the warm-up", "Banana, or a few jellies"], 62), 20.3, 22.93, 540, 330), E(box(["12 wedges of orange", "= 1 banana"], 62), 26.97, 29.17, 540, 330), E(box(["Half-time", "Banana, jellies or a gel"], 62), 29.27, 32, 540, 330)]
+        ask = 34.03; SC = [(f"mt/s{i}.png", t) for i, t in enumerate((ask, 36.9, 37.6))] + [(f"mt/md{i}.png", 39 + .2 * i) for i in range(9)]
+    for i, (p, t) in enumerate(SC): EL.append(E(phone(p, 690, 640, 1660), t, SC[i + 1][1] if i + 1 < len(SC) else 99, 540, 480, "up" if i == 0 else "cut"))
+    EL.append(E(TAG, ask + 1, 99, 740, 850, "pop"))
 else:                                                           # photo: full-screen photos, him in a small window
     P = lambda p, *a: cover(X + p, W, H, *a); U = lambda p, ph, *a: runon(cover(X + p, W, ph, *a))      # U: subject in the top part, clear of his window
     BAN = U("banana.jpg", 1250, .585, .5); BAG = U("bagel.jpg", 1300, .47, 1.0, 1.3)
@@ -260,7 +281,7 @@ CUTS = np.cumsum([b - a for a, b in json.load(open(T + "keep.json"))]); DY = 110
 def frame(n, car, pha=None, fgr=None):
     t = n / FPS
     if BG:
-        i = max(k for k, b in enumerate(BG) if b[0] <= t + 1e-3); s, p = BG[i]; u = t - s; bg = None if p is None else p.at(u) if isinstance(p, Clip) else push(p, 1 + (.03 if MODE in ("cut", "small") else .014) * u)
+        i = max(k for k, b in enumerate(BG) if b[0] <= t + 1e-3); s, p = BG[i]; u = t - s; bg = None if p is None else p.at(u) if isinstance(p, Clip) else push(p, 1 + (.03 if MODE in ("cut", "small") else .014) * u) if p.shape[0] == H else p
     if MODE == "split":
         fr = np.empty((H, W, 3), np.float32); z = 1.0 if int(np.searchsorted(CUTS, t + 1e-3)) % 2 == 0 else 1.035; c = cv2.resize(car, (W, H), interpolation=cv2.INTER_LANCZOS4)
         c = cv2.warpAffine(c, np.float32([[z, 0, (1 - z) * 540], [0, z, (1 - z) * 1050 + 90]]), (W, H), borderMode=cv2.BORDER_REFLECT); fr[:] = (c.astype(np.float32) / 255) ** .92 * 255
@@ -279,10 +300,10 @@ def frame(n, car, pha=None, fgr=None):
     for e in EL:
         if not e.front: e.draw(fr, t)
     if MODE == "around": fr = fr * (1 - al) + c * al
-    if MODE == "small":                                          # bottom left, melting into a dark foot
-        k = np.clip((np.arange(H) - 1050) / 620, 0, 1)[:, None, None]; fr = fr * (1 - .92 * k ** 1.15) + np.array([12, 13, 16], np.float32) * .92 * k ** 1.15
-        sc = .98; M = np.float32([[sc, 0, -95], [0, sc, 1035 - 575 * sc]]); a = np.clip((cv2.warpAffine(pha, M, (W, H), flags=cv2.INTER_AREA).astype(np.float32) / 255 - .04) / .92, 0, 1); f = (np.clip(cv2.warpAffine(fgr, M, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32) / 255, 0, 1) ** .86 * 1.02).clip(0, 1) * 255
-        a *= np.clip((1735 - np.arange(H)) / 260, 0, 1)[:, None] * SHL * (not 13.4 <= t < 14.9); fr = fr * (1 - a[..., None]) + f * a[..., None]
+    if MODE == "small":                                          # bottom left, over a dark foot
+        k = np.clip((np.arange(H) - 1080) / 700, 0, 1)[:, None, None]; fr = fr * (1 - .62 * k)
+        sc = 1.2; M = np.float32([[sc, 0, -128], [0, sc, 620]]); a = np.clip((cv2.warpAffine(pha, M, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32) / 255 - .04) / .92, 0, 1); f = (np.clip(cv2.warpAffine(fgr, M, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32) / 255, 0, 1) ** .86 * 1.02).clip(0, 1) * 255
+        a *= np.clip((735 - np.arange(W)) / 26, 0, 1)[None, :]; fr = fr * (1 - a[..., None]) + f * a[..., None]
     if G:
         sc, pad = 1.42, 24; h = int(1280 * sc); w = int((720 + 2 * pad) * sc); x, y = (W - w) // 2, 930 - int(480 * sc)
         pha = cv2.copyMakeBorder(pha, 0, 0, pad, pad, cv2.BORDER_REPLICATE); fgr = cv2.copyMakeBorder(fgr, 0, 0, pad, pad, cv2.BORDER_REPLICATE)

@@ -653,3 +653,4 @@ twice without being checked against the winners (P99).
 - [ ] **P314:** first frame is one thing plus the title; title readable at phone size and gone by 3.5 seconds; photos change with the words; one hand-drawn plan.
 - [ ] **P315:** `python3 eval/score.py` passes. If it's sent back for a repeated answer, it's a one-shot only.
 - [ ] **P316:** the topic answers what they need next, not what every account is already saying.
+- [ ] **P317:** `tighten.py` has run (no pause over 0.12 s); every photo is a real press or food photo of the exact thing he's saying; no white pages; every photo to clear is in `PHOTO-LICENCES.md`.
