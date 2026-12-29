@@ -14,15 +14,14 @@ run = lambda c: subprocess.run(c, check=True); esc = lambda s: s.replace("'", '\
 
 
 def make(c):
-    cid = c['id']; keep = tighten(c['ranges'], gap=.4, lead=.1, tail=.14); n = len(keep); total = sum(y - x for x, y in keep)
+    cid = c['id']; keep = tighten(c['ranges'], gap=.4, lead=.1, tail=.14); n = len(keep); total = sum(y - x for x, y in keep); keep_max = max(y for _, y in keep)
 
     def remap(t):
         k = round(t * 24); acc = 0
-        for x, y in keep:
-            if k < x: return acc / 24
-            if k <= y: return (acc + k - x) / 24
+        for x, y in keep:   # ranges can run out of order (C2, C3): find the piece that holds k, else the next piece after a trimmed pause
+            if x <= k < y: return (acc + k - x) / 24
             acc += y - x
-        return acc / 24
+        return remap((k + 1) / 24) if k < keep_max else acc / 24
     print(cid, f'{total / 24:.1f}s', n, 'pieces', flush=True)
     if PLAN: return
     d = os.path.join(W, 'clips', cid); os.makedirs(d, exist_ok=True); band = os.path.join(d, 'band.png')

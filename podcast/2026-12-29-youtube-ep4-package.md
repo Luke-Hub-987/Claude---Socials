@@ -14,7 +14,7 @@ You said you'd caveat them. **It isn't in the video, the description or the capt
 `motion/dead-legs/ep4/ep4-thumb.png`: Luke laughing beside the roll, 45 MINS BEFORE HYROX. The roll is a Centra press photo. Your own photo of a chicken fillet roll would replace it and save you clearing it.
 
 ## Description (YouTube and Spotify, paste)
-Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks with nothing but the compass on a running watch.
+Luke has a 62K mountain race through the night on 15 January, a knee that only came right after Christmas, and a training week of about 40K. We talk about how you go into a race like that, and the day we got lost on the Mam Turks and had to go off the compass on a running watch.
 
 Then it's three January blow-ups. A GAA player who's last in every run on the first night back, an 18K long run that ends on a wall outside a petrol station, and a first HYROX that ends on the floor at the burpees. We guess what went wrong, then go through what to eat and when.
 
@@ -53,7 +53,7 @@ Best bets first. The ones about Luke's race go out before Fri 15 Jan.
 | Date | File | Title on screen | Caption |
 |---|---|---|---|
 | Mon 4 Jan | c1-secret-entry | WHAT IF MY MATE SECRETLY ENTERED MY 62K ULTRA? | I did it to Jamie in Dublin, so now I'm checking the start list. Would you want your mate there or not? |
-| Tue 5 Jan | c3-lost-mam-turks | LOST UP A MOUNTAIN IN CLOUD, WITH 1 RUNNING WATCH | No path and no signs, just stopping every few minutes to check we were still on course. Have you ever been properly lost on a run? |
+| Tue 5 Jan | c3-lost-mam-turks | LOST UP A MOUNTAIN WITH NO TRAIL AND 1 RUNNING WATCH | No set trail, just stopping every few minutes to check we were still on course. Have you ever been properly lost on a run? |
 | Wed 6 Jan | c2-62k-on-40k | MY ULTRA IS 62K. I'M RUNNING 40K IN A WHOLE WEEK | The last 30K has no signs either. Would you still start? |
 | Thu 7 Jan | c7-15-gels | 15 GELS BEFORE A MARATHON (TO SAVE TIME) | Somebody was actually told to do this. Two an hour while you're running is plenty. What's the worst advice you ever got before a race? |
 | Sat 9 Jan | c5-till-4am | OUT DRINKING TILL 4AM, RUNNING AT 2PM THE NEXT DAY | Luke goes after and Jamie gets the hard session done before. Which are you? |

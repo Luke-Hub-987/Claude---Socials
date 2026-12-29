@@ -4,7 +4,7 @@ T = dict(re.findall(r'^## (C\d+)\ntitle: (.+)$', open('clip-titles.md').read(), 
 C = [
  ('C1', 'secret-entry', [[1831.35,1843.0],[1849.6,1909.4]], [('p:bibs','THE START LINE',0,3.5),('p:night','A 62K NIGHT RACE',1878.0,4)]),
  ('C2', '62k-on-40k', [[874.5,903.9],[343.6,359.4]], [('p:glenmalure','62K TO GLENMALURE',0,3.5),('c:race','',885.0,5),('c:nosigns','',352.0,5)]),
- ('C3', 'lost-mam-turks', [[447.8,480.3],[410.1,422.5]], [('p:mam','THE MAM TURKS',0,4),('p:fog','NO PATH, NO SIGNS',462.0,4)]),
+ ('C3', 'lost-mam-turks', [[447.8,480.3],[410.1,422.5]], [('p:mam','THE MAM TURKS',0,4),('p:fog','NO SET TRAIL',462.0,4)]),
  ('C4', 'best-pint', [[1306.1,1312.2],[1323.6,1351.7]], [('p:pint','AFTER THE MAM TURKS',0,3.5),('p:mam','THE MAM TURKS',1329.0,4)]),
  ('C5', 'till-4am', [[1203.3,1251.6],[1276.8,1302.4]], [('c:hang','',0,5)]),
  ('C6', 'couldnt-run-5k', [[554.8,577.6],[579.8,603.2]], [('p:night','A 100K IN KERRY',0,3.5),('c:hammy','',561.5,5)]),

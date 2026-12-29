@@ -13,7 +13,7 @@ stranger: 62K of what? ULTRA | will it work? the video
 luke_said: EP4 872 s, 'probably 40K a week, if even'
 
 ## C3
-title: LOST UP A MOUNTAIN / IN CLOUD, WITH 1 / RUNNING WATCH
+title: LOST UP A MOUNTAIN / WITH NO TRAIL AND / 1 RUNNING WATCH
 red: LOST
 stranger: which mountain? the video
 luke_said: EP4 441 s, 'go off the compass on my watch to figure out where we are'

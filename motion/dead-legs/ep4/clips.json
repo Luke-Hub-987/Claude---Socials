@@ -65,7 +65,7 @@
  },
  {
   "id": "c3-lost-mam-turks",
-  "title": "LOST UP A MOUNTAIN / IN CLOUD, WITH 1 / RUNNING WATCH",
+  "title": "LOST UP A MOUNTAIN / WITH NO TRAIL AND / 1 RUNNING WATCH",
   "red": "LOST",
   "ranges": [
    [
@@ -86,7 +86,7 @@
    ],
    [
     "p:fog",
-    "NO PATH, NO SIGNS",
+    "NO SET TRAIL",
     462.0,
     4
    ]
