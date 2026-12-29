@@ -63,7 +63,7 @@ Read each at 72 hours: skip, saves per 1,000 views, follows, sign-ups. The winni
 | Not filmed yet | | | 4 calf cramp, 7 the wall, 8 drink stations, 9 wait 10 minutes, 10 one gel an hour |
 
 ## Torc: 13 clips, 13:15 to 15:08
-Minutes on screen come from each clip's own clock, counted from 13:25, when he points at the mountain. "58 min, the top" is our reading of the 14:22 clip; Luke to confirm. IMG_1482 (sunny, "big ominous looking mountain") was filmed afterwards, so it's kept as a spare opening.
+Minutes on screen come from each clip's own clock, counted from 13:25, when he points at the mountain. "58 min, the top" is the 14:22 clip; Luke confirmed it's the top (29 Dec). IMG_1482 (sunny, "big ominous looking mountain") was filmed afterwards, so it's kept as a spare opening.
 
 ## Second review (29 Dec, after Luke caught the lip sync; opinions from stills every 2 seconds, not data)
 | Video | Will it do well? | Where they'd leave | What changed in version 2 |
