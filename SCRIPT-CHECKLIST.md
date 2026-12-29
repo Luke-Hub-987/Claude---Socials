@@ -640,3 +640,5 @@ twice without being checked against the winners (P99).
 - [ ] **P302:** each title names the pain line it comes from (`research/icp-pain-lines.md`); every review hands back an edited title, not only a score.
 - [ ] **P303:** the ask is spoken once at the end, says what they put in and what they get, and the tool is live on the site for that sport; food times match the tool's.
 - [ ] **P304:** line one says something that sounds wrong; no bare "if you're..."; title and line one don't say the same thing; a second opener is filmed.
+- [ ] **P305:** nothing in it would make a club player or a runner say "obviously"; what they did right is said first.
+- [ ] **P306:** at least one line comes from Luke's newest podcast transcript; the full hook stack is there; an audience member's scroll-through was run; no connecting phrase repeats across the batch.
