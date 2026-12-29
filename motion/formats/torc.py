@@ -6,10 +6,9 @@ from PIL import Image, ImageDraw, ImageFont
 os.chdir(sys.argv[1]); out = sys.argv[2]
 B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"; SB = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 # clip, in, out, label (minutes since the first mountain clip, 13:25), gain dB
-C = [("1470", 1.45, 6.95, None, 0), ("1471", 0.0, 4.4, "2 min", 4), ("1471", 5.35, 7.6, "2 min", 4),
-     ("1472", 1.0, 6.2, "10 min", 5), ("1472", 6.6, 10.5, "10 min", 5), ("1473", 6.9, 9.4, "21 min", 7),
-     ("1474", 7.7, 12.2, "28 min", -1), ("1475", 0.7, 6.9, "31 min", -1), ("1476", 7.3, 10.6, "39 min", 0), ("1476", 13.8, 16.4, "39 min", 0),
-     ("1479", 0.5, 2.4, "54 min", 0), ("1479", 5.2, 7.9, "54 min", 0), ("1480", 31.5, 35.5, "58 min, the top", 0), ("1480", 35.8, 39.6, "58 min, the top", 0), ("1481", 0.2, 4.4, "58 min, the top", 0)]
+C = [("1470", 1.45, 6.95, None, 0), ("1471", 0.0, 4.4, "2 min", 4), ("1471", 5.35, 7.6, "2 min", 4), ("1472", 1.0, 4.4, "10 min", 5), ("1473", 6.9, 9.4, "21 min", 7),
+     ("1474", 7.7, 12.2, "28 min", -1), ("1476", 7.3, 10.6, "39 min", 0), ("1476", 13.8, 16.4, "39 min", 0), ("1479", 0.5, 2.4, "54 min", 0), ("1479", 5.2, 7.9, "54 min", 0),
+     ("1480", 31.5, 35.5, "58 min, the top", 0), ("1481", 0.2, 4.0, "58 min, the top", 0), ("1480", 35.8, 39.6, "58 min, the top", 0)]
 
 
 def png(lines, fs, name, bg, fg, font=B, y=0):

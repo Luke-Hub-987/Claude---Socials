@@ -20,20 +20,21 @@ G = mode == "green"
 TITLE = ["Let the 3:45", "marathon pacer go"]
 # t0, picture, centre x, centre y (fraction of the photo), zoom, top offset (px of extended sky), label
 S = [
- (0.00, "ph/pacer345.jpg", .40, 0, 1.20 if G else 1.0, 190 if G else 80, None),
- (4.40, "ph/j/wd1_4.jpg", *((.25, .5, 1.0) if G else (.28, .75, 1.75)), 0, None),
- (7.05, "ph/j/wd7_0.jpg", .47, .50, 1.00, 0, "32K"),
- (8.60, "ph/j/wd1_3.jpg", .50, .50, 1.00, 0, None),
+ (0.00, "ph/pacer345.jpg", .40, 0, 1.20 if G else 1.0, 235 if G else 80, None),
+ (4.40, "ph/j/wd1_3.jpg", .50, .50, 1.00, 0, None),
+ (7.00, "ph/j/walk.jpg" if G else "ph/j/wd7_1.jpg", *((.5, .5, 1.0) if G else (.42, .86, 1.62)), 0, "32K"),          # legs only: nobody recognisable
+ (8.65, "ph/j/wd1_4.jpg", *((.27, .90, 1.75) if G else (.28, .75, 1.75)), 0, None),    # feet: no face, no 3:50 balloons
  (11.75, "ph/j/wd6_0.jpg", .50, .45, 1.15, 0, None),
- (15.10, "tool", 0, 0, 0, 0, None),
- (23.05, "hand", 0, 0, 0, 0, None),
- (32.30, "ph/j/w1_0.jpg", .52, .45, 1.00, 0, "First 10K: 5:20 on your watch"),
- (35.75, "ph/j/w1_0.jpg", .52, .45, 1.18, 0, "10K to 40K: 5:13 on your watch"),
- (37.95, "ph/j/wd1_1.jpg", .50, .55, 1.00, 0, None),
- (42.80, "ph/j/wd6_0.jpg", .70, .45, 1.35, 0, None),
- (45.00, "ph/pacer345.jpg", .46, .10 if G else .28, 1.45 if G else 1.3, 150 if G else 0, None),
+ (15.05, "hand", 0, 0, 0, 0, None),
+ (25.30, "ph/j/w1_0.jpg", .52, .45, 1.00, 0, "First 10K: 5:20 on your watch"),
+ (28.70, "ph/j/w1_0.jpg", .52, .45, 1.18, 0, "10K to 40K: 5:13 on your watch"),
+ (31.05, "tool", 0, 0, 0, 0, None),
+ (37.85, "ph/j/wd1_1.jpg", .50, .55, 1.00, 0, None),
+ (42.70, "ph/j/wd6_0.jpg", .70, .45, 1.35, 0, None),
+ (44.95, "ph/pacer345.jpg", .46, .06 if G else .28, 1.45 if G else 1.3, 190 if G else 0, None),
 ]
-HAND = [(23.35, "10K", "54:00"), (24.95, "20K", "1:46"), (26.55, "30K", "2:39"), (28.15, "40K", "3:32")]
+HAND = [(16.45, "10K", "54:00"), (18.00, "20K", "1:46"), (19.60, "30K", "2:39"), (21.20, "40K", "3:32")]
+TOOL = 31.05
 PW, PH = (1080, 1400) if G else (1080, 660)
 
 
@@ -129,8 +130,8 @@ def ink(plate_, lines, k):
 def phone(i):
     """the live tool in a phone-shaped card"""
     im = Image.open(f"tool/t{i}.png").convert("RGB")
-    im = im.crop((0, 330, 1170, 1590)) if G else im.crop((0, 960, 1170, 1600))
-    w = 640 if G else 800; im = im.resize((w, int(im.height * w / 1170)), Image.LANCZOS)
+    im = im.crop((0, 330, 1170, 1590)) if G else im.crop((0, 455, 1170, 1600))
+    w = 640 if G else 545; im = im.resize((w, int(im.height * w / 1170)), Image.LANCZOS)
     m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 34, fill=255); im.putalpha(m)
     return np.array(im)
 
@@ -145,11 +146,6 @@ TB = (TB * .55 + np.array([13, 23, 38]) * .45).astype(np.uint8)
 LB = {s[0]: box([s[6]], 52, (255, 255, 255), (17, 24, 39), pad=(30, 18)) for s in S if s[6]}
 CUTS = np.cumsum([b - a for a, b in __import__("json").load(open("keep.json"))])
 ease = lambda x: 1 - (1 - min(max(x, 0), 1)) ** 3
-# arm edges: the take is cut off at the frame sides, so round the sleeve instead of leaving a straight edge
-yy = np.arange(1280, dtype=np.float32); xx = np.arange(720, dtype=np.float32)
-edge = 6 + 26 * np.clip((yy - 960) / 320, 0, 1) ** 2 + 60 * np.clip((1060 - yy) / 120, 0, 1) ** 2 * (yy > 900)
-ARM = (np.clip((np.minimum(xx, 719 - xx)[None] - edge[:, None]) / 5, 0, 1)); ARM[:900] = 1
-
 
 def frame(n, car, pha, fgr):
     t = n / FPS; i = max(k for k, s in enumerate(S) if s[0] <= t + 1e-3); s = S[i]
@@ -166,20 +162,23 @@ def frame(n, car, pha, fgr):
         M = np.float32([[z, 0, (1 - z) * 540], [0, z, (1 - z) * 1050 + 60]]); c = cv2.warpAffine(c, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         fr[:] = (np.clip(c.astype(np.float32) / 255, 0, 1) ** .92) * 255; fr[:PH] = top
     if s[1] == "tool":
-        j = 0 if t < 16.6 else min(8, int((t - 16.6) / .22)); e = ease(u / .35)
-        put(fr, PHN[j], 540, (425 if G else 300) + (1 - e) * 220); 
-        if t > 18.0 and G: put(fr, tag, 540, 855, .8 + .2 * ease((t - 18.0) / .2))
+        j = 0 if u < 1.6 else min(8, int((u - 1.6) / .22)); e = ease(u / .35)
+        put(fr, PHN[j], 540, (410 if G else 285) + (1 - e) * 220); 
+        if u > 3.2: put(fr, tag, 540, 825 if G else 505, .8 + .2 * ease((u - 3.2) / .2))
     if G:
-        sc = 1.2; w, h = int(720 * sc), int(1280 * sc); x, y = (W - w) // 2, H - h
-        a = cv2.resize((pha.astype(np.float32) / 255) * ARM, (w, h), interpolation=cv2.INTER_LINEAR)
-        a = np.clip((a - .04) / .92, 0, 1); f = cv2.resize(fgr, (w, h), interpolation=cv2.INTER_LANCZOS4).astype(np.float32) / 255
+        sc, pad = 1.42, 24; h = int(1280 * sc); w = int((720 + 2 * pad) * sc); x, y = (W - w) // 2, 930 - int(480 * sc)
+        pha = cv2.copyMakeBorder(pha, 0, 0, pad, pad, cv2.BORDER_REPLICATE); fgr = cv2.copyMakeBorder(fgr, 0, 0, pad, pad, cv2.BORDER_REPLICATE)
+        a = np.clip((cv2.resize(pha.astype(np.float32) / 255, (w, h), interpolation=cv2.INTER_LINEAR) - .04) / .92, 0, 1)[:H - y, -x:-x + W]
+        f = cv2.resize(fgr, (w, h), interpolation=cv2.INTER_LANCZOS4)[:H - y, -x:-x + W].astype(np.float32) / 255
         f = np.clip(f ** .86 * 1.02, 0, 1) * 255
-        full = np.zeros((H, W), np.float32); full[y:, x:x + w] = a
+        full = np.zeros((H, W), np.float32); full[y:] = a
         sh = cv2.resize(cv2.GaussianBlur(cv2.resize(full, (270, 480)), (0, 0), 9), (W, H))[..., None] * .33
-        fr *= 1 - sh; al = a[..., None]; fr[y:, x:x + w] = fr[y:, x:x + w] * (1 - al) + f * al
-        if t < 4.4: put(fr, title, 540, 850)
+        fr *= 1 - sh; al = a[..., None]; fr[y:] = fr[y:] * (1 - al) + f * al
+        if t < 4.4: put(fr, title, 540, 805)
     else: put(fr, title, 540, 668)
-    if s[0] in LB: put(fr, LB[s[0]], 540, (890 if G else 500), .85 + .15 * ease(u / .18))
+    if s[0] in LB:
+        lx, ly = ((835, 560) if G else (890, 330)) if s[6] == "32K" else (540, 860 if G else 480)      # clear of the walking feet
+        put(fr, LB[s[0]], lx, ly, .85 + .15 * ease(u / .18))
     return fr.clip(0, 255).astype(np.uint8)
 
 

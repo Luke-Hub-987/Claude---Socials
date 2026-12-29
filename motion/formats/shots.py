@@ -29,11 +29,10 @@ def run(clips, name):
                     "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{out}/{name}"], check=True)
 
 
-boxed([(["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], 54, 290, True),
-       (["54 min at 10K", "1:46 at 20K", "2:39 at 30K", "3:32 at 40K"], 56, 1195, False)], "os.png")
-run([("1468", 0.0, 6.2, "os.png")], "oneshot.mp4")
-boxed([(["4 times to write on your hand", "for a 3:45 marathon"], 54, 300, True)], "q0.png")
-for i, (a, b) in enumerate([("10K", "54 minutes"), ("20K", "1:46"), ("30K", "2:39"), ("40K", "3:32")]):
-    boxed([([f"{a}: {b}"], 84, 320, False)], f"q{i + 1}.png")
-boxed([(["Not going for 3:45?"], 54, 300, True), (["Your own 4 times, free", "Link in our bio"], 50, 440, False)], "q5.png")
-run([("1468", 2.2, 2.4, "q0.png"), ("1469", 1.0, 1.8, "q1.png"), ("1473", 12.0, 1.8, "q2.png"), ("1476", 11.3, 1.8, "q3.png"), ("1481", 0.6, 1.8, "q4.png"), ("1481", 5.6, 2.4, "q5.png")], "quickcuts.mp4")
+TT = (["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], 54, 290, True)
+SG = ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"]
+boxed([TT], "os1.png"); boxed([TT, (SG, 56, 1290, False)], "os2.png")
+run([("1468", 0.0, 1.5, "os1.png"), ("1468", 1.5, 4.7, "os2.png")], "oneshot.mp4")          # title alone, then the signs
+for i in range(5): boxed([TT] if i == 0 else [TT, (SG[:i], 66, 480, False)], f"q{i}.png")
+boxed([(["Write these on your hand"], 54, 290, True), (SG, 66, 410, False)], "q5.png")
+run([("1468", 2.2, 2.0, "q0.png"), ("1469", 1.0, 1.6, "q1.png"), ("1473", 12.0, 1.6, "q2.png"), ("1476", 11.3, 1.6, "q3.png"), ("1481", 0.6, 1.6, "q4.png"), ("1481", 5.6, 3.0, "q5.png")], "quickcuts.mp4")

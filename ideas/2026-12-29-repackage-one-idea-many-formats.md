@@ -41,7 +41,7 @@ Source: the transcript and 15 screenshots Luke sent. Example built: script 3, th
 | Sat 9 Jan | Quick cuts | ERN, trial reel |
 | Mon 18 Jan | Green screen (replaces the planned house edit) | ERN, trial reel; share to everyone if it reads well at 72 hours |
 | Tue 26 Jan | Carousel | ERN |
-| Banked | Split screen | Only if the green screen loses on skip |
+| Binned | Split screen | The same words as the green screen in our usual look |
 
 Read each at 72 hours: skip, saves per 1,000 views, follows, sign-ups. The winning format gets used on scripts 1, 2, 5 and 6.
 
@@ -62,3 +62,15 @@ Read each at 72 hours: skip, saves per 1,000 views, follows, sign-ups. The winni
 
 ## Torc: 13 clips, 13:15 to 15:08
 Minutes on screen come from each clip's own clock, counted from 13:25, when he points at the mountain. "58 min, the top" is our reading of the 14:22 clip; Luke to confirm. IMG_1482 (sunny, "big ominous looking mountain") was filmed afterwards, so it's kept as a spare opening.
+
+## Second review (29 Dec, after Luke caught the lip sync; opinions from stills every 2 seconds, not data)
+| Video | Will it do well? | Where they'd leave | What changed in version 2 |
+|---|---|---|---|
+| Green screen | Maybe | 0:15, sent to a link before getting a number | The ask moved from 0:15 to 0:31, after the numbers and before the reveal about the pacer. Walking legs at 32K, no recognisable runner. Shoulders run off the frame, so no cut-off sleeve. |
+| Split screen | Weaker | Same | Same words and order, website heading and "Link in our bio" shown. Reviewer would bin it; so would I. |
+| One-shot | Maybe | 0:03, once it's read | Title alone for 1.5 seconds, then "10K sign: 54:00" and so on. |
+| Quick cuts | No, as it was | 0:02 | The pacer title, the times build up, the full list held 3 seconds. Still the weakest fit: a wet mountain doesn't say marathon. |
+| Carousel | Saves yes, reach no | Slide 3, with the hand on slide 6 | 6 slides, the hand on slide 3, one slide for the paces with the reason 5:20 gives 54:00. |
+| Torc | Yes, the best chance | The blurry ground, or the goodbye before the view | 57 seconds down to 45: the two blurry bits cut, the lakes before the goodbye. |
+
+**Can't be fixed without filming again:** "a very good chance you're going to be walking" is stronger than the numbers support (54:00 is only about 40 seconds slower than an even pace at 10K). The slides say "could".
