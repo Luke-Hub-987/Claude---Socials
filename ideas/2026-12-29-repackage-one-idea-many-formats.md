@@ -50,7 +50,7 @@ Read each at 72 hours: skip, saves per 1,000 views, follows, sign-ups. The winni
 ## Captions
 **Pacer (green screen, one-shot, quick cuts):** Want to run a 3:45 marathon this spring? Let the 3:45 pacer go. Your watch usually reads a marathon course a bit long, so 5:20 on your watch is about 54 minutes at the 10K sign. Your own 4 times, for your race and your goal, are free at the link in our bio.
 **Pinned:** What time are you going for, and where?
-**Torc:** Torc Mountain in Killarney, from the road to the top in the rain. Bring a jacket. Which one should I do next? (then, on its own line) Photo: Leonie Hilliard, CC BY-SA 4.0. Music: "Born of the Sky" by Scott Buckley, CC BY 4.0, scottbuckley.com.au
+**Torc:** Torc Mountain in Killarney, from the road to the top in the rain. Bring a jacket. Which one should I do next? (then, on its own line) Photo: Leonie Hilliard, CC BY-SA 4.0.
 
 ## The five takes (29 Dec, Drive folder "Reel - first 10 mins")
 | Script | File | Length | To cut or watch |
@@ -63,7 +63,7 @@ Read each at 72 hours: skip, saves per 1,000 views, follows, sign-ups. The winni
 | Not filmed yet | | | 4 calf cramp, 7 the wall, 8 drink stations, 9 wait 10 minutes, 10 one gel an hour |
 
 ## Torc: 13 clips, 13:15 to 15:08
-Minutes on screen come from each clip's own clock, counted from 13:25, when he points at the mountain. "58 min, the top" is the 14:22 clip; Luke confirmed it's the top (29 Dec). **Version 3 (29 Dec, Luke): the clip I had first isn't Torc.** The opening is now IMG_1482, where he points at the real one, then a full-screen photo of Torc from across Muckross Lake with his voice carrying on, then the climb. Music: "Born of the Sky" by Scott Buckley, quiet under his voice, up at the top (35 s). 47 s; a version without music too. Photo: Leonie Hilliard, Wikimedia Commons, CC BY-SA 4.0. Both need a credit in the caption.
+Minutes on screen come from each clip's own clock, counted from 13:25, when he points at the mountain. "58 min, the top" is the 14:22 clip; Luke confirmed it's the top (29 Dec). **Version 3 (29 Dec, Luke): the clip I had first isn't Torc.** The opening is now IMG_1482, where he points at the real one, then a full-screen photo of Torc from across Muckross Lake with his voice carrying on, then the climb. Music: "Born of the Sky" by Scott Buckley, quiet under his voice, up at the top (35 s). 47 s; a version without music too. Photo: Leonie Hilliard, Wikimedia Commons, CC BY-SA 4.0. Both need a credit in the caption. **Version 4 (29 Dec night, Luke):** no music; photo of Torc first (2 s, his voice over it), then him pointing; the red arrows are out because they lead to a different route; the landmarks he points out are in (white sign and bridge at 21 min, the open path at 28, the blue sign and stone steps at 31, the rock path at 39); wind down with DeepFilterNet; text in TikTok Sans in TikTok's own box. 50 s.
 
 ## Second review (29 Dec, after Luke caught the lip sync; opinions from stills every 2 seconds, not data)
 | Video | Will it do well? | Where they'd leave | What changed in version 2 |
