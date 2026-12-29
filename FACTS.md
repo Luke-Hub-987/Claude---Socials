@@ -572,3 +572,9 @@ regulations PDF), Brighton (Cancer Research UK, realbuzz guide), Belfast
 - **The refuelling amount (2016 joint position, Thomas, Erdman and Burke, the carbohydrate guidelines table, read 26 Nov):** rapid refuelling when there's under 8 hours to the next session: 1.0 to 1.2 g/kg an hour for the first 4 hours, then back to daily needs. Audio: "about 1 gram of carbs per kilo in that first meal" (75 kg about 75 g, about 250 g of cooked pasta at about 30 g per 100 g, FACTS Match day food amounts).
 - **About 6 pints (our arithmetic, 5 Dec):** 1.5 g/kg of alcohol is about 112 g for a 75 kg player; a UK pint (568 ml) of 4% lager holds about 18 g of alcohol (568 x 0.04 x 0.789), so the study dose is about 6 pints. Say "about 6 pints' worth" and never claim the study used pints.
 - **Not claimed:** anything about hangovers, sleep or hydration (not read); no "don't drink" line (P271: no preaching).
+
+## Rice Krispies and rice cakes (added 29 Dec 2026; UK retailer listings read via web search; check the pack)
+- **Rice Krispies:** 86 g of carbs and 1.2 g of fat per 100 g (Sainsbury's listing). 45 g of cereal is about 39 g of carbs; with about 150 ml of low-fat milk (about 7 g) that's over 40 g. A 30 g serving is only 26 g, so say "a big bowl".
+- **Plain rice cake (Kallo, lightly salted):** about 5.6 g of carbs each, so 30 g takes 5 or 6.
+- **Club GAA matches are 60 minutes** (our match tool's own setting); soccer 90, rugby 80.
+

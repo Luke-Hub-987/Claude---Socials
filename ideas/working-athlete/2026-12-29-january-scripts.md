@@ -1,197 +1,401 @@
 ---
-type: 6 short scripts for January, version 2 (Luke, 29 Dec: "are there better ways to hook people in?")
-status: v2, ready for Luke. Openers rebuilt from research/opening-lines-by-shape.md and a blind review (2026-12-29-hooks-candidates-review.md). He asked for scripts, so these are written out (P296: say them his own way)
-basis: research/icp-pain-lines.md, FACTS, PLAN-winners, deep review 28 Dec, the live tools on engineroomnutrition.com (read 29 Dec)
+type: 10 short scripts, FINAL (29 Dec). Replaces every earlier version
+status: ready for Luke to film. Say them his own way
+basis: Luke's talk on episode 4, research/icp-pain-lines.md, research/topic-map, research/opening-lines-by-shape.md, Briar's own rules (research/briar-cochran-*), FACTS, the live tools on engineroomnutrition.com, and a separate review of all ten (titles, audience scroll, facts)
 teleprompter: ideas/working-athlete/2026-12-29-teleprompter-january.txt
 ---
-# The link line
-The site has two free tools, and both give the answer on screen for an email:
-- **Marathon plan:** race + goal time. Gives pace, 10K sign times and gel times.
-- **Match tool:** GAA, soccer or rugby, match day or training, start time + weight. Gives times to eat, with a button to send it to the squad.
-- **Nothing for HYROX or long runs.** Gemini's "HYROX timing clock", "Sunday long-run calculator" and "long-run swap list" don't exist. "Fuel Clock" isn't a name on the site either.
+# Are the titles up to Briar's standard?
+His rules: the topic matters most; right-sized audience; an angle nobody else has; a specific benefit; keywords and few filler words; a counter-position.
+**Ours:** the other accounts say train more, eat less, or buy this. We say you're probably not unfit, it's what you ate and when, and the answer's in your own press.
 
-October's line brought 353 sign-ups in 12 days, just before Dublin: "Email us your race and goal time through the link in the bio and we'll send you one, free." It worked because it named what they give and what they get. "Full clock is in our bio" names neither. Every line here does.
+| # | Title | What it goes against | Nearest past result |
+|---|---|---|---|
+| 1 | Cereal, not dinner, before GAA at 7:30 | Dinner before training, or nothing | Dead legs 6pm, 1.8K |
+| 2 | Don't cut bread in January if you play GAA | Bread makes you fat | None close |
+| 3 | Let the 3:45 marathon pacer go | Stick with the pacer | 3:45, 56.5K |
+| 4 | Salt won't fix your 70-minute calf cramp | It's salt | Calf cramp, 2.4K |
+| 5 | Stop running 18K on a black coffee | Running on empty is fine | Worst breakfast before a long run, 3.8K |
+| 6 | Pasta at 12 is too late for a 2pm match | Pasta 2 hours before is right | Oranges, 3.4K |
+| 7 | Where the 32K marathon wall actually starts | It starts at 32K | The wall, 184K |
+| 8 | Want a 4:30 marathon? Walk every drink station | Walking means you're failing | 4:30, 25.7K |
+| 9 | Want to quit your marathon at 30K? Wait 10 minutes | You're weak | 30K walk 11.1K; quit 48.7K |
+| 10 | One gel an hour is too few for a marathon | One's plenty | The fourth hour, 63.6K |
 
-**Where it goes:** last, after the food. Asks in the middle lost viewers on 12 and 21 November. **One test:** the marathon one on 20 Jan has it a third of the way in, which is where it sat in the 3:45 reel that brought 50 sign-ups in a day. Compare sign-ups per 1,000 views with 27 Jan.
+# What the separate review changed
+- **Two dropped:** soccer dead legs (the GAA one again) and the nervous 10am match (our own tool tells them to eat 2 bagels, so the video and the tool disagreed).
+- **Cramp:** the script said a banana won't help, then told them to have a banana. Fixed. The line about tested runners' salt is out, because it isn't sourced in FACTS.
+- **Black coffee:** the script never mentioned coffee. It does now.
+- **Bread:** the extra running came from 2 days of carbs, so it's the day before as well. 14 days off does cost some fitness, so it's "it mightn't be".
+- **3:45:** "you'll catch them" is now "you might".
+- **The ask:** none of them said there's an email. Script 1 does now.
 
-# Version 2: what the review changed
-- **Openers:** 29 of our reels by first line. Belief killed at once: median 31% skip. "If you're running a marathon..." plus something that sounds wrong: 38%. A scene with no surprise: 42%, which is how most of v1 opened. Loose comparison: different months and audiences.
-- **Rule:** "If you're..." only when the next words sound wrong. Title and first line do different jobs, one the moment and one the surprise.
-- **HYROX midday reel dropped** (blind review's weakest, and mine): one unchecked pain line, a narrow start time, no tool on the site. The podcast clip on 11 January covers HYROX. Bring it back with a real athlete's story.
-- **Two openers filmed for each.** Post the first. If skip is over 40% at 24 hours, re-cut with the second as a new trial (P276).
+# The one test
+3 has the ask a third of the way in, like October's 3:45. 8 is the same kind of reel with the ask at the end. In October the early ask cost the 4:30 reel viewers (35% to 15% at 0:40) and brought the 3:45 one a lot of emails. Compare sign-ups per 1,000 views.
 
 # Dates
 | Date | ERN post |
 |---|---|
-| Mon 4 | Podcast clip: GAA |
-| Wed 6 | Script 1 |
+| Mon 4 Jan | Podcast clip: GAA |
+| Wed 6 | 1 |
 | Fri 8 | Podcast clip: long run |
+| Sun 10 | 2 |
 | Mon 11 | Podcast clip: HYROX |
 | Wed 13 | Luke's race food (with his own page) |
-| Mon 18 | Nothing. Luke's race is on his own page |
-| Wed 20 | Script 2 |
-| Fri 22 | Script 3 |
-| Sun 24 | Script 4 |
-| Wed 27 | Script 5 (this is the gel post; no separate repost) |
-| Fri 29 | Script 6 |
+| Mon 18 | 3 |
+| Wed 20 | 4 |
+| Fri 22 | 5 |
+| Sun 24 | 6 |
+| Wed 27 | 7 |
+| Mon 1 Feb | 8 |
+| Fri 5 Feb | 9 |
+| Wed 10 Feb | 10 |
 
-# Council (written by Claude, using their published ideas, not their actual review)
-- **Briar Cochran (say who it's for, open one gap):** line one is the moment itself. Cut the "Here's how it happens" and "Everyone blames" lines that slowed theirs down.
-- **Caleb Ralston (trust before the ask):** give the whole answer, then ask. Don't slip the bar into every video. "Dry rice carbs" came out of all of them.
-- **Cashvertising (Whitman):** fear of being seen to be finished, or of wasted months, is the want under every title; the relief is that it's probably not your fitness.
-- **Hopkins (test one thing):** the early ask runs on one video only.
-- **Contrarian:** 1 and 6 give the same food answer. Kept, 23 days apart, because the questions are different. If 1 flops, change 6 before posting.
-- **Outsider:** "white bagel with jam" beats "30 grams of plain dry carbs". Every amount is now a food.
-- **Verdict:** film all six, one ask each, all in the car. Our 16 car reels had a median of 44K views and the 10 house ones 22K (partly timing). Length: about 32 to 40 seconds with the ask, a bit over our 26 to 33.
+If skip is over 40% at 24 hours, re-cut with the second opener as a new trial. The October gel reel can go out again after 10 February.
 
-# Facts, and where they come from
+# Facts
 | Said | Source |
 |---|---|
-| Lunch at 1, white bagel at 6, dinner after, for 7:30 training | Our match tool: 1pm big meal; 6pm 40 to 50 g, "a toasted white bagel with honey or jam" |
-| 2pm match: finished by 10:30, 30 g after the warm-up, 30 g at half-time | Match tool (3.5 hours, 20 minutes before, half-time) |
-| 2 white bagels with jam and juice, about 150 g | Our marathon page |
-| 6 jelly babies about 30 g; banana about 25 g; 2 orange wedges about 4 g | FACTS |
-| About 3 hours of carbs, about 32K at 4-hour pace | FACTS, the fourth hour |
-| Gels at 20 minutes then every 30, last at 3:20 for 4 hours | FACTS and our marathon tool |
-| 5 gels by 25K at 4-hour pace | Our sum: 25K is about 2:22; gels at 0:20, 0:50, 1:20, 1:50, 2:20 |
-| Fat is slow to leave the stomach | FACTS (2016 position: high fat may upset the stomach) |
+| Big bowl of Rice Krispies and low-fat milk, over 40 g | FACTS: 45 g of cereal and about 150 ml of milk |
+| About a third more hard running after 2 days of high carbs, 6 players | FACTS, Balsom 1999 |
+| 3:45: 54:00, 1:46, 2:39, 3:32; 5:20 then 5:13 | Our live tool |
+| Cramp: tired muscle is the best explanation, stretching is the best treatment, nothing reliably prevents it | FACTS, Cramp |
+| 30 g after the warm-up and at half-time | FACTS, Harper 2017; match tool |
+| Bagel, honey, bit of salt an hour before | Luke, episode 4; 2016 guideline |
+| Match at 2: done by 10:30 | Match tool |
+| 12 wedges to a banana, orange cut in 8 | FACTS: about 2 g a wedge, 25 g a banana |
+| 3 hours of carbs, about 32K at 4-hour pace; gels at 20 minutes then every 30 | FACTS, the fourth hour; marathon tool |
+| 4:30: 1:05, 2:08, 3:11, 4:14 with 20-second walks costing about 15 seconds | Our live tool; 20 Oct script |
+| Cyclists, 3 hours with no carbs, blood sugar down by nearly half, effort harder | FACTS, Nybo 2003 (6 men) |
+| Dublin and Liverpool: about 24 g an hour on average, a gel about 30 g | FACTS, Pugh 2018 (96 runners) |
 
-**Not medical advice:** the match tool already says under-18s and people with diabetes should check with a dietitian or GP.
 
-## 1. Wed 6 Jan: Where dead legs at 7:30pm training actually start
-- 124 words, about 41 seconds. Link: Match tool, set to Training.
-- Photo at the start: Wet floodlit pitch, one player bent over.
-- What changed: The title used to give the answer away. Now it asks where, and the first line tells them the habit they're proud of is doing the damage.
+## 1. Wed 6 Jan: Cereal, not dinner, before GAA at 7:30
 
-"If you eat light all day so you'll feel light at training, it's doing the opposite."
+170 words, about 55 seconds. Photo at the start: Dark wet pitch, players mid-run under lights.
+Title: Changed. The question version could be answered in a second.
 
-"You've a salad at 1, maybe a protein bar at 4, and you feel grand. Then 20 minutes in, your legs are like concrete, and you think you're just unfit."
+**[Hook]**
+"If you're in the door at 6, starving, and training's at half 7, you've two choices and they're both bad."
 
-"A lot of the time there's just nothing in them. You're only meant to be light for the last hour or so, not the whole day."
+**[Pain]**
+"If you eat your dinner, you can feel it in every sprint. If you don't, you're last in the runs, and some young lad's asking are you alright."
 
-"So have a proper lunch at 1, rice or pasta. Then a white bagel with jam at 6, and your dinner when you get home."
+**[Answer + save]**
+"What I'd do is have a big bowl of Rice Krispies and low-fat milk. There's over 40 grams of carbs in it and hardly any fat, so it's light enough to run on. Save that for Tuesday."
 
-"What time are you training at? Put it in at the link in our bio with your weight, and you'll get your own times to eat, free."
+**[Dream]**
+"You've something left for the last few runs then, and your dinner's still there when you get home."
 
-**Second opener to film (10 seconds):** "You ate light all day so you'd feel light at training, and 20 minutes in your legs are like concrete."
+**[Rehook + last bit]**
+"The only thing is, it won't make up for having a few leaves at lunch. So have rice or pasta or whatever, around 1."
 
-**Card (rows come in as he says them):** 7:30PM TRAINING / 1:00 · Big lunch: rice, pasta or a wrap / 6:00 · White bagel with jam / 9:00 · Dinner
+**[CTA]**
+"If you're sick of being last in the runs, there's a free thing at the link in our bio. Put in your weight and what time you're training, and it tells you what to eat and when. All it wants is your email."
 
-**Caption:** Eating light all day before 7:30pm GAA, soccer or rugby training is why a lot of legs are gone after 20 minutes. Your own times to eat, by weight and start time, are free at the link in our bio.
+**Second opener, filmed on its own:** "If your first few weeks back at GAA are a disaster, it mightn't just be the Christmas pints."
 
-**Pinned comment:** What have you eaten so far today, and what time are you training at?
+**Card:** GAA AT 7:30 / 1:00 · Rice or pasta / 6:00 · Big bowl of cereal, low-fat milk / 9:00 · Dinner
 
-## 2. Wed 20 Jan: 16 weeks of marathon training, walking at 32K
-- 135 words, about 45 seconds. Link: Marathon plan (THE TEST: the ask goes in early here).
-- Photo at the start: One runner walking on a wet road, others going past.
-- What changed: Luke's call-out is back, because a spring marathon is a real date. The fear is on screen and the surprise is in the first line.
+**Caption:** In the door at 6 and GAA training at 7:30? Have the cereal and leave the dinner for after. Your own times to eat are free at the link in our bio.
 
-"If you're running a marathon this spring, the time to worry about 32K is 20 minutes in, when you feel brilliant."
+**Pinned comment:** What do you eat before training, honestly?
 
-"Because you can do all 16 weeks and still be walking at 32K, watching the 4-hour pacer go by you."
+## 2. Sun 10 Jan: Don't cut bread in January if you play GAA
 
-"It's probably not your training. You start with about 3 hours of carbs in you, and at 4-hour pace, 3 hours is around 32K."
+191 words, about 62 seconds. Photo at the start: One player bent over on a floodlit pitch.
+Title: New. Carbs and weight was the top topic in the research.
 
-"If you've a different goal, put your race and your time in at the link in our bio and you'll get your own plan, free. Right, here's 4 hours."
+**[Hook]**
+"If you're trying to lose a bit after Christmas, keep eating the bread."
 
-"Your first gel goes in at 20 minutes, when you don't want it. Then one every half an hour, and your last one at 3:20. The one you don't feel like at 50 minutes is the one you'll want at 32K."
+**[Pain]**
+"You know how it goes. You cut out the bread and the spuds, you're grand for about 4 days, and then you go training and there's nothing there. And you think you got unfit over Christmas."
 
-**Second opener to film (10 seconds):** "You did all 16 weeks, and at 32K you're walking, and the 4-hour pacer goes by you."
+**[Turn]**
+"I used to think like that as well. Run the arse off myself, eat nothing, and I'd be skinny."
 
-**Card (rows come in as he says them):** 4-HOUR MARATHON: YOUR GELS / 0:20 · 0:50 / 1:20 · 1:50 · 2:20 / 2:50 · 3:20 last one / 30g gels, a few sips of water
+**[Proof]**
+"But there was a small test done with 6 soccer players. After 2 days of loads of carbs, they did about a third more hard running than when they'd cut them."
 
-**Caption:** 16 weeks of marathon training and you're walking at 32K, and it's usually not the training. Put your race and goal time in at the link in our bio for your own pace and gel plan, free.
+**[Answer + save]**
+"So have the bread and the spuds the day before you train, and the day of it. And if you're training Tuesday and Thursday with a match on Sunday, that's most of the week. Save that one."
 
-**Pinned comment:** Where did it go wrong in your last marathon? Tell us the K.
+**[Dream]**
+"You'll get through training, and you won't be standing at the press at 10 o'clock eating whatever's in it."
 
-## 3. Fri 22 Jan: Your long run doesn't go wrong at 14K
-- 126 words, about 42 seconds. Link: Marathon plan.
-- Photo at the start: One runner on a grey country road, stopped.
-- What changed: The old title told them where it goes wrong in general. This one says they've the wrong spot, so they want to know the right one.
+**[CTA]**
+"If you want to know how much for your size, put in your weight and what time you're training at the link in our bio. It tells you what to eat and when, and it's free."
 
-"If you're walking the end of your long runs, don't blame your legs. I'd say it went wrong before you left the house."
+**Second opener, filmed on its own:** "It mightn't be the two weeks off. It might be the bread you stopped eating."
 
-"You'd your dinner at 7, then a black coffee in the morning and out the door. So you're grand for the first 10K, and by 14 there's nothing there."
+**Card:** TRAINING TUE + THU / Mon + Wed · Bread, spuds, rice / Tue + Thu · Same again, lunch around 1 / About a third more hard running (6 players)
 
-"Have a white bagel with jam an hour before. That'll get you started, but it mightn't get you home."
+**Caption:** Cutting bread and spuds in January, and wondering why you're dead at GAA training? Your own times and amounts are free at the link in our bio.
 
-"So bring food with you. Have a gel or 6 jelly babies at 20 minutes, and again every half an hour, even if you feel good."
+**Pinned comment:** What have you cut out for January?
 
-"Doing a marathon this spring? Put your race and your goal time in at the link in our bio, and you'll get your own pace and gel plan, free."
+## 3. Mon 18 Jan: Let the 3:45 marathon pacer go
 
-**Second opener to film (10 seconds):** "You've to walk the last 4K home, and you're blaming your legs. I'd say it went wrong before you left the house."
+196 words, about 63 seconds. Photo at the start: A pacer's flag ahead of one runner.
+Title: New. The October version did 56.5K and gave you your best day for emails.
 
-**Card (rows come in as he says them):** SUNDAY LONG RUN / 1 hour before · White bagel, jam, coffee / 20 minutes in · Gel or 6 jelly babies / Every 30 minutes · Same again
+**[Hook]**
+"If you're running a marathon this spring and you want 3:45, that pacer should be well ahead of you after 10K."
 
-**Caption:** If your Sunday long run falls apart around 14K, look at what you had before it. Training for a spring marathon? Your own pace and gel plan is free at the link in our bio.
+**[Pain]**
+"Because if you go with them from the start, there's a good chance you're walking at 32K. And it's not that you weren't able for it, you just went too early."
+
+**[Loop]**
+"And you're probably closer to them than you think. I'll tell you why in a minute."
+
+**[CTA, early]**
+"If you're not going for 3:45, put in your race and your own time at the link in our bio and you'll get your 4 times, free. Right, here's 3:45."
+
+**[Answer + save]**
+"Write these on your hand. 54 minutes at 10K, 1:46 at 20, 2:39 at 30, and 3:32 at 40. Save that for race week."
+
+**[More]**
+"It's 5:20 a K on your watch for the first 10, and loads of people are going to go by you. Then it's 5:13 from there to 40."
+
+**[Rehook + dream]**
+"So the reason you're closer is that the pacer went over the start line before you, maybe a minute before. You don't need to chase that minute. Hold your pace, and you might even catch them near the end, when a lot of people are walking."
+
+**Second opener, filmed on its own:** "If you want to run 3:45, don't run with the 3:45 pacer."
+
+**Card:** 3:45 ON YOUR HAND / 10K · 54:00 / 20K · 1:46 / 30K · 2:39 / 40K · 3:32
+
+**Caption:** Running a 3:45 marathon this spring? Let the pacer go. Your own 4 times, for your race and your goal, are free at the link in our bio.
+
+**Pinned comment:** What time are you going for, and where?
+
+## 4. Wed 20 Jan: Salt won't fix your 70-minute calf cramp
+
+187 words, about 60 seconds. Photo at the start: Player down on the grass holding a calf.
+Title: New. Late cramp was the loudest complaint in the team sport research.
+
+**[Hook]**
+"If you cramp late in soccer matches, it's probably not the salt."
+
+**[Pain]**
+"You go for a ball at 70 minutes, your calf goes into a knot, and you're on the grass with the whole sideline looking at you. And someone runs on with a salt tablet."
+
+**[Turn]**
+"The best explanation for it is that the muscle's just tired. So the salt's not going to do much for you there and then."
+
+**[Answer + save]**
+"What does help is stretching it. Straight leg, pull your toes back towards you, and hold it until it lets go. Save that for Sunday."
+
+**[Rehook + last bit]**
+"But you'd rather not be on the grass at all. So you want to be less tired by 70 minutes, and that's carbs. About 30 grams after the warm-up, and the same again at half-time."
+
+**[Dream]**
+"I can't promise you it'll never go again, but you've a better chance of finishing the match on your feet."
+
+**[CTA]**
+"Put in your weight and your kick-off time at the link in our bio, and it'll give you what to eat before the match and at half-time. It's free, and you can send it to the lads."
+
+**Second opener, filmed on its own:** "You go for a ball at 70 minutes, your calf goes into a knot, and the whole sideline's looking at you."
+
+**Card:** CRAMP AT 70 MINUTES / Now · Stretch it, toes back / After the warm-up · 30g carbs / Half-time · 30g carbs
+
+**Caption:** Calf cramp at 70 minutes of a soccer match usually isn't about salt. Your own match-day times are free at the link in our bio.
+
+**Pinned comment:** Who on your team always goes down with cramp?
+
+## 5. Fri 22 Jan: Stop running 18K on a black coffee
+
+184 words, about 59 seconds. Photo at the start: One runner on a grey country road, stopped.
+Title: Changed. "Why you're walking home from your long run" had no distance, food or fight in it.
+
+**[Hook]**
+"If you're doing your long runs on just a black coffee, that could be why you're walking the end of them."
+
+**[Pain]**
+"You're grand up to 10K, and by 14 you just want to sit down on a wall. And you're thinking, how am I ever going to do a marathon?"
+
+**[Turn]**
+"Any time I've wanted to call it quits, it was hardly ever my calf or my hamstring. The fuel is what keeps you going."
+
+**[Answer + save]**
+"So have the coffee, but have a bagel with it, with honey and a bit of salt on it, about an hour before. Save that for Sunday."
+
+**[Rehook + last bit]**
+"And look, if you're out the door at 7, you're not getting up at 6 for a bagel. So have a big glass of orange juice with the coffee, and bring a few gels and start them early."
+
+**[Dream]**
+"You might actually get home feeling like you could've kept going."
+
+**[CTA]**
+"If you've a marathon coming up, put in your race and your goal time at the link in our bio. You'll get your own gel times, free, and you can practise them on Sundays."
+
+**Second opener, filmed on its own:** "Any time I've wanted to call it quits on a run, it was hardly ever my legs."
+
+**Card:** 18K ON SUNDAY / 1 hour before · Coffee, bagel, honey, salt / No time? · Coffee, big glass of orange juice / On the run · A few gels, start early
+
+**Caption:** If you do your long run on a black coffee, have a look at what happens around 14K. Marathon coming up? Your own gel times are free at the link in our bio.
 
 **Pinned comment:** What do you have before your long run? Be honest.
 
-## 4. Sun 24 Jan: Don't eat lunch before a 2pm match
-- 129 words, about 43 seconds. Link: Match tool, set to Match day.
-- Photo at the start: Sub on a muddy sideline taking off a bib.
-- What changed: The title and the first line both used to be about getting subbed. Now one's an order that sounds wrong, and the other's the moment.
+## 6. Sun 24 Jan: Pasta at 12 is too late for a 2pm match
 
-"10 minutes into the second half there's a lad taking off his bib, and you know it's you coming off."
+172 words, about 55 seconds. Photo at the start: Sub on a muddy sideline taking off a bib.
+Title: Changed. It has the food and the time in it now.
 
-"You'd a fry at 12, because 2 o'clock is an awful time for a match. You were still full of it at throw-in, and by half-time you'd nothing left."
+**[Hook]**
+"If you've a match at 2, don't have your lunch at 12. Have it at half 10."
 
-"So don't have lunch. Have a big feed earlier, and be finished by half 10. Two white bagels with jam and a glass of juice."
+**[Pain]**
+"Because 10 minutes into the second half there's a lad taking off his bib, and there's always someone on the bench who can replace you."
 
-"Then have a banana or 6 jelly babies after the warm-up, and the same again at half-time. The two bits of orange are only about 4 grams of carbs, and you want about 30."
+**[Turn]**
+"And you could've done nearly everything right. You had the pasta and all, you just had it too late, so you can still be full of it at throw-in."
 
-"Put your throw-in time and your weight in at the link in our bio, and you'll get your own times, free."
+**[Answer + save]**
+"So half 10, a big bowl of pasta, or 2 bagels with jam and a glass of juice. Then a banana after the warm-up. Save that for the weekend."
 
-**Second opener to film (10 seconds):** "If you've a match at 2 o'clock, don't eat lunch."
+**[Rehook + dream]**
+"And at half-time it's always the oranges. Cut one in 8 and you'd need about 12 wedges to match one banana, so bring another one. Then you've something left when the manager's looking down the bench."
 
-**Card (rows come in as he says them):** 2PM MATCH / By 10:30 · 2 white bagels, jam, juice / 1:40 · Banana or 6 jelly babies / Half-time · Same again
+**[CTA]**
+"How much you need depends on your size, so put in your weight and your throw-in time at the link in our bio. It's free, and there's a button there to send it to the lads."
 
-**Caption:** What to eat before a 2pm match in GAA, soccer or rugby, and why a fry at 12 is the wrong lunch. Put your throw-in time and weight in at the link in our bio for your own times, free.
+**Second opener, filmed on its own:** "10 minutes into the second half there's a lad taking off his bib, and you know it's you coming off."
 
-**Pinned comment:** What's the worst thing you've seen someone eat before a match?
+**Card:** MATCH AT 2 / 10:30 · Pasta, or 2 bagels, jam, juice / After the warm-up · Banana / Half-time · Banana
 
-## 5. Wed 27 Jan: Can't face another gel in a marathon?
-- 109 words, about 36 seconds. Link: Marathon plan.
-- Photo at the start: A hand holding a half-finished gel, no brand showing.
-- What changed: The first line used to be the title read out. Now it ends on something they didn't expect.
+**Caption:** Match at 2pm? You could be eating the right thing at the wrong time. GAA, soccer or rugby, your own times are free at the link in our bio.
 
-"At 25K you know you need a gel, and your stomach turns just looking at it. So don't take it."
+**Pinned comment:** What time do you eat before a 2 o'clock match?
 
-"Have 6 jelly babies instead. It's the same 30 grams of carbs, but you're chewing something, and it's not another warm gel."
+## 7. Wed 27 Jan: Where the 32K marathon wall actually starts
 
-"Don't wait until 25K to do it, though. Swap every second one from the start, with a few sips of water."
+175 words, about 56 seconds. Photo at the start: One runner walking on a wet road, others going past.
+Title: Changed from "16 weeks of marathon training, walking at 32K". That one had the pain but no surprise. This is the shape of your 184K one. Keep the old one as the second title to test.
 
-"And try it on your next two long runs first, never for the first time on race day."
+**[Hook]**
+"If you're running a marathon this spring, the time to worry about 32K is 20 minutes in, when you feel brilliant."
 
-"For what time to take each one, put your race and your goal time in at the link in our bio, and you'll get your own plan, free."
+**[Pain]**
+"Because you can do all 16 weeks and still be walking at 32K, looking at your pacer's flag going off up the road."
 
-**Second opener to film (10 seconds):** "If you can't face another gel after 20K, stop taking them. Well, every second one."
+**[Answer]**
+"You start off with about 3 hours of carbs in you, and at 4-hour pace that can be gone by 32K. So your first gel goes in at 20 minutes, even though you don't want it."
 
-**Card (rows come in as he says them):** SICK OF GELS? / 0:20 · Gel / 0:50 · 6 jelly babies / 1:20 · Gel / Keep swapping, every 30 minutes
+**[Save]**
+"Then one every half an hour, if they're 30 gram ones. Do it on the clock, don't be waiting around until you feel hungry. Save that for race week."
 
-**Caption:** Can't face another gel in a marathon? Swap every second one for 6 jelly babies and try it on your long runs first. Your own marathon gel times are free at the link in our bio.
+**[Rehook + dream]**
+"The hard ones are from 25K on, because you're sick of them. But they're the ones that give you a chance of running past people at 32K."
 
-**Pinned comment:** Which gel can you not look at any more?
+**[CTA]**
+"Don't be guessing it after 16 weeks of training. Put in your race and your goal time at the link in our bio, and you'll get your own paces and gel times, free. We've sent over 100 of them."
 
-## 6. Fri 29 Jan: Home at 6, starving, GAA training at 7:30
-- 96 words, about 32 seconds. Link: Match tool, set to Training.
-- Photo at the start: Dark wet pitch, players mid-run under lights.
-- What changed: Everyone answers "before or after" in a second and scrolls on. This one leaves them wondering what the third option is.
+**Second opener, filmed on its own:** "You can do all 16 weeks and still be walking at 32K."
 
-"If you eat the dinner you'll feel it in every sprint, and if you don't, you're gone after 20 minutes."
+**Card:** 4-HOUR MARATHON, 30G GELS / 0:20 · 0:50 · 1:20 · 1:50 / 2:20 · 2:50 / 3:20 · Last one
 
-"So I wouldn't do either."
+**Caption:** Where the 32K marathon wall actually starts, and it isn't at 32K. Your own paces and gel times are free at the link in our bio.
 
-"Move the big meal to your lunch, around 1, with rice or pasta. Then when you get in at 6, have a white bagel with jam. It'll take the edge off, and it's light enough to run on."
+**Pinned comment:** Where did it go wrong in your last marathon? Tell us the K.
 
-"Then have your dinner when you get home after."
+## 8. Mon 1 Feb: Want a 4:30 marathon? Walk every drink station
 
-"Put in your weight and what time you're training at the link in our bio, and you'll get your own times to eat, free."
+175 words, about 56 seconds. Photo at the start: One runner walking through a drinks table.
+Title: New. The October version did 25.7K and had the lowest skip of your goal-time reels (37%).
 
-**Second opener to film (10 seconds):** "You're training at half 7 and you're home at 6. Do you eat your dinner or not?"
+**[Hook]**
+"If you're going for 4:30, you don't have to run the whole thing."
 
-**Card (rows come in as he says them):** DINNER BEFORE OR AFTER? / 1:00 · Big meal: rice or pasta / 6:00 · White bagel with jam / 9:00 · Dinner
+**[Pain]**
+"If you run through the drink stations, you get about a mouthful of water, the rest goes down your top, and your gel's just stuck there."
 
-**Caption:** Dinner before or after 7:30pm GAA training? Put your weight and start time in at the link in our bio and get your own times to eat, free.
+**[Answer + save]**
+"So walk every one of them, from the first table to the last. It's about 20 seconds, you get the whole cup, and the gel goes down properly. Save that one."
 
-**Pinned comment:** Before or after? Say which.
+**[Rehook]**
+"Now, you'll see the 4:30 pacer going off without you, and you'll hate it."
+
+**[Last bit]**
+"But it only costs you about 15 seconds each time, and that's already in the plan. So it's 1:05 at 10K, 2:08 at 20, 3:11 at 30, and 4:14 at 40, and that's with the walks."
+
+**[Dream]**
+"Then you've a much better chance of still running at 35K, when a lot of people are walking and they've no choice."
+
+**[CTA]**
+"If you're going for a different time, put in your race and your goal at the link in our bio. You'll get your own 4 times and when to take your gels, free."
+
+**Second opener, filmed on its own:** "If you're going for 4:30, you should be losing the pacer at every drink station."
+
+**Card:** 4:30, WALKS INCLUDED / 10K · 1:05 / 20K · 2:08 / 30K · 3:11 / 40K · 4:14
+
+**Caption:** Want to run a 4:30 marathon? Walk every drink station, it's in the plan. Your own times for your race and your goal are free at the link in our bio.
+
+**Pinned comment:** Do you walk the drink stations or run through them?
+
+## 9. Fri 5 Feb: Want to quit your marathon at 30K? Wait 10 minutes
+
+194 words, about 63 seconds. Photo at the start: One runner, hands on hips, on an empty road.
+Title: New. The two versions of this did 11.1K and 48.7K.
+
+**[Hook]**
+"That voice telling you to walk at 30K isn't you being weak. A lot of the time, you're just low on fuel."
+
+**[Pain]**
+"And it's very good at it. It's like, just walk this hill, you'll get going again after. Or why am I even doing this. I'm never doing this again."
+
+**[Proof]**
+"They had cyclists go for 3 hours with no carbs, and their blood sugar dropped by nearly half, and it all just felt harder."
+
+**[Answer + save]**
+"So you don't decide anything for 10 minutes. Have a gel and a bit of water, get yourself to the next lamppost, and then the one after that. Save that, because you won't remember it at 30K."
+
+**[Rehook + last bit]**
+"There's nothing magic about the 10 minutes. It's just to give the gel a chance, because you're a terrible judge of it when you're that low."
+
+**[Dream]**
+"And you'll be going by people the whole time, because everyone else is listening to theirs."
+
+**[CTA]**
+"It's a lot easier if you don't get that low in the first place. So put in your race and your goal time at the link in our bio, and you'll get every gel time for your own marathon, free."
+
+**Second opener, filmed on its own:** "If you're running a marathon this spring, there's going to be a point around 30K where you nearly talk yourself into walking."
+
+**Card:** 30K, WANT TO WALK? / Now · Gel and a bit of water / Next lamppost, then the next / 10 minutes · Then decide
+
+**Caption:** Wanting to quit your marathon at 30K doesn't mean you're weak. Your own gel times are free at the link in our bio. If you're dizzy, confused or you've chest pain, that's different: stop and get help.
+
+**Pinned comment:** What does yours say to you at 30K?
+
+## 10. Wed 10 Feb: One gel an hour is too few for a marathon
+
+157 words, about 51 seconds. Photo at the start: A hand holding one gel, no brand showing.
+Title: New. Real numbers from 96 Dublin and Liverpool runners.
+
+**[Hook]**
+"They asked runners after the Dublin and Liverpool marathons what they took, and on average it wasn't even one gel an hour."
+
+**[Pain]**
+"And then you get to 30K, your legs are gone, and you think you didn't do enough long runs."
+
+**[Turn]**
+"You might've done plenty. You just weren't taking in enough to get you home."
+
+**[Answer + save]**
+"I'd be aiming for 2 an hour, if they're 30 gram ones. So that's one every half an hour. Save that for your next long run."
+
+**[Rehook + last bit]**
+"But don't be going from 1 to 2 on race day, because your stomach will let you know all about it. Start doing it on your long runs now, so it's nothing new."
+
+**[Dream]**
+"Then you get to 30K and you've still something to run on."
+
+**[CTA]**
+"How many you need to carry depends on your time. Put in your race and your goal time at the link in our bio, and you'll get every gel time, free."
+
+**Second opener, filmed on its own:** "If you're running a marathon in around 4 hours, there's a good chance you're not even taking one gel an hour."
+
+**Card:** GELS AN HOUR / Dublin + Liverpool average · Under 1 / What I'd aim for · 2 / Start on your long runs
+
+**Caption:** Runners at the Dublin and Liverpool marathons averaged less than one gel an hour. Your own gel times, for your race and your goal, are free at the link in our bio.
+
+**Pinned comment:** How many gels did you take in your last marathon?

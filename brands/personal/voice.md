@@ -29,6 +29,17 @@ Luke: "I'm kind of losing that... it needs me more of my own kind of voice." Sou
 - "Three minutes doesn't sound like a lot. But my god, in a marathon that is a lot."
 - "Nothing instils more confidence in me than someone saying it's a strong field this year."
 
+**From episode 4 (29 Dec), how he gives advice:**
+- "Don't be waiting around until you feel hungry."
+- "There's always someone on the bench who can probably replace you."
+- "I previously would have thought of it like, just run the arse off myself, eat nothing, and I'm gonna be skinny."
+- "Literally having a few leaves there for your lunch and relying on whatever carbs you've already stored."
+- "The only time I've ever really wanted to call it quits... is usually just because of how I feel."
+- "The fuel is like what keeps you going."
+- "Not to give people homework, but for a run that long, what I'd probably do is..."
+- "If you don't want to be working it out yourself, there's a free thing on our website."
+- "It's perfect for after."
+
 **Words he uses:** kind of, kinda, let's say, actually, definitely, obviously, fairly, pretty, I often find, in my opinion, like yourself, fella, lads, a rake of, grand, rotten, sick (as in disgusting), cooked, fit to burst, belted by, Christ, my god, sure.
 **Jamie's:** "an absolute shell of myself", "where are the big bodies?", "fire two back the hatch", "good crack", "class", "yoke", "sure this is grand".
 
