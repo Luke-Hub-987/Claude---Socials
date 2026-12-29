@@ -164,7 +164,7 @@ If skip is over 40% at 24 hours, re-cut with the second opener as a new trial.
 
 ## 4. Sun 24 Jan: You're eating too late for a 2pm match
 
-162 words, about 52 seconds. Photo at the start: Sub on a muddy sideline taking off a bib.
+163 words, about 53 seconds. Photo at the start: Sub on a muddy sideline taking off a bib.
 
 **[Hook]**
 "If you've a match at 2, don't have your lunch at 12. Have it at half 10."
@@ -179,7 +179,7 @@ If skip is over 40% at 24 hours, re-cut with the second opener as a new trial.
 "So half 10, a big bowl of pasta, or 2 bagels with jam and a glass of juice. Then a banana after the warm-up. Save that for Sunday."
 
 **[Rehook + dream]**
-"And at half-time it's always the oranges. You'd need about 12 wedges to get what's in one banana, so bring another one. Then you've something left when he's looking down the bench."
+"And at half-time it's always the oranges. You'd need about 12 wedges to get what's in one banana, so bring another one. Then you've something left when the manager's looking down the bench."
 
 **[CTA]**
 "How much you need depends on your size, so put in your weight and your throw-in time at the link in our bio. It's free, and there's a button there to send it to the lads."
