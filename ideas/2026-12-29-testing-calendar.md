@@ -12,6 +12,9 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 
 **The plain version matters most.** It's Luke in the car with a title and nothing else. If it does as well as the edited one, we stop editing.
 
+## Checked on 30 Dec: Luke has no changes to the 18 new files, so they go out in the order below
+Quick one-shots first, because they pick what gets filmed. Then each talking video, then the carousels. The same idea never runs twice in a row, and its formats are at least 3 days apart. The 4 talking videos pass the edit scorecard at 97 to 98 (`eval/README.md`). The plain versions were re-made from the tight cuts, so the only difference is the edit.
+
 ## The four looks (`motion/formats/takes.py`)
 | Take | Look | Length |
 |---|---|---|
@@ -54,7 +57,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | Wed 27 | Pasta, plain (trial) | Did the edit help? |
 | Thu 28 | One-shot: black coffee (trial) | One-shot against talking |
 | Sat 30 | One-shot: pasta (trial) | One-shot against talking |
-| Sun 31 | Pasta, photo carousel (profile) | Carousel against reel |
+| Wed 3 Feb | Pasta, photo carousel (profile) | Carousel against reel |
 | Mon 1, Fri 5, Wed 10 Feb | The 3 unfilmed ideas that got the most saves, filmed in the winning look | |
 
 - **Filming before 1 Feb: one evening, Sat 23 or Sun 24 Jan, 3 takes.** The other two unfilmed ideas are dropped unless they win.

@@ -17,6 +17,11 @@ every posted video.
 ## LUKE'S VOICE AND EVERY SPORT (Luke, 28 Dec, P296 and P297; these win over every script rule below)
 **Luke talks first: send him one question and the safe facts, he answers out loud, and we cut his words. Don't write him sentences.** Read "How Luke really talks" in `brands/personal/voice.md` before writing anything he'll say. Never money, tax or debt metaphors ("costs you nothing", "pay it back with interest", "you owe"); never clever lines. P199, P202 and the retired checks no longer apply. **Not marathons by default:** the lane is fuel for every endurance and field sport; each batch covers at least 3.
 
+## EVERY TIME, WITHOUT BEING ASKED (Luke, 30 Dec, P319 and P320)
+**1. Grade it before Luke sees it (`eval/README.md`).** Ideas: `eval/ideas.py`. Scripts: `eval/score.py`. Edits: `eval/edit.py <video> eval/match/<name>.csv`; fix and grade again until it passes, then tell him the score and the weakest seconds. If it disagrees with Luke, change the question.
+**2. The Sweat Equity advice is standing (P320):** own a term (the hand plan), named series, one idea in several formats tested as one-shots first, a second format for a winner within 7 days, titles that state or compare, something only we have, events, and what will people need next.
+**The approved look (Luke, 30 Dec: "really, really good"):** the 30 Dec cereal, bread, black coffee and pasta videos, `motion/formats/takes.py`. New videos copy it.
+
 ## FIRST OF ALL: `CORE.md` (Luke, 1 Dec; its top section, tension -> desire -> action from the Life-Force 8, is Luke's 3 Dec rule, P260)
 **Then `SCRIPT-CORE.md` (Luke, 1 Dec): the 10 script rules (their question as line one, the question chain, pain better than they can say it, sell to the point of deprivation). Batch workflow: `ideas/2026-12-01-batch-workflow.md`.**
 **The 10 rules our own numbers back, with the winners and losers table. Read it before every title, script or edit; it decides.** `principles.md` and `GATE.md` stay as the archive and the automatic checks.
@@ -233,6 +238,8 @@ a new cause becomes a new row in the same turn.**
 ## Current state (update this every session; older entries in `ideas/state-archive.md`)
 
 **As of 4 November 2026.**
+
+**30 Dec, later: Luke likes the new videos and has no changes. The edit scorecard is built and tested on his own verdicts (6 rejected versions sent back, 4 approved ones pass at 97 to 98). Posting order for the 18: `ideas/2026-12-29-testing-calendar.md`. The 3:45 green screen (8 Jan) fails it on 13 quiet gaps, so it's re-cut in the new look first. The 4 plain versions are re-made from the tight cuts. The pacer carousel's slide 3 is now "The 3:45 hand plan".**
 
 **30 Dec (P318; Luke: "no stock photos to be used ever"): everything rebuilt with real press and food photos and sent: the 4 talking videos (big cut-outs now pop in round him in the hook), all 10 one-shots (TikTok's own text) and the 4 carousels (pasta, cereal, 3:45 pacer, studies; 6 slides each). Photo review: `ideas/2026-12-30-photo-review.md`. No photo is cleared yet: `motion/formats/PHOTO-LICENCES.md`; nothing gets posted before its photos are. Still in the old look: the pacer green screen, quick cuts and split screen. Worth Luke taking: his own bowl of Rice Krispies, a mug of black coffee.**
 

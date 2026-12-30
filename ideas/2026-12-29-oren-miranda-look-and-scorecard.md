@@ -29,6 +29,7 @@ Next ones: ...play GAA, ...have a marathon this spring, ...get cramp.
 Two of the four show the real PubMed page. The other two show the quote word for word, because PubMed and Europe PMC both blocked the screenshot.
 
 ## The scorecard (`eval/`)
+**30 Dec: this is now three scorecards, for ideas, scripts and edits. `eval/README.md` is the current version (P319).**
 Anthropic's eval folder is for apps that call a paid model thousands of times, so installing it as it is wouldn't check a script. We took its method: write down what good looks like, test the checks on old results, send work back until it passes, drop checks that stop working.
 
 **Tested on our 44 reels with a skip rate (average 42.3%, lower is better):**

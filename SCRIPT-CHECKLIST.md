@@ -655,3 +655,5 @@ twice without being checked against the winners (P99).
 - [ ] **P316:** the topic answers what they need next, not what every account is already saying.
 - [ ] **P317:** `tighten.py` has run (no pause over 0.12 s); every photo is a real press or food photo of the exact thing he's saying; no white pages; every photo to clear is in `PHOTO-LICENCES.md`.
 - [ ] **P318:** no stock photo anywhere; every photo looked at by the council and the viewer (one subject, centred, sharp, a feeling); no surname readable on someone struggling; 1 to 4 big cut-outs of the title's own things pop in during the hook; TikTok text never over a face; the files have been sent, not just made.
+- [ ] **P319:** ideas graded with `eval/ideas.py`, the script with `eval/score.py`, the edit with `eval/edit.py` until it passes; the score and the weakest seconds told to Luke.
+- [ ] **P320:** the batch covers the Sweat Equity list: the term said and shown, the named series, formats, second-order question, only-us detail. Never wait to be reminded.

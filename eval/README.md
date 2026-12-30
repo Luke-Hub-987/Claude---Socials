@@ -1,0 +1,33 @@
+# The scorecards (P315, P319; Briar's method, 30 Dec)
+A scorecard is Luke's corrections turned into questions. Work is graded against them before he sees it, fixed, graded again, and only then sent. If it can't pass, say which question and at what second.
+
+| When | Command | Questions | Passes at |
+|---|---|---|---|
+| Choosing ideas | `python3 eval/ideas.py` | One thing in the first frame? Does it make me question something I've always assumed? Is the answer new? | 3 of 3 |
+| Script written | `python3 eval/score.py` | 7 lines | All 7 |
+| Edit finished | `python3 eval/edit.py <video> eval/match/<name>.csv` | Something new every 4 seconds; no quiet gaps; no blank or white screens; something pops in for the hook; the picture shows what he's saying | Average over 90, nothing under 70, and no yes/no fail |
+
+**Yes/no fails for an edit** (`checks.csv`): lips out of sync, a stock photo, a readable surname on someone struggling, text over a face. One of these sends it back whatever the score. `cleared` is separate: it can pass and still not be allowed out until the photos are licensed.
+
+## Did the edit scorecard agree with Luke?
+| Versions | What Luke said | What it said |
+|---|---|---|
+| 6 from 29 Dec | "fucking shit", "blank, dead, white, quiet spaces" | All 6 sent back, 41 to 88. Quiet gaps in all 6, white screens in 3, nothing popping in for the hook in 2 |
+| 4 from late 29 Dec | "Don't really like the stock photos" | Bread sent back at 75. The other 3 scored 96 to 99 and fail on the stock photo question |
+| 4 from 30 Dec | "really, really good" | All 4 pass, 97 or 98 |
+| 3 it had never seen | | 3:45 green screen sent back (13 quiet gaps); quick cuts pass; plain cereal sent back (12 quiet gaps) |
+
+**One question was wrong.** I'd asked for 3 things to arrive in the first 3 seconds. That sent back bread and pasta, which Luke likes, so it's now "something pops in". When it disagrees with Luke, the question changes.
+
+## Do the idea questions find our good ones?
+44 posted reels, skip rate, lower is better: 3 of 3 = 33.9%, 2 of 3 = 43.2%, 1 of 3 = 43.8%, none = 50.9%. Since 10 Nov, the 4 lowest-skip reels all score 3 of 3.
+
+**What it can't do**
+- I answered the questions on the old reels after I'd seen the results, so the real test is January's posts, scored before they go out.
+- "The picture shows what he's saying" is my own eye. Luke changing one of my marks is the most useful thing he can do for it.
+- It keeps our work at the standard Luke has already said yes to. It doesn't predict views.
+
+## Each batch
+1. Before scoring ideas, find 5 videos already out there on each topic and keep the links (`seen` in cards.csv). If all 5 say what we'd say, the answer isn't new.
+2. Ask Luke which ideas he'd film before showing him the scores. If his picks score low, find what they have in common and make it a question.
+3. A new correction from Luke replaces a weaker question. Never more than 5 graded and 4 yes/no on an edit: the 33-test gate died of length.

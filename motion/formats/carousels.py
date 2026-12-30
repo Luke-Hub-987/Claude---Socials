@@ -50,7 +50,7 @@ def cereal():
 def pacer():
     yield T(pic("ph/pacer345.jpg", .1, .4, 1.05), ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], 1130, 64)
     yield T(pic("dm2_7", .5, .5), ["Go with them from the start and", "you could be walking by 32K"], 1160, 58)
-    yield plan("mt1_4", "3:45 marathon", [("10K sign", "54:00"), ("20K sign", "1:46"), ("30K sign", "2:39"), ("40K sign", "3:32")], ["Write it on your hand on race day"], 430, 185, 520, 92, 128)
+    yield plan("mt1_4", "The 3:45 hand plan", [("10K sign", "54:00"), ("20K sign", "1:46"), ("30K sign", "2:39"), ("40K sign", "3:32")], ["Write it on your hand on race day"], 430, 185, 520, 92, 128)
     yield T(pic("mt1_4", .52, .5, 1.0, 120), ["First 10K: 5:20 on your watch", "10K to 40K: 5:13 on your watch"], 1140, 60)
     yield T(pic("dg1_2", .5, .5), ["The pacer probably started before you,", "maybe by a minute", "Don't chase that minute"], 1130, 54)
     c = chalk(pic("mt1_4"), lambda d: None); ph = Image.open("tool/t6.png").convert("RGB"); k = 760 / ph.width; ph = ph.resize((760, int(ph.height * k)), Image.LANCZOS).crop((0, int(262 * 760 / 700), 760, int(262 * 760 / 700) + 751))
