@@ -7164,3 +7164,10 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - Where to look: RTÉ's year-in-pictures galleries and race reports first, at 2560 wide.
 - Nobody's name is readable on someone struggling. The title, the card or Luke's head goes over the bib.
 - A new photo is WAITING in `motion/formats/PHOTO-LICENCES.md` until Luke has the licence, and `eval/licensed.py` names what can't go up yet.
+
+## P324: one-shots are sport being played, or Luke out running, with the words clear (Luke, 30 Dec: "should be of athletes playing sport, or from me out running and text clear on it")
+- A one-shot is either a moving clip of Luke running, or a player in the middle of the game: breaking a tackle, jersey pulled, mid-kick, sprinting in the rain. Never the moment after: kneeling, walking off, head in hands.
+- Marathon and long run titles use Luke's own clips. That's real, it moves, and there's nothing to license.
+- Match titles use an action photo that's already cleared. The player is cut out and pushed towards you so it doesn't sit there like a still.
+- Words: as big as fit (title up to 82, answer up to 68), black on white. The title goes above the head from the first frame. The answer goes on his jacket in the running clips, and under the title in the match ones. Never on a face, a ball or the action.
+- Before sending, look at the frame at 0:00, 0:02 and the end, because he moves around in the clip.

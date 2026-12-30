@@ -19,7 +19,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **Photos:** Cleared
 
-**Caption:** In the door at 6 and GAA training at 7:30? Have the cereal and leave the dinner for after. Your own times to eat are free at the link in our bio. Cereal photo: Th78blue, CC BY-SA 4.0
+**Caption:** In the door at 6 and GAA training at 7:30? Have the cereal and leave the dinner for after. Your own times to eat are free at the link in our bio.
 
 **Pinned comment:** What do you eat before training, honestly?
 
@@ -35,7 +35,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 4. Sun 3 Jan: One-shot, where the wall starts
 **File:** 04-3-jan-oneshot-where-the-wall-starts.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Where the 32K marathon wall actually starts, and it isn't at 32K. Your own paces and gel times are free at the link in our bio.
 
@@ -62,7 +62,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 7. Thu 7 Jan: One-shot, calf cramp
 **File:** 07-7-jan-oneshot-calf-cramp.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Calf cramp at 70 minutes of a soccer match usually isn't about salt. Your own match-day times are free at the link in our bio.
 
@@ -80,7 +80,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 9. Sat 9 Jan: One-shot, wait 10 minutes
 **File:** 09-9-jan-oneshot-wait-10-minutes.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Wanting to quit your marathon at 30K doesn't mean you're weak. Your own gel times are free at the link in our bio. If you're dizzy, confused or you've chest pain, that's different: stop and get help.
 
@@ -107,7 +107,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 12. Sat 16 Jan: One-shot, bread
 **File:** 12-16-jan-oneshot-bread.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Cutting bread and spuds in January, and wondering why you're dead at GAA training? Your own times and amounts are free at the link in our bio.
 
@@ -125,7 +125,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 14. Wed 20 Jan: One-shot, 3:45 pacer
 **File:** 14-20-jan-oneshot-3-45-pacer.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Running a 3:45 marathon this spring? Let the pacer go. Your own 4 times, for your race and your goal, are free at the link in our bio.
 
@@ -134,7 +134,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 15. Fri 22 Jan: One-shot, 4:30 marathon, walk every drink station
 **File:** 15-22-jan-oneshot-4-30-marathon-walk-every-drink-station.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Want to run a 4:30 marathon? Walk every drink station, it's in the plan. Your own times for your race and your goal are free at the link in our bio.
 
@@ -161,7 +161,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 18. Thu 28 Jan: One-shot, one gel an hour
 **File:** 18-28-jan-oneshot-one-gel-an-hour.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Runners at the Dublin and Liverpool marathons averaged less than one gel an hour. Your own gel times, for your race and your goal, are free at the link in our bio.
 
@@ -170,7 +170,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 ## 19. Sat 30 Jan: One-shot, pasta
 **File:** 19-30-jan-oneshot-pasta.mp4
 
-**Photos:** Waiting
+**Photos:** Cleared
 
 **Caption:** Match at 2pm? You could be eating the right thing at the wrong time. GAA, soccer or rugby, your own times are free at the link in our bio.
 

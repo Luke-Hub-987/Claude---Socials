@@ -20,7 +20,7 @@ every posted video.
 ## EVERY TIME, WITHOUT BEING ASKED (Luke, 30 Dec, P319 and P320)
 **1. Grade it before Luke sees it (`eval/README.md`).** Ideas: `eval/ideas.py`. Scripts: `eval/score.py`. Edits: `eval/edit.py <video> eval/match/<name>.csv`; fix and grade again until it passes, then tell him the score and the weakest seconds. If it disagrees with Luke, change the question.
 **2. The Sweat Equity advice is standing (P320):** own a term (the hand plan), named series, one idea in several formats tested as one-shots first, a second format for a winner within 7 days, titles that state or compare, something only we have, events, and what will people need next.
-**Every one-shot, cover and race shot is an elite athlete suffering or roaring, or Luke (P323). The approved look (Luke, 30 Dec: "really, really good"):** the final 30 Dec set, `motion/formats/takes.py`: a full-screen photo behind him in every shot, never the car roof, no white space (P322). New videos copy it.
+**Every one-shot, cover and race shot is an elite athlete suffering or roaring, or Luke (P323); one-shots are sport being played or Luke running, never the moment after (P324). The approved look (Luke, 30 Dec: "really, really good"):** the final 30 Dec set, `motion/formats/takes.py`: a full-screen photo behind him in every shot, never the car roof, no white space (P322). New videos copy it.
 
 ## FIRST OF ALL: `CORE.md` (Luke, 1 Dec; its top section, tension -> desire -> action from the Life-Force 8, is Luke's 3 Dec rule, P260)
 **Then `SCRIPT-CORE.md` (Luke, 1 Dec): the 10 script rules (their question as line one, the question chain, pain better than they can say it, sell to the point of deprivation). Batch workflow: `ideas/2026-12-01-batch-workflow.md`.**
@@ -238,6 +238,8 @@ a new cause becomes a new row in the same turn.**
 ## Current state (update this every session; older entries in `ideas/state-archive.md`)
 
 **As of 4 November 2026.**
+
+**30 Dec, night (P324; Luke: "still terrible... athletes playing sport, or me out running, and text clear on it"): all 10 one-shots rebuilt. 6 are Luke's own Torc running clips (moving, nothing to license), 4 are cleared action photos of GAA players mid-play. Big text, never on a face. All 10 can go up. Still waiting on 14 photos: the 4 carousels and the 3:45 pacer and black coffee videos. Drive has 10 more of his running clips (IMG_1468 to 1482) to use before any press photo.**
 
 **30 Dec, evening (P323; Luke: the one-shots were "absolutely terrible", use elite athletes suffering or roaring, or himself): 8 one-shots, all 4 carousels and the 3:45 pacer and black coffee videos recast with 17 new press photos; the cereal opening stays. The 17 photos are WAITING on licences (`motion/formats/PHOTO-LICENCES.md`, run `python3 eval/licensed.py`). Cleared to post now: the black coffee one-shot (Luke in the rain, Thu 31 Dec), the cereal one-shot (Fri 1 Jan), and the bread, cereal and pasta videos. The posting sheet has a Photos line for every post; names on the files changed to match.**
 
