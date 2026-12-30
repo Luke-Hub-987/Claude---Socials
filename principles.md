@@ -7146,3 +7146,13 @@ Every batch and every plan covers it without being asked: **own a term** (the ha
 
 ## P321: Every podcast episode and long-form video comes with an intro script (Luke, 30 Dec: "We need an introduction for every single video going forward in terms of script")
 Sent with the title and description, without being asked. About 35 to 40 seconds, 90 to 110 words, Luke on his own. Order: (1) the best moment in the episode as a scene, no "welcome back"; (2) what's at stake, or the thing to guess; (3) two or three other things that are in it; (4) "I'm Luke, he's Jamie, and this is Dead Legs, for anyone training around a full-time job."; (5) one line that leads into the first thing said in the recording. Don't repeat the cold open or give away an ending. Anything made up is said to be made up. Examples: `podcast/2026-12-23-ep3-intro-script.md`, `podcast/2026-12-30-ep4-intro-script.md`.
+
+## P322: Never the bare car roof, no white space anywhere, and the stylish look gets tested first (Luke, 30 Dec: "an awful lot of blanks, white space above it... anybody could kind of come up with a video like that"; "just remove all the whites")
+I'd made plain title-only versions as a control, and in the cereal and black coffee videos the empty car roof still showed whenever he was on camera. The edit scorecard missed both. **The plain versions are out.** We test the Oren and Miranda look first and only think about simplifying it once there are numbers.
+**How it's built (stills made and checked on 30 Dec; the files were lost before they were sent):**
+- Every second he's on camera, he's cut out, big, at the bottom of the frame, in front of a full-screen photo that shows what he's saying. His head tops out just above the middle, so the face in the photo sits above his. Between those, full-screen photos and the drawn plans.
+- White skies go dark and stormy and pale tables go darker, by darkening only the pale part, so faces stay bright.
+- Title over a dark or darkened part of the photo, never on his forehead or on the face in the photo.
+- One-shots: the photo fills the screen with no blurred strip on top. The face is up top; title and answer go below it, from about 55% of the way down.
+- Hooks: cereal, dusk pitch with the bowl and the dinner popping in; black coffee, the coffee being poured with the two wrecked runners; 3:45, the pacer with the sign, the title across the chest, the runner on hands and knees.
+- The scorecard's third question becomes: no blank, white **or empty** screens, and empty space above his head counts.

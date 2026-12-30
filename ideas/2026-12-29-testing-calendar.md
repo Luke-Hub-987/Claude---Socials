@@ -10,7 +10,7 @@ Replaces the schedule table in `2026-12-29-plan-to-1000-emails.md`. The 3 daily 
 | A look people recognise | Four looks on trial. The winner becomes the house look on Mon 1 Feb |
 | Own a term | The hand plan |
 
-**The plain version matters most.** It's Luke in the car with a title and nothing else. If it does as well as the edited one, we stop editing.
+**Out since 30 Dec (P322).** Was: **The plain version matters most.** It's Luke in the car with a title and nothing else. If it does as well as the edited one, we stop editing.
 
 ## Checked on 30 Dec: Luke has no changes to the 18 new files, so they go out in the order below
 Quick one-shots first, because they pick what gets filmed. Then each talking video, then the carousels. The same idea never runs twice in a row, and its formats are at least 3 days apart. The 4 talking videos pass the edit scorecard at 97 to 98 (`eval/README.md`). The plain versions were re-made from the tight cuts, so the only difference is the edit.
@@ -23,42 +23,37 @@ Quick one-shots first, because they pick what gets filmed. Then each talking vid
 | 18K on a black coffee | Him full screen, then full-screen photos and his own runs | 45 s |
 | Pasta at 12 | Him in the corner over match and food photos | 46 s |
 
-## Dates (everything marked trial is an Instagram trial reel on ERN; TikTok only gets the winners)
-| Date | Post | What it tells us |
-|---|---|---|
-| Wed 30 Dec | Torc, Luke's own account | Raw video on his page |
-| Thu 31 | One-shot: 4:30, walk every drink station (trial) | Film it? |
-| Fri 1 Jan | One-shot: 3:45 pacer (trial) | Pacer, format 1 |
-| Sat 2 | One-shot: one gel an hour (trial) | Film it? |
-| Sun 3 | One-shot: where the wall starts (trial) | Film it? |
-| Mon 4 | Dead Legs EP4 + GAA clip | |
-| Tue 5 | One-shot: quit at 30K, wait 10 minutes (trial) | Film it? |
-| Tue 5, evening | Carousel: 4 studies worth saving if you train after work (profile) | First of the studies series |
-| Wed 6 | Cereal, sitting down with full-screen photos (trial) | Look 1 |
-| Thu 7 | One-shot: 70-minute calf cramp (trial) | Film it? |
-| Fri 8 | 3:45 pacer, green screen (trial) | Pacer, format 2 |
-| Sat 9 | Cereal, plain (trial) | Did the edit help? |
-| Sun 10 | Bread, green screen with him small (trial) | Look 2 |
-| Mon 11 | HYROX clip | |
-| Tue 12 | 3:45 pacer, quick cuts (trial) | Pacer, format 3 |
-| Wed 13 | Luke's race food, as a video carousel (4 clips, 3 seconds each) | First video carousel |
-| Thu 14 | Bread, plain (trial) | Did the edit help? |
-| Fri 15 | Art O'Neill: stories only | |
-| Sat 16 | One-shot: cereal (trial) | One-shot against talking |
-| Mon 18 | How the race went, Luke's own account | |
-| Tue 19 | 3:45 pacer, split screen (trial) | Pacer, format 4 |
-| Wed 20 | One-shot: bread (trial) | One-shot against talking |
-| Thu 21 | Dead Legs: the Art O'Neill | |
-| Fri 22 | Black coffee, sitting down with full-screen photos (trial) | Look 3 |
-| Sat 23 | Cereal, photo carousel (profile; carousels can't be trials) | Carousel against reel |
-| Sun 24 | Pasta, him in the corner (trial) | Look 4 |
-| Mon 25 | Black coffee, plain (trial) | Did the edit help? |
-| Tue 26 | 3:45 pacer, carousel (profile; carousels can't be trials) | Pacer, format 5 |
-| Wed 27 | Pasta, plain (trial) | Did the edit help? |
-| Thu 28 | One-shot: black coffee (trial) | One-shot against talking |
-| Sat 30 | One-shot: pasta (trial) | One-shot against talking |
-| Wed 3 Feb | Pasta, photo carousel (profile) | Carousel against reel |
-| Mon 1, Fri 5, Wed 10 Feb | The 3 unfilmed ideas that got the most saves, filmed in the winning look | |
+## Dates (new order, Luke, 30 Dec: test the stylish ones first)
+All on ERN as Instagram trial reels unless it says otherwise. TikTok only gets the winners. **The plain versions and the old 3:45 green screen, quick cuts and split screen are dropped (P322).**
+| Date | Post |
+|---|---|
+| Wed 30 Dec | Torc, Luke's own account |
+| Thu 31 | One-shot: 4:30, walk every drink station |
+| Fri 1 Jan | One-shot: one gel an hour |
+| Sat 2 | **Bread video** |
+| Sun 3 | One-shot: where the wall starts |
+| Mon 4 | Dead Legs EP4 + GAA clip |
+| Tue 5 | Carousel: 4 studies (profile) |
+| Wed 6 | **Cereal video** |
+| Thu 7 | One-shot: 70-minute calf cramp |
+| Fri 8 | **3:45 pacer video, new look** |
+| Sat 9 | One-shot: wait 10 minutes |
+| Sun 10 | **Black coffee video** |
+| Mon 11 | HYROX clip |
+| Tue 12 | **Pasta video** |
+| Wed 13 | Luke's race food, video carousel (still to make) |
+| Fri 15 | Art O'Neill: stories only |
+| Sat 16 | One-shot: bread |
+| Mon 18 | How the race went, Luke's own account |
+| Tue 19 | Carousel: cereal (profile) |
+| Wed 20 | One-shot: 3:45 pacer |
+| Thu 21 | Dead Legs: the Art O'Neill |
+| Fri 22 | One-shot: black coffee |
+| Sat 23 | Carousel: pasta (profile) |
+| Tue 26 | Carousel: 3:45 pacer (profile) |
+| Thu 28 | One-shot: cereal |
+| Sat 30 | One-shot: pasta |
+| Mon 1, Fri 5, Wed 10 Feb | The 3 unfilmed ideas that got the most saves, in this look |
 
 - **Filming before 1 Feb: one evening, Sat 23 or Sun 24 Jan, 3 takes.** The other two unfilmed ideas are dropped unless they win.
 - **The profile gets the winners.** A trial is shared to everyone at 72 hours if skip is under 40% and saves are 1% or more. Fewer than about 500 views counts as no result; run it once more another week.
