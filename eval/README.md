@@ -5,7 +5,7 @@ A scorecard is Luke's corrections turned into questions. Work is graded against 
 |---|---|---|---|
 | Choosing ideas | `python3 eval/ideas.py` | One thing in the first frame? Does it make me question something I've always assumed? Is the answer new? | 3 of 3 |
 | Script written | `python3 eval/score.py` | 7 lines | All 7 |
-| Edit finished | `python3 eval/edit.py <video> eval/match/<name>.csv` | Something new every 4 seconds; no quiet gaps; no blank or white screens; something pops in for the hook; the picture shows what he's saying | Average over 90, nothing under 70, and no yes/no fail |
+| Edit finished | `python3 eval/edit.py <video> eval/match/<name>.csv` | Something new every 4 seconds; no quiet gaps; no blank, white or empty screens; something pops in for the hook; the picture shows what he's saying | Average over 90, nothing under 70, and no yes/no fail |
 
 **Yes/no fails for an edit** (`checks.csv`): lips out of sync, a stock photo, a readable surname on someone struggling, text over a face. One of these sends it back whatever the score. `cleared` is separate: it can pass and still not be allowed out until the photos are licensed.
 
@@ -18,6 +18,10 @@ A scorecard is Luke's corrections turned into questions. Work is graded against 
 | 3 it had never seen | | 3:45 green screen sent back (13 quiet gaps); quick cuts pass; plain cereal sent back (12 quiet gaps) |
 
 **One question was wrong.** I'd asked for 3 things to arrive in the first 3 seconds. That sent back bread and pasta, which Luke likes, so it's now "something pops in". When it disagrees with Luke, the question changes.
+
+| 5 from 30 Dec, rebuilt | (waiting) | 96 to 99. On the first pass it caught empty sky in 2 of them, fixed and graded again |
+
+**A question it missed (30 Dec):** Luke saw empty car roof above his head in videos it had passed at 97. "Empty" now counts as blank: car roof scores about 0.02 on detail and a photo about 0.57, and anything under 0.035 loses points.
 
 ## Do the idea questions find our good ones?
 44 posted reels, skip rate, lower is better: 3 of 3 = 33.9%, 2 of 3 = 43.2%, 1 of 3 = 43.8%, none = 50.9%. Since 10 Nov, the 4 lowest-skip reels all score 3 of 3.

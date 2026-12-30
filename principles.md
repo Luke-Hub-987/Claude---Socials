@@ -7149,7 +7149,7 @@ Sent with the title and description, without being asked. About 35 to 40 seconds
 
 ## P322: Never the bare car roof, no white space anywhere, and the stylish look gets tested first (Luke, 30 Dec: "an awful lot of blanks, white space above it... anybody could kind of come up with a video like that"; "just remove all the whites")
 I'd made plain title-only versions as a control, and in the cereal and black coffee videos the empty car roof still showed whenever he was on camera. The edit scorecard missed both. **The plain versions are out.** We test the Oren and Miranda look first and only think about simplifying it once there are numbers.
-**How it's built (stills made and checked on 30 Dec; the files were lost before they were sent):**
+**How it's built (all 19 posts rebuilt this way on 30 Dec):**
 - Every second he's on camera, he's cut out, big, at the bottom of the frame, in front of a full-screen photo that shows what he's saying. His head tops out just above the middle, so the face in the photo sits above his. Between those, full-screen photos and the drawn plans.
 - White skies go dark and stormy and pale tables go darker, by darkening only the pale part, so faces stay bright.
 - Title over a dark or darkened part of the photo, never on his forehead or on the face in the photo.
