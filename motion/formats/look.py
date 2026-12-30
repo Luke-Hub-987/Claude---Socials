@@ -45,9 +45,10 @@ def printed(p, w, ar=1.5, rot=0, cx=.5, cy=.5, z=1.0):
     c = Image.new("RGBA", (w + 28, im.height + 28), (255, 255, 255, 255)); c.paste(im, (14, 14)); return sticker(c, c.width, rot, 0)
 
 
-def phone(p, w, top, bot):
-    im = Image.open(p).convert("RGB").crop((0, top, 1170, bot)); im = im.resize((w, int(im.height * w / 1170)), Image.LANCZOS)
-    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 34, fill=255); im.putalpha(m); return np.array(im)
+def phone(p, w):
+    """the live tool: just the dark clock card, so no pale page round it (P322). Made by tool_shots.js"""
+    im = Image.open(p).convert("RGB"); im = im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], int(w * .06), fill=255); im.putalpha(m); return np.array(im)
 
 
 def mood(im):

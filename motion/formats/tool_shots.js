@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});const p=await c.newPage();await p.goto('https://engineroomnutrition.com/',{waitUntil:'load',timeout:60000});await p.waitForTimeout(1500);
+await p.addStyleTag({content:'*{animation:none!important;transition:none!important}'});
+const set=(id,v)=>p.evaluate(([id,v])=>{const e=document.getElementById(id);e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}))},[id,v]);
+const dark=id=>p.evaluate(id=>{let e=document.getElementById(id);while(e&&!/^rgb\((\d+), (\d+), (\d+)\)/.test(getComputedStyle(e).backgroundColor)||(()=>{const m=getComputedStyle(e).backgroundColor.match(/\d+/g);return m&&(+m[0]>40)})()){e=e.parentElement;if(!e)return null}const r=e.getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height,c:e.className}},id);
+let d=await dark('pf-slider');console.log(JSON.stringify(d));
+const V=[225,225,230,240,250,255,260,265,265];for(let i=0;i<9;i++){await set('pf-slider',V[i]);await p.waitForTimeout(80);await p.screenshot({path:`tool/t${i}.png`,fullPage:true,clip:{x:d.x,y:d.y,width:d.width,height:d.height}})}
+await p.click('#tabMatch');await p.waitForTimeout(600);const btn=t=>p.evaluate(t=>{const e=[...document.querySelectorAll('button')].find(b=>b.innerText.trim().toLowerCase()==t.toLowerCase()&&b.offsetWidth);e.click();const r=e.getBoundingClientRect();return r.y+scrollY},t);
+const top=await btn('GAA');await btn('Training');await p.waitForTimeout(300);d=await dark('mStart');console.log(top,JSON.stringify(d));const clip={x:d.x,y:top-6,width:d.width,height:d.y+d.height-top+6};
+await set('mStart',1170);const K=[80,80,79,78,76,75,74,72,72];for(let i=0;i<9;i++){await set('mKg',K[i]);await p.waitForTimeout(80);await p.screenshot({path:`mt/tr${i}.png`,fullPage:true,clip})}
+await btn('Match day');await set('mStart',840);await set('mKg',80);await p.waitForTimeout(200);await p.screenshot({path:'mt/s0.png',fullPage:true,clip});await btn('Rugby');await p.waitForTimeout(150);await p.screenshot({path:'mt/s1.png',fullPage:true,clip});await btn('Soccer');await p.waitForTimeout(150);await p.screenshot({path:'mt/s2.png',fullPage:true,clip});
+const M=[80,81,82,84,85,86,87,88,88];for(let i=0;i<9;i++){await set('mKg',M[i]);await p.waitForTimeout(80);await p.screenshot({path:`mt/md${i}.png`,fullPage:true,clip})}
+await b.close()})()

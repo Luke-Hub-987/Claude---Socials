@@ -63,12 +63,12 @@ if MODE == "cut":                                             # him big in front
         BG = [(0, Me(PCH)), (3.2, Me(NT)), (5.07, P("rc3_0", .5, .5)), (5.93, P("hu1_2", .26, .5)), (7.3, P("00257639", .36, .5)), (9.77, P("00258d1a", .56, .5)), (11.6, Me(Q("cereal", .45, .8, 1.25))), (12.43, Q("cereal", .45, .5)), (13.8, Q("cereal", .5, .55, 1.6)), (14.8, Me(P("002576d6", .5, .3))),
               (16.67, P("00253a36", .44, .5)), (18.3, day(NT, "Training at 7:30", PL, 2)), (20.27, P("0024c214", .65, .5)), (22.27, P("rc3_0", .55, .5, 1.25)), (23.97, Me(P("00256c82", .5, .5))), (27.2, P("rc4_0", .52, .55)), (28.17, day(NT, "Training at 7:30", PL, 7)), (29.57, P("00255e3e", .22, .5)), (31.6, Me(DARK(PCH, .62)))]
         EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.2, 540, 555, front=True), *HOOK(("cereal", 440, 110, 1060, -6), ("dinner", 440, 980, 1050, 5), ("hurler", 275, 175, 190, 0), ("kick", 280, 945, 160, 0)), B_(["Over 40g of carbs"], 14.97, 16.67, 800)]
-        ask, sh, top, x0, x1, yy = 32.43, "mt/tr", 34.6, 640, 1660, 440
+        ask, sh, top, TW, yy = 32.43, "mt/tr", 34.6, 560, 430
     elif w_ == "coffee":
         BG = [(0, Me(BAND(P("co3_4", .5, .4), 260, 780, .45))), (3.37, P("dm2_7", .47, .5)), (5.3, P("mt1_4", .5, .8, 1.3)), (7.17, P("dg1_8", .32, .5)), (9.17, Me(P("dg1_2", .5, .5))), (11.8, Clip("1476", 1.0)), (13.53, Me(P("0025712e", .54, .5))), (17.0, P("co3_3", .5, .5)), (19.03, Me(P("co3_0", .52, .3))), (19.8, P("bg3_0", .5, .5)), (21.73, Me(P("bg3_0", .35, .2, 1.3))),
               (24.03, Clip("1470", 1.4)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, Me(DARK(P("mt1_4", .5, .8, 1.3), .6)))]
         EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("fours", 470, 175, 1040, 0), ("sat", 620, 720, 170, 0)), B_(["An hour before"], 21.83, 23.93), B_(["Big glass of orange juice"], 28.6, 31.5), B_(["First gel at 20 minutes"], 31.83, 33.17)]
-        ask, sh, top, x0, x1, yy = 35.8, "tool/t", 37.8, 455, 1600, 440
+        ask, sh, top, TW, yy = 35.8, "tool/t", 37.8, 860, 470
     else:                                                       # the 3:45 pacer, times off t2_pacer/words.json
         PC = cover("ph/pacer345.jpg", W, H, .48, .5); SK = P("0025712e", .54, .5)
         def hp(n):
@@ -79,9 +79,9 @@ if MODE == "cut":                                             # him big in front
         BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .55, 0, 1.0), 560, 1000))), (4.23, P("dg1_2", .5, .5)), (5.8, P("dm2_7", .47, .5)), (8.25, Me(P("dg1_8", .32, .5))), (11.1, Me(P("dm2_4", .43, .4))), (13.03, Me(P("dg1_2", .8, .5))), (14.2, Me(DARK(P("dg1_2", .5, .5), .5))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
               (28.4, Me(P("mt1_4", .5, .8, 1.3))), (31.0, P("dg1_2", .2, .5, 1.15)), (32.75, Me(SK)), (34.75, cover("ph/pacer345.jpg", W, H, .44, .2, 1.35)), (38.3, Me(P("dg1_2", .5, .5))), (40.95, P("dm2_4", .43, .5)), (43.15, P("dm2_7", .1, .5)), (44.3, P("dg1_8", .32, .5))]
         EL += [E(heading("WANT A 3:45 MARATHON?", ["Don't run with", "the pacer"], 118), 0, 4.23, 540, 800, front=True), *HOOK(("fours", 430, 865, 390, 0), t0=.9, end=4.23), B_(["First 10K: 5:20", "on your watch"], 28.55, 31.0, 130), B_(["10K to 40K: 5:13", "on your watch"], 33.0, 34.75, 130)]
-        ask, sh, top, x0, x1, yy = 15.5, "tool/t", 17.2, 455, 1600, 440; END = 20.05
-    for i in range(9): EL.append(E(phone(f"{sh}{i}.png", 610, x0, x1), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else END, 540, yy, "up" if i == 0 else "cut", True))
-    EL.append(E(TAG, ask + 1, END, 540, yy + 340, "pop", True))
+        ask, sh, top, TW, yy = 15.5, "tool/t", 17.2, 860, 470; END = 20.05
+    for i in range(9): EL.append(E(phone(f"{sh}{i}.png", TW), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else END, 540, yy, "up" if i == 0 else "cut", True))
+    EL.append(E(TAG, ask + 1, END, 540, yy + 350, "pop", True))
 elif MODE == "small":                                           # him in the bottom left, photos and drawings above him
     def P(p, cx=.5, cy=.5, z=1.0, d="px/n/", ph=1640, top=0):
         im = cover(d + p + ".jpg", W, ph, cx, cy, z)
@@ -104,7 +104,7 @@ elif MODE == "small":                                           # him in the bot
             return chalk(MUD, f)
         BG = [(0, shade(P("00255e3e", 0, .85, 1.22), .35)), (3.37, P("00256c82", .5, .45)), (4.2, P("bd1_0", .5, .5)), (5.07, P("rp2_0", .52, .5)), (5.83, P("0024b152", .6, .5)), (7.5, P("00252e3f", .5, .5)), (8.7, P("00257639", .37, .5)), (10.03, P("00258d1a", .52, .5)), (11.8, P("0023d1df", .52, .5)), (13.37, P("0025712e", .54, .5)), (14.7, P("00256b1f", .47, .5)),
               (16.83, P("00251bc6", .54, 0, 1.75)), (19.47, P("rc4_0", .52, .55)), (21.1, chalk(MUD, third)), (23.7, P("bd2_0", .5, .5, 1.15)), (24.43, P("rp2_0", .52, .5, 1.12)), (25.43, P("0023f70c", .52, .5)), (27.07, wk(0)), (27.6, wk(2)), (28.1, wk(4)), (29.13, wk(7)), (31.4, P("00253a36", .44, .5)), (33.07, P("bd5_0", .55, .5)), (35.73, (cv2.GaussianBlur(P("00252e3f", .5, .5), (0, 0), 14) * .55).astype(np.uint8))]
-        EL.append(E(heading("IF YOU PLAY GAA IN JANUARY", ["Don't cut", "the bread"], 156), 0, 3.37, 540, 400)); EL += HOOK(("sliced", 450, 250, 850, -5), ("toast", 270, 915, 1290, 8), end=3.37); ask, sh, top = 35.87, "mt/tr", 38.5; SC = [(f"{sh}{i}.png", ask if i == 0 else top + .22 * i) for i in range(9)]
+        EL.append(E(heading("IF YOU PLAY GAA IN JANUARY", ["Don't cut", "the bread"], 156), 0, 3.37, 540, 400)); EL += HOOK(("sliced", 450, 180, 850, -5), ("toast", 270, 915, 1290, 8), end=3.37); ask, sh, top = 35.87, "mt/tr", 38.5; SC = [(f"{sh}{i}.png", ask if i == 0 else top + .22 * i) for i in range(9)]
     else:
         MT = P("0023d1df", .52, .5); PL = [("10:30", "Pasta or bagels", 1), ("Warm-up", "Banana", 0), ("Half-time", "Banana", 0)]; SPAG = P("spag_0", .42, .6)
         BG = [(0, shade(P("00257639", .33, .5, top=590), .6)), (3.27, P("spag_0", .46, .75, 1.35)), (4.97, P("000aab2d", .54, .5)), (6.5, P("be7_0", .83, .5)), (8.1, P("00256c82", .5, .45)), (9.97, P("0024b152", .6, .5)), (11.37, SPAG), (12.67, P("00257639", .37, .5)), (14.17, P("00254e57", .53, .5)), (15.73, P("spag_0", .46, .75, 1.35)), (17.47, P("bg3_0", .5, .5)), (20.1, P("0023f70c", .52, .5)),
@@ -112,7 +112,7 @@ elif MODE == "small":                                           # him in the bot
         EL += [E(heading("IF YOUR MATCH IS AT 2PM", ["Pasta at 12", "is too late"], 156), 0, 3.27, 540, 420), *HOOK(("pasta", 600, 800, 1340, 0), end=3.27), E(box(["10:30", "Big bowl of pasta"], 62), 3.57, 4.97, 540, 330), E(box(["10:30", "Big bowl of pasta"], 62), 15.87, 17.47, 540, 330), E(box(["Or 2 bagels with jam"], 62), 17.47, 18.83, 540, 330, "cut"), E(box(["And a glass of juice"], 62), 18.83, 20.1, 540, 330, "cut"),
                E(box(["Near the warm-up", "Banana, or a few jellies"], 62), 20.3, 22.93, 540, 880), E(box(["Half-time", "Banana, jellies or a gel"], 62), 29.27, 32, 540, 880)]
         ask = 34.03; SC = [(f"mt/s{i}.png", t) for i, t in enumerate((ask, 36.9, 37.6))] + [(f"mt/md{i}.png", 39 + .2 * i) for i in range(9)]
-    for i, (p, t) in enumerate(SC): EL.append(E(phone(p, 690, 640, 1660), t, SC[i + 1][1] if i + 1 < len(SC) else 99, 540, 480, "up" if i == 0 else "cut"))
+    for i, (p, t) in enumerate(SC): EL.append(E(phone(p, 640), t, SC[i + 1][1] if i + 1 < len(SC) else 99, 540, 480, "up" if i == 0 else "cut"))
     EL.append(E(TAG, ask + 1, 99, 740, 850, "pop"))
 
 CUTS = np.cumsum([b - a for a, b in json.load(open(T + "keep.json"))]); DY = 110

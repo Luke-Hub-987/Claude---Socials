@@ -9,7 +9,7 @@ work, out = sys.argv[1:3]; still = "--still" in sys.argv; pick = [int(a) for a i
 # n: name, title, answer lines, (photo, x, y, zoom, space added on top), title y, answer y
 O = {
  1: ("cereal", ["Cereal, not dinner,", "before GAA at 7:30"], ["1:00 rice or pasta", "6:00 big bowl of cereal", "9:00 dinner"], ("00252e3f", .47, .5, 1.0, 0), 270, 520),
- 2: ("bread", ["Don't cut bread in January", "if you play GAA"], ["Bread, spuds or rice", "the day before training", "and the day of it"], ("00255e3e", .22, .6, 1.0, 0), 330, 1390),
+ 2: ("bread", ["Don't cut bread in January", "if you play GAA"], ["Bread, spuds or rice", "the day before training", "and the day of it"], ("00255e3e", .2, .8, 1.3, 0), 270, 1395),
  3: ("pacer-345", ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"], ("ph/pacer345.jpg", .48, .5, 1.0, 0), 1080, 1310),
  4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], ["Now: stretch it, toes back", "After the warm-up: 30g of carbs", "Half-time: 30g of carbs"], ("00251bc6", .54, 0, 1.75, 0), 1060, 1290),
  5: ("coffee", ["Stop running 18K", "on a black coffee"], ["An hour before:", "coffee, a bagel and honey", "No time? Big orange juice"], ("co3_4", .5, .5, 1.0, 0), 330, 1330),

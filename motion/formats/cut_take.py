@@ -9,7 +9,7 @@ raw, wj, wav, rj, out = sys.argv[1:6]; os.makedirs(out, exist_ok=True)
 W = [(w["s"], w["e"], w["w"].strip()) for w in json.load(open(wj))]; db = load(wav); keep, words, t = [], [], 0
 for a, b in json.loads(rj):
     ws = [w for w in W if a <= w[0] < b]
-    for x, y in keep_segments(db, ws, 0)[0]:
+    for x, y in ([[a, b]] if os.environ.get("EXACT") else keep_segments(db, ws, 0)[0]):          # EXACT=1: the ranges are the cut list
         x, y = max(round(x * 30) / 30, 0), round(y * 30) / 30
         words += [[round(t + max(0, w[0] - x), 2), w[2]] for w in ws if x - .09 <= w[0] < y]; keep.append([x, y]); t += y - x
 json.dump(keep, open(f"{out}/keep.json", "w")); json.dump(words, open(f"{out}/words.json", "w")); n = len(keep)
