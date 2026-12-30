@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """The edit scorecard (P319, Briar's method): 5 questions out of 100, plus yes/no fails, all taken from things Luke has sent back.
 usage: edit.py <video.mp4> [match.csv]     prints the score, and the second where each point was lost. Exits 1 if it's sent back.
-  1 something new on screen at least every 4 seconds   2 no quiet gaps   3 no blank or white screens   4 a cut-out pops in during the first 3 seconds
+  1 something new on screen at least every 4 seconds   2 no quiet gaps   3 no blank, white or empty screens, and no empty space above his head (P322)   4 a cut-out pops in during the first 3 seconds
   5 the picture shows what he's saying: judged by eye, one line a scene in match.csv (start,ok,what's on screen,what he says)
 Pass: average over 90 and nothing under 70. Then the yes/no fails from checks.csv; any one of them sends it back whatever the score:
 lips out of sync (check_final.py), a stock photo, a readable surname on someone struggling, text over a face.
 "cleared" is separate: a video can pass and still not be allowed out until its photos are licensed."""
 import csv, os, subprocess, sys
 import numpy as np
-F, GW, GH = 10, 18, 32
+F, GW, GH = 10, 18, 32; EMPTY = .035
 
 
 def picture(f):
@@ -41,7 +41,8 @@ def grade(f, match=None):
     v = picture(f); T = len(v) / F; A = [0] + arrivals(v) + [T]; R = {}; W = {}; mm = lambda t: f"{int(t)//60}:{t%60:04.1f}"
     gaps = [(a, b - a) for a, b in zip(A, A[1:]) if b - a > 4]; R["something new every 4 s"] = 100 * (1 - sum(g - 4 for _, g in gaps) / T * 2); W["something new every 4 s"] = [f"{mm(a)} nothing for {g:.1f} s" for a, g in gaps]
     Q = quiet(f); R["no quiet gaps"] = 100 - 100 * sum(d for _, d in Q) / T * 5; W["no quiet gaps"] = [f"{mm(a)} {d:.2f} s" for a, d in Q]
-    pale = ((v.min(-1) > 205).mean((1, 2)) > .45); R["no blank or white screens"] = 100 - 100 * pale.mean() * 4; st = [i for i in range(len(pale)) if pale[i] and (i == 0 or not pale[i - 1])]; W["no blank or white screens"] = [f"{mm(i / F)}" for i in st]
+    g = v.mean(-1); top = g[:, :int(GH * 4 * .42)]; edge = (np.abs(np.diff(top, axis=2)) > 7).mean((1, 2)); empty = np.convolve(edge < EMPTY, np.ones(5), "same") >= 4      # car roof, plain sky, nothing to look at
+    pale = ((v.min(-1) > 205).mean((1, 2)) > .45) | empty; R["no blank, white or empty screens"] = 100 - 100 * pale.mean() * 4; st = [i for i in range(len(pale)) if pale[i] and (i == 0 or not pale[i - 1])]; W["no blank, white or empty screens"] = [f"{mm(i / F)}" for i in st]
     k = any(0 < a <= 3 for a in A); R["something pops in for the hook"] = 100 * k; W["something pops in for the hook"] = ["nothing arrives in the first 3 s"]
     if match and os.path.exists(match):
         M = list(csv.DictReader(open(match))); R["picture shows what he's saying"] = 100 * sum(float(m["ok"]) for m in M) / len(M); W["picture shows what he's saying"] = [f"{m['start']} {m['screen']} while he says \"{m['says']}\"" for m in M if float(m["ok"]) < 1]
