@@ -234,6 +234,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**30 Dec (P318; Luke: "no stock photos to be used ever"): everything rebuilt with real press and food photos and sent: the 4 talking videos (big cut-outs now pop in round him in the hook), all 10 one-shots (TikTok's own text) and the 4 carousels (pasta, cereal, 3:45 pacer, studies; 6 slides each). Photo review: `ideas/2026-12-30-photo-review.md`. No photo is cleared yet: `motion/formats/PHOTO-LICENCES.md`; nothing gets posted before its photos are. Still in the old look: the pacer green screen, quick cuts and split screen. Worth Luke taking: his own bowl of Rice Krispies, a mug of black coffee.**
+
 **29 Dec, 23:00 (P317): cereal, bread, black coffee and pasta re-cut with real match photos and the pauses taken out (39, 45, 45 and 46 s; Luke: "the photos are fucking shit", "dead, white, quiet spaces"). Not to be posted until the photos in `motion/formats/PHOTO-LICENCES.md` are licensed for promotion. Build: `tighten.py`, then `takes.py cereal-cut|bread-small|coffee-cut|pasta-small`. The one-shots and the plain versions still use the old photos or none.**
 
 **29 Dec, latest (`ideas/2026-12-29-oren-miranda-look-and-scorecard.md`, P314 to P316): cereal and bread re-cut in the Oren and Miranda look (6 and 10 Jan), a studies carousel in Miranda's shape (Tue 5 Jan, first of a series), and a 7-line scorecard, `python3 eval/score.py`, that sends a script back until it passes. Its checks were tested on our 44 reels: one thing in the first frame is the strongest (38.4% skip against 49.9%). 4 of January's 10 repeat an answer we've already posted, so they're one-shots only unless they win. Each Monday: add results to `eval/posts.csv`, run `eval/test_checks.py`.**
