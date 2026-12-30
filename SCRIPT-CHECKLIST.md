@@ -657,6 +657,7 @@ twice without being checked against the winners (P99).
 - [ ] **P318:** no stock photo anywhere; every photo looked at by the council and the viewer (one subject, centred, sharp, a feeling); no surname readable on someone struggling; 1 to 4 big cut-outs of the title's own things pop in during the hook; TikTok text never over a face; the files have been sent, not just made.
 - [ ] **P319:** ideas graded with `eval/ideas.py`, the script with `eval/score.py`, the edit with `eval/edit.py` until it passes; the score and the weakest seconds told to Luke.
 - [ ] **P320:** the batch covers the Sweat Equity list: the term said and shown, the named series, formats, second-order question, only-us detail. Never wait to be reminded.
+- [ ] **Licences:** `python3 eval/licensed.py` says all licensed.
 - [ ] **P322:** the car roof never shows: a full-screen photo behind him in every shot; no white sky, pale table or blurred filler strip; title off every face; no plain versions.
 
 - [ ] **P321 (podcast and long-form):** the intro script goes out with the title and description: best moment first, names fourth, last line leads into the recording, no ending given away, made-up stories said to be made up.

@@ -47,7 +47,7 @@ def printed(p, w, ar=1.5, rot=0, cx=.5, cy=.5, z=1.0):
 
 def phone(p, w):
     """the live tool: just the dark clock card, so no pale page round it (P322). Made by tool_shots.js"""
-    im = Image.open(p).convert("RGB"); im = im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
+    im = Image.open(p).convert("RGB"); im = im.crop((3, 3, im.width - 3, im.height - 6)); im = im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
     m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], int(w * .06), fill=255); im.putalpha(m); return np.array(im)
 
 

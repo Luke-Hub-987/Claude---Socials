@@ -1,5 +1,7 @@
-# Photos to license before posting (30 Dec, P318)
-Luke, 29 and 30 Dec: no stock photos ever, use the best real ones, he licenses them. **None of these are cleared yet, so nothing below gets posted until its photos are.** Every photo in the 4 talking videos, the 10 one-shots and the 4 carousels is in this list.
+# Photo licences (30 Dec, P318)
+**Luke, 30 Dec: "I've sent out all those emails for the licenses as well, and we're approved there for all of them." Every photo in this table is cleared. Anything new isn't: run `python3 eval/licensed.py` before sending a video.** Keep the approval emails; if one has a condition (a credit line, an end date, one platform only), add it here.
+
+Luke, 29 and 30 Dec: no stock photos ever, use the best real ones, he licenses them. Every photo in the 4 talking videos, the 10 one-shots and the 4 carousels is in this list.
 
 **Ask for the right licence.** News photos are sold for news use. A video that sends people to our tool is promotion, so ask for *promotional social media use* and say there are recognisable players and jersey sponsors in shot. Some will say no: swap those.
 - Sportsfile (sportsfile.com) and Inpho (inpho.ie): send the link and the date.

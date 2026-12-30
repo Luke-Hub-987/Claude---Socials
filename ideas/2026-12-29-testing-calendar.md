@@ -76,9 +76,9 @@ All on ERN as Instagram trial reels unless it says otherwise. TikTok only gets t
 - **Verdict:** run it. The one-shots go first because they decide what gets filmed.
 
 ## Before posting
-- **No stock photos from 30 Dec (P318). Every one-shot, carousel and talking video uses real press and food photos that aren't cleared yet: `motion/formats/PHOTO-LICENCES.md`, in the order to clear them. Nothing gets posted before its photos are.** If the 4:30 photo isn't cleared for Thu 31 Dec, every one-shot moves back a day; the dates don't matter to the test, the order does.
+- **Photos: all licensed (Luke, 30 Dec).** `eval/licensed.py` stops anything that isn't on the list.
 - Cereal posts need "Cereal photo: Th78blue, CC BY-SA 4.0" at the end of the caption, until it's Luke's own bowl.
-- The pacer green screen, quick cuts and split screen (8, 12 and 19 Jan) still have older press photos and no hook cut-outs. They get redone in this look first.
+- The 3:45 pacer video is rebuilt in the new look (P322).
 - One-shots have no sound. Add a song or a sound in the app when posting.
 - Captions and pinned comments: `ideas/working-athlete/2026-12-29-january-scripts.md`. The same caption on every version of an idea, so only the format changes.
 
