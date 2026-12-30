@@ -1,4 +1,4 @@
-# Dead Legs EP4: intro (Luke solo, about 35 seconds)
+# Dead Legs EP4: intro (Luke solo, about 40 seconds)
 
 For the Spotify audio, and the YouTube video too. Goes after the cold open and the DEAD LEGS bumper, and hands over to the knee chat.
 
@@ -6,7 +6,7 @@ For the Spotify audio, and the YouTube video too. Goes after the cold open and t
 
 "Another fella heads off for 18K and ends up sitting on a wall outside a petrol station."
 
-"Jamie has to guess what went wrong with each of them, and you can guess along with him. We made the stories up ourselves, but I'd say you know someone it's happened to."
+"Jamie has to guess what went wrong each time. We made the stories up, but I'd say you know someone it's happened to."
 
 "We also get into me getting lost on the Mam Turks, running after pints, and the 62K I have on the 15th of January."
 
