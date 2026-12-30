@@ -15,7 +15,7 @@ Luke, 29 and 30 Dec: no stock photos ever, use the best real ones, he licenses t
 | Ireland rugby player running (14 July 2026) | bread, studies carousel | Brendan Moran/Sportsfile | https://www.rte.ie/images/0024b152-2560.jpg |
 | Mayo player roaring after a score (26 July 2026) | pasta | David Fitzgerald/Sportsfile | https://www.rte.ie/images/0024c213-2560.jpg |
 | Mayo player in the air after the goal (26 July 2026) | cereal | Stephen McCarthy/Sportsfile | https://www.rte.ie/images/0024c214-2560.jpg |
-| Ireland soccer player, hands on hips | bread, cramp one-shot | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00251bc6-2560.jpg |
+| Ireland soccer player, hands on hips | bread, cramp one-shot (surname cropped out: keep it that way) | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00251bc6-2560.jpg |
 | GAA pitch at dusk, Santry | cereal, bread, cereal one-shot, cereal and studies carousels | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00252e3f-2560.jpg |
 | Tyrone club final, player running at two tackles (23 October 2026) | bread | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00253a36-2560.jpg |
 | Tyrone club final, player kicking a point | cereal, pasta, pasta and studies carousels | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00254e57-2560.jpg |
@@ -25,7 +25,7 @@ Luke, 29 and 30 Dec: no stock photos ever, use the best real ones, he licenses t
 | Cross country runner covered in mud (23 November 2025) | bread, gels one-shot | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/0025712e-2560.jpg |
 | Hurler sitting on the grass after the final (5 December 2026) | cereal, bread, pasta, pasta one-shot | Eakin Howard/Sportsfile | https://www.rte.ie/images/00257639-2560.jpg |
 | Hurler pulling a teammate up, Thurles | cereal, pasta, pasta carousel | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/00258d1a-2560.jpg |
-| Dublin v Galway in the rain | bread (blurred, behind the drawings) | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/000aab2d-2560.jpg |
+| Dublin v Galway in the rain | pasta, and blurred behind the drawings in bread | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/images/000aab2d-2560.jpg |
 | Monaghan player and two coaches on the sideline | pasta | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/sport/football/2023/0220/1357770-panel-depth-vital-as-6-57-from-bench-at-weekend-proves/ |
 | Cork hurler with his jersey pulled | cereal, cereal and studies carousels | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/sport/hurling/2024/0722/1461085-new-gods-and-old-answer-banner-faithfuls-prayers/ |
 | Runner jumping, Dublin Marathon 2014 | black coffee, 4:30 one-shot | not shown on the page: ask RTÉ, probably Sportsfile or Inpho | https://www.rte.ie/sport/galleries/2014/1027/655173-gallery-dublin-marathon-2014/ |
