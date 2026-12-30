@@ -1,9 +1,9 @@
 # Dead Legs EP4: ready to post (29 Dec, for Mon 4 Jan)
 
-**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:52, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-final.jpg, 14 clips.
+**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:49, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-final.jpg, 14 clips.
 
 ## Add this yourself before it goes out: the stories
-You said you'd caveat them. **It isn't in the video, the description or the captions yet.** On air you say "these are actual people now, these are emails in". Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
+You said you'd caveat them. **It isn't in the video, the description or the captions yet.** "These are actual people now. These are emails in" was cut on 30 Dec (Luke). His spoken intro will say we made the stories up. "This next lady wrote in" is still at about 24:45. Chapter times move again when the intro goes in. Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
 
 > The three stories in this one are made up by us. Send us yours and we'll use it next time.
 
@@ -33,9 +33,9 @@ What went wrong on you? Comment it, and the best one is the next Dead Leg of the
 16:46 The secret entry
 17:55 15 gels
 22:00 The GAA salad
-24:48 18K on black coffee
-28:41 The chicken fillet roll
-32:12 Jamie's next race
+24:45 18K on black coffee
+28:38 The chicken fillet roll
+32:09 Jamie's next race
 
 ## Pinned comment
 What did you eat before the worst session of your life? Best one is the next Dead Leg of the Week.
@@ -64,7 +64,7 @@ Best bets first. The ones about Luke's race go out before Fri 15 Jan.
 | Sat 16 Jan | c13-fast-swimmers | SHE CAN'T SWIM AND WENT OUT WITH THE FAST ONES IN A TRIATHLON | You can't make up time at the start of a long race. Did you ever go out too fast? |
 | Sun 17 Jan | c12-no-finish-line | STRANGERS PICKED MY MATE'S NEXT ULTRA (NO FINISH LINE) | You voted for the backyard, so Jamie's doing a backyard. How many hours would you last? |
 
-## What came out of the edit (53:49 down to 32:52)
+## What came out of the edit (53:49 down to 32:49)
 - **The stories are all in.** The only things out of that section are the line saying you don't use fat in team sport (you do, just less of it), one carb bar plug, and the soy joke.
 - "25 days" to the Art O'Neill, because it's 17 from the day you recorded.
 - The heroin line, the treadmill marathoner story (we couldn't stand over the numbers), the flights and private plans, and the advice about pushing through an IT band.

@@ -16,4 +16,5 @@ For the Spotify audio, and the YouTube video too. Goes after the cold open and t
 
 ## Notes
 - Don't give away: the salad, the black coffee, the chicken fillet roll.
-- The recording still says "These are actual people now. These are emails in, right?" (about 2371 s in the raw file). It clashes with this intro. Luke to say if that one line comes out; the stories stay either way.
+- "These are actual people now. These are emails in" came out of the audio and video on 30 Dec (Luke). The stories stay.
+- Luke is recording this on his phone in the car and sending it here. Clean it with `motion/dead-legs/ep4/dereverb.py` plus noise reduction, then put it after the bumper.
