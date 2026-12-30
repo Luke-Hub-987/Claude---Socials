@@ -9,6 +9,9 @@ in CLAUDE.md).
 ## The master plan is a Claude doc (17 Nov)
 https://claude.ai/artifact/6LftEYohSrQKg6iTE96QpG (tabs: Plan, Episode template, Name pre-mortem). Episode 1 cue card: https://claude.ai/artifact/EW9WBoUzRLxujMCSU7U9a4. The .md files here are the history.
 
+## Every episode ships with an intro script (P321, 30 Dec)
+The shape is in `principles.md` P321; the newest example is `podcast/2026-12-30-ep4-intro-script.md`.
+
 ## Name (18 Nov, council): DEAD LEGS, running, sport and fuel, by Engine Room; story poll vs ON FUMES Wed to Thu, lock Fri (plan 0.12)
 
 ## Next: Friday 20 Nov, record episode 1 (the bet)
