@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The talking videos (P314, P317, P318). usage: takes.py <cereal|coffee>-cut or <bread|pasta>-small <work dir> <out.mp4> [--stills t,t,...]
 
-cut:   him full screen, cutting to full-screen photos and hand-drawn plans (Oren sitting down, Miranda)
+cut:   him big in front of a full-screen photo, cutting to full-screen photos and hand-drawn plans. Never the bare car roof (P321)
 small: him in the bottom left over full-screen photos (Oren's green screen)
 work dir: t2_<name>/{cut_v.mp4,cut.wav,keep.json,pha.mkv,fgr.mkv} from tighten.py, px/n (press and food photos, PHOTO-LICENCES.md), mt/ and tool/ (live tool screens), mz_*.mp4 (his own running clips), fonts/.
 No captions (P291). No stock photos, ever (P318). Every scene is timed to t2_<name>/words.json. Run check_final.py on the result (P309)."""
@@ -9,7 +9,7 @@ import sys, os, subprocess, json
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from look import *
-name, work, out = sys.argv[1:4]; LOOK = {f"{n}-{m}": n for n in ("cereal", "bread", "coffee", "pasta") for m in ("cut", "small")}; stills = [float(x) for x in sys.argv[5].split(",")] if len(sys.argv) > 5 else None
+name, work, out = sys.argv[1:4]; LOOK = {f"{n}-{m}": n for n in ("cereal", "bread", "coffee", "pasta", "pacer") for m in ("cut", "small")}; stills = [float(x) for x in sys.argv[5].split(",")] if len(sys.argv) > 5 else None
 os.chdir(work); cv2.setNumThreads(2)
 FPS = 30; T = f"t2_{LOOK[name]}/"          # t2_ = the pauses taken out with tighten.py (P317)
 class Clip:
@@ -38,7 +38,7 @@ class E:
         put(fr, s.im, x, y, k, a)
 
 
-TAG = box(["Link in our bio"], 50, pad=(30, 16)); EL = []; BG = []; MODE = name.split("-")[1]
+TAG = box(["Link in our bio"], 50, pad=(30, 16)); END = 99; EL = []; BG = []; MODE = name.split("-")[1]
 
 
 X = "px/h/"; bowl = lambda n, w: sticker(f"cut/{n}.png", w, 0, 0)
@@ -47,21 +47,41 @@ def HOOK(*items, t0=.2, gap=.3, end=3.2):
     return [E(prop(f"ct/{n}.png", w, a), t0 + gap * i, end, x, y, "pop", bob=5) for i, (n, w, x, y, a) in enumerate(items)]
 
 
-if MODE == "cut":                                             # him full screen, cutting to full-screen photos
-    P = lambda p, *a: cover("px/n/" + p + ".jpg", W, H, *a); Q = lambda p, *a: cover(X + p + ".jpg", W, H, *a); w_ = LOOK[name]
+class Me:
+    """him in front of the photo, so the car roof never shows (P321)"""
+    def __init__(s, bg): s.bg = bg
+
+
+if MODE == "cut":                                             # him big in front of a photo, cutting to full-screen photos
+    P = lambda p, *a: cover("px/n/" + p + ".jpg", W, H, *a); Q = lambda p, *a: cover(X + p + ".jpg", W, H, *a); w_ = LOOK[name]; DARK = lambda p, k=.5: (cv2.GaussianBlur(p, (0, 0), 9).astype(np.float32) * k).astype(np.uint8)
+    B_ = lambda t, a, b, y=250, x=540: E(box(t, 62), a, b, x, y, front=True)
+    def BAND(im, y0, y1, k=.55):
+        """darker behind the title, soft top and bottom"""
+        y = np.arange(H); m = np.clip((y - y0) / 160, 0, 1) * np.clip((y1 - y) / 160, 0, 1); return (im * (1 - k * m)[:, None, None]).astype(np.uint8)
     if w_ == "cereal":
-        PL = [("1:00", "Rice or pasta", 0), ("6:00", "Big bowl of cereal", 1), ("9:00", "Dinner", 0)]; NT = P("0023d1df", .52, .5); PCH = P("00252e3f", .5, .5)
-        BG = [(0, None), (5.07, P("rc3_0", .5, .5)), (5.93, P("hu1_2", .26, .5)), (7.3, None), (8.17, P("00257639", .36, .5)), (9.77, P("00258d1a", .56, .5)), (11.6, None), (12.43, Q("cereal", .45, .5)), (13.8, Q("cereal", .5, .55, 1.6)), (14.8, None),
-              (16.67, P("00254e57", .53, .5)), (18.3, day(NT, "Training at 7:30", PL, 2)), (20.27, P("0024c214", .65, .5)), (22.27, P("rc3_0", .55, .5, 1.25)), (23.97, None), (27.2, P("rc4_0", .52, .55)), (28.17, day(NT, "Training at 7:30", PL, 7)), (29.57, None), (30.4, P("00255e3e", .22, .5)), (31.6, None)]
-        EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.2, 540, 555, front=True), *HOOK(("cereal", 440, 105, 960, -6), ("dinner", 440, 985, 950, 5), ("hurler", 275, 175, 190, 0), ("kick", 290, 930, 180, 0)), E(box(["Over 40g of carbs"], 62), 14.97, 16.67, 540, 420, front=True)]
+        PL = [("1:00", "Rice or pasta", 0), ("6:00", "Big bowl of cereal", 1), ("9:00", "Dinner", 0)]; NT = P("0023d1df", .52, .5); PCH = P("00252e3f", .47, .5)
+        BG = [(0, Me(PCH)), (3.2, Me(NT)), (5.07, P("rc3_0", .5, .5)), (5.93, P("hu1_2", .26, .5)), (7.3, P("00257639", .36, .5)), (9.77, P("00258d1a", .56, .5)), (11.6, Me(Q("cereal", .45, .8, 1.25))), (12.43, Q("cereal", .45, .5)), (13.8, Q("cereal", .5, .55, 1.6)), (14.8, Me(P("002576d6", .5, .3))),
+              (16.67, P("00253a36", .44, .5)), (18.3, day(NT, "Training at 7:30", PL, 2)), (20.27, P("0024c214", .65, .5)), (22.27, P("rc3_0", .55, .5, 1.25)), (23.97, Me(P("00256c82", .5, .5))), (27.2, P("rc4_0", .52, .55)), (28.17, day(NT, "Training at 7:30", PL, 7)), (29.57, P("00255e3e", .22, .5)), (31.6, Me(DARK(PCH, .62)))]
+        EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.2, 540, 555, front=True), *HOOK(("cereal", 440, 110, 1060, -6), ("dinner", 440, 980, 1050, 5), ("hurler", 275, 175, 190, 0), ("kick", 280, 945, 160, 0)), B_(["Over 40g of carbs"], 14.97, 16.67, 800)]
         ask, sh, top, x0, x1, yy = 32.43, "mt/tr", 34.6, 640, 1660, 440
-    else:
-        BG = [(0, None), (3.37, P("dm2_7", .47, .5)), (5.3, P("mt1_4", .5, .5)), (7.17, P("dg1_8", .32, .5)), (9.17, None), (11.8, Clip("1476", 1.0)), (13.53, None), (17.0, P("co3_3", .5, .5)), (19.03, None), (19.8, P("bg3_0", .5, .5)), (21.73, None),
-              (24.03, Clip("1470", 1.4)), (25.37, None), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, None)]
-        EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("carafe", 300, 150, 960, -3), ("fours", 420, 990, 945, 0), ("sat", 540, 740, 160, 0)), E(box(["An hour before"], 62), 21.83, 23.43, 540, 420, front=True), E(box(["Big glass of orange juice"], 62), 28.6, 30.9, 540, 420, front=True), E(box(["First gel at 20 minutes"], 62), 31.83, 33.17, 540, 420, front=True)]
+    elif w_ == "coffee":
+        BG = [(0, Me(BAND(P("co3_4", .5, .4), 260, 780, .45))), (3.37, P("dm2_7", .47, .5)), (5.3, P("mt1_4", .5, .8, 1.3)), (7.17, P("dg1_8", .32, .5)), (9.17, Me(P("dg1_2", .5, .5))), (11.8, Clip("1476", 1.0)), (13.53, Me(P("0025712e", .54, .5))), (17.0, P("co3_3", .5, .5)), (19.03, Me(P("co3_0", .52, .3))), (19.8, P("bg3_0", .5, .5)), (21.73, Me(P("bg3_0", .35, .2, 1.3))),
+              (24.03, Clip("1470", 1.4)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, Me(DARK(P("mt1_4", .5, .8, 1.3), .6)))]
+        EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("fours", 470, 175, 1040, 0), ("sat", 620, 720, 170, 0)), B_(["An hour before"], 21.83, 23.93), B_(["Big glass of orange juice"], 28.6, 31.5), B_(["First gel at 20 minutes"], 31.83, 33.17)]
         ask, sh, top, x0, x1, yy = 35.8, "tool/t", 37.8, 455, 1600, 440
-    for i in range(9): EL.append(E(phone(f"{sh}{i}.png", 610, x0, x1), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else 99, 540, yy, "up" if i == 0 else "cut", True))
-    EL.append(E(TAG, ask + 1, 99, 540, yy + 340, "pop", True))
+    else:                                                       # the 3:45 pacer, times off t2_pacer/words.json
+        PC = cover("ph/pacer345.jpg", W, H, .48, .5); SK = P("0025712e", .54, .5)
+        def hp(n):
+            def f(d):
+                d.text((W / 2, 420), "The 3:45 hand plan", font=HF(124), fill=PEN, anchor="mm"); wob(d, [(130, 500), (950, 495)])
+                for i, (a, b) in enumerate((("10K sign", "54:00"), ("20K sign", "1:46"), ("30K sign", "2:39"), ("40K sign", "3:32"))): d.text((520, 690 + 210 * i), a, font=HF(104), fill=PEN, anchor="rm"); d.text((590, 690 + 210 * i), b if n > i else "?", font=HF(150), fill=POP if n > i else PEN, anchor="lm")
+            return chalk(P("dg1_2", .5, .5), f)
+        BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .55, 0, 1.0), 560, 1000))), (4.23, P("dg1_2", .5, .5)), (5.8, P("dm2_7", .47, .5)), (8.25, Me(P("dg1_8", .32, .5))), (11.1, Me(P("dm2_4", .43, .4))), (13.03, Me(P("dg1_2", .8, .5))), (14.2, Me(DARK(P("dg1_2", .5, .5), .5))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
+              (28.4, Me(P("mt1_4", .5, .8, 1.3))), (31.0, P("dg1_2", .2, .5, 1.15)), (32.75, Me(SK)), (34.75, cover("ph/pacer345.jpg", W, H, .44, .2, 1.35)), (38.3, Me(P("dg1_2", .5, .5))), (40.95, P("dm2_4", .43, .5)), (43.15, P("dm2_7", .1, .5)), (44.3, P("dg1_8", .32, .5))]
+        EL += [E(heading("WANT A 3:45 MARATHON?", ["Don't run with", "the pacer"], 118), 0, 4.23, 540, 800, front=True), *HOOK(("fours", 430, 865, 390, 0), t0=.9, end=4.23), B_(["First 10K: 5:20", "on your watch"], 28.55, 31.0, 130), B_(["10K to 40K: 5:13", "on your watch"], 33.0, 34.75, 130)]
+        ask, sh, top, x0, x1, yy = 15.5, "tool/t", 17.2, 455, 1600, 440; END = 20.05
+    for i in range(9): EL.append(E(phone(f"{sh}{i}.png", 610, x0, x1), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else END, 540, yy, "up" if i == 0 else "cut", True))
+    EL.append(E(TAG, ask + 1, END, 540, yy + 340, "pop", True))
 elif MODE == "small":                                           # him in the bottom left, photos and drawings above him
     def P(p, cx=.5, cy=.5, z=1.0, d="px/n/", ph=1640, top=0):
         im = cover(d + p + ".jpg", W, ph, cx, cy, z)
@@ -101,10 +121,11 @@ CUTS = np.cumsum([b - a for a, b in json.load(open(T + "keep.json"))]); DY = 110
 def frame(n, car, pha=None, fgr=None):
     t = n / FPS
     if BG:
-        i = max(k for k, b in enumerate(BG) if b[0] <= t + 1e-3); s, p = BG[i]; u = t - s; bg = None if p is None else p.at(u) if isinstance(p, Clip) else push(p, 1 + (.03 if MODE in ("cut", "small") else .014) * u) if p.shape[0] == H else p
-    if MODE == "cut" and bg is None:
-        z = 1.5 * (1.0 if int(np.searchsorted(CUTS, t + 1e-3)) % 2 == 0 else 1.06); fr = (cv2.warpAffine(car, np.float32([[z, 0, 540 - 360 * z], [0, z, 1130 - 740 * z]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT).astype(np.float32) / 255) ** .9 * 255
-    else: fr = bg.astype(np.float32).copy()
+        i = max(k for k, b in enumerate(BG) if b[0] <= t + 1e-3); s, p = BG[i]; u = t - s; me = isinstance(p, Me); p = p.bg if me else p; bg = None if p is None else p.at(u) if isinstance(p, Clip) else push(p, 1 + (.03 if MODE in ("cut", "small") else .014) * u) if p.shape[0] == H else p
+    fr = bg.astype(np.float32).copy()
+    if MODE == "cut" and me:                                      # him big, bottom of the frame, head just over the middle
+        z = 1.5 * (1.0 if int(np.searchsorted(CUTS, t + 1e-3)) % 2 == 0 else 1.05); M = np.float32([[z, 0, 540 - 360 * z], [0, z, 1920 - 1200 * z]]); k = np.clip((np.arange(H) - 900) / 800, 0, 1)[:, None, None]; fr = fr * (1 - .45 * k)
+        a = np.clip((cv2.warpAffine(pha, M, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32) / 255 - .04) / .92, 0, 1)[..., None]; f = (np.clip(cv2.warpAffine(fgr, M, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32) / 255, 0, 1) ** .88).clip(0, 1) * 255; fr = fr * (1 - a) + f * a
     for e in EL:
         if not e.front: e.draw(fr, t)
     if MODE == "small":                                          # bottom left, over a dark foot
@@ -124,7 +145,7 @@ def reader(p):
         a = np.frombuffer(b, np.uint8); yield a.reshape(1280, 720) if g else a.reshape(1280, 720, 3)
 
 
-R_ = [reader(T + "cut_v.mp4")] + ([reader(T + "pha.mkv")] if MODE == "small" else []) + ([reader(T + "fgr.mkv")] if MODE == "small" else [])
+R_ = [reader(T + "cut_v.mp4")] + [reader(T + "pha.mkv"), reader(T + "fgr.mkv")]
 if stills:
     want = {round(t * FPS): t for t in stills}
     for n, fs in enumerate(zip(*R_)):

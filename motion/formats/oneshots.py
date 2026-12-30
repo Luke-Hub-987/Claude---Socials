@@ -10,18 +10,18 @@ work, out = sys.argv[1:3]; still = "--still" in sys.argv; pick = [int(a) for a i
 O = {
  1: ("cereal", ["Cereal, not dinner,", "before GAA at 7:30"], ["1:00 rice or pasta", "6:00 big bowl of cereal", "9:00 dinner"], ("00252e3f", .47, .5, 1.0, 0), 270, 520),
  2: ("bread", ["Don't cut bread in January", "if you play GAA"], ["Bread, spuds or rice", "the day before training", "and the day of it"], ("00255e3e", .22, .6, 1.0, 0), 330, 1390),
- 3: ("pacer-345", ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"], ("mt1_4", .45, .5, 1.0, 0), 330, 1330),
- 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], ["Now: stretch it, toes back", "After the warm-up: 30g of carbs", "Half-time: 30g of carbs"], ("00251bc6", .6, .5, 1.0, 760), 290, 1390),
+ 3: ("pacer-345", ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"], ("ph/pacer345.jpg", .48, .5, 1.0, 0), 1080, 1310),
+ 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], ["Now: stretch it, toes back", "After the warm-up: 30g of carbs", "Half-time: 30g of carbs"], ("00251bc6", .54, 0, 1.75, 0), 1060, 1290),
  5: ("coffee", ["Stop running 18K", "on a black coffee"], ["An hour before:", "coffee, a bagel and honey", "No time? Big orange juice"], ("co3_4", .5, .5, 1.0, 0), 330, 1330),
- 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], ["10:30 pasta, or 2 bagels and jam", "After the warm-up: a banana", "Half-time: another one"], ("00257639", .36, .5, 1.0, 560), 330, 1390),
+ 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], ["10:30 pasta, or 2 bagels and jam", "After the warm-up: a banana", "Half-time: another one"], ("00257639", .36, .2, 1.12, 0), 1080, 1310),
  7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["20 minutes in", "That's your first gel", "Then one every 30 minutes"], ("dm2_7", .47, .5, 1.0, 0), 330, 1390),
- 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14", "and that's with the walks"], ("dm2_4", .43, .5, 1.0, 330), 270, 1390),
- 9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], ["Now: a gel and some water", "Then: just the next lamppost", "10 minutes: now you can decide"], ("dg1_8", .3, .5, 1.0, 190), 250, 1390),
- 10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("0025712e", .54, .5, 1.0, 380), 260, 1405),
+ 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14", "and that's with the walks"], ("dm2_4", .43, .3, 1.1, 0), 1060, 1290),
+ 9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], ["Now: a gel and some water", "Then: just the next lamppost", "10 minutes: now you can decide"], ("dg1_8", .26, .3, 1.25, 0), 1060, 1290),
+ 10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("0025712e", .54, .1, 1.1, 0), 1080, 1310),
 }
 for n, (name, title, lines, (ph, cx, cy, z, top), ty, ay) in O.items():
     if pick and n not in pick: continue
-    big = cover(f"px/n/{ph}.jpg", 2 * W, 2 * H, cx, cy, z)
+    big = cover(ph if "/" in ph else f"px/n/{ph}.jpg", 2 * W, 2 * H, cx, cy, z)
     if top: big = above(big, 2 * top)
     if n == 1: c = Image.fromarray(big).convert("RGBA"); b = Image.fromarray(prop("ct/cereal.png", 1700, -4)); c.alpha_composite(b, (W - b.width // 2, 2 * 1290 - b.height // 2)); big = np.array(c.convert("RGB"))      # the bowl on the pitch
     k = np.clip((1500 - np.arange(2 * H)) / 1200, 0, 1)[:, None, None]; big = (big * (1 - .25 * k)).astype(np.uint8); Image.fromarray(big).save(f"os_{n}.bmp")

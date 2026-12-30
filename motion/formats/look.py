@@ -50,11 +50,22 @@ def phone(p, w, top, bot):
     m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 34, fill=255); im.putalpha(m); return np.array(im)
 
 
+def mood(im):
+    """no white anywhere (P321): a pale sky goes stormy from the top down, a pale table goes darker and richer at the edges"""
+    a = im.astype(np.float32) / 255; h, w = a.shape[:2]; lo, hi = a.min(2), a.max(2); pale = (lo > .7) & (hi - lo < .14); p, top = pale.mean(), pale[:h // 3].mean()
+    if p < .08 and top < .2: return im
+    y = np.arange(h)[:, None] / h; x = np.arange(w)[None] / w; k = np.ones((h, w), np.float32)
+    if top > .35: k *= 1 - .62 * np.clip(1 - y / .62, 0, 1) ** .8
+    k *= 1 - .42 * np.clip(np.hypot((x - .5) / .72, (y - .5) / .72) - .35, 0, 1)
+    soft = cv2.GaussianBlur(np.clip((lo - .52) / .24, 0, 1) * np.clip(1 - (hi - lo - .1) / .12, 0, 1), (0, 0), 1.5)[...]; k = 1 - (1 - k) * (.3 + .7 * soft)      # the sky takes it, not the face
+    return ((a ** (1.12 + .25 * soft[..., None])) * k[..., None] * 255).clip(0, 255).astype(np.uint8)
+
+
 def cover(p, PW, PH, cx=.5, cy=.5, z=1.0, dim=1.0):
     im = np.array(Image.open(p).convert("RGB")); h, w = im.shape[:2]; s = max(PW / w, PH / h) * z; cw, ch = PW / s, PH / s
     x, y = min(max(cx * w - cw / 2, 0), w - cw), min(max(cy * h - ch / 2, 0), h - ch)
     im = cv2.resize(im[int(y):int(y + ch), int(x):int(x + cw)], (PW, PH), interpolation=cv2.INTER_LANCZOS4 if s > 1 else cv2.INTER_AREA).astype(np.float32) / 255
-    return (np.clip((im - .5) * 1.05 + .49, 0, 1) * 255 * dim).astype(np.uint8)
+    return mood((np.clip((im - .5) * 1.05 + .49, 0, 1) * 255 * dim).astype(np.uint8))
 
 
 def ground(im, PH):
