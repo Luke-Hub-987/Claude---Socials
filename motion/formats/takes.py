@@ -14,12 +14,12 @@ os.chdir(work); cv2.setNumThreads(2)
 FPS = 30; T = f"t2_{LOOK[name]}/"          # t2_ = the pauses taken out with tighten.py (P317)
 class Clip:
     """his own video as a background, read forward only"""
-    def __init__(s, c, a, up=0): s.c, s.a, s.up, s.p, s.last, s.k = c, a, up, None, None, -1
+    def __init__(s, c, a, up=0, z=1.45, cx=.38, cy=.72): s.c, s.a, s.up, s.p, s.last, s.k = c, a, up, None, None, -1; s.w, s.h = int(W / z) // 2 * 2, int(H / z) // 2 * 2; s.x, s.y = int((W - s.w) * cx), int((H - s.h) * cy)      # zoomed in on him, so there is no empty sky
     def at(s, u):
-        if not s.p: s.p = subprocess.Popen(["ffmpeg", "-v", "quiet", "-ss", str(s.a), "-i", f"mz_{s.c}.mp4", "-vf", "eq=brightness=-0.05:contrast=1.04:saturation=0.82", "-r", "30", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, bufsize=10 ** 8)
+        if not s.p: s.p = subprocess.Popen(["ffmpeg", "-v", "quiet", "-ss", str(s.a), "-i", f"mz_{s.c}.mp4", "-vf", f"crop={s.w}:{s.h}:{s.x}:{s.y},scale={W}:{H}:flags=lanczos,eq=brightness=-0.05:contrast=1.04:saturation=0.82", "-r", "30", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, bufsize=10 ** 8)
         while s.k < int(u * FPS + .01):
             b = s.p.stdout.read(W * H * 3); s.k += 1
-            if len(b) == W * H * 3: s.last = np.frombuffer(b, np.uint8).reshape(H, W, 3)
+            if len(b) == W * H * 3: s.last = mood(np.frombuffer(b, np.uint8).reshape(H, W, 3), True)      # his runs have white skies (P322)
         return np.vstack([s.last[s.up:], s.last[H - s.up:][::-1]]) if s.up else s.last
 
 
@@ -66,7 +66,7 @@ if MODE == "cut":                                             # him big in front
         ask, sh, top, TW, yy = 32.43, "mt/tr", 34.6, 560, 430
     elif w_ == "coffee":
         BG = [(0, Me(BAND(P("co3_4", .5, .4), 260, 780, .45))), (3.37, P("dm2_7", .47, .5)), (5.3, P("mt1_4", .5, .8, 1.3)), (7.17, P("dg1_8", .32, .5)), (9.17, Me(P("dg1_2", .5, .5))), (11.8, P("dg1_8", .2, .32, 1.7)), (13.53, Me(P("0025712e", .54, .5))), (17.0, P("co3_3", .5, .5)), (19.8, P("bg3_0", .5, .5)), (21.73, Me(P("bg3_0", .35, .2, 1.3))),
-              (24.03, Clip("1470", 1.4)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, Me(DARK(P("dg1_2", .5, .5), .55))), (40.2, Me(DARK(P("dm2_4", .43, .4), .6)))]
+              (24.03, Clip("1470", 1.9)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, Me(DARK(P("dg1_2", .5, .5), .55))), (40.2, Me(DARK(P("dm2_4", .43, .4), .6)))]
         EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("fours", 470, 175, 1040, 0), ("sat", 620, 720, 170, 0)), B_(["An hour before"], 21.83, 23.93), B_(["Big glass of orange juice"], 28.6, 31.5), B_(["First gel at 20 minutes"], 31.83, 33.17)]
         ask, sh, top, TW, yy = 35.8, "tool/t", 37.8, 860, 470
     else:                                                       # the 3:45 pacer, times off t2_pacer/words.json
@@ -76,7 +76,7 @@ if MODE == "cut":                                             # him big in front
                 d.text((W / 2, 420), "The 3:45 hand plan", font=HF(124), fill=PEN, anchor="mm"); wob(d, [(130, 500), (950, 495)])
                 for i, (a, b) in enumerate((("10K sign", "54:00"), ("20K sign", "1:46"), ("30K sign", "2:39"), ("40K sign", "3:32"))): d.text((520, 690 + 210 * i), a, font=HF(104), fill=PEN, anchor="rm"); d.text((590, 690 + 210 * i), b if n > i else "?", font=HF(150), fill=POP if n > i else PEN, anchor="lm")
             return chalk(P("dg1_2", .5, .5), f)
-        BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .55, 0, 1.0), 560, 1000))), (4.23, P("dg1_2", .5, .5)), (5.8, P("dm2_7", .47, .5)), (8.25, Me(P("dg1_8", .32, .5))), (11.1, Me(P("dm2_4", .43, .4))), (13.03, Me(P("dg1_2", .8, .5))), (14.2, Me(DARK(P("dg1_2", .5, .5), .5))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
+        BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .47, 0, 1.0), 560, 1000))), (4.23, P("dg1_2", .5, .5)), (5.8, P("dm2_7", .47, .5)), (8.25, Me(P("dg1_8", .32, .5))), (11.1, Me(P("dm2_4", .43, .4))), (13.03, Me(P("dg1_2", .8, .5))), (14.2, Me(DARK(P("dg1_2", .5, .5), .5))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
               (28.4, Me(P("mt1_4", .5, .8, 1.3))), (31.0, P("dg1_2", .2, .5, 1.15)), (32.75, Me(SK)), (34.75, cover("ph/pacer345.jpg", W, H, .44, .2, 1.35)), (38.3, Me(P("dg1_2", .5, .5))), (40.95, P("dm2_4", .43, .5)), (43.15, P("dm2_7", .1, .5)), (44.3, P("dg1_8", .32, .5))]
         EL += [E(heading("WANT A 3:45 MARATHON?", ["Don't run with", "the pacer"], 118), 0, 4.23, 540, 800, front=True), *HOOK(("fours", 430, 865, 390, 0), t0=.9, end=4.23), B_(["First 10K: 5:20", "on your watch"], 28.55, 31.0, 130), B_(["10K to 40K: 5:13", "on your watch"], 33.0, 34.75, 130)]
         ask, sh, top, TW, yy = 15.5, "tool/t", 17.2, 860, 470; END = 20.05
@@ -102,7 +102,7 @@ elif MODE == "small":                                           # him in the bot
                     y = 366 + i * 88; d.text((200, y), a, font=HF(80), fill=PEN if i != 4 else DIM, anchor="lm"); d.text((620, y), b, font=HF(80), fill=POP, anchor="lm") if n > i else None
                     if i < n and i != 4: wob(d, [(440, y + 4), (466, y + 30), (520, y - 32)], 9)
             return chalk(MUD, f)
-        BG = [(0, shade(P("00255e3e", 0, .85, 1.22), .35)), (3.37, P("00256c82", .5, .45)), (4.2, P("bd1_0", .5, .5)), (5.07, P("rp2_0", .52, .5)), (5.83, P("0024b152", .6, .5)), (7.5, P("00252e3f", .5, .5)), (8.7, P("00257639", .37, .5)), (10.03, P("00258d1a", .52, .5)), (11.75, Clip("1474", 6.6)), (13.37, P("0025712e", .54, .5)), (14.7, P("0023d1df", .52, .5)),
+        BG = [(0, shade(P("00255e3e", 0, .85, 1.22), .35)), (3.37, P("00256c82", .5, .45)), (4.2, P("bd1_0", .5, .5)), (5.07, P("rp2_0", .52, .5)), (5.83, P("0024b152", .6, .5)), (7.5, P("00252e3f", .47, .85, 1.6)), (8.7, P("00257639", .37, .5)), (10.03, P("00258d1a", .52, .5)), (11.75, Clip("1474", 6.6)), (13.37, P("0025712e", .54, .5)), (14.7, P("0023d1df", .52, .5)),
               (16.83, P("00251bc6", .54, 0, 1.75)), (19.47, P("rc4_0", .52, .55)), (21.1, chalk(MUD, third)), (23.7, P("bd2_0", .5, .5, 1.15)), (24.43, P("rp2_0", .52, .5, 1.12)), (25.43, P("0023f70c", .52, .5)), (27.07, wk(0)), (27.6, wk(2)), (28.1, wk(4)), (29.13, wk(7)), (31.4, P("00253a36", .44, .5)), (33.07, P("bd5_0", .55, .5)), (35.73, (cv2.GaussianBlur(P("00252e3f", .5, .5), (0, 0), 14) * .55).astype(np.uint8))]
         EL.append(E(heading("IF YOU PLAY GAA IN JANUARY", ["Don't cut", "the bread"], 156), 0, 3.37, 540, 400)); EL += HOOK(("sliced", 450, 180, 850, -5), ("toast", 270, 915, 1290, 8), end=3.37); ask, sh, top = 35.87, "mt/tr", 38.5; SC = [(f"{sh}{i}.png", ask if i == 0 else top + .22 * i) for i in range(9)]
     else:
