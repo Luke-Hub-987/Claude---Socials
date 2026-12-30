@@ -7156,3 +7156,11 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - One-shots: the photo fills the screen with no blurred strip on top. The face is up top; title and answer go below it, from about 55% of the way down.
 - Hooks: cereal, dusk pitch with the bowl and the dinner popping in; black coffee, the coffee being poured with the two wrecked runners; 3:45, the pacer with the sign, the title across the chest, the runner on hands and knees.
 - The scorecard's third question becomes: no blank, white **or empty** screens, and empty space above his head counts.
+
+## P323: elite athletes, suffering or roaring, or Luke himself (Luke, 30 Dec: "the one shots are absolutely terrible... elite players and athletes or else myself... suffering viscerally or really displaying emotion")
+- Every one-shot, carousel cover and race shot is an elite athlete or Luke. No amateurs smiling, waving or jogging.
+- You can read the feeling from the face or the body in one second: legs gone, head in hands, roaring, down with cramp. If it's just someone running, look again.
+- Food, the drawn plan and the cereal opening (the bowl on the dusk pitch) stay. Luke likes that opening.
+- Where to look: RTÉ's year-in-pictures galleries and race reports first, at 2560 wide.
+- Nobody's name is readable on someone struggling. The title, the card or Luke's head goes over the bib.
+- A new photo is WAITING in `motion/formats/PHOTO-LICENCES.md` until Luke has the licence, and `eval/licensed.py` names what can't go up yet.

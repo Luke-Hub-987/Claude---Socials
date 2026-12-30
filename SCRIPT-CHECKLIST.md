@@ -658,6 +658,7 @@ twice without being checked against the winners (P99).
 - [ ] **P319:** ideas graded with `eval/ideas.py`, the script with `eval/score.py`, the edit with `eval/edit.py` until it passes; the score and the weakest seconds told to Luke.
 - [ ] **P320:** the batch covers the Sweat Equity list: the term said and shown, the named series, formats, second-order question, only-us detail. Never wait to be reminded.
 - [ ] **Licences:** `python3 eval/licensed.py` says all licensed.
+- [ ] **P323:** every one-shot, cover and race shot is an elite athlete suffering or roaring, or Luke; no smiling or waving amateurs; no readable name on someone struggling; `python3 eval/licensed.py` run before anything goes up.
 - [ ] **P322:** the car roof never shows: a full-screen photo behind him in every shot; no white sky, pale table or blurred filler strip; title off every face; no plain versions.
 
 - [ ] **P321 (podcast and long-form):** the intro script goes out with the title and description: best moment first, names fourth, last line leads into the recording, no ending given away, made-up stories said to be made up.

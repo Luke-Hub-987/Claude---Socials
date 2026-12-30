@@ -65,9 +65,9 @@ if MODE == "cut":                                             # him big in front
         EL += [E(heading("BEFORE GAA AT 7:30", ["Cereal,", "not dinner"], 156), 0, 3.2, 540, 555, front=True), *HOOK(("cereal", 440, 110, 1060, -6), ("dinner", 440, 980, 1050, 5), ("hurler", 275, 175, 190, 0), ("kick", 280, 945, 160, 0)), B_(["Over 40g of carbs"], 14.97, 16.67, 800)]
         ask, sh, top, TW, yy = 31.65, "mt/tr", 34.6, 560, 430
     elif w_ == "coffee":
-        BG = [(0, Me(BAND(P("co3_4", .5, .4), 260, 780, .45))), (3.37, P("dm2_7", .47, .5)), (5.3, P("mt1_4", .5, .8, 1.3)), (7.17, P("dg1_8", .32, .5)), (9.17, Me(P("dg1_2", .5, .5))), (11.8, P("dg1_8", .2, .32, 1.7)), (13.53, Me(P("0025712e", .54, .5))), (17.0, P("co3_3", .5, .5)), (19.8, P("bg3_0", .5, .5)), (21.73, Me(P("bg3_0", .35, .2, 1.3))),
-              (24.03, Clip("1470", 1.9)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("dm2_4", .43, .5)), (35.5, Me(DARK(P("dg1_2", .5, .5), .55))), (40.2, Me(DARK(P("dm2_4", .43, .4), .6)))]
-        EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("fours", 470, 175, 1040, 0), ("sat", 620, 720, 170, 0)), B_(["An hour before"], 21.83, 23.93), B_(["Big glass of orange juice"], 28.6, 31.5), B_(["First gel at 20 minutes"], 31.83, 33.17)]
+        BG = [(0, Me(BAND(P("co3_4", .5, .4), 260, 780, .45))), (3.37, Me(P("000cdfc3", .565, 0, 1.28))), (5.3, P("001f40ae", .48, .5)), (7.17, P("0012c5b3", .6, .5)), (9.17, Me(P("00256010", .5, .3, 1.1))), (11.8, P("dg1_8", .2, .32, 1.7)), (13.53, Me(P("0025712e", .54, .5))), (17.0, P("co3_3", .5, .5)), (19.8, P("bg3_0", .5, .5)), (21.73, Me(P("bg3_0", .35, .2, 1.3))),
+              (24.03, Clip("1470", 1.9)), (25.37, Me(P("co3_3", .5, .3, 1.15))), (28.5, Me(P("co3_4", .5, .4))), (31.63, Clip("1474", 6.6)), (33.17, P("0020c1d4", .5, .05, 1.27)), (35.5, Me(DARK(P("001f40ae", .5, .5), .9))), (40.2, Me(DARK(P("0020c1d4", .5, .5), .6)))]
+        EL += [E(heading("STOP RUNNING 18K", ["on a black", "coffee"], 156), 0, 3.3, 540, 555, front=True), *HOOK(("kneel", 430, 190, 1010, 0), ("sat", 620, 720, 170, 0)), B_(["An hour before"], 21.83, 23.93), B_(["Big glass of orange juice"], 28.6, 31.5), B_(["First gel at 20 minutes"], 31.83, 33.17)]
         ask, sh, top, TW, yy = 35.8, "tool/t", 37.8, 860, 470
     else:                                                       # the 3:45 pacer, times off t2_pacer/words.json
         PC = cover("ph/pacer345.jpg", W, H, .48, .5); SK = P("0025712e", .54, .5)
@@ -75,10 +75,10 @@ if MODE == "cut":                                             # him big in front
             def f(d):
                 d.text((W / 2, 420), "The 3:45 hand plan", font=HF(124), fill=PEN, anchor="mm"); wob(d, [(130, 500), (950, 495)])
                 for i, (a, b) in enumerate((("10K sign", "54:00"), ("20K sign", "1:46"), ("30K sign", "2:39"), ("40K sign", "3:32"))): d.text((520, 690 + 210 * i), a, font=HF(104), fill=PEN, anchor="rm"); d.text((590, 690 + 210 * i), b if n > i else "?", font=HF(150), fill=POP if n > i else PEN, anchor="lm")
-            return chalk(P("dg1_2", .5, .5), f)
-        BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .47, 0, 1.0), 560, 1000))), (4.23, P("dg1_2", .5, .5)), (5.8, P("dm2_7", .47, .5)), (8.25, Me(P("dg1_8", .32, .5))), (11.1, Me(P("dm2_4", .43, .4))), (13.03, Me(P("dg1_2", .8, .5))), (14.2, Me(DARK(P("dg1_2", .5, .5), .5))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
-              (28.4, Me(P("mt1_4", .5, .8, 1.3))), (31.0, P("dg1_2", .2, .5, 1.15)), (32.75, Me(SK)), (34.75, cover("ph/pacer345.jpg", W, H, .44, .2, 1.35)), (38.3, Me(P("dg1_2", .5, .5))), (40.95, P("dm2_4", .43, .5)), (43.15, P("dm2_7", .1, .5)), (44.3, P("dg1_8", .32, .5))]
-        EL += [E(heading("WANT A 3:45 MARATHON?", ["Don't run with", "the pacer"], 118), 0, 4.23, 540, 800, front=True), *HOOK(("fours", 430, 865, 390, 0), t0=.9, end=4.23), B_(["First 10K: 5:20", "on your watch"], 28.55, 31.0, 130), B_(["10K to 40K: 5:13", "on your watch"], 33.0, 34.75, 130)]
+            return chalk(P("001ec1d2", .5, .5), f)
+        BG = [(0, Me(BAND(cover("ph/pacer345.jpg", W, H, .47, 0, 1.0), 560, 1000))), (4.23, P("001ec1d2", .5, .6, 1.1)), (5.8, P("0012c5b3", .6, .5)), (8.25, Me(P("000cdfc3", .565, 0, 1.28))), (11.1, Me(P("0020c1d4", .5, .85, 1.2))), (13.03, Me(P("001f40ae", .48, .5))), (14.2, Me(DARK(P("001f40ae", .5, .5), .9))), (20.05, hp(0)), (21.33, hp(1)), (22.87, hp(2)), (24.33, hp(3)), (25.85, hp(4)),
+              (28.4, Me(above(P("001f40ae", .48, .3, 1.0), 300))), (31.0, P("0024492b", .62, .5)), (32.75, Me(SK)), (34.75, cover("ph/pacer345.jpg", W, H, .44, .2, 1.35)), (38.3, Me(P("001ec1d2", .5, .6, 1.1))), (40.95, P("001c1b3a", .5, .5)), (43.15, P("dm2_7", .1, .5)), (44.3, P("dg1_8", .32, .5))]
+        EL += [E(heading("WANT A 3:45 MARATHON?", ["Don't run with", "the pacer"], 118), 0, 4.23, 540, 800, front=True), *HOOK(("kneel", 400, 880, 390, 0), t0=.9, end=4.23), B_(["First 10K: 5:20", "on your watch"], 28.55, 31.0, 130), B_(["10K to 40K: 5:13", "on your watch"], 33.0, 34.75, 130)]
         ask, sh, top, TW, yy = 15.5, "tool/t", 17.2, 860, 470; END = 20.05
     for i in range(9): EL.append(E(phone(f"{sh}{i}.png", TW), ask if i == 0 else top + .22 * i, top + .22 * (i + 1) if i < 8 else END, 540, yy, "up" if i == 0 else "cut", True))
     EL.append(E(TAG, ask + 1, END, 540, yy + 350, "pop", True))

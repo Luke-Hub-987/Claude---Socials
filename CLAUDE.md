@@ -20,7 +20,7 @@ every posted video.
 ## EVERY TIME, WITHOUT BEING ASKED (Luke, 30 Dec, P319 and P320)
 **1. Grade it before Luke sees it (`eval/README.md`).** Ideas: `eval/ideas.py`. Scripts: `eval/score.py`. Edits: `eval/edit.py <video> eval/match/<name>.csv`; fix and grade again until it passes, then tell him the score and the weakest seconds. If it disagrees with Luke, change the question.
 **2. The Sweat Equity advice is standing (P320):** own a term (the hand plan), named series, one idea in several formats tested as one-shots first, a second format for a winner within 7 days, titles that state or compare, something only we have, events, and what will people need next.
-**The approved look (Luke, 30 Dec: "really, really good"):** the final 30 Dec set, `motion/formats/takes.py`: a full-screen photo behind him in every shot, never the car roof, no white space (P322). New videos copy it.
+**Every one-shot, cover and race shot is an elite athlete suffering or roaring, or Luke (P323). The approved look (Luke, 30 Dec: "really, really good"):** the final 30 Dec set, `motion/formats/takes.py`: a full-screen photo behind him in every shot, never the car roof, no white space (P322). New videos copy it.
 
 ## FIRST OF ALL: `CORE.md` (Luke, 1 Dec; its top section, tension -> desire -> action from the Life-Force 8, is Luke's 3 Dec rule, P260)
 **Then `SCRIPT-CORE.md` (Luke, 1 Dec): the 10 script rules (their question as line one, the question chain, pain better than they can say it, sell to the point of deprivation). Batch workflow: `ideas/2026-12-01-batch-workflow.md`.**
@@ -238,6 +238,8 @@ a new cause becomes a new row in the same turn.**
 ## Current state (update this every session; older entries in `ideas/state-archive.md`)
 
 **As of 4 November 2026.**
+
+**30 Dec, evening (P323; Luke: the one-shots were "absolutely terrible", use elite athletes suffering or roaring, or himself): 8 one-shots, all 4 carousels and the 3:45 pacer and black coffee videos recast with 17 new press photos; the cereal opening stays. The 17 photos are WAITING on licences (`motion/formats/PHOTO-LICENCES.md`, run `python3 eval/licensed.py`). Cleared to post now: the black coffee one-shot (Luke in the rain, Thu 31 Dec), the cereal one-shot (Fri 1 Jan), and the bread, cereal and pasta videos. The posting sheet has a Photos line for every post; names on the files changed to match.**
 
 **30 Dec, final set sent (P322): 5 videos (cereal 96, bread 99, black coffee 98, pasta 98, 3:45 pacer 99 on `eval/edit.py`), 10 one-shots and 4 carousels, all rebuilt with a photo behind him in every shot, no white, no car roof. Photos all licensed (Luke, 30 Dec); `eval/licensed.py` blocks anything not on the list. Post from `ideas/2026-12-30-posting-sheet.md` (dates, captions, pinned comments), 31 Dec to 30 Jan. A rebuild on a new machine starts at `motion/formats/data/README.md`. Read results at 72 hours, first Monday 11 Jan. Still to make: the race food video carousel (Wed 13 Jan).**
 

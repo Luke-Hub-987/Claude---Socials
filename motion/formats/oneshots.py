@@ -9,15 +9,15 @@ work, out = sys.argv[1:3]; still = "--still" in sys.argv; pick = [int(a) for a i
 # n: name, title, answer lines, (photo, x, y, zoom, space added on top), title y, answer y
 O = {
  1: ("cereal", ["Cereal, not dinner,", "before GAA at 7:30"], ["1:00 rice or pasta", "6:00 big bowl of cereal", "9:00 dinner"], ("00252e3f", .47, .5, 1.0, 0), 270, 520),
- 2: ("bread", ["Don't cut bread in January", "if you play GAA"], ["Bread, spuds or rice", "the day before training", "and the day of it"], ("00255e3e", .2, .8, 1.3, 0), 270, 1395),
- 3: ("pacer-345", ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"], ("ph/pacer345.jpg", .48, .5, 1.0, 0), 1080, 1310),
- 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], ["Now: stretch it, toes back", "After the warm-up: 30g of carbs", "Half-time: 30g of carbs"], ("00251bc6", .54, 0, 1.75, 0), 1060, 1290),
- 5: ("coffee", ["Stop running 18K", "on a black coffee"], ["An hour before:", "coffee, a bagel and honey", "No time? Big orange juice"], ("co3_4", .5, .5, 1.0, 0), 330, 1330),
- 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], ["10:30 pasta, or 2 bagels and jam", "After the warm-up: a banana", "Half-time: another one"], ("00257639", .36, .2, 1.12, 0), 1080, 1310),
- 7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["20 minutes in", "That's your first gel", "Then one every 30 minutes"], ("dm2_7", .47, .5, 1.0, 0), 330, 1390),
- 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14", "and that's with the walks"], ("dm2_4", .43, .3, 1.1, 0), 1060, 1290),
- 9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], ["Now: a gel and some water", "Then: just the next lamppost", "10 minutes: now you can decide"], ("dg1_8", .26, .3, 1.25, 0), 1060, 1290),
- 10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("0025712e", .54, .1, 1.1, 0), 1080, 1310),
+ 2: ("bread", ["Don't cut bread in January", "if you play GAA"], ["Bread, spuds or rice", "the day before training", "and the day of it"], ("0024b8e9", .3, .02, 1.35, 0), 1080, 1310),
+ 3: ("pacer-345", ["Want a 3:45 marathon?", "Don't run with the 3:45 pacer"], ["10K sign: 54:00", "20K sign: 1:46", "30K sign: 2:39", "40K sign: 3:32"], ("000cdfc3", .55, .5, 1.0, 0), 710, 940),
+ 4: ("cramp", ["Salt won't fix your", "70-minute calf cramp"], ["Now: stretch it, toes back", "After the warm-up: 30g of carbs", "Half-time: 30g of carbs"], ("0009752a", .52, 1, 1.3, 0), 1190, 1410),
+ 5: ("coffee", ["Stop running 18K", "on a black coffee"], ["An hour before:", "coffee, a bagel and honey", "No time? Big orange juice"], ("ph/luke-rain.png", .75, .75, 1.25, 0), 230, 1330),
+ 6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], ["10:30 pasta, or 2 bagels and jam", "After the warm-up: a banana", "Half-time: another one"], ("001ef4c3", .52, .5, 1.0, 0), 1080, 1310),
+ 7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["20 minutes in", "That's your first gel", "Then one every 30 minutes"], ("0012c5b3", .6, .5, 1.0, 0), 210, 1400),
+ 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14", "and that's with the walks"], ("00244781", .45, .5, 1.0, 0), 1005, 1200),
+ 9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], ["Now: a gel and some water", "Then: just the next lamppost", "10 minutes: now you can decide"], ("000d3809", .53, .5, 1.0, 0), 455, 680),
+ 10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("0020c1d4", .5, .1, 1.27, 0), 1180, 1410),
 }
 for n, (name, title, lines, (ph, cx, cy, z, top), ty, ay) in O.items():
     if pick and n not in pick: continue
