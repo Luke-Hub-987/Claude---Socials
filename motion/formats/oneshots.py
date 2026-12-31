@@ -22,6 +22,9 @@ O = {
  10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("run", "1475", 7.45, 3.0, .5)),
 }
 
+# The offer on screen for the last 3 seconds, under the numbers (31 Dec): in the talking videos it comes after most people have gone
+ASK = {3: ["Going for a different time?", "Comment your race and goal"]}
+
 
 def fit(lines, top):
     """as big as fits"""
@@ -67,12 +70,14 @@ def play(ph, cx, z, top, kind="", d=7.5):
 
 for n, (name, title, lines, shot) in O.items():
     if pick and n not in pick: continue
-    t = fit(title, 82); b = fit(lines, 68); A = Image.new("RGBA", (W, H)); A.alpha_composite(t, ((W - t.width) // 2, TY)); B = A.copy(); y2 = 1215 if shot[0] == "run" else TY + t.height + 2; B.alpha_composite(b, ((W - b.width) // 2, y2)); print(n, name, "words end at", y2 + b.height)
-    A, B = [np.array(q).astype(np.float32) for q in (A, B)]; ov = lambda f, q: (f * (1 - q[..., 3:] / 255) + q[..., :3] * q[..., 3:] / 255).astype(np.uint8)
+    t = fit(title, 82); b = fit(lines, 68); A = Image.new("RGBA", (W, H)); A.alpha_composite(t, ((W - t.width) // 2, TY)); B = A.copy(); y2 = (1192 if n in ASK else 1215) if shot[0] == "run" else TY + t.height + 2; B.alpha_composite(b, ((W - b.width) // 2, y2)); print(n, name, "words end at", y2 + b.height)
+    C = B.copy()
+    if n in ASK: a = fit(ASK[n], 55); C.alpha_composite(a, ((W - a.width) // 2, y2 + b.height - 8)); print("  offer ends at", y2 + b.height - 8 + a.height)
+    A, B, C = [np.array(q).astype(np.float32) for q in (A, B, C)]; words = lambda i: A if i < 54 else B if i < 135 else C; ov = lambda f, q: (f * (1 - q[..., 3:] / 255) + q[..., :3] * q[..., 3:] / 255).astype(np.uint8)
     G = run(*shot[1:]) if shot[0] == "run" else play(*shot[1:])
     if still:
-        fr = [ov(f, A if i < 54 else B) for i, f in enumerate(G) if i in (10, 70, 120, 165)]; cv2.imwrite(f"{out}/s_{n:02d}.png", cv2.resize(np.hstack(fr), None, fx=.33, fy=.33, interpolation=cv2.INTER_AREA)[..., ::-1]); continue
+        fr = [ov(f, words(i)) for i, f in enumerate(G) if i in (10, 70, 120, 165)]; cv2.imwrite(f"{out}/s_{n:02d}.png", cv2.resize(np.hstack(fr), None, fx=.33, fy=.33, interpolation=cv2.INTER_AREA)[..., ::-1]); continue
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-shortest", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M",
                           "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", f"{out}/oneshot-{n:02d}-{name}.mp4"], stdin=subprocess.PIPE)
-    for i, f in enumerate(G): e.stdin.write(ov(f, A if i < 54 else B).tobytes())
+    for i, f in enumerate(G): e.stdin.write(ov(f, words(i)).tobytes())
     e.stdin.close(); assert e.wait() == 0

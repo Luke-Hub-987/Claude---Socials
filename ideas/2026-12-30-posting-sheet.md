@@ -1,5 +1,5 @@
 # Posting sheet, 31 Dec to 30 Jan
-All on the ERN account. Videos and one-shots go up as **trial reels**. Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
+All on the ERN account. Videos and one-shots go up as **trial reels**, except the 3:45 pacer one-shot on 1 Jan. Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
 
 **Check the Photos line first.** "Cleared" can go up. "Waiting" can't until the licence is in. If a day is still waiting, post the next cleared one.
 
@@ -14,23 +14,18 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **Pinned comment:** What do you have before your long run? Be honest.
 
-## 2. Fri 1 Jan: One-shot, cereal
-**File:** 02-1-jan-oneshot-cereal.mp4
+## 2. Fri 1 Jan: One-shot, 3:45 pacer (moved up from 20 Jan)
+**Post it on the profile with your own account as collab, not as a trial.** Our followers mostly run marathons, and this one is for them.
+
+**File:** 02-1-jan-oneshot-3-45-pacer.mp4
 
 **Photos:** Cleared
 
-**Caption:** In the door at 6 and GAA training at 7:30? Have the cereal and leave the dinner for after. Your own times to eat are free at the link in our bio.
+**Caption:** Running a marathon this year? Comment your race and the time you want, and we'll send you your 4 times to write on your hand. If it's 3:45, they're in the video.
 
-**Pinned comment:** What do you eat before training, honestly?
+**Pinned comment:** What race, and what time do you want? We'll reply to every one.
 
-## 3. Sat 2 Jan: Video, don't cut the bread
-**File:** 03-2-jan-video-don-t-cut-the-bread.mp4
-
-**Photos:** Cleared
-
-**Caption:** Cutting bread and spuds in January, and wondering why you're dead at GAA training? Your own times and amounts are free at the link in our bio.
-
-**Pinned comment:** What have you cut out for January?
+## 3. Sat 2 Jan: nothing. Don't cut the bread went up on 30 Dec
 
 ## 4. Sun 3 Jan: One-shot, where the wall starts
 **File:** 04-3-jan-oneshot-where-the-wall-starts.mp4
@@ -122,14 +117,14 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **Pinned comment:** What do you eat before training, honestly?
 
-## 14. Wed 20 Jan: One-shot, 3:45 pacer
-**File:** 14-20-jan-oneshot-3-45-pacer.mp4
+## 14. Wed 20 Jan: One-shot, cereal (moved from 1 Jan)
+**File:** 02-1-jan-oneshot-cereal.mp4
 
 **Photos:** Cleared
 
-**Caption:** Running a 3:45 marathon this spring? Let the pacer go. Your own 4 times, for your race and your goal, are free at the link in our bio.
+**Caption:** In the door at 6 and GAA training at 7:30? Have the cereal and leave the dinner for after. Your own times to eat are free at the link in our bio.
 
-**Pinned comment:** What time are you going for, and where?
+**Pinned comment:** What do you eat before training, honestly?
 
 ## 15. Fri 22 Jan: One-shot, 4:30 marathon, walk every drink station
 **File:** 15-22-jan-oneshot-4-30-marathon-walk-every-drink-station.mp4
