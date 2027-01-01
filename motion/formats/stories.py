@@ -15,15 +15,20 @@ def sky_up(im, top):
     return np.vstack([sky[:top], b]).clip(0, 255).astype(np.uint8)
 
 
-def save(im, lines, name, fs=66):
-    im = Image.fromarray(im); t = Image.fromarray(tiktok(lines, fs)); im.paste(t, ((W - t.width) // 2, 245), t); im.save(f"{out}/{name}.jpg", quality=95); print(name, im.size, "words end", 245 + t.height)
+def save(im, lines, name):
+    """the first line is the biggest thing on the screen; what they get sits under it, smaller"""
+    im = Image.fromarray(im); y = 215
+    for ls, top in ((lines[:1], 84), (lines[1:], 56)):
+        t = next(t for fs in range(top, 40, -1) if (t := Image.fromarray(tiktok(ls, fs))).width <= 1060); im.paste(t, ((W - t.width) // 2, y), t); y += t.height - 24
+    im.save(f"{out}/{name}.jpg", quality=95); print(name, im.size, "words end", y)
+
 
 
 p = np.array(Image.open("px/n/mt1_4.jpg").convert("RGB")); k = p.shape[1] / 1500; p = p[:, int(362 * k):int(1216 * k)]; p = cv2.resize(p, (W, round(p.shape[0] * W / p.shape[1])), interpolation=cv2.INTER_LANCZOS4)
 e = sky_up(p, H - p.shape[0]); mk = np.zeros((H, W), np.uint8); cv2.line(mk, (880, 728), (W, 808), 255, 22); e = cv2.inpaint(e, mk, 9, cv2.INPAINT_TELEA)      # the loose end of a wire
-save(e, ["Running a marathon this year?", "We'll send you what your watch", "should say at every 10K"], "story-ern-what-race", 60)
+save(e, ["Scared of the wall at 32K?", "It can start in the first 10K", "We'll send you your 10K time"], "story-ern-wall")
 q = np.array(Image.open("ph/luke57.png").convert("RGB").resize((W, H))).astype(np.float32); g = np.clip(1 - np.arange(H) / 900, 0, 1)[:, None, None]
 q = sky_up((q * (1 - .22 * g)).clip(0, 255).astype(np.uint8), 460)[:H]
-save(q, ["Doing a marathon this year?", "I'll send you what your watch", "should say at every 10K"], "story-luke-marathon", 60)
-t = np.array(Image.open("px/n/00253a36.jpg").convert("RGB")); t = t[:, int(.005 * 2560):int(.685 * 2560)]; t = cv2.resize(t, (W, round(t.shape[0] * W / t.shape[1])), interpolation=cv2.INTER_AREA)
-save(sky_up(t, H - t.shape[0]), ["Back training with your team?", "We'll send you what to eat", "and when to eat it"], "story-ern-team-sport", 60)
+save(q, ["Scared of the wall at 32K?", "It can start in the first 10K", "I'll send you your 10K time"], "story-luke-wall")
+t = np.array(Image.open("px/n/000aab2d.jpg").convert("RGB")); t = t[:, int(.12 * 2560):int(.81 * 2560)]; t = cv2.resize(t, (W, round(t.shape[0] * W / t.shape[1])), interpolation=cv2.INTER_AREA)
+save(sky_up(t, H - t.shape[0]), ["Dreading coming last in the runs?", "It could be your lunch", "We'll tell you what to swap"], "story-ern-last-in-the-runs")

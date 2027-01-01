@@ -4,9 +4,12 @@ One row per version: the words on the photo, the words in the question box, the 
 import csv, os, re, sys
 R = list(csv.DictReader(open(sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__)) + "/stories.csv"))); W = lambda s: re.findall(r"[a-z0-9:']+", s.lower())
 SMALL = set("a an the to of in on at and or what which one do you your you're i i'm i'll i've we we'll us me my this that it is are for from with want tell time times year today should every too say".split())
-GIVE = r"(send|sent|give|do|build|tell|show) (you|yours|\d+ runners|over)"; ABOUT = ({"marathon", "10k", "30k", "40k"}, {"62k", "night"}, {"match", "gaa", "kick-off", "team", "sport", "training"}); last = {r["id"]: r["version"] for r in R}; bad = 0
+HIT = r"\b(last in|dreading|scared|wall|dead|dropped|hooked|unfit|cramp\w*|sick|starving|passed|beaten|beat|wrecked|quit|walk(ed|ing)? the|heavy legs|bench|embarrass\w*)\b"; GIVE = r"(send|sent|give|do|build|tell|show) (you|yours|\d+ runners|over)"; ABOUT = ({"marathon", "10k", "30k", "40k"}, {"62k", "night"}, {"match", "gaa", "kick-off", "team", "sport", "training"}); last = {r["id"]: r["version"] for r in R}; bad = 0
 for r in R:
     p, b, rep = r["photo"], r["box"], r["reply"]; out = []; first = rep.split("http")[0]
+    one = re.split(r"(?<=[?.])", p)[0].lower()
+    if not (re.match(r"[2368] ", r["want"]) and re.search(HIT, one)): out.append("the first line hits something they feel: a fear, a shame, winning or food (Life-Force 8)")
+    if not r["surprise"] or r["surprise"].lower() not in p.lower(): out.append("it tells them something they hadn't thought of, so they want to know more")
     if not re.search(GIVE, p.lower()): out.append("they get something for answering, and it's on the photo")
     a, c = set(W(p)) - SMALL, set(W(b)) - SMALL
     if c and len(a & c) / len(c) > .5: out.append("the box doesn't repeat the photo")

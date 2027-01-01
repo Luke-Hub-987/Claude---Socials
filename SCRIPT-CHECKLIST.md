@@ -665,3 +665,4 @@ twice without being checked against the winners (P99).
 - [ ] **P321 (podcast and long-form):** the intro script goes out with the title and description: best moment first, names fourth, last line leads into the recording, no ending given away, made-up stories said to be made up.
 - [ ] **P325 (stories):** what do they get for answering? It's on the photo; the box asks the question and doesn't repeat it; the reply hands it over before any link.
 - [ ] **P326:** graded before it was sent? Stories: `python3 eval/story.py`. No scorecard for this kind of thing: write one first.
+- [ ] **P327 (stories):** the first line is a fear, a shame, winning or food, and the biggest thing on screen; the second is a cause they hadn't thought of; the box is something they can answer without thinking.

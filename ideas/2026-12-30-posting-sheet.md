@@ -19,9 +19,9 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **First comment on Facebook:** Put in your race and your goal time here and you'll get your own paces and gel times, free: https://engineroomnutrition.com/?utm_source=facebook&utm_medium=comment&utm_campaign=430oneshot#get-plan
 
-**Stories the same day.** Add Instagram's question box in the gap under the words. Don't repeat the words on the photo.
-- ERN: story-ern-what-race.jpg (Dublin Marathon, cleared photo). In the box: "What race, and what time do you want?"
-- Luke: story-luke-marathon.jpg. In the box: "What race, and what time do you want?"
+**Stories the same day.** Add Instagram's question box in the gap under the words. In the box on both: "What race is next, and what time do you want?"
+- ERN: story-ern-wall.jpg (Dublin Marathon, cleared photo)
+- Luke: story-luke-wall.jpg
 
 Reply with their times first, then the link:
 | Goal | 10K | 20K | 30K | 40K |
@@ -33,15 +33,16 @@ Reply with their times first, then the link:
 
 "For 3:45 your watch should say 54:00 at 10K, 1:46 at 20K, 2:39 at 30K and 3:32 at 40K. Want your gel times too? They're free here: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
 
-**Team sport story, Sat 2 Jan, ERN only** (a day after the marathon one, so the two questions don't compete): story-ern-team-sport.jpg (cleared photo). In the box: "What sport, and what time do you start?"
+**Team sport story, Sat 2 Jan, ERN only:** story-ern-last-in-the-runs.jpg (Dublin v Galway in the rain, cleared photo). In the box: "What do you eat before training?"
 
-| Start | What to send |
+| They say | Send back (for 7:30 training) |
 |---|---|
-| 7:30 training | Rice or pasta at 1:00, a big bowl of cereal at 6:00, dinner when you get home |
-| 2:00 match | Pasta, or 2 bagels with jam, at 10:30. A banana after the warm-up and another at half-time |
-| 11:00 match | 2 bagels with jam and a glass of juice at 7:30. A banana after the warm-up and another at half-time |
+| Salad, soup or nothing | Have rice, pasta or 2 bagels at 1:00, then a big bowl of cereal at 6:00 |
+| A sandwich or a wrap | Keep it, and add a banana and a glass of juice. Then a big bowl of cereal at 6:00 |
+| Their dinner at 6:00 | Have rice or pasta at 1:00, cereal at 6:00, and keep the dinner for when you get home |
+| Rice or pasta at lunch | Lunch is grand. Add a big bowl of cereal at 6:00 |
 
-"For 7:30 training: rice or pasta at 1:00, a big bowl of cereal at 6:00, then dinner when you get home. Want the amounts for your weight? They're free here: https://engineroomnutrition.com/?m=match&type=training&utm_source=instagram&utm_medium=story&utm_campaign=teamsport"
+Then: "Want the amounts for your weight? They're free here: https://engineroomnutrition.com/?m=match&type=training&utm_source=instagram&utm_medium=story&utm_campaign=teamsport"
 
 ## 3. Sat 2 Jan: One-shot, black coffee (moved from 31 Dec)
 **File:** 01-31-dec-oneshot-black-coffee.mp4

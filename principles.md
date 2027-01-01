@@ -7181,3 +7181,9 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 **Everything gets graded before Luke sees it, stories included (Luke, 1 Jan: "I thought the evals and hill climbs should be reviewing these so I don't have to correct you").** The scorecards covered ideas, scripts and edits, so two stories went to him ungraded and both were wrong.
 - Stories: `python3 eval/story.py`, 6 questions. It sends back both versions he questioned, and my first fix for his account.
 - If we're sending a kind of thing that has no scorecard, write one first, from what he has already corrected.
+
+## P327
+**A story starts with something they feel, the same as a title (Luke, 1 Jan: "the ost isn't great, like Cashvertising and eval review of this, why would people reply").** "Back training with your team? We'll send you what to eat and when to eat it" passed the first story scorecard, because it only checked the mechanics.
+- The first line is a fear, a shame, winning or food (Life-Force 8), in words they'd use: "Dreading coming last in the runs?", "Scared of the wall at 32K?". It's the biggest thing on the screen.
+- The second line is something they hadn't thought of: "It could be your lunch", "It can start in the first 10K".
+- The third is what we send back. The box asks for something they know without thinking: "What do you eat before training?"
