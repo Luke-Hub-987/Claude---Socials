@@ -578,3 +578,7 @@ regulations PDF), Brighton (Cancer Research UK, realbuzz guide), Belfast
 - **Plain rice cake (Kallo, lightly salted):** about 5.6 g of carbs each, so 30 g takes 5 or 6.
 - **Club GAA matches are 60 minutes** (our match tool's own setting); soccer 90, rugby 80.
 
+
+## Links straight into the free tools (tested 1 Jan)
+- Marathon: https://engineroomnutrition.com/#get-plan
+- GAA, soccer, rugby: https://engineroomnutrition.com/?m=match (add &sport=soccer or &sport=rugby, and &type=training for training). The plain home page opens on the marathon tool, so every team sport post and reply uses this link.

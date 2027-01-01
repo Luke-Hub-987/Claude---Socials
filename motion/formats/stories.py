@@ -25,3 +25,5 @@ save(e, ["Running a marathon this year?", "We'll send you what your watch", "sho
 q = np.array(Image.open("ph/luke57.png").convert("RGB").resize((W, H))).astype(np.float32); g = np.clip(1 - np.arange(H) / 900, 0, 1)[:, None, None]
 q = sky_up((q * (1 - .22 * g)).clip(0, 255).astype(np.uint8), 460)[:H]
 save(q, ["Doing a marathon this year?", "I'll send you what your watch", "should say at every 10K"], "story-luke-marathon", 60)
+t = np.array(Image.open("px/n/00253a36.jpg").convert("RGB")); t = t[:, int(.005 * 2560):int(.685 * 2560)]; t = cv2.resize(t, (W, round(t.shape[0] * W / t.shape[1])), interpolation=cv2.INTER_AREA)
+save(sky_up(t, H - t.shape[0]), ["Back training with your team?", "We'll send you what to eat", "and when to eat it"], "story-ern-team-sport", 60)

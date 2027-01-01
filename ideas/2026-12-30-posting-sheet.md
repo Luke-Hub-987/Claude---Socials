@@ -33,6 +33,16 @@ Reply with their times first, then the link:
 
 "For 3:45 your watch should say 54:00 at 10K, 1:46 at 20K, 2:39 at 30K and 3:32 at 40K. Want your gel times too? They're free here: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
 
+**Team sport story, Sat 2 Jan, ERN only** (a day after the marathon one, so the two questions don't compete): story-ern-team-sport.jpg (cleared photo). In the box: "What sport, and what time do you start?"
+
+| Start | What to send |
+|---|---|
+| 7:30 training | Rice or pasta at 1:00, a big bowl of cereal at 6:00, dinner when you get home |
+| 2:00 match | Pasta, or 2 bagels with jam, at 10:30. A banana after the warm-up and another at half-time |
+| 11:00 match | 2 bagels with jam and a glass of juice at 7:30. A banana after the warm-up and another at half-time |
+
+"For 7:30 training: rice or pasta at 1:00, a big bowl of cereal at 6:00, then dinner when you get home. Want the amounts for your weight? They're free here: https://engineroomnutrition.com/?m=match&type=training&utm_source=instagram&utm_medium=story&utm_campaign=teamsport"
+
 ## 3. Sat 2 Jan: One-shot, black coffee (moved from 31 Dec)
 **File:** 01-31-dec-oneshot-black-coffee.mp4
 
