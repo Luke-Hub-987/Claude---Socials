@@ -239,6 +239,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**1 Jan, where we deliver first, proposed (`ideas/2027-01-01-where-we-deliver-first.md`): the island of Ireland first (286 of 583 on the list), Britain second (127), content and list open to everyone. Posting 12 bars: EUR 6.95 against EUR 12.50. Waiting on Luke.**
+
 **THIS WEEK, 2 to 8 Jan: `ideas/2027-01-02-week-plan.md` (post, story, question, replies and list target for each day; 7 new stories, all pass `eval/story.py`; new Facebook cover `motion/formats/fbcover.py`). 5 Facebook comments with a race and time came from the 3:45 one-shot. Of 20 people who answered, 2 are on the list, 3 might be.**
 
 **1 Jan, night, THE DAILY PLAN (`ideas/2027-01-01-daily-actions-to-full-time.md`): answer everyone who sends a race and time and get their email (target 8 a day), one race-and-goal-time story, that day's post, one message to someone with a club; email Thursday, numbers Monday. Team sport story got 0 answers on its first evening against 15 for marathon, so stories that ask for an answer are race and goal time until a team one gets 5; team sport stays in the posts. Milestones 635 (8 Jan), 705 (18 Jan), 800 (31 Jan), 1,000 (28 Feb).**
