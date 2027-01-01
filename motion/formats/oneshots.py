@@ -17,13 +17,13 @@ O = {
  5: ("coffee", ["Stop running 18K", "on a black coffee"], ["An hour before:", "coffee, a bagel and honey", "No time? Big orange juice"], ("run", "1473", 9.2, 7.2, 1)),
  6: ("pasta", ["Pasta at 12 is too late", "for a 2pm match"], ["10:30 pasta, or 2 bagels and jam", "After the warm-up: a banana", "Half-time: another one"], ("play", "hu1_2", .3, 1.0, 850, "crowd")),
  7: ("wall", ["Where the 32K marathon", "wall actually starts"], ["20 minutes in", "That's your first gel", "Then one every 30 minutes"], ("run", "1474", 7.1, 7.4, 1)),
- 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14", "and that's with the walks"], ("run", "1468", 0.4, 5.7, 1)),
+ 8: ("430", ["Want a 4:30 marathon?", "Walk every drink station"], ["10K 1:05, 20K 2:08", "30K 3:11, 40K 4:14"], ("run", "1468", 0.4, 5.7, .76)),
  9: ("wait10", ["Want to quit your marathon", "at 30K? Wait 10 minutes"], ["Now: a gel and some water", "Then: just the next lamppost", "10 minutes: now you can decide"], ("run", "1476", 11.2, 6.7, 1)),
  10: ("gels", ["One gel an hour is too few", "for a marathon"], ["Average runner: under 1 an hour", "Aim for: 2 an hour", "Start on your long runs"], ("run", "1475", 7.45, 3.0, .5)),
 }
 
 # The offer on screen for the last 3 seconds, under the numbers (31 Dec): in the talking videos it comes after most people have gone
-ASK = {3: ["Going for a different time?", "Comment your race and goal"]}
+ASK = {n: ["Going for a different time?", "Comment your race and goal"] for n in (3, 8)}
 
 
 def fit(lines, top):

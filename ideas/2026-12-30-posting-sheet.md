@@ -1,11 +1,25 @@
 # Posting sheet, 31 Dec to 30 Jan
-All on the ERN account. Videos and one-shots go up as **trial reels**, except the 3:45 pacer one-shot on 1 Jan. Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
+All on the ERN account. Videos and one-shots go up as **trial reels**. Crosspost the marathon ones to Facebook and comment the link there, because nobody on Facebook can tap the link in our bio. Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
 
 **Check the Photos line first.** "Cleared" can go up. "Waiting" can't until the licence is in. If a day is still waiting, post the next cleared one.
 
 After 72 hours, share a trial to everyone if under 40% skipped it and at least 1% saved it. Then it goes on TikTok too.
 
-## 1. Thu 31 Dec: One-shot, black coffee
+## 1. Thu 31 Dec: 3:45 pacer one-shot went up (30,554 views at 22 hours)
+**Share it to everyone on Fri 1 Jan.**
+
+## 2. Fri 1 Jan: One-shot, 4:30 marathon, walk every drink station (moved up from 22 Jan)
+**File:** 02-1-jan-oneshot-4-30-marathon.mp4
+
+**Photos:** Cleared
+
+**Caption:** Running a marathon this year? Comment your race and the time you want, and we'll send you your 4 times to write on your hand. The 4:30 ones are in the video, and that's with a walk at every drink station.
+
+**Pinned comment:** What race, and what time do you want? We'll reply to every one.
+
+**First comment on Facebook:** Put in your race and your goal time here and you'll get your own paces and gel times, free: https://engineroomnutrition.com/?utm_source=facebook&utm_medium=comment&utm_campaign=430oneshot#get-plan
+
+## 3. Sat 2 Jan: One-shot, black coffee (moved from 31 Dec)
 **File:** 01-31-dec-oneshot-black-coffee.mp4
 
 **Photos:** Cleared
@@ -13,19 +27,6 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 **Caption:** If you do your long run on a black coffee, have a look at what happens around 14K. Marathon coming up? Your own gel times are free at the link in our bio.
 
 **Pinned comment:** What do you have before your long run? Be honest.
-
-## 2. Fri 1 Jan: One-shot, 3:45 pacer (moved up from 20 Jan)
-**Post it on the profile with your own account as collab, not as a trial.** Our followers mostly run marathons, and this one is for them.
-
-**File:** 02-1-jan-oneshot-3-45-pacer.mp4
-
-**Photos:** Cleared
-
-**Caption:** Running a marathon this year? Comment your race and the time you want, and we'll send you your 4 times to write on your hand. If it's 3:45, they're in the video.
-
-**Pinned comment:** What race, and what time do you want? We'll reply to every one.
-
-## 3. Sat 2 Jan: nothing. Don't cut the bread went up on 30 Dec
 
 ## 4. Sun 3 Jan: One-shot, where the wall starts
 **File:** 04-3-jan-oneshot-where-the-wall-starts.mp4
@@ -126,14 +127,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **Pinned comment:** What do you eat before training, honestly?
 
-## 15. Fri 22 Jan: One-shot, 4:30 marathon, walk every drink station
-**File:** 15-22-jan-oneshot-4-30-marathon-walk-every-drink-station.mp4
-
-**Photos:** Cleared
-
-**Caption:** Want to run a 4:30 marathon? Walk every drink station, it's in the plan. Your own times for your race and your goal are free at the link in our bio.
-
-**Pinned comment:** Do you walk the drink stations or run through them?
+## 15. Fri 22 Jan: free. The 4:30 one-shot moved to 1 Jan
 
 ## 16. Sat 23 Jan: Carousel, pasta
 **File:** 16-23-jan-carousel-pasta (6 pictures, in order)
