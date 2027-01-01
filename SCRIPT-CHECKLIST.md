@@ -663,3 +663,4 @@ twice without being checked against the winners (P99).
 - [ ] **P322:** the car roof never shows: a full-screen photo behind him in every shot; no white sky, pale table or blurred filler strip; title off every face; no plain versions.
 
 - [ ] **P321 (podcast and long-form):** the intro script goes out with the title and description: best moment first, names fourth, last line leads into the recording, no ending given away, made-up stories said to be made up.
+- [ ] **P325 (stories):** what do they get for answering? It's on the photo; the box asks the question and doesn't repeat it; the reply hands it over before any link.

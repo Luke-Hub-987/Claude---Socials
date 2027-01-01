@@ -7171,3 +7171,8 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - Match titles use an action photo that's already cleared. The player is cut out and pushed towards you so it doesn't sit there like a still.
 - Words: as big as fit (title up to 82, answer up to 68), black on white. The title goes above the head from the first frame. The answer goes on his jacket in the running clips, and under the title in the match ones. Never on a face, a ball or the action.
 - Before sending, look at the frame at 0:00, 0:02 and the end, because he moves around in the clip.
+
+## P325
+**A story that asks for something says what they get back (Luke, 1 Jan: "Why would people respond to this?").** The first version said "Running a race this year? Tell us which one" and gave nobody a reason to.
+- The words on the photo say what we send them: "We'll send you what your watch should say at every 10K". The question box asks the question. They never say the same thing.
+- The reply gives them the thing first, in the message, then the link.

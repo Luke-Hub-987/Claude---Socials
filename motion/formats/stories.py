@@ -21,7 +21,7 @@ def save(im, lines, name, fs=66):
 
 p = np.array(Image.open("px/n/mt1_4.jpg").convert("RGB")); k = p.shape[1] / 1500; p = p[:, int(362 * k):int(1216 * k)]; p = cv2.resize(p, (W, round(p.shape[0] * W / p.shape[1])), interpolation=cv2.INTER_LANCZOS4)
 e = sky_up(p, H - p.shape[0]); mk = np.zeros((H, W), np.uint8); cv2.line(mk, (880, 728), (W, 808), 255, 22); e = cv2.inpaint(e, mk, 9, cv2.INPAINT_TELEA)      # the loose end of a wire
-save(e, ["Running a race this year?", "Tell us which one"], "story-ern-what-race")
+save(e, ["Running a marathon this year?", "We'll send you what your watch", "should say at every 10K"], "story-ern-what-race", 60)
 q = np.array(Image.open("ph/luke57.png").convert("RGB").resize((W, H))).astype(np.float32); g = np.clip(1 - np.arange(H) / 900, 0, 1)[:, None, None]
 q = sky_up((q * (1 - .22 * g)).clip(0, 255).astype(np.uint8), 330)[:H]
 save(q, ["Two weeks today I'm running", "62K through the night"], "story-luke-two-weeks")

@@ -19,11 +19,19 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **First comment on Facebook:** Put in your race and your goal time here and you'll get your own paces and gel times, free: https://engineroomnutrition.com/?utm_source=facebook&utm_medium=comment&utm_campaign=430oneshot#get-plan
 
-**Stories the same day.** Add Instagram's question box in the gap under the words on both. Type this in the box: "What race, and what time do you want?"
-- ERN: story-ern-what-race.jpg (Dublin Marathon, cleared photo)
-- Luke: story-luke-two-weeks.jpg (Luke on Torc, two weeks before the Art O'Neill). Goes up on 1 Jan only, because it says two weeks today.
+**Stories the same day.** Add Instagram's question box in the gap under the words. Don't repeat the words on the photo.
+- ERN: story-ern-what-race.jpg (Dublin Marathon, cleared photo). In the box: "What race, and what time do you want?"
+- Luke: story-luke-two-weeks.jpg (1 Jan only, because it says two weeks today). In the box: "Doing a marathon this year? Tell me your goal time and I'll send you your times for every 10K"
 
-Reply to each one with this: "Nice one. Put your race and time in here and you'll get your paces and gel times, free: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
+Reply with their times first, then the link:
+| Goal | 10K | 20K | 30K | 40K |
+|---|---|---|---|---|
+| 3:30 | 51:00 | 1:39:30 | 2:28 | 3:16 |
+| 3:45 | 54:00 | 1:46 | 2:39 | 3:32 |
+| 4:00 | 57:30 | 1:54 | 2:50 | 3:46 |
+| 4:30 | 1:05 | 2:08 | 3:11 | 4:14 |
+
+"For 3:45 your watch should say 54:00 at 10K, 1:46 at 20K, 2:39 at 30K and 3:32 at 40K. Want your gel times too? They're free here: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
 
 ## 3. Sat 2 Jan: One-shot, black coffee (moved from 31 Dec)
 **File:** 01-31-dec-oneshot-black-coffee.mp4
