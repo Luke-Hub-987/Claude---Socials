@@ -26,9 +26,13 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 Reply with their times first, then the link:
 | Goal | 10K | 20K | 30K | 40K |
 |---|---|---|---|---|
-| 3:30 | 51:00 | 1:39:30 | 2:28 | 3:16 |
+| 3:15 | 46:30 | 1:32 | 2:17 | 3:02 |
+| 3:30 | 50:00 | 1:39 | 2:29 | 3:18 |
+| 3:40 | 52:30 | 1:44 | 2:34 | 3:25 |
 | 3:45 | 54:00 | 1:46 | 2:39 | 3:32 |
-| 4:00 | 57:30 | 1:54 | 2:50 | 3:46 |
+| Under 4 | 57:30 | 1:54 | 2:50 | 3:47 |
+| 4:10 | 1:00 | 1:59 | 2:57 | 3:56 |
+| 4:15 | 1:01 | 2:00 | 3:00 | 3:59 |
 | 4:30 | 1:05 | 2:08 | 3:11 | 4:14 |
 
 "For 3:45 your watch should say 54:00 at 10K, 1:46 at 20K, 2:39 at 30K and 3:32 at 40K. Want your gel times too? They're free here: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
