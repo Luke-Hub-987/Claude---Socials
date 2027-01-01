@@ -4,7 +4,7 @@ One row per version: the words on the photo, the words in the question box, the 
 import csv, os, re, sys
 R = list(csv.DictReader(open(sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__)) + "/stories.csv"))); W = lambda s: re.findall(r"[a-z0-9:']+", s.lower())
 SMALL = set("a an the to of in on at and or what which one do you your you're i i'm i'll i've we we'll us me my this that it is are for from with want tell time times year today should every too say".split())
-HIT = r"\b(last in|dreading|scared|wall|dead|dropped|hooked|unfit|cramp\w*|sick|starving|passed|beaten|beat|wrecked|quit|walk(ed|ing)? the|heavy legs|bench|embarrass\w*)\b"; GIVE = r"(send|sent|give|do|build|tell|show) (you|yours|\d+ runners|over)"; ABOUT = ({"marathon", "10k", "30k", "40k"}, {"62k", "night"}, {"match", "gaa", "kick-off", "team", "sport", "training"}); last = {r["id"]: r["version"] for r in R}; bad = 0
+HIT = r"\b(last in|dreading|scared|wall|dead|dropped|hooked|unfit|cramp\w*|sick|starving|passed|missed|beaten|beat|wrecked|quit|walk(ed|ing)? the|heavy legs|bench|embarrass\w*)\b"; GIVE = r"(send|sent|give|do|build|tell|show) (you|yours|\d+ runners|over)"; ABOUT = ({"marathon", "10k", "30k", "40k"}, {"62k", "night"}, {"match", "gaa", "kick-off", "team", "sport", "training"}); last = {r["id"]: r["version"] for r in R}; bad = 0
 for r in R:
     p, b, rep = r["photo"], r["box"], r["reply"]; out = []; first = rep.split("http")[0]
     one = re.split(r"(?<=[?.])", p)[0].lower()

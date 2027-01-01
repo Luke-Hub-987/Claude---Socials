@@ -1,5 +1,5 @@
 # Posting sheet, 31 Dec to 30 Jan
-All on the ERN account. Videos and one-shots go up as **trial reels**. Crosspost the marathon ones to Facebook and comment the link there, because nobody on Facebook can tap the link in our bio. Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
+All on the ERN account. Videos and one-shots go up as **trial reels**. Crosspost the marathon ones to Facebook and comment the link there, because nobody on Facebook can tap the link in our bio. **Sat 2 to Fri 8 Jan: the order is in `2027-01-02-week-plan.md`.** Carousels go on the **profile**. One-shots have no sound, so add a song in the app. If a photo approval asked for a credit line, add it to the end of the caption.
 
 **Check the Photos line first.** "Cleared" can go up. "Waiting" can't until the licence is in. If a day is still waiting, post the next cleared one.
 
