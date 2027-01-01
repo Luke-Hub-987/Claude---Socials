@@ -239,6 +239,8 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
+**1 Jan, night, THE DAILY PLAN (`ideas/2027-01-01-daily-actions-to-full-time.md`): answer everyone who sends a race and time and get their email (target 8 a day), one race-and-goal-time story, that day's post, one message to someone with a club; email Thursday, numbers Monday. Team sport story got 0 answers on its first evening against 15 for marathon, so stories that ask for an answer are race and goal time until a team one gets 5; team sport stays in the posts. Milestones 635 (8 Jan), 705 (18 Jan), 800 (31 Jan), 1,000 (28 Feb).**
+
 **1 Jan, evening: the race and goal time stories got 15 answers in a day, 10 on one account and 5 on the other (`ideas/2027-01-01-race-story-review.md`); 0 sign-ups from them yet, list 583. Replies use the live tool's times (`ERNPlan.build` on the site). Team sport story Sat 2 Jan. Stories follow P325 to P327 and pass `eval/story.py`. GAA links use `/?m=match`.**
 
 **1 Jan: the 3:45 pacer one-shot (trial, up 31 Dec ~1:15pm) is at 30,554 views in 22 h, nearly all Facebook by my estimate; 1,243 viewers, skip 38.1%, 6 s of 7.5, 2 saves, 4 comments (on Facebook), 1 follow (`ideas/2027-01-01-345-pacer-one-shot-review.md`). List 582; 3 marathoners joined after it, source not proven. Today: reply and put the tracked link on Facebook, share the trial to everyone, post the 4:30 one-shot with the same offer as the repeat test, race-and-goal story. Black coffee one-shot moves to Sat 2 Jan. Marathon posts get a tracked link as the first Facebook comment (the bio link is no use there). EP4 is live on YouTube already; Luke's own story there thanked people "for writing in", so the made-up caveat matters.**

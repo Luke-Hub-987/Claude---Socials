@@ -38,3 +38,5 @@ A scorecard is Luke's corrections turned into questions. Work is graded against 
 1. Before scoring ideas, find 5 videos already out there on each topic and keep the links (`seen` in cards.csv). If all 5 say what we'd say, the answer isn't new.
 2. Ask Luke which ideas he'd film before showing him the scores. If his picks score low, find what they have in common and make it a question.
 3. A new correction from Luke replaces a weaker question. Never more than 5 graded and 4 yes/no on an edit: the 33-test gate died of length.
+
+**Limit of the story scorecard (1 Jan):** the team sport story passed 8 of 8 and got 0 answers on its first evening; the race and goal time ones got 15. It checks the writing, not whether that audience wants the offer. Real answers go in the `answers` column of `stories.csv`, and they outrank the score.
