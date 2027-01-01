@@ -19,6 +19,12 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **First comment on Facebook:** Put in your race and your goal time here and you'll get your own paces and gel times, free: https://engineroomnutrition.com/?utm_source=facebook&utm_medium=comment&utm_campaign=430oneshot#get-plan
 
+**Stories the same day.** Add Instagram's question box in the gap under the words on both. Type this in the box: "What race, and what time do you want?"
+- ERN: story-ern-what-race.jpg (Dublin Marathon, cleared photo)
+- Luke: story-luke-two-weeks.jpg (Luke on Torc, two weeks before the Art O'Neill). Goes up on 1 Jan only, because it says two weeks today.
+
+Reply to each one with this: "Nice one. Put your race and time in here and you'll get your paces and gel times, free: https://engineroomnutrition.com/?utm_source=instagram&utm_medium=story&utm_campaign=whatrace#get-plan"
+
 ## 3. Sat 2 Jan: One-shot, black coffee (moved from 31 Dec)
 **File:** 01-31-dec-oneshot-black-coffee.mp4
 
