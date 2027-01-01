@@ -7176,3 +7176,8 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 **A story that asks for something says what they get back (Luke, 1 Jan: "Why would people respond to this?").** The first version said "Running a race this year? Tell us which one" and gave nobody a reason to.
 - The words on the photo say what we send them: "We'll send you what your watch should say at every 10K". The question box asks the question. They never say the same thing.
 - The reply gives them the thing first, in the message, then the link.
+
+## P326
+**Everything gets graded before Luke sees it, stories included (Luke, 1 Jan: "I thought the evals and hill climbs should be reviewing these so I don't have to correct you").** The scorecards covered ideas, scripts and edits, so two stories went to him ungraded and both were wrong.
+- Stories: `python3 eval/story.py`, 6 questions. It sends back both versions he questioned, and my first fix for his account.
+- If we're sending a kind of thing that has no scorecard, write one first, from what he has already corrected.

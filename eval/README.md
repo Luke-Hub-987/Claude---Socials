@@ -6,6 +6,9 @@ A scorecard is Luke's corrections turned into questions. Work is graded against 
 | Choosing ideas | `python3 eval/ideas.py` | One thing in the first frame? Does it make me question something I've always assumed? Is the answer new? | 3 of 3 |
 | Script written | `python3 eval/score.py` | 7 lines | All 7 |
 | Edit finished | `python3 eval/edit.py <video> eval/match/<name>.csv` | Something new every 4 seconds; no quiet gaps; no blank, white or empty screens; something pops in for the hook; the picture shows what he's saying | Average over 90, nothing under 70, and no yes/no fail |
+| Story that asks for an answer | `python3 eval/story.py` (a row per version in `stories.csv`) | They get something for answering, and it's on the photo; the box doesn't repeat the photo; photo and box are about the same thing; one short question; the reply gives it before the link; the box fits without covering a face | 6 of 6 |
+
+**Anything new we send (a story, an email, a podcast clip) with no scorecard gets one first** (Luke, 1 Jan: "I thought the evals should be reviewing these so I don't have to correct you"). Test it on what he has already sent back before trusting it.
 
 **Yes/no fails for an edit** (`checks.csv`): lips out of sync, a stock photo, a readable surname on someone struggling, text over a face. One of these sends it back whatever the score. `cleared` is separate: it can pass and still not be allowed out until the photos are licensed.
 

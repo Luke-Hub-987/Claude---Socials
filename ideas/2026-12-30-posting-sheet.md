@@ -21,7 +21,7 @@ After 72 hours, share a trial to everyone if under 40% skipped it and at least 1
 
 **Stories the same day.** Add Instagram's question box in the gap under the words. Don't repeat the words on the photo.
 - ERN: story-ern-what-race.jpg (Dublin Marathon, cleared photo). In the box: "What race, and what time do you want?"
-- Luke: story-luke-two-weeks.jpg (1 Jan only, because it says two weeks today). In the box: "Doing a marathon this year? Tell me your goal time and I'll send you your times for every 10K"
+- Luke: story-luke-marathon.jpg. In the box: "What race, and what time do you want?"
 
 Reply with their times first, then the link:
 | Goal | 10K | 20K | 30K | 40K |
