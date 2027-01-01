@@ -7187,3 +7187,10 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - The first line is a fear, a shame, winning or food (Life-Force 8), in words they'd use: "Dreading coming last in the runs?", "Scared of the wall at 32K?". It's the biggest thing on the screen.
 - The second line is something they hadn't thought of: "It could be your lunch", "It can start in the first 10K".
 - The third is what we send back. The box asks for something they know without thinking: "What do you eat before training?"
+
+## P328
+**A page's bio and cover lead with runners' results, in numbers (Luke, 1 Jan: "no specificity, no reason or differentiator to convince people to click").** "Free marathon plan for your race and time. By two Irish runners" could be on any running page.
+- The bio opens on real results, before Facebook cuts it off at about 80 characters, then says exactly what they get and that it's free.
+- The cover looks like the page they land on: the website's fonts, colours, goal-time line and result cards.
+- Every result is one we can find. Race and time only: the names on the website are changed, so they don't go on the cover.
+- Check it with `python3 eval/page.py "<bio>"` and look at the cover with the profile photo over it, phone and computer.

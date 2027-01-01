@@ -666,3 +666,4 @@ twice without being checked against the winners (P99).
 - [ ] **P325 (stories):** what do they get for answering? It's on the photo; the box asks the question and doesn't repeat it; the reply hands it over before any link.
 - [ ] **P326:** graded before it was sent? Stories: `python3 eval/story.py`. No scorecard for this kind of thing: write one first.
 - [ ] **P327 (stories):** the first line is a fear, a shame, winning or food, and the biggest thing on screen; the second is a cause they hadn't thought of; the box is something they can answer without thinking.
+- [ ] **P328 (page bio and cover):** opens on runners' results in numbers, says what they get and that it's free, the cover matches the website, `python3 eval/page.py` passes.

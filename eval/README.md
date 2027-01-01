@@ -7,6 +7,7 @@ A scorecard is Luke's corrections turned into questions. Work is graded against 
 | Script written | `python3 eval/score.py` | 7 lines | All 7 |
 | Edit finished | `python3 eval/edit.py <video> eval/match/<name>.csv` | Something new every 4 seconds; no quiet gaps; no blank, white or empty screens; something pops in for the hook; the picture shows what he's saying | Average over 90, nothing under 70, and no yes/no fail |
 | Story that asks for an answer | `python3 eval/story.py` (a row per version in `stories.csv`) | The first line hits a want from the Life-Force 8 (fear, shame, winning, food); it tells them something they hadn't thought of; they get something for answering, and it's on the photo; the box doesn't repeat the photo; photo and box are about the same thing; one short question; the reply gives it before the link; the box fits without covering a face | 8 of 8 |
+| Page bio | `python3 eval/page.py "<bio>"` | Fits 101 characters; a real result with a number before 'See more'; two or more numbers; says exactly what they get; says it's free; opens on runners, not us | 6 of 6 |
 
 **Anything new we send (a story, an email, a podcast clip) with no scorecard gets one first** (Luke, 1 Jan: "I thought the evals should be reviewing these so I don't have to correct you"). Test it on what he has already sent back before trusting it.
 
