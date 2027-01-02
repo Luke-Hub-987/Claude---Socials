@@ -2,11 +2,11 @@
 
 For the Spotify audio, and the YouTube video too. Goes after the cold open and the DEAD LEGS bumper, and hands over to the knee chat.
 
-"A lad goes back training after Christmas, he's out in front for the first 20 minutes, and then he's last in every single run."
+"You're back training after Christmas, you're out in front for the first 20 minutes, and then you're last in every single run."
 
-"Another fella heads off for 18K and ends up sitting on a wall outside a petrol station."
+"Or you head off for 18K and end up sitting on a wall outside a petrol station."
 
-"Jamie has to guess what went wrong each time. We made the stories up, but I'd say you know someone it's happened to."
+"We've 3 stories like that in this one. I stop each of them before the end, and Jamie has to guess what went wrong."
 
 "We also get into me getting lost on the Mam Turks, running after pints, and the 62K I have on the 15th of January."
 
@@ -18,3 +18,4 @@ For the Spotify audio, and the YouTube video too. Goes after the cold open and t
 - Don't give away: the salad, the black coffee, the chicken fillet roll.
 - "These are actual people now. These are emails in" came out of the audio and video on 30 Dec (Luke). The stories stay.
 - Luke is recording this on his phone in the car and sending it here. Clean it with `motion/dead-legs/ep4/dereverb.py` plus noise reduction, then put it after the bumper.
+- 2 Jan: Luke asked for the made-up line to come out and called the stories real. Our notes (P300) say we wrote them, so this version makes no claim either way. Until he points to the real people, the made-up line stays in the description and the captions for C9 to C11.
