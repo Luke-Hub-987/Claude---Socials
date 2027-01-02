@@ -239,7 +239,7 @@ a new cause becomes a new row in the same turn.**
 
 **As of 4 November 2026.**
 
-**2 Jan, the research chat (P329): research, copywork, AI time and the routes to selling move to their own chat (prompt `research/desk/prompt.txt`, from Briar's three new year habits). This chat keeps titles, scripts, edits, posting and replies, and reads `research/desk/for-the-main-chat.md` before each batch. List 584.**
+**2 Jan, the research chat (P329): research, copywork, AI time and the routes to selling move to their own chat (prompt `research/desk/prompt.txt`, from Briar's three new year habits). This chat keeps titles, scripts, edits, posting and replies, and reads `research/desk/for-the-main-chat.md` before each batch. List 584. Council reviewed it the same day (`research/desk/2027-01-02-council.md`): main question is whether the list would pay; keep or stop on Mon 18 Jan.**
 
 **1 Jan, where we deliver first, proposed (`ideas/2027-01-01-where-we-deliver-first.md`): the island of Ireland first (286 of 583 on the list), Britain second (127), content and list open to everyone. Posting 12 bars: EUR 6.95 against EUR 12.50. Waiting on Luke.**
 

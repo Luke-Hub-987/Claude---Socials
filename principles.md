@@ -7200,3 +7200,4 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - The research chat does research, copywork, AI time and the routes to selling. Its prompt is `research/desk/prompt.txt`, and it only writes in `research/desk/`.
 - The main chat keeps titles, scripts, edits, posting and replies (P219 stands for a reel). It reads `research/desk/for-the-main-chat.md` before a new batch.
 - One page comes over each Sunday, 3 ideas at most, so Luke isn't carrying things between chats.
+- **Council, same day:** never write our conclusion into a prompt that asks for a diagnosis; check the sites a prompt relies on will open; don't give two chats the same job.
