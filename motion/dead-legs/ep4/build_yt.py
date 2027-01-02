@@ -29,6 +29,7 @@ if __name__ == '__main__':
     coarse = []; a = E['body'][0]
     for x, y, _ in sorted(E['cuts']): assert x >= a, (x, a); coarse.append((a, x)); a = y
     coarse.append((a, E['body'][1])); fine = tighten(coarse); cold = tighten(E['cold']); NC = sum(y - x for x, y in cold); head = NC + BUMP
+    iw = os.path.join(W, 'intro', 'intro.wav'); INTRO = len(sf.read(iw)[0]) // SPF if os.path.exists(iw) else 0   # Luke's intro goes in after the bumper (intro.py); episode.wav never holds it
     assert all(p[1] <= n[0] for p, n in zip(fine, fine[1:]))
 
     def out(t):
@@ -45,9 +46,9 @@ if __name__ == '__main__':
     for p, n in zip(full, full[1:]):
         if p[1] + p[2] > n[1]: print('CARD OVERLAP', p, n)
     mmss = lambda f: f"{f // FPS // 60}:{f // FPS % 60:02d}"
-    chap = ['0:00 ' + E['open_name']] + [f"{mmss(head + out(t))} {n}" for t, n in E['chapters']]
+    chap = ['0:00 ' + E['open_name']] + [f"{mmss(head + INTRO + out(t))} {n}" for t, n in E['chapters']]
     open(os.path.join(W, 'chapters.txt'), 'w').write('\n'.join(chap) + '\n')
-    print('\n'.join(chap)); print('final', mmss(head + total), '| pieces', len(fine), '| pauses out', round((sum(y - x for x, y in coarse) - total / FPS)), 's | cold', NC / FPS)
+    print('\n'.join(chap)); print('final', mmss(head + INTRO + total), '| pieces', len(fine), '| pauses out', round((sum(y - x for x, y in coarse) - total / FPS)), 's | cold', NC / FPS)
     for n, s, L in full: print('  ', mmss(head + s), n)
     if PLAN: sys.exit()
     # Luke's room is dark, Jamie's camera is pink and flat: a light lift on the left, a bit of contrast on the right
