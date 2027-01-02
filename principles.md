@@ -7194,3 +7194,9 @@ I'd made plain title-only versions as a control, and in the cereal and black cof
 - The cover looks like the page they land on: the website's fonts, colours, goal-time line and result cards.
 - Every result is one we can find. Race and time only: the names on the website are changed, so they don't go on the cover.
 - Check it with `python3 eval/page.py "<bio>"` and look at the cover with the profile photo over it, phone and computer.
+
+## P329
+**The research gets its own chat; a reel still stays in one (Luke, 2 Jan: "a separate chat dedicated just to the 80%, the research, the copy work").**
+- The research chat does research, copywork, AI time and the routes to selling. Its prompt is `research/desk/prompt.txt`, and it only writes in `research/desk/`.
+- The main chat keeps titles, scripts, edits, posting and replies (P219 stands for a reel). It reads `research/desk/for-the-main-chat.md` before a new batch.
+- One page comes over each Sunday, 3 ideas at most, so Luke isn't carrying things between chats.

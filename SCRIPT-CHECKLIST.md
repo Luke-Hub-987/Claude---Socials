@@ -667,3 +667,4 @@ twice without being checked against the winners (P99).
 - [ ] **P326:** graded before it was sent? Stories: `python3 eval/story.py`. No scorecard for this kind of thing: write one first.
 - [ ] **P327 (stories):** the first line is a fear, a shame, winning or food, and the biggest thing on screen; the second is a cause they hadn't thought of; the box is something they can answer without thinking.
 - [ ] **P328 (page bio and cover):** opens on runners' results in numbers, says what they get and that it's free, the cover matches the website, `python3 eval/page.py` passes.
+- [ ] **P329:** before a new batch, read `research/desk/for-the-main-chat.md`.
