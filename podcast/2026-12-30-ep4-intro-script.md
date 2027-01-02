@@ -19,3 +19,4 @@ For the Spotify audio, and the YouTube video too. Goes after the cold open and t
 - "These are actual people now. These are emails in" came out of the audio and video on 30 Dec (Luke). The stories stay.
 - Luke is recording this on his phone in the car and sending it here. Clean it with `motion/dead-legs/ep4/dereverb.py` plus noise reduction, then put it after the bumper.
 - 2 Jan: Luke asked for the made-up line to come out and called the stories real. Our notes (P300) say we wrote them, so this version makes no claim either way. Until he points to the real people, the made-up line stays in the description and the captions for C9 to C11.
+- 2 Jan: recorded as a phone voice note (one take, without the knee line) and added after the bumper, 27.7 s. Hiss taken off with `motion/dead-legs/ep4/intro.py`; pictures for YouTube from `intro_picture.py`.

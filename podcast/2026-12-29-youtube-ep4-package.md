@@ -1,9 +1,9 @@
 # Dead Legs EP4: ready to post (29 Dec, for Mon 4 Jan)
 
-**Files (sent in chat):** dead-legs-ep4-youtube.mp4 (32:49, 1080p), dead-legs-ep4-spotify.mp3 (same edit, same times), ep4-thumb-final.jpg, 14 clips.
+**Files (sent in chat):** dead-legs-ep4-youtube-final.mp4 (33:16, 1080p), dead-legs-ep4-spotify-final.mp3 (same edit, same times), ep4-thumb-final.jpg, 14 clips.
 
 ## Add this yourself before it goes out: the stories
-You said you'd caveat them. **It isn't in the video, the description or the captions yet.** "These are actual people now. These are emails in" was cut on 30 Dec (Luke). His spoken intro will say we made the stories up. "This next lady wrote in" is still at about 24:45. Chapter times move again when the intro goes in. Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
+You said you'd caveat them. **It isn't in the video, the description or the captions yet.** "These are actual people now. These are emails in" was cut on 30 Dec (Luke). His spoken intro (in since 2 Jan) makes no claim about the stories. "This next lady wrote in" is still at about 24:45. Chapter times below include the intro. Paste this at the end of the YouTube and Spotify descriptions, and at the end of the captions for C9, C10 and C11:
 
 > The three stories in this one are made up by us. Send us yours and we'll use it next time.
 
@@ -25,17 +25,18 @@ If you play GAA, soccer or rugby, put in your weight and start time and you'll g
 What went wrong on you? Comment it, and the best one is the next Dead Leg of the Week.
 
 0:00 On the floor at the burpees
-1:59 62K on a bad knee
-3:05 Lost on the Mam Turks
-4:22 40K a week
-10:10 Running after pints
-13:32 Bars on the mountain
-16:46 The secret entry
-17:55 15 gels
-22:00 The GAA salad
-24:45 18K on black coffee
-28:38 The chicken fillet roll
-32:09 Jamie's next race
+0:17 What's in this one
+2:27 62K on a bad knee
+3:32 Lost on the Mam Turks
+4:50 40K a week
+10:38 Running after pints
+14:00 Bars on the mountain
+17:14 The secret entry
+18:22 15 gels
+22:28 The GAA salad
+25:13 18K on black coffee
+29:06 The chicken fillet roll
+32:37 Jamie's next race
 
 ## Pinned comment
 What did you eat before the worst session of your life? Best one is the next Dead Leg of the Week.
